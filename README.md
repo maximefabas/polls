@@ -1,4 +1,4 @@
-# to-rename-sondages
+# polls
 
 Results of every French presidential election since 1974, and the polls published for them, 2027 included. Collected on 2026-12-25 and 2026-12-26.
 
