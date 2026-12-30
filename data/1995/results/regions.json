@@ -1,0 +1,2311 @@
+{
+ "source": {
+  "name": "Ministère de l'Intérieur, data.gouv.fr",
+  "urls": [
+   "https://www.data.gouv.fr/datasets/5369937aa3a729239d2041da"
+  ],
+  "license": "Licence Ouverte"
+ },
+ "rounds": [
+  {
+   "round": 1,
+   "date": "1995-04-23",
+   "territories": [
+    {
+     "code": "42",
+     "name": "ALSACE",
+     "registered": 1112103,
+     "abstentions": 227398,
+     "voters": 884705,
+     "blankAndNull": 24098,
+     "valid": 860607,
+     "candidates": [
+      {
+       "name": "Philippe de Villiers",
+       "votes": 37255,
+       "percentageOfRegistered": 3.35,
+       "percentageOfValid": 4.33
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "votes": 218648,
+       "percentageOfRegistered": 19.66,
+       "percentageOfValid": 25.41
+      },
+      {
+       "name": "Jacques Chirac",
+       "votes": 143459,
+       "percentageOfRegistered": 12.9,
+       "percentageOfValid": 16.67
+      },
+      {
+       "name": "Arlette Laguiller",
+       "votes": 42207,
+       "percentageOfRegistered": 3.8,
+       "percentageOfValid": 4.9
+      },
+      {
+       "name": "Jacques Cheminade",
+       "votes": 2750,
+       "percentageOfRegistered": 0.25,
+       "percentageOfValid": 0.32
+      },
+      {
+       "name": "Lionel Jospin",
+       "votes": 145203,
+       "percentageOfRegistered": 13.06,
+       "percentageOfValid": 16.87
+      },
+      {
+       "name": "Dominique Voynet",
+       "votes": 32934,
+       "percentageOfRegistered": 2.96,
+       "percentageOfValid": 3.83
+      },
+      {
+       "name": "Édouard Balladur",
+       "votes": 211065,
+       "percentageOfRegistered": 18.98,
+       "percentageOfValid": 24.53
+      },
+      {
+       "name": "Robert Hue",
+       "votes": 27086,
+       "percentageOfRegistered": 2.44,
+       "percentageOfValid": 3.15
+      }
+     ]
+    },
+    {
+     "code": "72",
+     "name": "AQUITAINE",
+     "registered": 2033528,
+     "abstentions": 384601,
+     "voters": 1648927,
+     "blankAndNull": 51266,
+     "valid": 1597661,
+     "candidates": [
+      {
+       "name": "Philippe de Villiers",
+       "votes": 74909,
+       "percentageOfRegistered": 3.68,
+       "percentageOfValid": 4.69
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "votes": 179750,
+       "percentageOfRegistered": 8.84,
+       "percentageOfValid": 11.25
+      },
+      {
+       "name": "Jacques Chirac",
+       "votes": 342243,
+       "percentageOfRegistered": 16.83,
+       "percentageOfValid": 21.42
+      },
+      {
+       "name": "Arlette Laguiller",
+       "votes": 84895,
+       "percentageOfRegistered": 4.17,
+       "percentageOfValid": 5.31
+      },
+      {
+       "name": "Jacques Cheminade",
+       "votes": 4455,
+       "percentageOfRegistered": 0.22,
+       "percentageOfValid": 0.28
+      },
+      {
+       "name": "Lionel Jospin",
+       "votes": 429777,
+       "percentageOfRegistered": 21.13,
+       "percentageOfValid": 26.9
+      },
+      {
+       "name": "Dominique Voynet",
+       "votes": 48584,
+       "percentageOfRegistered": 2.39,
+       "percentageOfValid": 3.04
+      },
+      {
+       "name": "Édouard Balladur",
+       "votes": 282557,
+       "percentageOfRegistered": 13.89,
+       "percentageOfValid": 17.69
+      },
+      {
+       "name": "Robert Hue",
+       "votes": 150491,
+       "percentageOfRegistered": 7.4,
+       "percentageOfValid": 9.42
+      }
+     ]
+    },
+    {
+     "code": "83",
+     "name": "AUVERGNE",
+     "registered": 965259,
+     "abstentions": 181736,
+     "voters": 783523,
+     "blankAndNull": 26549,
+     "valid": 756974,
+     "candidates": [
+      {
+       "name": "Philippe de Villiers",
+       "votes": 33349,
+       "percentageOfRegistered": 3.45,
+       "percentageOfValid": 4.41
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "votes": 85919,
+       "percentageOfRegistered": 8.9,
+       "percentageOfValid": 11.35
+      },
+      {
+       "name": "Jacques Chirac",
+       "votes": 187471,
+       "percentageOfRegistered": 19.42,
+       "percentageOfValid": 24.77
+      },
+      {
+       "name": "Arlette Laguiller",
+       "votes": 43380,
+       "percentageOfRegistered": 4.49,
+       "percentageOfValid": 5.73
+      },
+      {
+       "name": "Jacques Cheminade",
+       "votes": 2279,
+       "percentageOfRegistered": 0.24,
+       "percentageOfValid": 0.3
+      },
+      {
+       "name": "Lionel Jospin",
+       "votes": 174764,
+       "percentageOfRegistered": 18.11,
+       "percentageOfValid": 23.09
+      },
+      {
+       "name": "Dominique Voynet",
+       "votes": 23219,
+       "percentageOfRegistered": 2.41,
+       "percentageOfValid": 3.07
+      },
+      {
+       "name": "Édouard Balladur",
+       "votes": 128167,
+       "percentageOfRegistered": 13.28,
+       "percentageOfValid": 16.93
+      },
+      {
+       "name": "Robert Hue",
+       "votes": 78426,
+       "percentageOfRegistered": 8.12,
+       "percentageOfValid": 10.36
+      }
+     ]
+    },
+    {
+     "code": "26",
+     "name": "BOURGOGNE",
+     "registered": 1131092,
+     "abstentions": 231366,
+     "voters": 899726,
+     "blankAndNull": 28963,
+     "valid": 870763,
+     "candidates": [
+      {
+       "name": "Philippe de Villiers",
+       "votes": 45472,
+       "percentageOfRegistered": 4.02,
+       "percentageOfValid": 5.22
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "votes": 126902,
+       "percentageOfRegistered": 11.22,
+       "percentageOfValid": 14.57
+      },
+      {
+       "name": "Jacques Chirac",
+       "votes": 175309,
+       "percentageOfRegistered": 15.5,
+       "percentageOfValid": 20.13
+      },
+      {
+       "name": "Arlette Laguiller",
+       "votes": 42606,
+       "percentageOfRegistered": 3.77,
+       "percentageOfValid": 4.89
+      },
+      {
+       "name": "Jacques Cheminade",
+       "votes": 2356,
+       "percentageOfRegistered": 0.21,
+       "percentageOfValid": 0.27
+      },
+      {
+       "name": "Lionel Jospin",
+       "votes": 213187,
+       "percentageOfRegistered": 18.85,
+       "percentageOfValid": 24.48
+      },
+      {
+       "name": "Dominique Voynet",
+       "votes": 28838,
+       "percentageOfRegistered": 2.55,
+       "percentageOfValid": 3.31
+      },
+      {
+       "name": "Édouard Balladur",
+       "votes": 161019,
+       "percentageOfRegistered": 14.24,
+       "percentageOfValid": 18.49
+      },
+      {
+       "name": "Robert Hue",
+       "votes": 75074,
+       "percentageOfRegistered": 6.64,
+       "percentageOfValid": 8.62
+      }
+     ]
+    },
+    {
+     "code": "53",
+     "name": "BRETAGNE",
+     "registered": 2099975,
+     "abstentions": 371787,
+     "voters": 1728188,
+     "blankAndNull": 43125,
+     "valid": 1685063,
+     "candidates": [
+      {
+       "name": "Philippe de Villiers",
+       "votes": 68003,
+       "percentageOfRegistered": 3.24,
+       "percentageOfValid": 4.04
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "votes": 170156,
+       "percentageOfRegistered": 8.1,
+       "percentageOfValid": 10.1
+      },
+      {
+       "name": "Jacques Chirac",
+       "votes": 347614,
+       "percentageOfRegistered": 16.55,
+       "percentageOfValid": 20.63
+      },
+      {
+       "name": "Arlette Laguiller",
+       "votes": 99604,
+       "percentageOfRegistered": 4.74,
+       "percentageOfValid": 5.91
+      },
+      {
+       "name": "Jacques Cheminade",
+       "votes": 4055,
+       "percentageOfRegistered": 0.19,
+       "percentageOfValid": 0.24
+      },
+      {
+       "name": "Lionel Jospin",
+       "votes": 429751,
+       "percentageOfRegistered": 20.46,
+       "percentageOfValid": 25.5
+      },
+      {
+       "name": "Dominique Voynet",
+       "votes": 67021,
+       "percentageOfRegistered": 3.19,
+       "percentageOfValid": 3.98
+      },
+      {
+       "name": "Édouard Balladur",
+       "votes": 366936,
+       "percentageOfRegistered": 17.47,
+       "percentageOfValid": 21.78
+      },
+      {
+       "name": "Robert Hue",
+       "votes": 131923,
+       "percentageOfRegistered": 6.28,
+       "percentageOfValid": 7.83
+      }
+     ]
+    },
+    {
+     "code": "21",
+     "name": "CHAMPAGNE-ARDENNE",
+     "registered": 899556,
+     "abstentions": 191281,
+     "voters": 708275,
+     "blankAndNull": 18529,
+     "valid": 689746,
+     "candidates": [
+      {
+       "name": "Philippe de Villiers",
+       "votes": 36185,
+       "percentageOfRegistered": 4.02,
+       "percentageOfValid": 5.25
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "votes": 126186,
+       "percentageOfRegistered": 14.03,
+       "percentageOfValid": 18.29
+      },
+      {
+       "name": "Jacques Chirac",
+       "votes": 137660,
+       "percentageOfRegistered": 15.3,
+       "percentageOfValid": 19.96
+      },
+      {
+       "name": "Arlette Laguiller",
+       "votes": 37230,
+       "percentageOfRegistered": 4.14,
+       "percentageOfValid": 5.4
+      },
+      {
+       "name": "Jacques Cheminade",
+       "votes": 2006,
+       "percentageOfRegistered": 0.22,
+       "percentageOfValid": 0.29
+      },
+      {
+       "name": "Lionel Jospin",
+       "votes": 147263,
+       "percentageOfRegistered": 16.37,
+       "percentageOfValid": 21.35
+      },
+      {
+       "name": "Dominique Voynet",
+       "votes": 21411,
+       "percentageOfRegistered": 2.38,
+       "percentageOfValid": 3.1
+      },
+      {
+       "name": "Édouard Balladur",
+       "votes": 127371,
+       "percentageOfRegistered": 14.16,
+       "percentageOfValid": 18.47
+      },
+      {
+       "name": "Robert Hue",
+       "votes": 54434,
+       "percentageOfRegistered": 6.05,
+       "percentageOfValid": 7.89
+      }
+     ]
+    },
+    {
+     "code": "43",
+     "name": "FRANCHE-COMTE",
+     "registered": 761557,
+     "abstentions": 139199,
+     "voters": 622358,
+     "blankAndNull": 19611,
+     "valid": 602747,
+     "candidates": [
+      {
+       "name": "Philippe de Villiers",
+       "votes": 28936,
+       "percentageOfRegistered": 3.8,
+       "percentageOfValid": 4.8
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "votes": 96973,
+       "percentageOfRegistered": 12.73,
+       "percentageOfValid": 16.09
+      },
+      {
+       "name": "Jacques Chirac",
+       "votes": 116941,
+       "percentageOfRegistered": 15.36,
+       "percentageOfValid": 19.4
+      },
+      {
+       "name": "Arlette Laguiller",
+       "votes": 32405,
+       "percentageOfRegistered": 4.26,
+       "percentageOfValid": 5.38
+      },
+      {
+       "name": "Jacques Cheminade",
+       "votes": 1584,
+       "percentageOfRegistered": 0.21,
+       "percentageOfValid": 0.26
+      },
+      {
+       "name": "Lionel Jospin",
+       "votes": 146261,
+       "percentageOfRegistered": 19.21,
+       "percentageOfValid": 24.27
+      },
+      {
+       "name": "Dominique Voynet",
+       "votes": 29269,
+       "percentageOfRegistered": 3.84,
+       "percentageOfValid": 4.86
+      },
+      {
+       "name": "Édouard Balladur",
+       "votes": 111034,
+       "percentageOfRegistered": 14.58,
+       "percentageOfValid": 18.42
+      },
+      {
+       "name": "Robert Hue",
+       "votes": 39344,
+       "percentageOfRegistered": 5.17,
+       "percentageOfValid": 6.53
+      }
+     ]
+    },
+    {
+     "code": "91",
+     "name": "LANGUEDOC-ROUSSILLON",
+     "registered": 1547561,
+     "abstentions": 297902,
+     "voters": 1249659,
+     "blankAndNull": 32572,
+     "valid": 1217087,
+     "candidates": [
+      {
+       "name": "Philippe de Villiers",
+       "votes": 51327,
+       "percentageOfRegistered": 3.32,
+       "percentageOfValid": 4.22
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "votes": 221914,
+       "percentageOfRegistered": 14.34,
+       "percentageOfValid": 18.23
+      },
+      {
+       "name": "Jacques Chirac",
+       "votes": 218218,
+       "percentageOfRegistered": 14.1,
+       "percentageOfValid": 17.93
+      },
+      {
+       "name": "Arlette Laguiller",
+       "votes": 61501,
+       "percentageOfRegistered": 3.97,
+       "percentageOfValid": 5.05
+      },
+      {
+       "name": "Jacques Cheminade",
+       "votes": 2843,
+       "percentageOfRegistered": 0.18,
+       "percentageOfValid": 0.23
+      },
+      {
+       "name": "Lionel Jospin",
+       "votes": 294085,
+       "percentageOfRegistered": 19,
+       "percentageOfValid": 24.16
+      },
+      {
+       "name": "Dominique Voynet",
+       "votes": 36556,
+       "percentageOfRegistered": 2.36,
+       "percentageOfValid": 3
+      },
+      {
+       "name": "Édouard Balladur",
+       "votes": 195688,
+       "percentageOfRegistered": 12.64,
+       "percentageOfValid": 16.08
+      },
+      {
+       "name": "Robert Hue",
+       "votes": 134955,
+       "percentageOfRegistered": 8.72,
+       "percentageOfValid": 11.09
+      }
+     ]
+    },
+    {
+     "code": "74",
+     "name": "LIMOUSIN",
+     "registered": 554134,
+     "abstentions": 93036,
+     "voters": 461098,
+     "blankAndNull": 14738,
+     "valid": 446360,
+     "candidates": [
+      {
+       "name": "Philippe de Villiers",
+       "votes": 12897,
+       "percentageOfRegistered": 2.33,
+       "percentageOfValid": 2.89
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "votes": 28710,
+       "percentageOfRegistered": 5.18,
+       "percentageOfValid": 6.43
+      },
+      {
+       "name": "Jacques Chirac",
+       "votes": 165066,
+       "percentageOfRegistered": 29.79,
+       "percentageOfValid": 36.98
+      },
+      {
+       "name": "Arlette Laguiller",
+       "votes": 19205,
+       "percentageOfRegistered": 3.47,
+       "percentageOfValid": 4.3
+      },
+      {
+       "name": "Jacques Cheminade",
+       "votes": 1113,
+       "percentageOfRegistered": 0.2,
+       "percentageOfValid": 0.25
+      },
+      {
+       "name": "Lionel Jospin",
+       "votes": 108493,
+       "percentageOfRegistered": 19.58,
+       "percentageOfValid": 24.31
+      },
+      {
+       "name": "Dominique Voynet",
+       "votes": 12074,
+       "percentageOfRegistered": 2.18,
+       "percentageOfValid": 2.7
+      },
+      {
+       "name": "Édouard Balladur",
+       "votes": 38576,
+       "percentageOfRegistered": 6.96,
+       "percentageOfValid": 8.64
+      },
+      {
+       "name": "Robert Hue",
+       "votes": 60226,
+       "percentageOfRegistered": 10.87,
+       "percentageOfValid": 13.49
+      }
+     ]
+    },
+    {
+     "code": "41",
+     "name": "LORRAINE",
+     "registered": 1580744,
+     "abstentions": 331157,
+     "voters": 1249587,
+     "blankAndNull": 36451,
+     "valid": 1213136,
+     "candidates": [
+      {
+       "name": "Philippe de Villiers",
+       "votes": 49702,
+       "percentageOfRegistered": 3.14,
+       "percentageOfValid": 4.1
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "votes": 255636,
+       "percentageOfRegistered": 16.17,
+       "percentageOfValid": 21.07
+      },
+      {
+       "name": "Jacques Chirac",
+       "votes": 216221,
+       "percentageOfRegistered": 13.68,
+       "percentageOfValid": 17.82
+      },
+      {
+       "name": "Arlette Laguiller",
+       "votes": 74992,
+       "percentageOfRegistered": 4.74,
+       "percentageOfValid": 6.18
+      },
+      {
+       "name": "Jacques Cheminade",
+       "votes": 3567,
+       "percentageOfRegistered": 0.23,
+       "percentageOfValid": 0.29
+      },
+      {
+       "name": "Lionel Jospin",
+       "votes": 258245,
+       "percentageOfRegistered": 16.34,
+       "percentageOfValid": 21.29
+      },
+      {
+       "name": "Dominique Voynet",
+       "votes": 40420,
+       "percentageOfRegistered": 2.56,
+       "percentageOfValid": 3.33
+      },
+      {
+       "name": "Édouard Balladur",
+       "votes": 235252,
+       "percentageOfRegistered": 14.88,
+       "percentageOfValid": 19.39
+      },
+      {
+       "name": "Robert Hue",
+       "votes": 79101,
+       "percentageOfRegistered": 5,
+       "percentageOfValid": 6.52
+      }
+     ]
+    },
+    {
+     "code": "73",
+     "name": "MIDI-PYRENEES",
+     "registered": 1819703,
+     "abstentions": 324730,
+     "voters": 1494973,
+     "blankAndNull": 49630,
+     "valid": 1445343,
+     "candidates": [
+      {
+       "name": "Philippe de Villiers",
+       "votes": 61592,
+       "percentageOfRegistered": 3.38,
+       "percentageOfValid": 4.26
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "votes": 165192,
+       "percentageOfRegistered": 9.08,
+       "percentageOfValid": 11.43
+      },
+      {
+       "name": "Jacques Chirac",
+       "votes": 293667,
+       "percentageOfRegistered": 16.14,
+       "percentageOfValid": 20.32
+      },
+      {
+       "name": "Arlette Laguiller",
+       "votes": 77224,
+       "percentageOfRegistered": 4.24,
+       "percentageOfValid": 5.34
+      },
+      {
+       "name": "Jacques Cheminade",
+       "votes": 4295,
+       "percentageOfRegistered": 0.24,
+       "percentageOfValid": 0.3
+      },
+      {
+       "name": "Lionel Jospin",
+       "votes": 424918,
+       "percentageOfRegistered": 23.35,
+       "percentageOfValid": 29.4
+      },
+      {
+       "name": "Dominique Voynet",
+       "votes": 49817,
+       "percentageOfRegistered": 2.74,
+       "percentageOfValid": 3.45
+      },
+      {
+       "name": "Édouard Balladur",
+       "votes": 243614,
+       "percentageOfRegistered": 13.39,
+       "percentageOfValid": 16.86
+      },
+      {
+       "name": "Robert Hue",
+       "votes": 125024,
+       "percentageOfRegistered": 6.87,
+       "percentageOfValid": 8.65
+      }
+     ]
+    },
+    {
+     "code": "31",
+     "name": "NORD-PAS DE CALAIS",
+     "registered": 2694172,
+     "abstentions": 528163,
+     "voters": 2166009,
+     "blankAndNull": 63874,
+     "valid": 2102135,
+     "candidates": [
+      {
+       "name": "Philippe de Villiers",
+       "votes": 86691,
+       "percentageOfRegistered": 3.22,
+       "percentageOfValid": 4.12
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "votes": 358382,
+       "percentageOfRegistered": 13.3,
+       "percentageOfValid": 17.05
+      },
+      {
+       "name": "Jacques Chirac",
+       "votes": 354690,
+       "percentageOfRegistered": 13.17,
+       "percentageOfValid": 16.87
+      },
+      {
+       "name": "Arlette Laguiller",
+       "votes": 122554,
+       "percentageOfRegistered": 4.55,
+       "percentageOfValid": 5.83
+      },
+      {
+       "name": "Jacques Cheminade",
+       "votes": 5178,
+       "percentageOfRegistered": 0.19,
+       "percentageOfValid": 0.25
+      },
+      {
+       "name": "Lionel Jospin",
+       "votes": 503871,
+       "percentageOfRegistered": 18.7,
+       "percentageOfValid": 23.97
+      },
+      {
+       "name": "Dominique Voynet",
+       "votes": 48212,
+       "percentageOfRegistered": 1.79,
+       "percentageOfValid": 2.29
+      },
+      {
+       "name": "Édouard Balladur",
+       "votes": 356047,
+       "percentageOfRegistered": 13.22,
+       "percentageOfValid": 16.94
+      },
+      {
+       "name": "Robert Hue",
+       "votes": 266510,
+       "percentageOfRegistered": 9.89,
+       "percentageOfValid": 12.68
+      }
+     ]
+    },
+    {
+     "code": "25",
+     "name": "BASSE NORMANDIE",
+     "registered": 1002740,
+     "abstentions": 188063,
+     "voters": 814677,
+     "blankAndNull": 22384,
+     "valid": 792293,
+     "candidates": [
+      {
+       "name": "Philippe de Villiers",
+       "votes": 41995,
+       "percentageOfRegistered": 4.19,
+       "percentageOfValid": 5.3
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "votes": 98635,
+       "percentageOfRegistered": 9.84,
+       "percentageOfValid": 12.45
+      },
+      {
+       "name": "Jacques Chirac",
+       "votes": 175190,
+       "percentageOfRegistered": 17.47,
+       "percentageOfValid": 22.11
+      },
+      {
+       "name": "Arlette Laguiller",
+       "votes": 47809,
+       "percentageOfRegistered": 4.77,
+       "percentageOfValid": 6.03
+      },
+      {
+       "name": "Jacques Cheminade",
+       "votes": 2473,
+       "percentageOfRegistered": 0.25,
+       "percentageOfValid": 0.31
+      },
+      {
+       "name": "Lionel Jospin",
+       "votes": 171801,
+       "percentageOfRegistered": 17.13,
+       "percentageOfValid": 21.68
+      },
+      {
+       "name": "Dominique Voynet",
+       "votes": 27832,
+       "percentageOfRegistered": 2.78,
+       "percentageOfValid": 3.51
+      },
+      {
+       "name": "Édouard Balladur",
+       "votes": 175717,
+       "percentageOfRegistered": 17.52,
+       "percentageOfValid": 22.18
+      },
+      {
+       "name": "Robert Hue",
+       "votes": 50841,
+       "percentageOfRegistered": 5.07,
+       "percentageOfValid": 6.42
+      }
+     ]
+    },
+    {
+     "code": "23",
+     "name": "HAUTE NORMANDIE",
+     "registered": 1191099,
+     "abstentions": 237916,
+     "voters": 953183,
+     "blankAndNull": 26482,
+     "valid": 926701,
+     "candidates": [
+      {
+       "name": "Philippe de Villiers",
+       "votes": 39601,
+       "percentageOfRegistered": 3.32,
+       "percentageOfValid": 4.27
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "votes": 153620,
+       "percentageOfRegistered": 12.9,
+       "percentageOfValid": 16.58
+      },
+      {
+       "name": "Jacques Chirac",
+       "votes": 164210,
+       "percentageOfRegistered": 13.79,
+       "percentageOfValid": 17.72
+      },
+      {
+       "name": "Arlette Laguiller",
+       "votes": 57732,
+       "percentageOfRegistered": 4.85,
+       "percentageOfValid": 6.23
+      },
+      {
+       "name": "Jacques Cheminade",
+       "votes": 2558,
+       "percentageOfRegistered": 0.21,
+       "percentageOfValid": 0.28
+      },
+      {
+       "name": "Lionel Jospin",
+       "votes": 210792,
+       "percentageOfRegistered": 17.7,
+       "percentageOfValid": 22.75
+      },
+      {
+       "name": "Dominique Voynet",
+       "votes": 28402,
+       "percentageOfRegistered": 2.38,
+       "percentageOfValid": 3.06
+      },
+      {
+       "name": "Édouard Balladur",
+       "votes": 170772,
+       "percentageOfRegistered": 14.34,
+       "percentageOfValid": 18.43
+      },
+      {
+       "name": "Robert Hue",
+       "votes": 99014,
+       "percentageOfRegistered": 8.31,
+       "percentageOfValid": 10.68
+      }
+     ]
+    },
+    {
+     "code": "52",
+     "name": "PAYS DE LOIRE",
+     "registered": 2237283,
+     "abstentions": 404625,
+     "voters": 1832658,
+     "blankAndNull": 63564,
+     "valid": 1769094,
+     "candidates": [
+      {
+       "name": "Philippe de Villiers",
+       "votes": 176050,
+       "percentageOfRegistered": 7.87,
+       "percentageOfValid": 9.95
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "votes": 169551,
+       "percentageOfRegistered": 7.58,
+       "percentageOfValid": 9.58
+      },
+      {
+       "name": "Jacques Chirac",
+       "votes": 341627,
+       "percentageOfRegistered": 15.27,
+       "percentageOfValid": 19.31
+      },
+      {
+       "name": "Arlette Laguiller",
+       "votes": 98421,
+       "percentageOfRegistered": 4.4,
+       "percentageOfValid": 5.56
+      },
+      {
+       "name": "Jacques Cheminade",
+       "votes": 5176,
+       "percentageOfRegistered": 0.23,
+       "percentageOfValid": 0.29
+      },
+      {
+       "name": "Lionel Jospin",
+       "votes": 402431,
+       "percentageOfRegistered": 17.99,
+       "percentageOfValid": 22.75
+      },
+      {
+       "name": "Dominique Voynet",
+       "votes": 67355,
+       "percentageOfRegistered": 3.01,
+       "percentageOfValid": 3.81
+      },
+      {
+       "name": "Édouard Balladur",
+       "votes": 395596,
+       "percentageOfRegistered": 17.68,
+       "percentageOfValid": 22.36
+      },
+      {
+       "name": "Robert Hue",
+       "votes": 112887,
+       "percentageOfRegistered": 5.05,
+       "percentageOfValid": 6.38
+      }
+     ]
+    },
+    {
+     "code": "22",
+     "name": "PICARDIE",
+     "registered": 1251678,
+     "abstentions": 228459,
+     "voters": 1023219,
+     "blankAndNull": 26860,
+     "valid": 996359,
+     "candidates": [
+      {
+       "name": "Philippe de Villiers",
+       "votes": 47783,
+       "percentageOfRegistered": 3.82,
+       "percentageOfValid": 4.8
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "votes": 179368,
+       "percentageOfRegistered": 14.33,
+       "percentageOfValid": 18
+      },
+      {
+       "name": "Jacques Chirac",
+       "votes": 189106,
+       "percentageOfRegistered": 15.11,
+       "percentageOfValid": 18.98
+      },
+      {
+       "name": "Arlette Laguiller",
+       "votes": 58754,
+       "percentageOfRegistered": 4.69,
+       "percentageOfValid": 5.9
+      },
+      {
+       "name": "Jacques Cheminade",
+       "votes": 2832,
+       "percentageOfRegistered": 0.23,
+       "percentageOfValid": 0.28
+      },
+      {
+       "name": "Lionel Jospin",
+       "votes": 224058,
+       "percentageOfRegistered": 17.9,
+       "percentageOfValid": 22.49
+      },
+      {
+       "name": "Dominique Voynet",
+       "votes": 26308,
+       "percentageOfRegistered": 2.1,
+       "percentageOfValid": 2.64
+      },
+      {
+       "name": "Édouard Balladur",
+       "votes": 161444,
+       "percentageOfRegistered": 12.9,
+       "percentageOfValid": 16.2
+      },
+      {
+       "name": "Robert Hue",
+       "votes": 106706,
+       "percentageOfRegistered": 8.53,
+       "percentageOfValid": 10.71
+      }
+     ]
+    },
+    {
+     "code": "54",
+     "name": "POITOU-CHARENTES",
+     "registered": 1192332,
+     "abstentions": 235837,
+     "voters": 956495,
+     "blankAndNull": 34199,
+     "valid": 922296,
+     "candidates": [
+      {
+       "name": "Philippe de Villiers",
+       "votes": 67798,
+       "percentageOfRegistered": 5.69,
+       "percentageOfValid": 7.35
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "votes": 92367,
+       "percentageOfRegistered": 7.75,
+       "percentageOfValid": 10.01
+      },
+      {
+       "name": "Jacques Chirac",
+       "votes": 194253,
+       "percentageOfRegistered": 16.29,
+       "percentageOfValid": 21.06
+      },
+      {
+       "name": "Arlette Laguiller",
+       "votes": 48427,
+       "percentageOfRegistered": 4.06,
+       "percentageOfValid": 5.25
+      },
+      {
+       "name": "Jacques Cheminade",
+       "votes": 2961,
+       "percentageOfRegistered": 0.25,
+       "percentageOfValid": 0.32
+      },
+      {
+       "name": "Lionel Jospin",
+       "votes": 237628,
+       "percentageOfRegistered": 19.93,
+       "percentageOfValid": 25.76
+      },
+      {
+       "name": "Dominique Voynet",
+       "votes": 32493,
+       "percentageOfRegistered": 2.73,
+       "percentageOfValid": 3.52
+      },
+      {
+       "name": "Édouard Balladur",
+       "votes": 172535,
+       "percentageOfRegistered": 14.47,
+       "percentageOfValid": 18.71
+      },
+      {
+       "name": "Robert Hue",
+       "votes": 73834,
+       "percentageOfRegistered": 6.19,
+       "percentageOfValid": 8.01
+      }
+     ]
+    },
+    {
+     "code": "93",
+     "name": "PROVENCE-ALPES-COTE D'AZUR",
+     "registered": 2909073,
+     "abstentions": 674136,
+     "voters": 2234937,
+     "blankAndNull": 51649,
+     "valid": 2183288,
+     "candidates": [
+      {
+       "name": "Philippe de Villiers",
+       "votes": 96824,
+       "percentageOfRegistered": 3.33,
+       "percentageOfValid": 4.43
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "votes": 471081,
+       "percentageOfRegistered": 16.19,
+       "percentageOfValid": 21.58
+      },
+      {
+       "name": "Jacques Chirac",
+       "votes": 409681,
+       "percentageOfRegistered": 14.08,
+       "percentageOfValid": 18.76
+      },
+      {
+       "name": "Arlette Laguiller",
+       "votes": 98337,
+       "percentageOfRegistered": 3.38,
+       "percentageOfValid": 4.5
+      },
+      {
+       "name": "Jacques Cheminade",
+       "votes": 5143,
+       "percentageOfRegistered": 0.18,
+       "percentageOfValid": 0.24
+      },
+      {
+       "name": "Lionel Jospin",
+       "votes": 413563,
+       "percentageOfRegistered": 14.22,
+       "percentageOfValid": 18.94
+      },
+      {
+       "name": "Dominique Voynet",
+       "votes": 63639,
+       "percentageOfRegistered": 2.19,
+       "percentageOfValid": 2.91
+      },
+      {
+       "name": "Édouard Balladur",
+       "votes": 419403,
+       "percentageOfRegistered": 14.42,
+       "percentageOfValid": 19.21
+      },
+      {
+       "name": "Robert Hue",
+       "votes": 205617,
+       "percentageOfRegistered": 7.07,
+       "percentageOfValid": 9.42
+      }
+     ]
+    },
+    {
+     "code": "82",
+     "name": "RHONE-ALPES",
+     "registered": 3534880,
+     "abstentions": 710882,
+     "voters": 2823998,
+     "blankAndNull": 76559,
+     "valid": 2747439,
+     "candidates": [
+      {
+       "name": "Philippe de Villiers",
+       "votes": 131823,
+       "percentageOfRegistered": 3.73,
+       "percentageOfValid": 4.8
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "votes": 501333,
+       "percentageOfRegistered": 14.18,
+       "percentageOfValid": 18.25
+      },
+      {
+       "name": "Jacques Chirac",
+       "votes": 493548,
+       "percentageOfRegistered": 13.96,
+       "percentageOfValid": 17.96
+      },
+      {
+       "name": "Arlette Laguiller",
+       "votes": 144785,
+       "percentageOfRegistered": 4.1,
+       "percentageOfValid": 5.27
+      },
+      {
+       "name": "Jacques Cheminade",
+       "votes": 7440,
+       "percentageOfRegistered": 0.21,
+       "percentageOfValid": 0.27
+      },
+      {
+       "name": "Lionel Jospin",
+       "votes": 602422,
+       "percentageOfRegistered": 17.04,
+       "percentageOfValid": 21.93
+      },
+      {
+       "name": "Dominique Voynet",
+       "votes": 110898,
+       "percentageOfRegistered": 3.14,
+       "percentageOfValid": 4.04
+      },
+      {
+       "name": "Édouard Balladur",
+       "votes": 550614,
+       "percentageOfRegistered": 15.58,
+       "percentageOfValid": 20.04
+      },
+      {
+       "name": "Robert Hue",
+       "votes": 204576,
+       "percentageOfRegistered": 5.79,
+       "percentageOfValid": 7.45
+      }
+     ]
+    },
+    {
+     "code": "11",
+     "name": "ILE DE FRANCE",
+     "registered": 6184392,
+     "abstentions": 1543144,
+     "voters": 4641248,
+     "blankAndNull": 94243,
+     "valid": 4547005,
+     "candidates": [
+      {
+       "name": "Philippe de Villiers",
+       "votes": 161247,
+       "percentageOfRegistered": 2.61,
+       "percentageOfValid": 3.55
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "votes": 640965,
+       "percentageOfRegistered": 10.36,
+       "percentageOfValid": 14.1
+      },
+      {
+       "name": "Jacques Chirac",
+       "votes": 1143488,
+       "percentageOfRegistered": 18.49,
+       "percentageOfValid": 25.15
+      },
+      {
+       "name": "Arlette Laguiller",
+       "votes": 238148,
+       "percentageOfRegistered": 3.85,
+       "percentageOfValid": 5.24
+      },
+      {
+       "name": "Jacques Cheminade",
+       "votes": 10272,
+       "percentageOfRegistered": 0.17,
+       "percentageOfValid": 0.23
+      },
+      {
+       "name": "Lionel Jospin",
+       "votes": 1059702,
+       "percentageOfRegistered": 17.14,
+       "percentageOfValid": 23.31
+      },
+      {
+       "name": "Dominique Voynet",
+       "votes": 156771,
+       "percentageOfRegistered": 2.53,
+       "percentageOfValid": 3.45
+      },
+      {
+       "name": "Édouard Balladur",
+       "votes": 739029,
+       "percentageOfRegistered": 11.95,
+       "percentageOfValid": 16.25
+      },
+      {
+       "name": "Robert Hue",
+       "votes": 397383,
+       "percentageOfRegistered": 6.43,
+       "percentageOfValid": 8.74
+      }
+     ]
+    },
+    {
+     "code": "24",
+     "name": "CENTRE",
+     "registered": 1668831,
+     "abstentions": 325475,
+     "voters": 1343356,
+     "blankAndNull": 43187,
+     "valid": 1300169,
+     "candidates": [
+      {
+       "name": "Philippe de Villiers",
+       "votes": 79204,
+       "percentageOfRegistered": 4.75,
+       "percentageOfValid": 6.09
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "votes": 194069,
+       "percentageOfRegistered": 11.63,
+       "percentageOfValid": 14.93
+      },
+      {
+       "name": "Jacques Chirac",
+       "votes": 251710,
+       "percentageOfRegistered": 15.08,
+       "percentageOfValid": 19.36
+      },
+      {
+       "name": "Arlette Laguiller",
+       "votes": 66977,
+       "percentageOfRegistered": 4.01,
+       "percentageOfValid": 5.15
+      },
+      {
+       "name": "Jacques Cheminade",
+       "votes": 3768,
+       "percentageOfRegistered": 0.23,
+       "percentageOfValid": 0.29
+      },
+      {
+       "name": "Lionel Jospin",
+       "votes": 290351,
+       "percentageOfRegistered": 17.4,
+       "percentageOfValid": 22.33
+      },
+      {
+       "name": "Dominique Voynet",
+       "votes": 41554,
+       "percentageOfRegistered": 2.49,
+       "percentageOfValid": 3.2
+      },
+      {
+       "name": "Édouard Balladur",
+       "votes": 257237,
+       "percentageOfRegistered": 15.41,
+       "percentageOfValid": 19.78
+      },
+      {
+       "name": "Robert Hue",
+       "votes": 115299,
+       "percentageOfRegistered": 6.91,
+       "percentageOfValid": 8.87
+      }
+     ]
+    },
+    {
+     "code": "94",
+     "name": "CORSE",
+     "registered": 180027,
+     "abstentions": 59407,
+     "voters": 120620,
+     "blankAndNull": 2440,
+     "valid": 118180,
+     "candidates": [
+      {
+       "name": "Philippe de Villiers",
+       "votes": 2645,
+       "percentageOfRegistered": 1.47,
+       "percentageOfValid": 2.24
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "votes": 12570,
+       "percentageOfRegistered": 6.98,
+       "percentageOfValid": 10.64
+      },
+      {
+       "name": "Jacques Chirac",
+       "votes": 36582,
+       "percentageOfRegistered": 20.32,
+       "percentageOfValid": 30.95
+      },
+      {
+       "name": "Arlette Laguiller",
+       "votes": 3601,
+       "percentageOfRegistered": 2,
+       "percentageOfValid": 3.05
+      },
+      {
+       "name": "Jacques Cheminade",
+       "votes": 312,
+       "percentageOfRegistered": 0.17,
+       "percentageOfValid": 0.26
+      },
+      {
+       "name": "Lionel Jospin",
+       "votes": 24238,
+       "percentageOfRegistered": 13.46,
+       "percentageOfValid": 20.51
+      },
+      {
+       "name": "Dominique Voynet",
+       "votes": 2996,
+       "percentageOfRegistered": 1.66,
+       "percentageOfValid": 2.54
+      },
+      {
+       "name": "Édouard Balladur",
+       "votes": 23797,
+       "percentageOfRegistered": 13.22,
+       "percentageOfValid": 20.14
+      },
+      {
+       "name": "Robert Hue",
+       "votes": 11439,
+       "percentageOfRegistered": 6.35,
+       "percentageOfValid": 9.68
+      }
+     ]
+    },
+    {
+     "code": "01",
+     "name": "GUADELOUPE",
+     "registered": 255269,
+     "abstentions": 164733,
+     "voters": 90536,
+     "blankAndNull": 6482,
+     "valid": 84054,
+     "candidates": [
+      {
+       "name": "Philippe de Villiers",
+       "votes": 763,
+       "percentageOfRegistered": 0.3,
+       "percentageOfValid": 0.91
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "votes": 2568,
+       "percentageOfRegistered": 1.01,
+       "percentageOfValid": 3.06
+      },
+      {
+       "name": "Jacques Chirac",
+       "votes": 32140,
+       "percentageOfRegistered": 12.59,
+       "percentageOfValid": 38.24
+      },
+      {
+       "name": "Arlette Laguiller",
+       "votes": 1894,
+       "percentageOfRegistered": 0.74,
+       "percentageOfValid": 2.25
+      },
+      {
+       "name": "Jacques Cheminade",
+       "votes": 798,
+       "percentageOfRegistered": 0.31,
+       "percentageOfValid": 0.95
+      },
+      {
+       "name": "Lionel Jospin",
+       "votes": 29529,
+       "percentageOfRegistered": 11.57,
+       "percentageOfValid": 35.13
+      },
+      {
+       "name": "Dominique Voynet",
+       "votes": 1136,
+       "percentageOfRegistered": 0.45,
+       "percentageOfValid": 1.35
+      },
+      {
+       "name": "Édouard Balladur",
+       "votes": 12226,
+       "percentageOfRegistered": 4.79,
+       "percentageOfValid": 14.55
+      },
+      {
+       "name": "Robert Hue",
+       "votes": 3000,
+       "percentageOfRegistered": 1.18,
+       "percentageOfValid": 3.57
+      }
+     ]
+    },
+    {
+     "code": "02",
+     "name": "MARTINIQUE",
+     "registered": 249726,
+     "abstentions": 148452,
+     "voters": 101274,
+     "blankAndNull": 9668,
+     "valid": 91606,
+     "candidates": [
+      {
+       "name": "Philippe de Villiers",
+       "votes": 823,
+       "percentageOfRegistered": 0.33,
+       "percentageOfValid": 0.9
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "votes": 1509,
+       "percentageOfRegistered": 0.6,
+       "percentageOfValid": 1.65
+      },
+      {
+       "name": "Jacques Chirac",
+       "votes": 26696,
+       "percentageOfRegistered": 10.69,
+       "percentageOfValid": 29.14
+      },
+      {
+       "name": "Arlette Laguiller",
+       "votes": 2444,
+       "percentageOfRegistered": 0.98,
+       "percentageOfValid": 2.67
+      },
+      {
+       "name": "Jacques Cheminade",
+       "votes": 777,
+       "percentageOfRegistered": 0.31,
+       "percentageOfValid": 0.85
+      },
+      {
+       "name": "Lionel Jospin",
+       "votes": 33345,
+       "percentageOfRegistered": 13.35,
+       "percentageOfValid": 36.4
+      },
+      {
+       "name": "Dominique Voynet",
+       "votes": 1162,
+       "percentageOfRegistered": 0.47,
+       "percentageOfValid": 1.27
+      },
+      {
+       "name": "Édouard Balladur",
+       "votes": 21609,
+       "percentageOfRegistered": 8.65,
+       "percentageOfValid": 23.59
+      },
+      {
+       "name": "Robert Hue",
+       "votes": 3241,
+       "percentageOfRegistered": 1.3,
+       "percentageOfValid": 3.54
+      }
+     ]
+    },
+    {
+     "code": "03",
+     "name": "GUYANE",
+     "registered": 42473,
+     "abstentions": 24244,
+     "voters": 18229,
+     "blankAndNull": 881,
+     "valid": 17348,
+     "candidates": [
+      {
+       "name": "Philippe de Villiers",
+       "votes": 324,
+       "percentageOfRegistered": 0.76,
+       "percentageOfValid": 1.87
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "votes": 1401,
+       "percentageOfRegistered": 3.3,
+       "percentageOfValid": 8.08
+      },
+      {
+       "name": "Jacques Chirac",
+       "votes": 6911,
+       "percentageOfRegistered": 16.27,
+       "percentageOfValid": 39.84
+      },
+      {
+       "name": "Arlette Laguiller",
+       "votes": 652,
+       "percentageOfRegistered": 1.54,
+       "percentageOfValid": 3.76
+      },
+      {
+       "name": "Jacques Cheminade",
+       "votes": 156,
+       "percentageOfRegistered": 0.37,
+       "percentageOfValid": 0.9
+      },
+      {
+       "name": "Lionel Jospin",
+       "votes": 4190,
+       "percentageOfRegistered": 9.87,
+       "percentageOfValid": 24.15
+      },
+      {
+       "name": "Dominique Voynet",
+       "votes": 456,
+       "percentageOfRegistered": 1.07,
+       "percentageOfValid": 2.63
+      },
+      {
+       "name": "Édouard Balladur",
+       "votes": 2929,
+       "percentageOfRegistered": 6.9,
+       "percentageOfValid": 16.88
+      },
+      {
+       "name": "Robert Hue",
+       "votes": 329,
+       "percentageOfRegistered": 0.77,
+       "percentageOfValid": 1.9
+      }
+     ]
+    },
+    {
+     "code": "04",
+     "name": "LA REUNION",
+     "registered": 365512,
+     "abstentions": 131219,
+     "voters": 234293,
+     "blankAndNull": 10111,
+     "valid": 224182,
+     "candidates": [
+      {
+       "name": "Philippe de Villiers",
+       "votes": 4967,
+       "percentageOfRegistered": 1.36,
+       "percentageOfValid": 2.22
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "votes": 6516,
+       "percentageOfRegistered": 1.78,
+       "percentageOfValid": 2.91
+      },
+      {
+       "name": "Jacques Chirac",
+       "votes": 78813,
+       "percentageOfRegistered": 21.56,
+       "percentageOfValid": 35.16
+      },
+      {
+       "name": "Arlette Laguiller",
+       "votes": 5304,
+       "percentageOfRegistered": 1.45,
+       "percentageOfValid": 2.37
+      },
+      {
+       "name": "Jacques Cheminade",
+       "votes": 2103,
+       "percentageOfRegistered": 0.58,
+       "percentageOfValid": 0.94
+      },
+      {
+       "name": "Lionel Jospin",
+       "votes": 67241,
+       "percentageOfRegistered": 18.4,
+       "percentageOfValid": 29.99
+      },
+      {
+       "name": "Dominique Voynet",
+       "votes": 5253,
+       "percentageOfRegistered": 1.44,
+       "percentageOfValid": 2.34
+      },
+      {
+       "name": "Édouard Balladur",
+       "votes": 30373,
+       "percentageOfRegistered": 8.31,
+       "percentageOfValid": 13.55
+      },
+      {
+       "name": "Robert Hue",
+       "votes": 23612,
+       "percentageOfRegistered": 6.46,
+       "percentageOfValid": 10.53
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "date": "1995-05-07",
+   "territories": [
+    {
+     "code": "42",
+     "name": "ALSACE",
+     "registered": 1112014,
+     "abstentions": 244607,
+     "voters": 867407,
+     "blankAndNull": 72043,
+     "valid": 795364,
+     "candidates": [
+      {
+       "name": "Jacques Chirac",
+       "votes": 463391,
+       "percentageOfRegistered": 41.67,
+       "percentageOfValid": 58.26
+      },
+      {
+       "name": "Lionel Jospin",
+       "votes": 331973,
+       "percentageOfRegistered": 29.85,
+       "percentageOfValid": 41.74
+      }
+     ]
+    },
+    {
+     "code": "72",
+     "name": "AQUITAINE",
+     "registered": 2032224,
+     "abstentions": 341441,
+     "voters": 1690783,
+     "blankAndNull": 94962,
+     "valid": 1595821,
+     "candidates": [
+      {
+       "name": "Jacques Chirac",
+       "votes": 801659,
+       "percentageOfRegistered": 39.45,
+       "percentageOfValid": 50.23
+      },
+      {
+       "name": "Lionel Jospin",
+       "votes": 794162,
+       "percentageOfRegistered": 39.08,
+       "percentageOfValid": 49.77
+      }
+     ]
+    },
+    {
+     "code": "83",
+     "name": "AUVERGNE",
+     "registered": 965013,
+     "abstentions": 166808,
+     "voters": 798205,
+     "blankAndNull": 46059,
+     "valid": 752146,
+     "candidates": [
+      {
+       "name": "Jacques Chirac",
+       "votes": 402079,
+       "percentageOfRegistered": 41.67,
+       "percentageOfValid": 53.46
+      },
+      {
+       "name": "Lionel Jospin",
+       "votes": 350067,
+       "percentageOfRegistered": 36.28,
+       "percentageOfValid": 46.54
+      }
+     ]
+    },
+    {
+     "code": "26",
+     "name": "BOURGOGNE",
+     "registered": 1129883,
+     "abstentions": 217237,
+     "voters": 912646,
+     "blankAndNull": 54854,
+     "valid": 857792,
+     "candidates": [
+      {
+       "name": "Jacques Chirac",
+       "votes": 442481,
+       "percentageOfRegistered": 39.16,
+       "percentageOfValid": 51.58
+      },
+      {
+       "name": "Lionel Jospin",
+       "votes": 415311,
+       "percentageOfRegistered": 36.76,
+       "percentageOfValid": 48.42
+      }
+     ]
+    },
+    {
+     "code": "53",
+     "name": "BRETAGNE",
+     "registered": 2099131,
+     "abstentions": 358796,
+     "voters": 1740335,
+     "blankAndNull": 77671,
+     "valid": 1662664,
+     "candidates": [
+      {
+       "name": "Jacques Chirac",
+       "votes": 841297,
+       "percentageOfRegistered": 40.08,
+       "percentageOfValid": 50.6
+      },
+      {
+       "name": "Lionel Jospin",
+       "votes": 821367,
+       "percentageOfRegistered": 39.13,
+       "percentageOfValid": 49.4
+      }
+     ]
+    },
+    {
+     "code": "21",
+     "name": "CHAMPAGNE-ARDENNE",
+     "registered": 899138,
+     "abstentions": 182281,
+     "voters": 716857,
+     "blankAndNull": 44371,
+     "valid": 672486,
+     "candidates": [
+      {
+       "name": "Jacques Chirac",
+       "votes": 353814,
+       "percentageOfRegistered": 39.35,
+       "percentageOfValid": 52.61
+      },
+      {
+       "name": "Lionel Jospin",
+       "votes": 318672,
+       "percentageOfRegistered": 35.44,
+       "percentageOfValid": 47.39
+      }
+     ]
+    },
+    {
+     "code": "43",
+     "name": "FRANCHE-COMTE",
+     "registered": 761248,
+     "abstentions": 127705,
+     "voters": 633543,
+     "blankAndNull": 41218,
+     "valid": 592325,
+     "candidates": [
+      {
+       "name": "Jacques Chirac",
+       "votes": 305013,
+       "percentageOfRegistered": 40.07,
+       "percentageOfValid": 51.49
+      },
+      {
+       "name": "Lionel Jospin",
+       "votes": 287312,
+       "percentageOfRegistered": 37.74,
+       "percentageOfValid": 48.51
+      }
+     ]
+    },
+    {
+     "code": "91",
+     "name": "LANGUEDOC-ROUSSILLON",
+     "registered": 1547146,
+     "abstentions": 276249,
+     "voters": 1270897,
+     "blankAndNull": 87045,
+     "valid": 1183852,
+     "candidates": [
+      {
+       "name": "Jacques Chirac",
+       "votes": 598979,
+       "percentageOfRegistered": 38.72,
+       "percentageOfValid": 50.6
+      },
+      {
+       "name": "Lionel Jospin",
+       "votes": 584873,
+       "percentageOfRegistered": 37.8,
+       "percentageOfValid": 49.4
+      }
+     ]
+    },
+    {
+     "code": "74",
+     "name": "LIMOUSIN",
+     "registered": 553994,
+     "abstentions": 84354,
+     "voters": 469640,
+     "blankAndNull": 23134,
+     "valid": 446506,
+     "candidates": [
+      {
+       "name": "Jacques Chirac",
+       "votes": 240094,
+       "percentageOfRegistered": 43.34,
+       "percentageOfValid": 53.77
+      },
+      {
+       "name": "Lionel Jospin",
+       "votes": 206412,
+       "percentageOfRegistered": 37.26,
+       "percentageOfValid": 46.23
+      }
+     ]
+    },
+    {
+     "code": "41",
+     "name": "LORRAINE",
+     "registered": 1580260,
+     "abstentions": 324955,
+     "voters": 1255305,
+     "blankAndNull": 87853,
+     "valid": 1167452,
+     "candidates": [
+      {
+       "name": "Jacques Chirac",
+       "votes": 588746,
+       "percentageOfRegistered": 37.26,
+       "percentageOfValid": 50.43
+      },
+      {
+       "name": "Lionel Jospin",
+       "votes": 578706,
+       "percentageOfRegistered": 36.62,
+       "percentageOfValid": 49.57
+      }
+     ]
+    },
+    {
+     "code": "73",
+     "name": "MIDI-PYRENEES",
+     "registered": 1814208,
+     "abstentions": 301359,
+     "voters": 1512849,
+     "blankAndNull": 85031,
+     "valid": 1427818,
+     "candidates": [
+      {
+       "name": "Jacques Chirac",
+       "votes": 689274,
+       "percentageOfRegistered": 37.99,
+       "percentageOfValid": 48.27
+      },
+      {
+       "name": "Lionel Jospin",
+       "votes": 738544,
+       "percentageOfRegistered": 40.71,
+       "percentageOfValid": 51.73
+      }
+     ]
+    },
+    {
+     "code": "31",
+     "name": "NORD-PAS DE CALAIS",
+     "registered": 2693973,
+     "abstentions": 545966,
+     "voters": 2148007,
+     "blankAndNull": 140840,
+     "valid": 2007167,
+     "candidates": [
+      {
+       "name": "Jacques Chirac",
+       "votes": 901778,
+       "percentageOfRegistered": 33.47,
+       "percentageOfValid": 44.93
+      },
+      {
+       "name": "Lionel Jospin",
+       "votes": 1105389,
+       "percentageOfRegistered": 41.03,
+       "percentageOfValid": 55.07
+      }
+     ]
+    },
+    {
+     "code": "25",
+     "name": "BASSE NORMANDIE",
+     "registered": 1002484,
+     "abstentions": 185171,
+     "voters": 817313,
+     "blankAndNull": 40885,
+     "valid": 776428,
+     "candidates": [
+      {
+       "name": "Jacques Chirac",
+       "votes": 428879,
+       "percentageOfRegistered": 42.78,
+       "percentageOfValid": 55.24
+      },
+      {
+       "name": "Lionel Jospin",
+       "votes": 347549,
+       "percentageOfRegistered": 34.67,
+       "percentageOfValid": 44.76
+      }
+     ]
+    },
+    {
+     "code": "23",
+     "name": "HAUTE NORMANDIE",
+     "registered": 1190724,
+     "abstentions": 241405,
+     "voters": 949319,
+     "blankAndNull": 60077,
+     "valid": 889242,
+     "candidates": [
+      {
+       "name": "Jacques Chirac",
+       "votes": 432791,
+       "percentageOfRegistered": 36.35,
+       "percentageOfValid": 48.67
+      },
+      {
+       "name": "Lionel Jospin",
+       "votes": 456451,
+       "percentageOfRegistered": 38.33,
+       "percentageOfValid": 51.33
+      }
+     ]
+    },
+    {
+     "code": "52",
+     "name": "PAYS DE LOIRE",
+     "registered": 2236660,
+     "abstentions": 423720,
+     "voters": 1812940,
+     "blankAndNull": 99617,
+     "valid": 1713323,
+     "candidates": [
+      {
+       "name": "Jacques Chirac",
+       "votes": 930270,
+       "percentageOfRegistered": 41.59,
+       "percentageOfValid": 54.3
+      },
+      {
+       "name": "Lionel Jospin",
+       "votes": 783053,
+       "percentageOfRegistered": 35.01,
+       "percentageOfValid": 45.7
+      }
+     ]
+    },
+    {
+     "code": "22",
+     "name": "PICARDIE",
+     "registered": 1251130,
+     "abstentions": 224002,
+     "voters": 1027128,
+     "blankAndNull": 63362,
+     "valid": 963766,
+     "candidates": [
+      {
+       "name": "Jacques Chirac",
+       "votes": 463328,
+       "percentageOfRegistered": 37.03,
+       "percentageOfValid": 48.07
+      },
+      {
+       "name": "Lionel Jospin",
+       "votes": 500438,
+       "percentageOfRegistered": 40,
+       "percentageOfValid": 51.93
+      }
+     ]
+    },
+    {
+     "code": "54",
+     "name": "POITOU-CHARENTES",
+     "registered": 1192111,
+     "abstentions": 223882,
+     "voters": 968229,
+     "blankAndNull": 50657,
+     "valid": 917572,
+     "candidates": [
+      {
+       "name": "Jacques Chirac",
+       "votes": 463694,
+       "percentageOfRegistered": 38.9,
+       "percentageOfValid": 50.53
+      },
+      {
+       "name": "Lionel Jospin",
+       "votes": 453878,
+       "percentageOfRegistered": 38.07,
+       "percentageOfValid": 49.47
+      }
+     ]
+    },
+    {
+     "code": "93",
+     "name": "PROVENCE-ALPES-COTE D'AZUR",
+     "registered": 2908793,
+     "abstentions": 632477,
+     "voters": 2276316,
+     "blankAndNull": 160362,
+     "valid": 2115954,
+     "candidates": [
+      {
+       "name": "Jacques Chirac",
+       "votes": 1239459,
+       "percentageOfRegistered": 42.61,
+       "percentageOfValid": 58.58
+      },
+      {
+       "name": "Lionel Jospin",
+       "votes": 876495,
+       "percentageOfRegistered": 30.13,
+       "percentageOfValid": 41.42
+      }
+     ]
+    },
+    {
+     "code": "82",
+     "name": "RHONE-ALPES",
+     "registered": 3534130,
+     "abstentions": 721902,
+     "voters": 2812228,
+     "blankAndNull": 181235,
+     "valid": 2630993,
+     "candidates": [
+      {
+       "name": "Jacques Chirac",
+       "votes": 1427156,
+       "percentageOfRegistered": 40.38,
+       "percentageOfValid": 54.24
+      },
+      {
+       "name": "Lionel Jospin",
+       "votes": 1203837,
+       "percentageOfRegistered": 34.06,
+       "percentageOfValid": 45.76
+      }
+     ]
+    },
+    {
+     "code": "11",
+     "name": "ILE DE FRANCE",
+     "registered": 6183748,
+     "abstentions": 1324312,
+     "voters": 4859436,
+     "blankAndNull": 256569,
+     "valid": 4602867,
+     "candidates": [
+      {
+       "name": "Jacques Chirac",
+       "votes": 2565801,
+       "percentageOfRegistered": 41.49,
+       "percentageOfValid": 55.74
+      },
+      {
+       "name": "Lionel Jospin",
+       "votes": 2037066,
+       "percentageOfRegistered": 32.94,
+       "percentageOfValid": 44.26
+      }
+     ]
+    },
+    {
+     "code": "24",
+     "name": "CENTRE",
+     "registered": 1674944,
+     "abstentions": 321836,
+     "voters": 1353108,
+     "blankAndNull": 86557,
+     "valid": 1266551,
+     "candidates": [
+      {
+       "name": "Jacques Chirac",
+       "votes": 667013,
+       "percentageOfRegistered": 39.82,
+       "percentageOfValid": 52.66
+      },
+      {
+       "name": "Lionel Jospin",
+       "votes": 599538,
+       "percentageOfRegistered": 35.79,
+       "percentageOfValid": 47.34
+      }
+     ]
+    },
+    {
+     "code": "94",
+     "name": "CORSE",
+     "registered": 180181,
+     "abstentions": 45215,
+     "voters": 134966,
+     "blankAndNull": 4505,
+     "valid": 130461,
+     "candidates": [
+      {
+       "name": "Jacques Chirac",
+       "votes": 77529,
+       "percentageOfRegistered": 43.03,
+       "percentageOfValid": 59.43
+      },
+      {
+       "name": "Lionel Jospin",
+       "votes": 52932,
+       "percentageOfRegistered": 29.38,
+       "percentageOfValid": 40.57
+      }
+     ]
+    },
+    {
+     "code": "01",
+     "name": "GUADELOUPE",
+     "registered": 255157,
+     "abstentions": 140822,
+     "voters": 114335,
+     "blankAndNull": 6138,
+     "valid": 108197,
+     "candidates": [
+      {
+       "name": "Jacques Chirac",
+       "votes": 48580,
+       "percentageOfRegistered": 19.04,
+       "percentageOfValid": 44.9
+      },
+      {
+       "name": "Lionel Jospin",
+       "votes": 59617,
+       "percentageOfRegistered": 23.36,
+       "percentageOfValid": 55.1
+      }
+     ]
+    },
+    {
+     "code": "02",
+     "name": "MARTINIQUE",
+     "registered": 250268,
+     "abstentions": 127661,
+     "voters": 122607,
+     "blankAndNull": 7647,
+     "valid": 114960,
+     "candidates": [
+      {
+       "name": "Jacques Chirac",
+       "votes": 47197,
+       "percentageOfRegistered": 18.86,
+       "percentageOfValid": 41.06
+      },
+      {
+       "name": "Lionel Jospin",
+       "votes": 67763,
+       "percentageOfRegistered": 27.08,
+       "percentageOfValid": 58.94
+      }
+     ]
+    },
+    {
+     "code": "03",
+     "name": "GUYANE",
+     "registered": 42453,
+     "abstentions": 22052,
+     "voters": 20401,
+     "blankAndNull": 1029,
+     "valid": 19372,
+     "candidates": [
+      {
+       "name": "Jacques Chirac",
+       "votes": 11126,
+       "percentageOfRegistered": 26.21,
+       "percentageOfValid": 57.43
+      },
+      {
+       "name": "Lionel Jospin",
+       "votes": 8246,
+       "percentageOfRegistered": 19.42,
+       "percentageOfValid": 42.57
+      }
+     ]
+    },
+    {
+     "code": "04",
+     "name": "LA REUNION",
+     "registered": 366431,
+     "abstentions": 92066,
+     "voters": 274365,
+     "blankAndNull": 9509,
+     "valid": 264856,
+     "candidates": [
+      {
+       "name": "Jacques Chirac",
+       "votes": 116544,
+       "percentageOfRegistered": 31.81,
+       "percentageOfValid": 44
+      },
+      {
+       "name": "Lionel Jospin",
+       "votes": 148312,
+       "percentageOfRegistered": 40.47,
+       "percentageOfValid": 56
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

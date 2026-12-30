@@ -1,0 +1,114 @@
+{
+ "source": {
+  "name": "Wikipedia",
+  "language": "fr",
+  "title": "Élection présidentielle française de 2017",
+  "revisionId": 242655892,
+  "url": "https://fr.wikipedia.org/w/index.php?oldid=242655892",
+  "license": "CC BY-SA 4.0"
+ },
+ "rounds": [
+  {
+   "round": 1,
+   "date": "2017-04-23",
+   "registered": 47582183,
+   "abstentions": 10578455,
+   "voters": 37003728,
+   "valid": 36054394,
+   "candidates": [
+    {
+     "name": "Emmanuel Macron",
+     "party": "EM",
+     "votes": 8656346,
+     "percentageOfValid": 24.01
+    },
+    {
+     "name": "Marine Le Pen",
+     "party": "FN",
+     "votes": 7678491,
+     "percentageOfValid": 21.3
+    },
+    {
+     "name": "François Fillon",
+     "party": "LR",
+     "votes": 7212995,
+     "percentageOfValid": 20.01
+    },
+    {
+     "name": "Jean-Luc Mélenchon",
+     "party": "LFI",
+     "votes": 7059951,
+     "percentageOfValid": 19.58
+    },
+    {
+     "name": "Benoît Hamon",
+     "party": "PS",
+     "votes": 2291288,
+     "percentageOfValid": 6.36
+    },
+    {
+     "name": "Nicolas Dupont-Aignan",
+     "party": "DLF",
+     "votes": 1695000,
+     "percentageOfValid": 4.7
+    },
+    {
+     "name": "Jean Lassalle",
+     "party": "RES",
+     "votes": 435301,
+     "percentageOfValid": 1.21
+    },
+    {
+     "name": "Philippe Poutou",
+     "party": "NPA",
+     "votes": 394505,
+     "percentageOfValid": 1.09
+    },
+    {
+     "name": "François Asselineau",
+     "party": "UPR",
+     "votes": 332547,
+     "percentageOfValid": 0.92
+    },
+    {
+     "name": "Nathalie Arthaud",
+     "party": "LO",
+     "votes": 232384,
+     "percentageOfValid": 0.64
+    },
+    {
+     "name": "Jacques Cheminade",
+     "party": "SP",
+     "votes": 65586,
+     "percentageOfValid": 0.18
+    }
+   ],
+   "blank": 659997,
+   "null": 289337
+  },
+  {
+   "round": 2,
+   "date": "2017-05-07",
+   "registered": 47568693,
+   "abstentions": 12101366,
+   "voters": 35467327,
+   "valid": 31381603,
+   "candidates": [
+    {
+     "name": "Emmanuel Macron",
+     "party": "EM",
+     "votes": 20743128,
+     "percentageOfValid": 66.1
+    },
+    {
+     "name": "Marine Le Pen",
+     "party": "FN",
+     "votes": 10638475,
+     "percentageOfValid": 33.9
+    }
+   ],
+   "blank": 3021499,
+   "null": 1064225
+  }
+ ]
+}

@@ -1,0 +1,1178 @@
+{
+ "source": {
+  "name": "Wikipedia",
+  "language": "fr",
+  "title": "Élection présidentielle française de 1981",
+  "revisionId": 242401755,
+  "url": "https://fr.wikipedia.org/w/index.php?oldid=242401755",
+  "license": "CC BY-SA 4.0"
+ },
+ "polls": [
+  {
+   "id": "fr-main-1981-0001",
+   "election": 1981,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "TNS Sofres",
+   "dates": {
+    "raw": "24 avril 1981",
+    "start": "1981-04-24",
+    "end": "1981-04-24"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Arlette Laguiller",
+     "party": "LO",
+     "percentage": 2.5
+    },
+    {
+     "name": "Georges Marchais",
+     "party": "PCF",
+     "percentage": 19
+    },
+    {
+     "name": "Huguette Bouchardeau",
+     "party": "PSU",
+     "percentage": 1
+    },
+    {
+     "name": "François Mitterrand",
+     "party": "PS",
+     "percentage": 21.5
+    },
+    {
+     "name": "Michel Crépeau",
+     "party": "MRG",
+     "percentage": 2.5
+    },
+    {
+     "name": "Brice Lalonde",
+     "party": "MEP",
+     "percentage": 3.5
+    },
+    {
+     "name": "Valéry Giscard d'Estaing",
+     "party": "UDF",
+     "percentage": 27.5
+    },
+    {
+     "name": "Jacques Chirac",
+     "party": "RPR",
+     "percentage": 18.5
+    },
+    {
+     "name": "Michel Debré",
+     "party": "RPR",
+     "percentage": 2
+    },
+    {
+     "name": "Marie-France Garaud",
+     "party": "RPR",
+     "percentage": 2
+    }
+   ],
+   "sources": [],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le premier tour",
+    "Sondages de l'institut TNS Sofres"
+   ],
+   "daysBeforeVote": 2,
+   "reliabilityScore": 2.02
+  },
+  {
+   "id": "fr-main-1981-0002",
+   "election": 1981,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "TNS Sofres",
+   "dates": {
+    "raw": "22 avril 1981",
+    "start": "1981-04-22",
+    "end": "1981-04-22"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Arlette Laguiller",
+     "party": "LO",
+     "percentage": 2.5
+    },
+    {
+     "name": "Georges Marchais",
+     "party": "PCF",
+     "percentage": 18.5
+    },
+    {
+     "name": "Huguette Bouchardeau",
+     "party": "PSU",
+     "percentage": 1.5
+    },
+    {
+     "name": "François Mitterrand",
+     "party": "PS",
+     "percentage": 22
+    },
+    {
+     "name": "Michel Crépeau",
+     "party": "MRG",
+     "percentage": 2
+    },
+    {
+     "name": "Brice Lalonde",
+     "party": "MEP",
+     "percentage": 3.5
+    },
+    {
+     "name": "Valéry Giscard d'Estaing",
+     "party": "UDF",
+     "percentage": 27.5
+    },
+    {
+     "name": "Jacques Chirac",
+     "party": "RPR",
+     "percentage": 18.5
+    },
+    {
+     "name": "Michel Debré",
+     "party": "RPR",
+     "percentage": 2.5
+    },
+    {
+     "name": "Marie-France Garaud",
+     "party": "RPR",
+     "percentage": 1.5
+    }
+   ],
+   "sources": [],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le premier tour",
+    "Sondages de l'institut TNS Sofres"
+   ],
+   "daysBeforeVote": 4,
+   "reliabilityScore": 1.82
+  },
+  {
+   "id": "fr-main-1981-0003",
+   "election": 1981,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "TNS Sofres",
+   "dates": {
+    "raw": "16 avril 1981",
+    "start": "1981-04-16",
+    "end": "1981-04-16"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Arlette Laguiller",
+     "party": "LO",
+     "percentage": 2
+    },
+    {
+     "name": "Georges Marchais",
+     "party": "PCF",
+     "percentage": 18.5
+    },
+    {
+     "name": "Huguette Bouchardeau",
+     "party": "PSU",
+     "percentage": 1.5
+    },
+    {
+     "name": "François Mitterrand",
+     "party": "PS",
+     "percentage": 22
+    },
+    {
+     "name": "Michel Crépeau",
+     "party": "MRG",
+     "percentage": 1.5
+    },
+    {
+     "name": "Brice Lalonde",
+     "party": "MEP",
+     "percentage": 3.5
+    },
+    {
+     "name": "Valéry Giscard d'Estaing",
+     "party": "UDF",
+     "percentage": 27.5
+    },
+    {
+     "name": "Jacques Chirac",
+     "party": "RPR",
+     "percentage": 19.5
+    },
+    {
+     "name": "Michel Debré",
+     "party": "RPR",
+     "percentage": 2
+    },
+    {
+     "name": "Marie-France Garaud",
+     "party": "RPR",
+     "percentage": 2
+    }
+   ],
+   "sources": [],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le premier tour",
+    "Sondages de l'institut TNS Sofres"
+   ],
+   "daysBeforeVote": 10,
+   "reliabilityScore": 2.02
+  },
+  {
+   "id": "fr-main-1981-0004",
+   "election": 1981,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "TNS Sofres",
+   "dates": {
+    "raw": "25 mars 1981",
+    "start": "1981-03-25",
+    "end": "1981-03-25"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Arlette Laguiller",
+     "party": "LO",
+     "percentage": 1
+    },
+    {
+     "name": "Alain Krivine",
+     "party": "LCR",
+     "percentage": 1
+    },
+    {
+     "name": "Roger Garaudy",
+     "party": "SE",
+     "percentage": 1
+    },
+    {
+     "name": "Georges Marchais",
+     "party": "PCF",
+     "percentage": 16.5
+    },
+    {
+     "name": "Huguette Bouchardeau",
+     "party": "PSU",
+     "percentage": 1
+    },
+    {
+     "name": "François Mitterrand",
+     "party": "PS",
+     "percentage": 24
+    },
+    {
+     "name": "Michel Crépeau",
+     "party": "MRG",
+     "percentage": 1
+    },
+    {
+     "name": "Brice Lalonde",
+     "party": "MEP",
+     "percentage": 3.5
+    },
+    {
+     "name": "Valéry Giscard d'Estaing",
+     "party": "UDF",
+     "percentage": 29
+    },
+    {
+     "name": "Jacques Chirac",
+     "party": "RPR",
+     "percentage": 16
+    },
+    {
+     "name": "Michel Debré",
+     "party": "RPR",
+     "percentage": 3
+    },
+    {
+     "name": "Marie-France Garaud",
+     "party": "RPR",
+     "percentage": 2
+    },
+    {
+     "name": "Jean-Marie Le Pen",
+     "party": "FN",
+     "percentage": 0.5
+    }
+   ],
+   "sources": [],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le premier tour",
+    "Sondages de l'institut TNS Sofres"
+   ],
+   "daysBeforeVote": 32,
+   "reliabilityScore": 1.29
+  },
+  {
+   "id": "fr-main-1981-0005",
+   "election": 1981,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "TNS Sofres",
+   "dates": {
+    "raw": "11 mars 1981",
+    "start": "1981-03-11",
+    "end": "1981-03-11"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Arlette Laguiller",
+     "party": "LO",
+     "percentage": 1
+    },
+    {
+     "name": "Alain Krivine",
+     "party": "LCR",
+     "percentage": 0.5
+    },
+    {
+     "name": "Roger Garaudy",
+     "party": "SE",
+     "percentage": 1
+    },
+    {
+     "name": "Georges Marchais",
+     "party": "PCF",
+     "percentage": 16
+    },
+    {
+     "name": "Huguette Bouchardeau",
+     "party": "PSU",
+     "percentage": 0.5
+    },
+    {
+     "name": "François Mitterrand",
+     "party": "PS",
+     "percentage": 25
+    },
+    {
+     "name": "Michel Crépeau",
+     "party": "MRG",
+     "percentage": 2
+    },
+    {
+     "name": "Brice Lalonde",
+     "party": "MEP",
+     "percentage": 3.5
+    },
+    {
+     "name": "Valéry Giscard d'Estaing",
+     "party": "UDF",
+     "percentage": 29
+    },
+    {
+     "name": "Jacques Chirac",
+     "party": "RPR",
+     "percentage": 15
+    },
+    {
+     "name": "Michel Debré",
+     "party": "RPR",
+     "percentage": 3.5
+    },
+    {
+     "name": "Marie-France Garaud",
+     "party": "RPR",
+     "percentage": 2
+    },
+    {
+     "name": "Jean-Marie Le Pen",
+     "party": "FN",
+     "percentage": 0.5
+    }
+   ],
+   "sources": [],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le premier tour",
+    "Sondages de l'institut TNS Sofres"
+   ],
+   "daysBeforeVote": 46,
+   "reliabilityScore": 1.12
+  },
+  {
+   "id": "fr-main-1981-0006",
+   "election": 1981,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "TNS Sofres",
+   "dates": {
+    "raw": "février 1981",
+    "start": "1981-02",
+    "end": "1981-02"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Arlette Laguiller",
+     "party": "LO",
+     "percentage": 1
+    },
+    {
+     "name": "Alain Krivine",
+     "party": "LCR",
+     "percentage": 1
+    },
+    {
+     "name": "Roger Garaudy",
+     "party": "SE",
+     "percentage": 1
+    },
+    {
+     "name": "Georges Marchais",
+     "party": "PCF",
+     "percentage": 17
+    },
+    {
+     "name": "Huguette Bouchardeau",
+     "party": "PSU",
+     "percentage": 0.5
+    },
+    {
+     "name": "François Mitterrand",
+     "party": "PS",
+     "percentage": 25
+    },
+    {
+     "name": "Michel Crépeau",
+     "party": "MRG",
+     "percentage": 1.5
+    },
+    {
+     "name": "Brice Lalonde",
+     "party": "MEP",
+     "percentage": 3.5
+    },
+    {
+     "name": "Valéry Giscard d'Estaing",
+     "party": "UDF",
+     "percentage": 28
+    },
+    {
+     "name": "Jacques Chirac",
+     "party": "RPR",
+     "percentage": 13
+    },
+    {
+     "name": "Michel Debré",
+     "party": "RPR",
+     "percentage": 4
+    },
+    {
+     "name": "Marie-France Garaud",
+     "party": "RPR",
+     "percentage": 3
+    },
+    {
+     "name": "Jean-Marie Le Pen",
+     "party": "FN",
+     "percentage": 0.5
+    }
+   ],
+   "sources": [],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le premier tour",
+    "Sondages de l'institut TNS Sofres"
+   ],
+   "daysBeforeVote": 57,
+   "reliabilityScore": 1.52
+  },
+  {
+   "id": "fr-main-1981-0007",
+   "election": 1981,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "TNS Sofres",
+   "dates": {
+    "raw": "janvier 1981",
+    "start": "1981-01",
+    "end": "1981-01"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Arlette Laguiller",
+     "party": "LO",
+     "percentage": 2
+    },
+    {
+     "name": "Alain Krivine",
+     "party": "LCR",
+     "percentage": 0.5
+    },
+    {
+     "name": "Roger Garaudy",
+     "party": "SE",
+     "percentage": 0.5
+    },
+    {
+     "name": "Georges Marchais",
+     "party": "PCF",
+     "percentage": 16
+    },
+    {
+     "name": "Huguette Bouchardeau",
+     "party": "PSU",
+     "percentage": 1
+    },
+    {
+     "name": "François Mitterrand",
+     "party": "PS",
+     "percentage": 23
+    },
+    {
+     "name": "Michel Crépeau",
+     "party": "MRG",
+     "percentage": 2
+    },
+    {
+     "name": "Brice Lalonde",
+     "party": "MEP",
+     "percentage": 3.5
+    },
+    {
+     "name": "Valéry Giscard d'Estaing",
+     "party": "UDF",
+     "percentage": 31
+    },
+    {
+     "name": "Jacques Chirac",
+     "party": "RPR",
+     "percentage": 11
+    },
+    {
+     "name": "Michel Debré",
+     "party": "RPR",
+     "percentage": 5.5
+    },
+    {
+     "name": "Marie-France Garaud",
+     "party": "RPR",
+     "percentage": 2.5
+    },
+    {
+     "name": "Jean-Marie Le Pen",
+     "party": "FN",
+     "percentage": 0.5
+    }
+   ],
+   "sources": [],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le premier tour",
+    "Sondages de l'institut TNS Sofres"
+   ],
+   "daysBeforeVote": 85,
+   "reliabilityScore": 2.81
+  },
+  {
+   "id": "fr-main-1981-0008",
+   "election": 1981,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "TNS Sofres",
+   "dates": {
+    "raw": "décembre 1980",
+    "start": "1980-12",
+    "end": "1980-12"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Arlette Laguiller",
+     "party": "LO",
+     "percentage": 2
+    },
+    {
+     "name": "Alain Krivine",
+     "party": "LCR",
+     "percentage": 0.5
+    },
+    {
+     "name": "Roger Garaudy",
+     "party": "SE",
+     "percentage": 0.5
+    },
+    {
+     "name": "Georges Marchais",
+     "party": "PCF",
+     "percentage": 17
+    },
+    {
+     "name": "Huguette Bouchardeau",
+     "party": "PSU",
+     "percentage": 1
+    },
+    {
+     "name": "François Mitterrand",
+     "party": "PS",
+     "percentage": 19
+    },
+    {
+     "name": "Michel Crépeau",
+     "party": "MRG",
+     "percentage": 1.5
+    },
+    {
+     "name": "Brice Lalonde",
+     "party": "MEP",
+     "percentage": 3
+    },
+    {
+     "name": "Valéry Giscard d'Estaing",
+     "party": "UDF",
+     "percentage": 35
+    },
+    {
+     "name": "Jacques Chirac",
+     "party": "RPR",
+     "percentage": 11
+    },
+    {
+     "name": "Michel Debré",
+     "party": "RPR",
+     "percentage": 6
+    },
+    {
+     "name": "Marie-France Garaud",
+     "party": "RPR",
+     "percentage": 2.5
+    },
+    {
+     "name": "Jean-Marie Le Pen",
+     "party": "FN",
+     "percentage": 0.5
+    }
+   ],
+   "sources": [],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le premier tour",
+    "Sondages de l'institut TNS Sofres"
+   ],
+   "daysBeforeVote": 116,
+   "reliabilityScore": 5.19
+  },
+  {
+   "id": "fr-main-1981-0009",
+   "election": 1981,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "TNS Sofres",
+   "dates": {
+    "raw": "novembre 1980",
+    "start": "1980-11",
+    "end": "1980-11"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Arlette Laguiller",
+     "party": "LO",
+     "percentage": 2
+    },
+    {
+     "name": "Alain Krivine",
+     "party": "LCR",
+     "percentage": 0.5
+    },
+    {
+     "name": "Roger Garaudy",
+     "party": "SE",
+     "percentage": 0.5
+    },
+    {
+     "name": "Georges Marchais",
+     "party": "PCF",
+     "percentage": 17
+    },
+    {
+     "name": "Huguette Bouchardeau",
+     "party": "PSU",
+     "percentage": 1
+    },
+    {
+     "name": "François Mitterrand",
+     "party": "PS",
+     "percentage": 18
+    },
+    {
+     "name": "Michel Crépeau",
+     "party": "MRG",
+     "percentage": 2
+    },
+    {
+     "name": "Brice Lalonde",
+     "party": "MEP",
+     "percentage": 4
+    },
+    {
+     "name": "Valéry Giscard d'Estaing",
+     "party": "UDF",
+     "percentage": 35
+    },
+    {
+     "name": "Jacques Chirac",
+     "party": "RPR",
+     "percentage": 11
+    },
+    {
+     "name": "Michel Debré",
+     "party": "RPR",
+     "percentage": 6
+    },
+    {
+     "name": "Marie-France Garaud",
+     "party": "RPR",
+     "percentage": 2
+    },
+    {
+     "name": "Jean-Marie Le Pen",
+     "party": "FN",
+     "percentage": 0.5
+    }
+   ],
+   "sources": [],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le premier tour",
+    "Sondages de l'institut TNS Sofres"
+   ],
+   "daysBeforeVote": 147,
+   "reliabilityScore": 5.33
+  },
+  {
+   "id": "fr-main-1981-0010",
+   "election": 1981,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "TNS Sofres",
+   "dates": {
+    "raw": "octobre 1980",
+    "start": "1980-10",
+    "end": "1980-10"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Arlette Laguiller",
+     "party": "LO",
+     "percentage": 2
+    },
+    {
+     "name": "Alain Krivine",
+     "party": "LCR",
+     "percentage": 1
+    },
+    {
+     "name": "Roger Garaudy",
+     "party": "SE",
+     "percentage": 1
+    },
+    {
+     "name": "Georges Marchais",
+     "party": "PCF",
+     "percentage": 17
+    },
+    {
+     "name": "Huguette Bouchardeau",
+     "party": "PSU",
+     "percentage": 1
+    },
+    {
+     "name": "François Mitterrand",
+     "party": "PS",
+     "percentage": 19
+    },
+    {
+     "name": "Michel Crépeau",
+     "party": "MRG",
+     "percentage": 1
+    },
+    {
+     "name": "Brice Lalonde",
+     "party": "MEP",
+     "percentage": 5
+    },
+    {
+     "name": "Valéry Giscard d'Estaing",
+     "party": "UDF",
+     "percentage": 34
+    },
+    {
+     "name": "Jacques Chirac",
+     "party": "RPR",
+     "percentage": 12
+    },
+    {
+     "name": "Michel Debré",
+     "party": "RPR",
+     "percentage": 5
+    },
+    {
+     "name": "Jean-Marie Le Pen",
+     "party": "FN",
+     "percentage": 0.5
+    }
+   ],
+   "sources": [],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le premier tour",
+    "Sondages de l'institut TNS Sofres"
+   ],
+   "daysBeforeVote": 177,
+   "reliabilityScore": 4.72
+  },
+  {
+   "id": "fr-main-1981-0011",
+   "election": 1981,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "TNS Sofres",
+   "dates": {
+    "raw": "6 et 7 mai 1981",
+    "start": "1981-05-06",
+    "end": "1981-05-07"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "François Mitterrand",
+     "party": null,
+     "percentage": 52
+    },
+    {
+     "name": "Valéry Giscard d'Estaing",
+     "party": null,
+     "percentage": 48
+    }
+   ],
+   "sources": [],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le second tour",
+    "Sondages réalisés par l'institut TNS Sofres"
+   ],
+   "daysBeforeVote": 3,
+   "reliabilityScore": 0.24
+  },
+  {
+   "id": "fr-main-1981-0012",
+   "election": 1981,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "TNS Sofres",
+   "dates": {
+    "raw": "15 avril 1981",
+    "start": "1981-04-15",
+    "end": "1981-04-15"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "François Mitterrand",
+     "party": null,
+     "percentage": 50
+    },
+    {
+     "name": "Valéry Giscard d'Estaing",
+     "party": null,
+     "percentage": 50
+    }
+   ],
+   "sources": [],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le second tour",
+    "Sondages réalisés par l'institut TNS Sofres"
+   ],
+   "daysBeforeVote": 25,
+   "reliabilityScore": 1.76
+  },
+  {
+   "id": "fr-main-1981-0013",
+   "election": 1981,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "TNS Sofres",
+   "dates": {
+    "raw": "25 mars 1981",
+    "start": "1981-03-25",
+    "end": "1981-03-25"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "François Mitterrand",
+     "party": null,
+     "percentage": 50
+    },
+    {
+     "name": "Valéry Giscard d'Estaing",
+     "party": null,
+     "percentage": 50
+    }
+   ],
+   "sources": [],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le second tour",
+    "Sondages réalisés par l'institut TNS Sofres"
+   ],
+   "daysBeforeVote": 46,
+   "reliabilityScore": 1.76
+  },
+  {
+   "id": "fr-main-1981-0014",
+   "election": 1981,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "TNS Sofres",
+   "dates": {
+    "raw": "11 mars 1981",
+    "start": "1981-03-11",
+    "end": "1981-03-11"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "François Mitterrand",
+     "party": null,
+     "percentage": 50
+    },
+    {
+     "name": "Valéry Giscard d'Estaing",
+     "party": null,
+     "percentage": 50
+    }
+   ],
+   "sources": [],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le second tour",
+    "Sondages réalisés par l'institut TNS Sofres"
+   ],
+   "daysBeforeVote": 60,
+   "reliabilityScore": 1.76
+  },
+  {
+   "id": "fr-main-1981-0015",
+   "election": 1981,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "TNS Sofres",
+   "dates": {
+    "raw": "février 1981",
+    "start": "1981-02",
+    "end": "1981-02"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "François Mitterrand",
+     "party": null,
+     "percentage": 52
+    },
+    {
+     "name": "Valéry Giscard d'Estaing",
+     "party": null,
+     "percentage": 48
+    }
+   ],
+   "sources": [],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le second tour",
+    "Sondages réalisés par l'institut TNS Sofres"
+   ],
+   "daysBeforeVote": 71,
+   "reliabilityScore": 0.24
+  },
+  {
+   "id": "fr-main-1981-0016",
+   "election": 1981,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "TNS Sofres",
+   "dates": {
+    "raw": "janvier 1981",
+    "start": "1981-01",
+    "end": "1981-01"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "François Mitterrand",
+     "party": null,
+     "percentage": 49
+    },
+    {
+     "name": "Valéry Giscard d'Estaing",
+     "party": null,
+     "percentage": 51
+    }
+   ],
+   "sources": [],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le second tour",
+    "Sondages réalisés par l'institut TNS Sofres"
+   ],
+   "daysBeforeVote": 99,
+   "reliabilityScore": 2.76
+  },
+  {
+   "id": "fr-main-1981-0017",
+   "election": 1981,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "TNS Sofres",
+   "dates": {
+    "raw": "décembre 1980",
+    "start": "1980-12",
+    "end": "1980-12"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "François Mitterrand",
+     "party": null,
+     "percentage": 44
+    },
+    {
+     "name": "Valéry Giscard d'Estaing",
+     "party": null,
+     "percentage": 56
+    }
+   ],
+   "sources": [],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le second tour",
+    "Sondages réalisés par l'institut TNS Sofres"
+   ],
+   "daysBeforeVote": 130,
+   "reliabilityScore": 7.76
+  },
+  {
+   "id": "fr-main-1981-0018",
+   "election": 1981,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "TNS Sofres",
+   "dates": {
+    "raw": "novembre 1980",
+    "start": "1980-11",
+    "end": "1980-11"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "François Mitterrand",
+     "party": null,
+     "percentage": 41
+    },
+    {
+     "name": "Valéry Giscard d'Estaing",
+     "party": null,
+     "percentage": 59
+    }
+   ],
+   "sources": [],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le second tour",
+    "Sondages réalisés par l'institut TNS Sofres"
+   ],
+   "daysBeforeVote": 161,
+   "reliabilityScore": 10.76
+  },
+  {
+   "id": "fr-main-1981-0019",
+   "election": 1981,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "TNS Sofres",
+   "dates": {
+    "raw": "octobre 1980",
+    "start": "1980-10",
+    "end": "1980-10"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "François Mitterrand",
+     "party": null,
+     "percentage": 43
+    },
+    {
+     "name": "Valéry Giscard d'Estaing",
+     "party": null,
+     "percentage": 57
+    }
+   ],
+   "sources": [],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le second tour",
+    "Sondages réalisés par l'institut TNS Sofres"
+   ],
+   "daysBeforeVote": 191,
+   "reliabilityScore": 8.76
+  }
+ ],
+ "events": []
+}

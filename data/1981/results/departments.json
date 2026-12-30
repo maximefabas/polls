@@ -1,0 +1,4999 @@
+{
+ "source": {
+  "name": "Laurent de Boissieu, France-politique.fr, data.gouv.fr",
+  "urls": [
+   "https://www.data.gouv.fr/datasets/57ba027788ee384dd3b627a9"
+  ],
+  "license": "CC BY"
+ },
+ "rounds": [
+  {
+   "round": 1,
+   "date": "1981-04-26",
+   "territories": [
+    {
+     "code": null,
+     "name": "AIN",
+     "turnoutPercentage": 78.4,
+     "candidates": [
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 31.7
+      },
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 25.4
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 17.9
+      },
+      {
+       "name": "Georges Marchais",
+       "percentageOfValid": 11.3
+      },
+      {
+       "name": "Brice Lalonde",
+       "percentageOfValid": 4.2
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.1
+      },
+      {
+       "name": "Michel Crépeau",
+       "percentageOfValid": 2.6
+      },
+      {
+       "name": "Michel Debré",
+       "percentageOfValid": 1.8
+      },
+      {
+       "name": "Marie-France Garaud",
+       "percentageOfValid": 1.6
+      },
+      {
+       "name": "Huguette Bouchardeau",
+       "percentageOfValid": 1.4
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "AISNE",
+     "turnoutPercentage": 84.7,
+     "candidates": [
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 25.5
+      },
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 25.3
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 16.3
+      },
+      {
+       "name": "Georges Marchais",
+       "percentageOfValid": 21.7
+      },
+      {
+       "name": "Brice Lalonde",
+       "percentageOfValid": 3.3
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.9
+      },
+      {
+       "name": "Michel Crépeau",
+       "percentageOfValid": 1.6
+      },
+      {
+       "name": "Michel Debré",
+       "percentageOfValid": 1.7
+      },
+      {
+       "name": "Marie-France Garaud",
+       "percentageOfValid": 1.1
+      },
+      {
+       "name": "Huguette Bouchardeau",
+       "percentageOfValid": 0.7
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "ALLIER",
+     "turnoutPercentage": 83.4,
+     "candidates": [
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 25.4
+      },
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 23.8
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 18
+      },
+      {
+       "name": "Georges Marchais",
+       "percentageOfValid": 22.8
+      },
+      {
+       "name": "Brice Lalonde",
+       "percentageOfValid": 3.1
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.3
+      },
+      {
+       "name": "Michel Crépeau",
+       "percentageOfValid": 1.8
+      },
+      {
+       "name": "Michel Debré",
+       "percentageOfValid": 1.1
+      },
+      {
+       "name": "Marie-France Garaud",
+       "percentageOfValid": 1
+      },
+      {
+       "name": "Huguette Bouchardeau",
+       "percentageOfValid": 0.6
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "ALPES DE HAUTE PROVENCE",
+     "turnoutPercentage": 80.9,
+     "candidates": [
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 27.2
+      },
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 25.1
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 15.7
+      },
+      {
+       "name": "Georges Marchais",
+       "percentageOfValid": 19.3
+      },
+      {
+       "name": "Brice Lalonde",
+       "percentageOfValid": 4.4
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.6
+      },
+      {
+       "name": "Michel Crépeau",
+       "percentageOfValid": 1.9
+      },
+      {
+       "name": "Michel Debré",
+       "percentageOfValid": 1.4
+      },
+      {
+       "name": "Marie-France Garaud",
+       "percentageOfValid": 1.5
+      },
+      {
+       "name": "Huguette Bouchardeau",
+       "percentageOfValid": 1.1
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "HAUTES ALPES",
+     "turnoutPercentage": 78.9,
+     "candidates": [
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 29.8
+      },
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 24.3
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 16.3
+      },
+      {
+       "name": "Georges Marchais",
+       "percentageOfValid": 15.4
+      },
+      {
+       "name": "Brice Lalonde",
+       "percentageOfValid": 5.1
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.6
+      },
+      {
+       "name": "Michel Crépeau",
+       "percentageOfValid": 1.9
+      },
+      {
+       "name": "Michel Debré",
+       "percentageOfValid": 1.8
+      },
+      {
+       "name": "Marie-France Garaud",
+       "percentageOfValid": 1.4
+      },
+      {
+       "name": "Huguette Bouchardeau",
+       "percentageOfValid": 1.4
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "ALPES MARITIMES",
+     "turnoutPercentage": 79.3,
+     "candidates": [
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 32.2
+      },
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 21.2
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 20.3
+      },
+      {
+       "name": "Georges Marchais",
+       "percentageOfValid": 16.2
+      },
+      {
+       "name": "Brice Lalonde",
+       "percentageOfValid": 3.7
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 1.4
+      },
+      {
+       "name": "Michel Crépeau",
+       "percentageOfValid": 1.7
+      },
+      {
+       "name": "Michel Debré",
+       "percentageOfValid": 1.2
+      },
+      {
+       "name": "Marie-France Garaud",
+       "percentageOfValid": 1.3
+      },
+      {
+       "name": "Huguette Bouchardeau",
+       "percentageOfValid": 0.7
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "ARDECHE",
+     "turnoutPercentage": 81,
+     "candidates": [
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 31.5
+      },
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 25.2
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 15.7
+      },
+      {
+       "name": "Georges Marchais",
+       "percentageOfValid": 15.8
+      },
+      {
+       "name": "Brice Lalonde",
+       "percentageOfValid": 4
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.2
+      },
+      {
+       "name": "Michel Crépeau",
+       "percentageOfValid": 1.5
+      },
+      {
+       "name": "Michel Debré",
+       "percentageOfValid": 1.7
+      },
+      {
+       "name": "Marie-France Garaud",
+       "percentageOfValid": 1.1
+      },
+      {
+       "name": "Huguette Bouchardeau",
+       "percentageOfValid": 1.3
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "ARDENNES",
+     "turnoutPercentage": 83,
+     "candidates": [
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 25.5
+      },
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 26.8
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 16.4
+      },
+      {
+       "name": "Georges Marchais",
+       "percentageOfValid": 19.6
+      },
+      {
+       "name": "Brice Lalonde",
+       "percentageOfValid": 3.3
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.5
+      },
+      {
+       "name": "Michel Crépeau",
+       "percentageOfValid": 1.5
+      },
+      {
+       "name": "Michel Debré",
+       "percentageOfValid": 2
+      },
+      {
+       "name": "Marie-France Garaud",
+       "percentageOfValid": 1.2
+      },
+      {
+       "name": "Huguette Bouchardeau",
+       "percentageOfValid": 1.1
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "ARIEGE",
+     "turnoutPercentage": 80.5,
+     "candidates": [
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 20.8
+      },
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 32.4
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 15.5
+      },
+      {
+       "name": "Georges Marchais",
+       "percentageOfValid": 20.5
+      },
+      {
+       "name": "Brice Lalonde",
+       "percentageOfValid": 3.2
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.6
+      },
+      {
+       "name": "Michel Crépeau",
+       "percentageOfValid": 2.1
+      },
+      {
+       "name": "Michel Debré",
+       "percentageOfValid": 1
+      },
+      {
+       "name": "Marie-France Garaud",
+       "percentageOfValid": 1.1
+      },
+      {
+       "name": "Huguette Bouchardeau",
+       "percentageOfValid": 0.8
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "AUBE",
+     "turnoutPercentage": 81.9,
+     "candidates": [
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 30.1
+      },
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 24.7
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 17.3
+      },
+      {
+       "name": "Georges Marchais",
+       "percentageOfValid": 15.6
+      },
+      {
+       "name": "Brice Lalonde",
+       "percentageOfValid": 3.8
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.3
+      },
+      {
+       "name": "Michel Crépeau",
+       "percentageOfValid": 1.9
+      },
+      {
+       "name": "Michel Debré",
+       "percentageOfValid": 2.1
+      },
+      {
+       "name": "Marie-France Garaud",
+       "percentageOfValid": 1.6
+      },
+      {
+       "name": "Huguette Bouchardeau",
+       "percentageOfValid": 0.8
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "AUDE",
+     "turnoutPercentage": 83.5,
+     "candidates": [
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 19.1
+      },
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 34.4
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 16.2
+      },
+      {
+       "name": "Georges Marchais",
+       "percentageOfValid": 20.4
+      },
+      {
+       "name": "Brice Lalonde",
+       "percentageOfValid": 3.2
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.1
+      },
+      {
+       "name": "Michel Crépeau",
+       "percentageOfValid": 1.8
+      },
+      {
+       "name": "Michel Debré",
+       "percentageOfValid": 1.1
+      },
+      {
+       "name": "Marie-France Garaud",
+       "percentageOfValid": 0.9
+      },
+      {
+       "name": "Huguette Bouchardeau",
+       "percentageOfValid": 0.8
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "AVEYRON",
+     "turnoutPercentage": 83,
+     "candidates": [
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 30.3
+      },
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 25.9
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 21.9
+      },
+      {
+       "name": "Georges Marchais",
+       "percentageOfValid": 9.6
+      },
+      {
+       "name": "Brice Lalonde",
+       "percentageOfValid": 3.8
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.9
+      },
+      {
+       "name": "Michel Crépeau",
+       "percentageOfValid": 1.8
+      },
+      {
+       "name": "Michel Debré",
+       "percentageOfValid": 1.5
+      },
+      {
+       "name": "Marie-France Garaud",
+       "percentageOfValid": 1.2
+      },
+      {
+       "name": "Huguette Bouchardeau",
+       "percentageOfValid": 1.1
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "BOUCHES DU RHONE",
+     "turnoutPercentage": 78.4,
+     "candidates": [
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 25.5
+      },
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 23.8
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 14.8
+      },
+      {
+       "name": "Georges Marchais",
+       "percentageOfValid": 25.6
+      },
+      {
+       "name": "Brice Lalonde",
+       "percentageOfValid": 3.6
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 1.7
+      },
+      {
+       "name": "Michel Crépeau",
+       "percentageOfValid": 1.6
+      },
+      {
+       "name": "Michel Debré",
+       "percentageOfValid": 1.2
+      },
+      {
+       "name": "Marie-France Garaud",
+       "percentageOfValid": 1.3
+      },
+      {
+       "name": "Huguette Bouchardeau",
+       "percentageOfValid": 0.8
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "CALVADOS",
+     "turnoutPercentage": 82.7,
+     "candidates": [
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 29.3
+      },
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 26.8
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 19.3
+      },
+      {
+       "name": "Georges Marchais",
+       "percentageOfValid": 11.5
+      },
+      {
+       "name": "Brice Lalonde",
+       "percentageOfValid": 4.2
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.7
+      },
+      {
+       "name": "Michel Crépeau",
+       "percentageOfValid": 2.2
+      },
+      {
+       "name": "Michel Debré",
+       "percentageOfValid": 1.6
+      },
+      {
+       "name": "Marie-France Garaud",
+       "percentageOfValid": 1.4
+      },
+      {
+       "name": "Huguette Bouchardeau",
+       "percentageOfValid": 1.1
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "CANTAL",
+     "turnoutPercentage": 81.2,
+     "candidates": [
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 25.9
+      },
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 22.1
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 33.4
+      },
+      {
+       "name": "Georges Marchais",
+       "percentageOfValid": 10.6
+      },
+      {
+       "name": "Brice Lalonde",
+       "percentageOfValid": 2.1
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.2
+      },
+      {
+       "name": "Michel Crépeau",
+       "percentageOfValid": 1.1
+      },
+      {
+       "name": "Michel Debré",
+       "percentageOfValid": 0.9
+      },
+      {
+       "name": "Marie-France Garaud",
+       "percentageOfValid": 0.9
+      },
+      {
+       "name": "Huguette Bouchardeau",
+       "percentageOfValid": 0.7
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "CHARENTE",
+     "turnoutPercentage": 82.9,
+     "candidates": [
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 24.2
+      },
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 27.8
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 18.6
+      },
+      {
+       "name": "Georges Marchais",
+       "percentageOfValid": 16
+      },
+      {
+       "name": "Brice Lalonde",
+       "percentageOfValid": 2.9
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.3
+      },
+      {
+       "name": "Michel Crépeau",
+       "percentageOfValid": 4.8
+      },
+      {
+       "name": "Michel Debré",
+       "percentageOfValid": 1.5
+      },
+      {
+       "name": "Marie-France Garaud",
+       "percentageOfValid": 1.2
+      },
+      {
+       "name": "Huguette Bouchardeau",
+       "percentageOfValid": 0.6
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "CHARENTE MARITIME",
+     "turnoutPercentage": 80,
+     "candidates": [
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 26.4
+      },
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 24.4
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 16.4
+      },
+      {
+       "name": "Georges Marchais",
+       "percentageOfValid": 12.9
+      },
+      {
+       "name": "Brice Lalonde",
+       "percentageOfValid": 2.9
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 1.8
+      },
+      {
+       "name": "Michel Crépeau",
+       "percentageOfValid": 11.9
+      },
+      {
+       "name": "Michel Debré",
+       "percentageOfValid": 1.4
+      },
+      {
+       "name": "Marie-France Garaud",
+       "percentageOfValid": 1.3
+      },
+      {
+       "name": "Huguette Bouchardeau",
+       "percentageOfValid": 0.7
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "CHER",
+     "turnoutPercentage": 83.1,
+     "candidates": [
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 27.7
+      },
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 22.8
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 17.5
+      },
+      {
+       "name": "Georges Marchais",
+       "percentageOfValid": 20.3
+      },
+      {
+       "name": "Brice Lalonde",
+       "percentageOfValid": 3.3
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.7
+      },
+      {
+       "name": "Michel Crépeau",
+       "percentageOfValid": 2.1
+      },
+      {
+       "name": "Michel Debré",
+       "percentageOfValid": 1.8
+      },
+      {
+       "name": "Marie-France Garaud",
+       "percentageOfValid": 1.1
+      },
+      {
+       "name": "Huguette Bouchardeau",
+       "percentageOfValid": 0.8
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "CORREZE",
+     "turnoutPercentage": 86.6,
+     "candidates": [
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 9.2
+      },
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 20.5
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 41.4
+      },
+      {
+       "name": "Georges Marchais",
+       "percentageOfValid": 21.9
+      },
+      {
+       "name": "Brice Lalonde",
+       "percentageOfValid": 2
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 1.8
+      },
+      {
+       "name": "Michel Crépeau",
+       "percentageOfValid": 1.3
+      },
+      {
+       "name": "Michel Debré",
+       "percentageOfValid": 0.7
+      },
+      {
+       "name": "Marie-France Garaud",
+       "percentageOfValid": 0.6
+      },
+      {
+       "name": "Huguette Bouchardeau",
+       "percentageOfValid": 0.6
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "COTE D'OR",
+     "turnoutPercentage": 80.5,
+     "candidates": [
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 26.8
+      },
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 30.6
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 19
+      },
+      {
+       "name": "Georges Marchais",
+       "percentageOfValid": 10.1
+      },
+      {
+       "name": "Brice Lalonde",
+       "percentageOfValid": 4.1
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.4
+      },
+      {
+       "name": "Michel Crépeau",
+       "percentageOfValid": 2.3
+      },
+      {
+       "name": "Michel Debré",
+       "percentageOfValid": 1.8
+      },
+      {
+       "name": "Marie-France Garaud",
+       "percentageOfValid": 1.6
+      },
+      {
+       "name": "Huguette Bouchardeau",
+       "percentageOfValid": 1.3
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "COTES D'ARMOR",
+     "turnoutPercentage": 84.6,
+     "candidates": [
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 27.2
+      },
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 28
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 17.1
+      },
+      {
+       "name": "Georges Marchais",
+       "percentageOfValid": 16.2
+      },
+      {
+       "name": "Brice Lalonde",
+       "percentageOfValid": 3.8
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.6
+      },
+      {
+       "name": "Michel Crépeau",
+       "percentageOfValid": 1.5
+      },
+      {
+       "name": "Michel Debré",
+       "percentageOfValid": 1.2
+      },
+      {
+       "name": "Marie-France Garaud",
+       "percentageOfValid": 0.9
+      },
+      {
+       "name": "Huguette Bouchardeau",
+       "percentageOfValid": 1.5
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "CREUSE",
+     "turnoutPercentage": 79.8,
+     "candidates": [
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 19.4
+      },
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 23.2
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 28.2
+      },
+      {
+       "name": "Georges Marchais",
+       "percentageOfValid": 20.3
+      },
+      {
+       "name": "Brice Lalonde",
+       "percentageOfValid": 2.1
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 3
+      },
+      {
+       "name": "Michel Crépeau",
+       "percentageOfValid": 1.4
+      },
+      {
+       "name": "Michel Debré",
+       "percentageOfValid": 0.8
+      },
+      {
+       "name": "Marie-France Garaud",
+       "percentageOfValid": 1
+      },
+      {
+       "name": "Huguette Bouchardeau",
+       "percentageOfValid": 0.7
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "DORDOGNE",
+     "turnoutPercentage": 84.7,
+     "candidates": [
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 20.9
+      },
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 26.1
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 21.6
+      },
+      {
+       "name": "Georges Marchais",
+       "percentageOfValid": 20.4
+      },
+      {
+       "name": "Brice Lalonde",
+       "percentageOfValid": 2.9
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.3
+      },
+      {
+       "name": "Michel Crépeau",
+       "percentageOfValid": 2.3
+      },
+      {
+       "name": "Michel Debré",
+       "percentageOfValid": 1.5
+      },
+      {
+       "name": "Marie-France Garaud",
+       "percentageOfValid": 1.1
+      },
+      {
+       "name": "Huguette Bouchardeau",
+       "percentageOfValid": 0.9
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "DOUBS",
+     "turnoutPercentage": 81.6,
+     "candidates": [
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 25.9
+      },
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 28.9
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 19.9
+      },
+      {
+       "name": "Georges Marchais",
+       "percentageOfValid": 11.3
+      },
+      {
+       "name": "Brice Lalonde",
+       "percentageOfValid": 4.5
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.6
+      },
+      {
+       "name": "Michel Crépeau",
+       "percentageOfValid": 1.8
+      },
+      {
+       "name": "Michel Debré",
+       "percentageOfValid": 2
+      },
+      {
+       "name": "Marie-France Garaud",
+       "percentageOfValid": 1.5
+      },
+      {
+       "name": "Huguette Bouchardeau",
+       "percentageOfValid": 1.6
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "DROME",
+     "turnoutPercentage": 80.2,
+     "candidates": [
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 27.2
+      },
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 28.3
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 15.5
+      },
+      {
+       "name": "Georges Marchais",
+       "percentageOfValid": 15
+      },
+      {
+       "name": "Brice Lalonde",
+       "percentageOfValid": 4.8
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.5
+      },
+      {
+       "name": "Michel Crépeau",
+       "percentageOfValid": 2.1
+      },
+      {
+       "name": "Michel Debré",
+       "percentageOfValid": 1.9
+      },
+      {
+       "name": "Marie-France Garaud",
+       "percentageOfValid": 1.4
+      },
+      {
+       "name": "Huguette Bouchardeau",
+       "percentageOfValid": 1.4
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "EURE",
+     "turnoutPercentage": 83.7,
+     "candidates": [
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 28.7
+      },
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 26.6
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 18.8
+      },
+      {
+       "name": "Georges Marchais",
+       "percentageOfValid": 13.5
+      },
+      {
+       "name": "Brice Lalonde",
+       "percentageOfValid": 3.5
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.7
+      },
+      {
+       "name": "Michel Crépeau",
+       "percentageOfValid": 2.3
+      },
+      {
+       "name": "Michel Debré",
+       "percentageOfValid": 1.6
+      },
+      {
+       "name": "Marie-France Garaud",
+       "percentageOfValid": 1.3
+      },
+      {
+       "name": "Huguette Bouchardeau",
+       "percentageOfValid": 0.9
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "EURE ET LOIR",
+     "turnoutPercentage": 83.6,
+     "candidates": [
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 30.6
+      },
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 26
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 17.5
+      },
+      {
+       "name": "Georges Marchais",
+       "percentageOfValid": 12
+      },
+      {
+       "name": "Brice Lalonde",
+       "percentageOfValid": 3.8
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.9
+      },
+      {
+       "name": "Michel Crépeau",
+       "percentageOfValid": 3
+      },
+      {
+       "name": "Michel Debré",
+       "percentageOfValid": 1.8
+      },
+      {
+       "name": "Marie-France Garaud",
+       "percentageOfValid": 1.4
+      },
+      {
+       "name": "Huguette Bouchardeau",
+       "percentageOfValid": 0.9
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "FINISTERE",
+     "turnoutPercentage": 82.5,
+     "candidates": [
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 30.6
+      },
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 27.2
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 19.5
+      },
+      {
+       "name": "Georges Marchais",
+       "percentageOfValid": 10
+      },
+      {
+       "name": "Brice Lalonde",
+       "percentageOfValid": 4.3
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.2
+      },
+      {
+       "name": "Michel Crépeau",
+       "percentageOfValid": 1.8
+      },
+      {
+       "name": "Michel Debré",
+       "percentageOfValid": 1.2
+      },
+      {
+       "name": "Marie-France Garaud",
+       "percentageOfValid": 1
+      },
+      {
+       "name": "Huguette Bouchardeau",
+       "percentageOfValid": 2.1
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "CORSE SUD",
+     "turnoutPercentage": 63.5,
+     "candidates": [
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 24.1
+      },
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 17.7
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 27.3
+      },
+      {
+       "name": "Georges Marchais",
+       "percentageOfValid": 16.8
+      },
+      {
+       "name": "Brice Lalonde",
+       "percentageOfValid": 1.7
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 0.8
+      },
+      {
+       "name": "Michel Crépeau",
+       "percentageOfValid": 9.8
+      },
+      {
+       "name": "Michel Debré",
+       "percentageOfValid": 0.6
+      },
+      {
+       "name": "Marie-France Garaud",
+       "percentageOfValid": 0.6
+      },
+      {
+       "name": "Huguette Bouchardeau",
+       "percentageOfValid": 0.6
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "HAUTE CORSE",
+     "turnoutPercentage": 66.6,
+     "candidates": [
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 28.9
+      },
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 23
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 27.4
+      },
+      {
+       "name": "Georges Marchais",
+       "percentageOfValid": 15.5
+      },
+      {
+       "name": "Brice Lalonde",
+       "percentageOfValid": 1.7
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 0.6
+      },
+      {
+       "name": "Michel Crépeau",
+       "percentageOfValid": 1.1
+      },
+      {
+       "name": "Michel Debré",
+       "percentageOfValid": 0.8
+      },
+      {
+       "name": "Marie-France Garaud",
+       "percentageOfValid": 0.7
+      },
+      {
+       "name": "Huguette Bouchardeau",
+       "percentageOfValid": 0.5
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "GARD",
+     "turnoutPercentage": 81.2,
+     "candidates": [
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 25.4
+      },
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 24.2
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 13.9
+      },
+      {
+       "name": "Georges Marchais",
+       "percentageOfValid": 25.1
+      },
+      {
+       "name": "Brice Lalonde",
+       "percentageOfValid": 3.9
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.2
+      },
+      {
+       "name": "Michel Crépeau",
+       "percentageOfValid": 1.7
+      },
+      {
+       "name": "Michel Debré",
+       "percentageOfValid": 1.5
+      },
+      {
+       "name": "Marie-France Garaud",
+       "percentageOfValid": 1.1
+      },
+      {
+       "name": "Huguette Bouchardeau",
+       "percentageOfValid": 1
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "HAUTE GARONNE",
+     "turnoutPercentage": 80.6,
+     "candidates": [
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 22
+      },
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 33.7
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 16
+      },
+      {
+       "name": "Georges Marchais",
+       "percentageOfValid": 15.4
+      },
+      {
+       "name": "Brice Lalonde",
+       "percentageOfValid": 4.1
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.3
+      },
+      {
+       "name": "Michel Crépeau",
+       "percentageOfValid": 2.5
+      },
+      {
+       "name": "Michel Debré",
+       "percentageOfValid": 1.2
+      },
+      {
+       "name": "Marie-France Garaud",
+       "percentageOfValid": 1.4
+      },
+      {
+       "name": "Huguette Bouchardeau",
+       "percentageOfValid": 1.2
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "GERS",
+     "turnoutPercentage": 82.4,
+     "candidates": [
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 22.9
+      },
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 34.1
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 17.4
+      },
+      {
+       "name": "Georges Marchais",
+       "percentageOfValid": 13.8
+      },
+      {
+       "name": "Brice Lalonde",
+       "percentageOfValid": 3.4
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.7
+      },
+      {
+       "name": "Michel Crépeau",
+       "percentageOfValid": 2.2
+      },
+      {
+       "name": "Michel Debré",
+       "percentageOfValid": 1.2
+      },
+      {
+       "name": "Marie-France Garaud",
+       "percentageOfValid": 1.1
+      },
+      {
+       "name": "Huguette Bouchardeau",
+       "percentageOfValid": 1
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "GIRONDE",
+     "turnoutPercentage": 81,
+     "candidates": [
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 23.4
+      },
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 33.2
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 16.7
+      },
+      {
+       "name": "Georges Marchais",
+       "percentageOfValid": 14.1
+      },
+      {
+       "name": "Brice Lalonde",
+       "percentageOfValid": 3.3
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.2
+      },
+      {
+       "name": "Michel Crépeau",
+       "percentageOfValid": 2.7
+      },
+      {
+       "name": "Michel Debré",
+       "percentageOfValid": 2.2
+      },
+      {
+       "name": "Marie-France Garaud",
+       "percentageOfValid": 1.4
+      },
+      {
+       "name": "Huguette Bouchardeau",
+       "percentageOfValid": 0.8
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "HERAULT",
+     "turnoutPercentage": 80.9,
+     "candidates": [
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 25.3
+      },
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 26.4
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 16
+      },
+      {
+       "name": "Georges Marchais",
+       "percentageOfValid": 20.9
+      },
+      {
+       "name": "Brice Lalonde",
+       "percentageOfValid": 3.8
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 1.9
+      },
+      {
+       "name": "Michel Crépeau",
+       "percentageOfValid": 1.9
+      },
+      {
+       "name": "Michel Debré",
+       "percentageOfValid": 1.5
+      },
+      {
+       "name": "Marie-France Garaud",
+       "percentageOfValid": 1.2
+      },
+      {
+       "name": "Huguette Bouchardeau",
+       "percentageOfValid": 1.1
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "ILLE ET VILAINE",
+     "turnoutPercentage": 68.6,
+     "candidates": [
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 33
+      },
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 25.7
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 20.2
+      },
+      {
+       "name": "Georges Marchais",
+       "percentageOfValid": 7.4
+      },
+      {
+       "name": "Brice Lalonde",
+       "percentageOfValid": 4.5
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.8
+      },
+      {
+       "name": "Michel Crépeau",
+       "percentageOfValid": 2
+      },
+      {
+       "name": "Michel Debré",
+       "percentageOfValid": 1.7
+      },
+      {
+       "name": "Marie-France Garaud",
+       "percentageOfValid": 1.3
+      },
+      {
+       "name": "Huguette Bouchardeau",
+       "percentageOfValid": 1.5
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "INDRE",
+     "turnoutPercentage": 82.9,
+     "candidates": [
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 26.7
+      },
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 23.5
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 19.2
+      },
+      {
+       "name": "Georges Marchais",
+       "percentageOfValid": 19.3
+      },
+      {
+       "name": "Brice Lalonde",
+       "percentageOfValid": 2.8
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.8
+      },
+      {
+       "name": "Michel Crépeau",
+       "percentageOfValid": 2
+      },
+      {
+       "name": "Michel Debré",
+       "percentageOfValid": 1.8
+      },
+      {
+       "name": "Marie-France Garaud",
+       "percentageOfValid": 1.2
+      },
+      {
+       "name": "Huguette Bouchardeau",
+       "percentageOfValid": 0.8
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "INDRE ET LOIRE ",
+     "turnoutPercentage": 81.3,
+     "candidates": [
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 27.7
+      },
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 28.6
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 15.3
+      },
+      {
+       "name": "Georges Marchais",
+       "percentageOfValid": 12
+      },
+      {
+       "name": "Brice Lalonde",
+       "percentageOfValid": 3.7
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.5
+      },
+      {
+       "name": "Michel Crépeau",
+       "percentageOfValid": 3.3
+      },
+      {
+       "name": "Michel Debré",
+       "percentageOfValid": 4.3
+      },
+      {
+       "name": "Marie-France Garaud",
+       "percentageOfValid": 1.6
+      },
+      {
+       "name": "Huguette Bouchardeau",
+       "percentageOfValid": 1
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "ISERE",
+     "turnoutPercentage": 79.3,
+     "candidates": [
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 25.9
+      },
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 28.5
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 15.1
+      },
+      {
+       "name": "Georges Marchais",
+       "percentageOfValid": 16.5
+      },
+      {
+       "name": "Brice Lalonde",
+       "percentageOfValid": 4.9
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.3
+      },
+      {
+       "name": "Michel Crépeau",
+       "percentageOfValid": 2.1
+      },
+      {
+       "name": "Michel Debré",
+       "percentageOfValid": 1.8
+      },
+      {
+       "name": "Marie-France Garaud",
+       "percentageOfValid": 1.3
+      },
+      {
+       "name": "Huguette Bouchardeau",
+       "percentageOfValid": 1.5
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "JURA",
+     "turnoutPercentage": 81.5,
+     "candidates": [
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 28.1
+      },
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 26.6
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 16.6
+      },
+      {
+       "name": "Georges Marchais",
+       "percentageOfValid": 13.7
+      },
+      {
+       "name": "Brice Lalonde",
+       "percentageOfValid": 4.6
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.9
+      },
+      {
+       "name": "Michel Crépeau",
+       "percentageOfValid": 2
+      },
+      {
+       "name": "Michel Debré",
+       "percentageOfValid": 2.3
+      },
+      {
+       "name": "Marie-France Garaud",
+       "percentageOfValid": 1.6
+      },
+      {
+       "name": "Huguette Bouchardeau",
+       "percentageOfValid": 1.6
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "LANDES",
+     "turnoutPercentage": 84.8,
+     "candidates": [
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 25.7
+      },
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 34
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 16.8
+      },
+      {
+       "name": "Georges Marchais",
+       "percentageOfValid": 14.2
+      },
+      {
+       "name": "Brice Lalonde",
+       "percentageOfValid": 2.6
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 1.9
+      },
+      {
+       "name": "Michel Crépeau",
+       "percentageOfValid": 1.7
+      },
+      {
+       "name": "Michel Debré",
+       "percentageOfValid": 1.4
+      },
+      {
+       "name": "Marie-France Garaud",
+       "percentageOfValid": 1.1
+      },
+      {
+       "name": "Huguette Bouchardeau",
+       "percentageOfValid": 0.6
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "LOIR ET CHER",
+     "turnoutPercentage": 83.6,
+     "candidates": [
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 31.3
+      },
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 25.5
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 15.2
+      },
+      {
+       "name": "Georges Marchais",
+       "percentageOfValid": 14.5
+      },
+      {
+       "name": "Brice Lalonde",
+       "percentageOfValid": 3.4
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.9
+      },
+      {
+       "name": "Michel Crépeau",
+       "percentageOfValid": 2.4
+      },
+      {
+       "name": "Michel Debré",
+       "percentageOfValid": 2.4
+      },
+      {
+       "name": "Marie-France Garaud",
+       "percentageOfValid": 1.5
+      },
+      {
+       "name": "Huguette Bouchardeau",
+       "percentageOfValid": 1
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "LOIRE",
+     "turnoutPercentage": 79.2,
+     "candidates": [
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 29.3
+      },
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 24.7
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 17.3
+      },
+      {
+       "name": "Georges Marchais",
+       "percentageOfValid": 15.8
+      },
+      {
+       "name": "Brice Lalonde",
+       "percentageOfValid": 4.1
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.1
+      },
+      {
+       "name": "Michel Crépeau",
+       "percentageOfValid": 1.9
+      },
+      {
+       "name": "Michel Debré",
+       "percentageOfValid": 1.8
+      },
+      {
+       "name": "Marie-France Garaud",
+       "percentageOfValid": 1.3
+      },
+      {
+       "name": "Huguette Bouchardeau",
+       "percentageOfValid": 1.7
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "HAUTE LOIRE",
+     "turnoutPercentage": 81.1,
+     "candidates": [
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 36.9
+      },
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 25.2
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 18.1
+      },
+      {
+       "name": "Georges Marchais",
+       "percentageOfValid": 8.7
+      },
+      {
+       "name": "Brice Lalonde",
+       "percentageOfValid": 3.7
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.4
+      },
+      {
+       "name": "Michel Crépeau",
+       "percentageOfValid": 1.4
+      },
+      {
+       "name": "Michel Debré",
+       "percentageOfValid": 1.4
+      },
+      {
+       "name": "Marie-France Garaud",
+       "percentageOfValid": 1.2
+      },
+      {
+       "name": "Huguette Bouchardeau",
+       "percentageOfValid": 1.2
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "LOIRE ATLANTIQUE",
+     "turnoutPercentage": 81.4,
+     "candidates": [
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 29.8
+      },
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 28.5
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 17.9
+      },
+      {
+       "name": "Georges Marchais",
+       "percentageOfValid": 9.3
+      },
+      {
+       "name": "Brice Lalonde",
+       "percentageOfValid": 4.4
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.6
+      },
+      {
+       "name": "Michel Crépeau",
+       "percentageOfValid": 2.8
+      },
+      {
+       "name": "Michel Debré",
+       "percentageOfValid": 1.9
+      },
+      {
+       "name": "Marie-France Garaud",
+       "percentageOfValid": 1.3
+      },
+      {
+       "name": "Huguette Bouchardeau",
+       "percentageOfValid": 1.5
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "LOIRET",
+     "turnoutPercentage": 83.4,
+     "candidates": [
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 30.6
+      },
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 24.1
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 18.3
+      },
+      {
+       "name": "Georges Marchais",
+       "percentageOfValid": 12.6
+      },
+      {
+       "name": "Brice Lalonde",
+       "percentageOfValid": 4.3
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.7
+      },
+      {
+       "name": "Michel Crépeau",
+       "percentageOfValid": 2.7
+      },
+      {
+       "name": "Michel Debré",
+       "percentageOfValid": 2
+      },
+      {
+       "name": "Marie-France Garaud",
+       "percentageOfValid": 1.6
+      },
+      {
+       "name": "Huguette Bouchardeau",
+       "percentageOfValid": 1
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "LOT",
+     "turnoutPercentage": 84.5,
+     "candidates": [
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 18.7
+      },
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 31
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 23.3
+      },
+      {
+       "name": "Georges Marchais",
+       "percentageOfValid": 13.7
+      },
+      {
+       "name": "Brice Lalonde",
+       "percentageOfValid": 3.6
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.7
+      },
+      {
+       "name": "Michel Crépeau",
+       "percentageOfValid": 3.4
+      },
+      {
+       "name": "Michel Debré",
+       "percentageOfValid": 1.4
+      },
+      {
+       "name": "Marie-France Garaud",
+       "percentageOfValid": 1.2
+      },
+      {
+       "name": "Huguette Bouchardeau",
+       "percentageOfValid": 1
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "LOT ET GARONNE ",
+     "turnoutPercentage": 83.6,
+     "candidates": [
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 24.6
+      },
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 27.4
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 17.5
+      },
+      {
+       "name": "Georges Marchais",
+       "percentageOfValid": 18.1
+      },
+      {
+       "name": "Brice Lalonde",
+       "percentageOfValid": 3.8
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.7
+      },
+      {
+       "name": "Michel Crépeau",
+       "percentageOfValid": 2.4
+      },
+      {
+       "name": "Michel Debré",
+       "percentageOfValid": 1.6
+      },
+      {
+       "name": "Marie-France Garaud",
+       "percentageOfValid": 1.2
+      },
+      {
+       "name": "Huguette Bouchardeau",
+       "percentageOfValid": 0.8
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "LOZERE",
+     "turnoutPercentage": 80.7,
+     "candidates": [
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 39.1
+      },
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 22.2
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 19.4
+      },
+      {
+       "name": "Georges Marchais",
+       "percentageOfValid": 8.5
+      },
+      {
+       "name": "Brice Lalonde",
+       "percentageOfValid": 3.4
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.4
+      },
+      {
+       "name": "Michel Crépeau",
+       "percentageOfValid": 1
+      },
+      {
+       "name": "Michel Debré",
+       "percentageOfValid": 1.7
+      },
+      {
+       "name": "Marie-France Garaud",
+       "percentageOfValid": 1.1
+      },
+      {
+       "name": "Huguette Bouchardeau",
+       "percentageOfValid": 1.3
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "MAINE ET LOIRE ",
+     "turnoutPercentage": 83.4,
+     "candidates": [
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 35.3
+      },
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 23.9
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 20
+      },
+      {
+       "name": "Georges Marchais",
+       "percentageOfValid": 7
+      },
+      {
+       "name": "Brice Lalonde",
+       "percentageOfValid": 4.4
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.4
+      },
+      {
+       "name": "Michel Crépeau",
+       "percentageOfValid": 2.3
+      },
+      {
+       "name": "Michel Debré",
+       "percentageOfValid": 2.2
+      },
+      {
+       "name": "Marie-France Garaud",
+       "percentageOfValid": 1.3
+      },
+      {
+       "name": "Huguette Bouchardeau",
+       "percentageOfValid": 1.2
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "MANCHE",
+     "turnoutPercentage": 82.5,
+     "candidates": [
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 36.4
+      },
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 22.3
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 21.8
+      },
+      {
+       "name": "Georges Marchais",
+       "percentageOfValid": 7.1
+      },
+      {
+       "name": "Brice Lalonde",
+       "percentageOfValid": 4.8
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.3
+      },
+      {
+       "name": "Michel Crépeau",
+       "percentageOfValid": 1.7
+      },
+      {
+       "name": "Michel Debré",
+       "percentageOfValid": 1.5
+      },
+      {
+       "name": "Marie-France Garaud",
+       "percentageOfValid": 1.2
+      },
+      {
+       "name": "Huguette Bouchardeau",
+       "percentageOfValid": 0.9
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "MARNE",
+     "turnoutPercentage": 81.4,
+     "candidates": [
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 29.9
+      },
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 24.3
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 18
+      },
+      {
+       "name": "Georges Marchais",
+       "percentageOfValid": 15.6
+      },
+      {
+       "name": "Brice Lalonde",
+       "percentageOfValid": 3.9
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.3
+      },
+      {
+       "name": "Michel Crépeau",
+       "percentageOfValid": 1.9
+      },
+      {
+       "name": "Michel Debré",
+       "percentageOfValid": 1.8
+      },
+      {
+       "name": "Marie-France Garaud",
+       "percentageOfValid": 1.3
+      },
+      {
+       "name": "Huguette Bouchardeau",
+       "percentageOfValid": 1
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "HAUTE MARNE",
+     "turnoutPercentage": 81.2,
+     "candidates": [
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 28.7
+      },
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 28
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 17.5
+      },
+      {
+       "name": "Georges Marchais",
+       "percentageOfValid": 13.4
+      },
+      {
+       "name": "Brice Lalonde",
+       "percentageOfValid": 3.5
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.6
+      },
+      {
+       "name": "Michel Crépeau",
+       "percentageOfValid": 1.7
+      },
+      {
+       "name": "Michel Debré",
+       "percentageOfValid": 1.9
+      },
+      {
+       "name": "Marie-France Garaud",
+       "percentageOfValid": 1.5
+      },
+      {
+       "name": "Huguette Bouchardeau",
+       "percentageOfValid": 1.1
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "MAYENNE",
+     "turnoutPercentage": 85.2,
+     "candidates": [
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 36.3
+      },
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 22.9
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 23.7
+      },
+      {
+       "name": "Georges Marchais",
+       "percentageOfValid": 5.3
+      },
+      {
+       "name": "Brice Lalonde",
+       "percentageOfValid": 3.8
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.5
+      },
+      {
+       "name": "Michel Crépeau",
+       "percentageOfValid": 1.6
+      },
+      {
+       "name": "Michel Debré",
+       "percentageOfValid": 1.6
+      },
+      {
+       "name": "Marie-France Garaud",
+       "percentageOfValid": 1.2
+      },
+      {
+       "name": "Huguette Bouchardeau",
+       "percentageOfValid": 1.1
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "MEURTHE ET MOSELLE",
+     "turnoutPercentage": 80.5,
+     "candidates": [
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 29.5
+      },
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 26.6
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 13.8
+      },
+      {
+       "name": "Georges Marchais",
+       "percentageOfValid": 17.7
+      },
+      {
+       "name": "Brice Lalonde",
+       "percentageOfValid": 3.6
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.6
+      },
+      {
+       "name": "Michel Crépeau",
+       "percentageOfValid": 1.8
+      },
+      {
+       "name": "Michel Debré",
+       "percentageOfValid": 1.8
+      },
+      {
+       "name": "Marie-France Garaud",
+       "percentageOfValid": 1.4
+      },
+      {
+       "name": "Huguette Bouchardeau",
+       "percentageOfValid": 1.2
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "MEUSE",
+     "turnoutPercentage": 83.1,
+     "candidates": [
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 33.2
+      },
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 27.1
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 15.7
+      },
+      {
+       "name": "Georges Marchais",
+       "percentageOfValid": 12.2
+      },
+      {
+       "name": "Brice Lalonde",
+       "percentageOfValid": 3.5
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.8
+      },
+      {
+       "name": "Michel Crépeau",
+       "percentageOfValid": 1.5
+      },
+      {
+       "name": "Michel Debré",
+       "percentageOfValid": 1.8
+      },
+      {
+       "name": "Marie-France Garaud",
+       "percentageOfValid": 1.4
+      },
+      {
+       "name": "Huguette Bouchardeau",
+       "percentageOfValid": 1
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "MORBIHAN",
+     "turnoutPercentage": 83.3,
+     "candidates": [
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 34.4
+      },
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 25.2
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 19.2
+      },
+      {
+       "name": "Georges Marchais",
+       "percentageOfValid": 9.6
+      },
+      {
+       "name": "Brice Lalonde",
+       "percentageOfValid": 4
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.4
+      },
+      {
+       "name": "Michel Crépeau",
+       "percentageOfValid": 1.7
+      },
+      {
+       "name": "Michel Debré",
+       "percentageOfValid": 1.3
+      },
+      {
+       "name": "Marie-France Garaud",
+       "percentageOfValid": 1
+      },
+      {
+       "name": "Huguette Bouchardeau",
+       "percentageOfValid": 1.2
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "MOSELLE",
+     "turnoutPercentage": 81.4,
+     "candidates": [
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 34
+      },
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 26.3
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 16.2
+      },
+      {
+       "name": "Georges Marchais",
+       "percentageOfValid": 11.8
+      },
+      {
+       "name": "Brice Lalonde",
+       "percentageOfValid": 3.8
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.5
+      },
+      {
+       "name": "Michel Crépeau",
+       "percentageOfValid": 1.4
+      },
+      {
+       "name": "Michel Debré",
+       "percentageOfValid": 1.6
+      },
+      {
+       "name": "Marie-France Garaud",
+       "percentageOfValid": 1.5
+      },
+      {
+       "name": "Huguette Bouchardeau",
+       "percentageOfValid": 1
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "NIEVRE",
+     "turnoutPercentage": 81.5,
+     "candidates": [
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 22.6
+      },
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 39.3
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 13.6
+      },
+      {
+       "name": "Georges Marchais",
+       "percentageOfValid": 15.1
+      },
+      {
+       "name": "Brice Lalonde",
+       "percentageOfValid": 2.6
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.1
+      },
+      {
+       "name": "Michel Crépeau",
+       "percentageOfValid": 1.6
+      },
+      {
+       "name": "Michel Debré",
+       "percentageOfValid": 1.2
+      },
+      {
+       "name": "Marie-France Garaud",
+       "percentageOfValid": 1
+      },
+      {
+       "name": "Huguette Bouchardeau",
+       "percentageOfValid": 0.7
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "NORD",
+     "turnoutPercentage": 85.1,
+     "candidates": [
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 27.4
+      },
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 25.9
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 14.6
+      },
+      {
+       "name": "Georges Marchais",
+       "percentageOfValid": 21.4
+      },
+      {
+       "name": "Brice Lalonde",
+       "percentageOfValid": 3.5
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.3
+      },
+      {
+       "name": "Michel Crépeau",
+       "percentageOfValid": 1.4
+      },
+      {
+       "name": "Michel Debré",
+       "percentageOfValid": 1.8
+      },
+      {
+       "name": "Marie-France Garaud",
+       "percentageOfValid": 1
+      },
+      {
+       "name": "Huguette Bouchardeau",
+       "percentageOfValid": 0.7
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "OISE",
+     "turnoutPercentage": 84.5,
+     "candidates": [
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 26
+      },
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 25.5
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 17.4
+      },
+      {
+       "name": "Georges Marchais",
+       "percentageOfValid": 18.1
+      },
+      {
+       "name": "Brice Lalonde",
+       "percentageOfValid": 3.8
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 3
+      },
+      {
+       "name": "Michel Crépeau",
+       "percentageOfValid": 2.1
+      },
+      {
+       "name": "Michel Debré",
+       "percentageOfValid": 1.7
+      },
+      {
+       "name": "Marie-France Garaud",
+       "percentageOfValid": 1.4
+      },
+      {
+       "name": "Huguette Bouchardeau",
+       "percentageOfValid": 0.9
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "ORNE",
+     "turnoutPercentage": 83.4,
+     "candidates": [
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 30.7
+      },
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 23.6
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 24.9
+      },
+      {
+       "name": "Georges Marchais",
+       "percentageOfValid": 8.6
+      },
+      {
+       "name": "Brice Lalonde",
+       "percentageOfValid": 3.8
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.7
+      },
+      {
+       "name": "Michel Crépeau",
+       "percentageOfValid": 1.9
+      },
+      {
+       "name": "Michel Debré",
+       "percentageOfValid": 1.6
+      },
+      {
+       "name": "Marie-France Garaud",
+       "percentageOfValid": 1.3
+      },
+      {
+       "name": "Huguette Bouchardeau",
+       "percentageOfValid": 1
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "PAS DE CALAIS",
+     "turnoutPercentage": 86.4,
+     "candidates": [
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 26.2
+      },
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 27.7
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 13.8
+      },
+      {
+       "name": "Georges Marchais",
+       "percentageOfValid": 23.2
+      },
+      {
+       "name": "Brice Lalonde",
+       "percentageOfValid": 2.6
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.5
+      },
+      {
+       "name": "Michel Crépeau",
+       "percentageOfValid": 1.2
+      },
+      {
+       "name": "Michel Debré",
+       "percentageOfValid": 1.4
+      },
+      {
+       "name": "Marie-France Garaud",
+       "percentageOfValid": 0.8
+      },
+      {
+       "name": "Huguette Bouchardeau",
+       "percentageOfValid": 0.6
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "PUY DE DOME",
+     "turnoutPercentage": 82.9,
+     "candidates": [
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 31.8
+      },
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 28
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 14.5
+      },
+      {
+       "name": "Georges Marchais",
+       "percentageOfValid": 13.7
+      },
+      {
+       "name": "Brice Lalonde",
+       "percentageOfValid": 3.8
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.9
+      },
+      {
+       "name": "Michel Crépeau",
+       "percentageOfValid": 1.9
+      },
+      {
+       "name": "Michel Debré",
+       "percentageOfValid": 1
+      },
+      {
+       "name": "Marie-France Garaud",
+       "percentageOfValid": 1.3
+      },
+      {
+       "name": "Huguette Bouchardeau",
+       "percentageOfValid": 1.1
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "PYRENEES ATLANTIQUES",
+     "turnoutPercentage": 81.7,
+     "candidates": [
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 28.7
+      },
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 28.6
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 20.8
+      },
+      {
+       "name": "Georges Marchais",
+       "percentageOfValid": 10.6
+      },
+      {
+       "name": "Brice Lalonde",
+       "percentageOfValid": 3.7
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2
+      },
+      {
+       "name": "Michel Crépeau",
+       "percentageOfValid": 1.8
+      },
+      {
+       "name": "Michel Debré",
+       "percentageOfValid": 1.6
+      },
+      {
+       "name": "Marie-France Garaud",
+       "percentageOfValid": 1.2
+      },
+      {
+       "name": "Huguette Bouchardeau",
+       "percentageOfValid": 1.1
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "HAUTES PYRENEES",
+     "turnoutPercentage": 79.5,
+     "candidates": [
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 23.2
+      },
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 31
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 15.7
+      },
+      {
+       "name": "Georges Marchais",
+       "percentageOfValid": 19
+      },
+      {
+       "name": "Brice Lalonde",
+       "percentageOfValid": 3.1
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.1
+      },
+      {
+       "name": "Michel Crépeau",
+       "percentageOfValid": 2.4
+      },
+      {
+       "name": "Michel Debré",
+       "percentageOfValid": 1.3
+      },
+      {
+       "name": "Marie-France Garaud",
+       "percentageOfValid": 1.2
+      },
+      {
+       "name": "Huguette Bouchardeau",
+       "percentageOfValid": 0.9
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "PYRENEES ORIENTALES",
+     "turnoutPercentage": 77.8,
+     "candidates": [
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 26.5
+      },
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 25.6
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 15.4
+      },
+      {
+       "name": "Georges Marchais",
+       "percentageOfValid": 20.9
+      },
+      {
+       "name": "Brice Lalonde",
+       "percentageOfValid": 3.7
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.2
+      },
+      {
+       "name": "Michel Crépeau",
+       "percentageOfValid": 2.2
+      },
+      {
+       "name": "Michel Debré",
+       "percentageOfValid": 1.4
+      },
+      {
+       "name": "Marie-France Garaud",
+       "percentageOfValid": 1.3
+      },
+      {
+       "name": "Huguette Bouchardeau",
+       "percentageOfValid": 0.9
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "BAS RHIN",
+     "turnoutPercentage": 80.6,
+     "candidates": [
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 45.8
+      },
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 22
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 15.1
+      },
+      {
+       "name": "Georges Marchais",
+       "percentageOfValid": 4.6
+      },
+      {
+       "name": "Brice Lalonde",
+       "percentageOfValid": 4.7
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 1.7
+      },
+      {
+       "name": "Michel Crépeau",
+       "percentageOfValid": 1.6
+      },
+      {
+       "name": "Michel Debré",
+       "percentageOfValid": 1.7
+      },
+      {
+       "name": "Marie-France Garaud",
+       "percentageOfValid": 1.6
+      },
+      {
+       "name": "Huguette Bouchardeau",
+       "percentageOfValid": 1.1
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "HAUT RHIN",
+     "turnoutPercentage": 80,
+     "candidates": [
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 38.8
+      },
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 23.2
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 18
+      },
+      {
+       "name": "Georges Marchais",
+       "percentageOfValid": 5.8
+      },
+      {
+       "name": "Brice Lalonde",
+       "percentageOfValid": 5.3
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.4
+      },
+      {
+       "name": "Michel Crépeau",
+       "percentageOfValid": 1.8
+      },
+      {
+       "name": "Michel Debré",
+       "percentageOfValid": 1.9
+      },
+      {
+       "name": "Marie-France Garaud",
+       "percentageOfValid": 1.7
+      },
+      {
+       "name": "Huguette Bouchardeau",
+       "percentageOfValid": 1.2
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "RHONE",
+     "turnoutPercentage": 79,
+     "candidates": [
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 28.8
+      },
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 26.2
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 17.6
+      },
+      {
+       "name": "Georges Marchais",
+       "percentageOfValid": 13.3
+      },
+      {
+       "name": "Brice Lalonde",
+       "percentageOfValid": 4.7
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2
+      },
+      {
+       "name": "Michel Crépeau",
+       "percentageOfValid": 2.3
+      },
+      {
+       "name": "Michel Debré",
+       "percentageOfValid": 1.8
+      },
+      {
+       "name": "Marie-France Garaud",
+       "percentageOfValid": 1.5
+      },
+      {
+       "name": "Huguette Bouchardeau",
+       "percentageOfValid": 1.8
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "HAUTE SAONE",
+     "turnoutPercentage": 82.1,
+     "candidates": [
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 28.3
+      },
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 29.3
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 18.2
+      },
+      {
+       "name": "Georges Marchais",
+       "percentageOfValid": 11.9
+      },
+      {
+       "name": "Brice Lalonde",
+       "percentageOfValid": 3.3
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.8
+      },
+      {
+       "name": "Michel Crépeau",
+       "percentageOfValid": 2.4
+      },
+      {
+       "name": "Michel Debré",
+       "percentageOfValid": 1.5
+      },
+      {
+       "name": "Marie-France Garaud",
+       "percentageOfValid": 1.3
+      },
+      {
+       "name": "Huguette Bouchardeau",
+       "percentageOfValid": 1
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "SAONE ET LOIRE ",
+     "turnoutPercentage": 79.7,
+     "candidates": [
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 29
+      },
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 28.2
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 16.3
+      },
+      {
+       "name": "Georges Marchais",
+       "percentageOfValid": 15.1
+      },
+      {
+       "name": "Brice Lalonde",
+       "percentageOfValid": 3.4
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.2
+      },
+      {
+       "name": "Michel Crépeau",
+       "percentageOfValid": 2.2
+      },
+      {
+       "name": "Michel Debré",
+       "percentageOfValid": 1.5
+      },
+      {
+       "name": "Marie-France Garaud",
+       "percentageOfValid": 1.2
+      },
+      {
+       "name": "Huguette Bouchardeau",
+       "percentageOfValid": 0.9
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "SARTHE",
+     "turnoutPercentage": 83.3,
+     "candidates": [
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 30.8
+      },
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 25.6
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 17.3
+      },
+      {
+       "name": "Georges Marchais",
+       "percentageOfValid": 14.2
+      },
+      {
+       "name": "Brice Lalonde",
+       "percentageOfValid": 3.5
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.7
+      },
+      {
+       "name": "Michel Crépeau",
+       "percentageOfValid": 2.2
+      },
+      {
+       "name": "Michel Debré",
+       "percentageOfValid": 1.6
+      },
+      {
+       "name": "Marie-France Garaud",
+       "percentageOfValid": 1.1
+      },
+      {
+       "name": "Huguette Bouchardeau",
+       "percentageOfValid": 1
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "SAVOIE",
+     "turnoutPercentage": 78.2,
+     "candidates": [
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 28
+      },
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 25.3
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 19.1
+      },
+      {
+       "name": "Georges Marchais",
+       "percentageOfValid": 13.9
+      },
+      {
+       "name": "Brice Lalonde",
+       "percentageOfValid": 4.9
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.3
+      },
+      {
+       "name": "Michel Crépeau",
+       "percentageOfValid": 2
+      },
+      {
+       "name": "Michel Debré",
+       "percentageOfValid": 1.8
+      },
+      {
+       "name": "Marie-France Garaud",
+       "percentageOfValid": 1.4
+      },
+      {
+       "name": "Huguette Bouchardeau",
+       "percentageOfValid": 1.4
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "HAUTE SAVOIE",
+     "turnoutPercentage": 77.8,
+     "candidates": [
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 31.4
+      },
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 23.3
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 20.6
+      },
+      {
+       "name": "Georges Marchais",
+       "percentageOfValid": 9.2
+      },
+      {
+       "name": "Brice Lalonde",
+       "percentageOfValid": 5.3
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.1
+      },
+      {
+       "name": "Michel Crépeau",
+       "percentageOfValid": 2.2
+      },
+      {
+       "name": "Michel Debré",
+       "percentageOfValid": 2.5
+      },
+      {
+       "name": "Marie-France Garaud",
+       "percentageOfValid": 1.9
+      },
+      {
+       "name": "Huguette Bouchardeau",
+       "percentageOfValid": 1.4
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "PARIS",
+     "turnoutPercentage": 77.5,
+     "candidates": [
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 26
+      },
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 24.6
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 27
+      },
+      {
+       "name": "Georges Marchais",
+       "percentageOfValid": 9.2
+      },
+      {
+       "name": "Brice Lalonde",
+       "percentageOfValid": 4.1
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 1.7
+      },
+      {
+       "name": "Michel Crépeau",
+       "percentageOfValid": 2.1
+      },
+      {
+       "name": "Michel Debré",
+       "percentageOfValid": 1.8
+      },
+      {
+       "name": "Marie-France Garaud",
+       "percentageOfValid": 1.8
+      },
+      {
+       "name": "Huguette Bouchardeau",
+       "percentageOfValid": 1.8
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "SEINE MARITIME ",
+     "turnoutPercentage": 83.5,
+     "candidates": [
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 28.1
+      },
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 26.6
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 14.2
+      },
+      {
+       "name": "Georges Marchais",
+       "percentageOfValid": 19.1
+      },
+      {
+       "name": "Brice Lalonde",
+       "percentageOfValid": 3.7
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.8
+      },
+      {
+       "name": "Michel Crépeau",
+       "percentageOfValid": 2
+      },
+      {
+       "name": "Michel Debré",
+       "percentageOfValid": 1.5
+      },
+      {
+       "name": "Marie-France Garaud",
+       "percentageOfValid": 1.1
+      },
+      {
+       "name": "Huguette Bouchardeau",
+       "percentageOfValid": 1
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "SEINE ET MARNE ",
+     "turnoutPercentage": 81.4,
+     "candidates": [
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 25.9
+      },
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 25.3
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 19.2
+      },
+      {
+       "name": "Georges Marchais",
+       "percentageOfValid": 15.4
+      },
+      {
+       "name": "Brice Lalonde",
+       "percentageOfValid": 4.7
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.4
+      },
+      {
+       "name": "Michel Crépeau",
+       "percentageOfValid": 2.6
+      },
+      {
+       "name": "Michel Debré",
+       "percentageOfValid": 1.7
+      },
+      {
+       "name": "Marie-France Garaud",
+       "percentageOfValid": 1.6
+      },
+      {
+       "name": "Huguette Bouchardeau",
+       "percentageOfValid": 1.1
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "YVELINES",
+     "turnoutPercentage": 81.9,
+     "candidates": [
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 26.9
+      },
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 24.4
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 20.7
+      },
+      {
+       "name": "Georges Marchais",
+       "percentageOfValid": 12.5
+      },
+      {
+       "name": "Brice Lalonde",
+       "percentageOfValid": 5
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.1
+      },
+      {
+       "name": "Michel Crépeau",
+       "percentageOfValid": 3
+      },
+      {
+       "name": "Michel Debré",
+       "percentageOfValid": 2
+      },
+      {
+       "name": "Marie-France Garaud",
+       "percentageOfValid": 2
+      },
+      {
+       "name": "Huguette Bouchardeau",
+       "percentageOfValid": 1.4
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "DEUX SEVRES",
+     "turnoutPercentage": 84.1,
+     "candidates": [
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 33.2
+      },
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 27
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 17
+      },
+      {
+       "name": "Georges Marchais",
+       "percentageOfValid": 8.2
+      },
+      {
+       "name": "Brice Lalonde",
+       "percentageOfValid": 3.3
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.5
+      },
+      {
+       "name": "Michel Crépeau",
+       "percentageOfValid": 4.3
+      },
+      {
+       "name": "Michel Debré",
+       "percentageOfValid": 1.7
+      },
+      {
+       "name": "Marie-France Garaud",
+       "percentageOfValid": 1.9
+      },
+      {
+       "name": "Huguette Bouchardeau",
+       "percentageOfValid": 0.9
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "SOMME",
+     "turnoutPercentage": 86.5,
+     "candidates": [
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 26.5
+      },
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 23.6
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 16.5
+      },
+      {
+       "name": "Georges Marchais",
+       "percentageOfValid": 22.4
+      },
+      {
+       "name": "Brice Lalonde",
+       "percentageOfValid": 3.2
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.9
+      },
+      {
+       "name": "Michel Crépeau",
+       "percentageOfValid": 1.5
+      },
+      {
+       "name": "Michel Debré",
+       "percentageOfValid": 1.5
+      },
+      {
+       "name": "Marie-France Garaud",
+       "percentageOfValid": 1
+      },
+      {
+       "name": "Huguette Bouchardeau",
+       "percentageOfValid": 0.8
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "TARN",
+     "turnoutPercentage": 85.4,
+     "candidates": [
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 25.1
+      },
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 29.6
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 18.5
+      },
+      {
+       "name": "Georges Marchais",
+       "percentageOfValid": 14.4
+      },
+      {
+       "name": "Brice Lalonde",
+       "percentageOfValid": 3.8
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.6
+      },
+      {
+       "name": "Michel Crépeau",
+       "percentageOfValid": 2.3
+      },
+      {
+       "name": "Michel Debré",
+       "percentageOfValid": 1.4
+      },
+      {
+       "name": "Marie-France Garaud",
+       "percentageOfValid": 1.3
+      },
+      {
+       "name": "Huguette Bouchardeau",
+       "percentageOfValid": 1
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "TARN ET GARONNE",
+     "turnoutPercentage": 84.2,
+     "candidates": [
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 23
+      },
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 27.7
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 19.8
+      },
+      {
+       "name": "Georges Marchais",
+       "percentageOfValid": 13.6
+      },
+      {
+       "name": "Brice Lalonde",
+       "percentageOfValid": 3.9
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.6
+      },
+      {
+       "name": "Michel Crépeau",
+       "percentageOfValid": 5.9
+      },
+      {
+       "name": "Michel Debré",
+       "percentageOfValid": 1.3
+      },
+      {
+       "name": "Marie-France Garaud",
+       "percentageOfValid": 1.2
+      },
+      {
+       "name": "Huguette Bouchardeau",
+       "percentageOfValid": 1
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "VAR",
+     "turnoutPercentage": 80.8,
+     "candidates": [
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 31.4
+      },
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 22.9
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 17.4
+      },
+      {
+       "name": "Georges Marchais",
+       "percentageOfValid": 18
+      },
+      {
+       "name": "Brice Lalonde",
+       "percentageOfValid": 3.7
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 1.5
+      },
+      {
+       "name": "Michel Crépeau",
+       "percentageOfValid": 1.8
+      },
+      {
+       "name": "Michel Debré",
+       "percentageOfValid": 1.3
+      },
+      {
+       "name": "Marie-France Garaud",
+       "percentageOfValid": 1.5
+      },
+      {
+       "name": "Huguette Bouchardeau",
+       "percentageOfValid": 0.7
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "VAUCLUSE",
+     "turnoutPercentage": 82.3,
+     "candidates": [
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 26.8
+      },
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 25.9
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 16.3
+      },
+      {
+       "name": "Georges Marchais",
+       "percentageOfValid": 19
+      },
+      {
+       "name": "Brice Lalonde",
+       "percentageOfValid": 4.2
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.1
+      },
+      {
+       "name": "Michel Crépeau",
+       "percentageOfValid": 1.9
+      },
+      {
+       "name": "Michel Debré",
+       "percentageOfValid": 1.5
+      },
+      {
+       "name": "Marie-France Garaud",
+       "percentageOfValid": 1.5
+      },
+      {
+       "name": "Huguette Bouchardeau",
+       "percentageOfValid": 0.9
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "VENDEE",
+     "turnoutPercentage": 85.7,
+     "candidates": [
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 37
+      },
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 21.6
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 20.9
+      },
+      {
+       "name": "Georges Marchais",
+       "percentageOfValid": 6.7
+      },
+      {
+       "name": "Brice Lalonde",
+       "percentageOfValid": 3.5
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.1
+      },
+      {
+       "name": "Michel Crépeau",
+       "percentageOfValid": 4
+      },
+      {
+       "name": "Michel Debré",
+       "percentageOfValid": 1.9
+      },
+      {
+       "name": "Marie-France Garaud",
+       "percentageOfValid": 1.4
+      },
+      {
+       "name": "Huguette Bouchardeau",
+       "percentageOfValid": 1
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "VIENNE",
+     "turnoutPercentage": 83.1,
+     "candidates": [
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 27.6
+      },
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 26.8
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 18.8
+      },
+      {
+       "name": "Georges Marchais",
+       "percentageOfValid": 13.3
+      },
+      {
+       "name": "Brice Lalonde",
+       "percentageOfValid": 3.4
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.1
+      },
+      {
+       "name": "Michel Crépeau",
+       "percentageOfValid": 3.7
+      },
+      {
+       "name": "Michel Debré",
+       "percentageOfValid": 1.5
+      },
+      {
+       "name": "Marie-France Garaud",
+       "percentageOfValid": 1.7
+      },
+      {
+       "name": "Huguette Bouchardeau",
+       "percentageOfValid": 1
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "HAUTE VIENNE",
+     "turnoutPercentage": 84.8,
+     "candidates": [
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 17.3
+      },
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 25.9
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 23.2
+      },
+      {
+       "name": "Georges Marchais",
+       "percentageOfValid": 24.3
+      },
+      {
+       "name": "Brice Lalonde",
+       "percentageOfValid": 2.7
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.1
+      },
+      {
+       "name": "Michel Crépeau",
+       "percentageOfValid": 1.9
+      },
+      {
+       "name": "Michel Debré",
+       "percentageOfValid": 1
+      },
+      {
+       "name": "Marie-France Garaud",
+       "percentageOfValid": 1
+      },
+      {
+       "name": "Huguette Bouchardeau",
+       "percentageOfValid": 0.7
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "VOSGES",
+     "turnoutPercentage": 82.4,
+     "candidates": [
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 29.9
+      },
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 27.1
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 18.3
+      },
+      {
+       "name": "Georges Marchais",
+       "percentageOfValid": 11.5
+      },
+      {
+       "name": "Brice Lalonde",
+       "percentageOfValid": 3.7
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 3.2
+      },
+      {
+       "name": "Michel Crépeau",
+       "percentageOfValid": 1.7
+      },
+      {
+       "name": "Michel Debré",
+       "percentageOfValid": 2
+      },
+      {
+       "name": "Marie-France Garaud",
+       "percentageOfValid": 1.5
+      },
+      {
+       "name": "Huguette Bouchardeau",
+       "percentageOfValid": 1
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "YONNE",
+     "turnoutPercentage": 81.7,
+     "candidates": [
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 30.2
+      },
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 25.2
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 17.7
+      },
+      {
+       "name": "Georges Marchais",
+       "percentageOfValid": 14
+      },
+      {
+       "name": "Brice Lalonde",
+       "percentageOfValid": 3.9
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.5
+      },
+      {
+       "name": "Michel Crépeau",
+       "percentageOfValid": 2.2
+      },
+      {
+       "name": "Michel Debré",
+       "percentageOfValid": 1.8
+      },
+      {
+       "name": "Marie-France Garaud",
+       "percentageOfValid": 1.5
+      },
+      {
+       "name": "Huguette Bouchardeau",
+       "percentageOfValid": 1
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "TERRITOIRE DE BELFORT",
+     "turnoutPercentage": 81.5,
+     "candidates": [
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 24.8
+      },
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 33.4
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 16.3
+      },
+      {
+       "name": "Georges Marchais",
+       "percentageOfValid": 11.9
+      },
+      {
+       "name": "Brice Lalonde",
+       "percentageOfValid": 4
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 3.1
+      },
+      {
+       "name": "Michel Crépeau",
+       "percentageOfValid": 2
+      },
+      {
+       "name": "Michel Debré",
+       "percentageOfValid": 1.7
+      },
+      {
+       "name": "Marie-France Garaud",
+       "percentageOfValid": 1.3
+      },
+      {
+       "name": "Huguette Bouchardeau",
+       "percentageOfValid": 1.4
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "ESSONNE",
+     "turnoutPercentage": 82.1,
+     "candidates": [
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 22.9
+      },
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 26.7
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 18.1
+      },
+      {
+       "name": "Georges Marchais",
+       "percentageOfValid": 16.8
+      },
+      {
+       "name": "Brice Lalonde",
+       "percentageOfValid": 5.4
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.3
+      },
+      {
+       "name": "Michel Crépeau",
+       "percentageOfValid": 2.9
+      },
+      {
+       "name": "Michel Debré",
+       "percentageOfValid": 1.7
+      },
+      {
+       "name": "Marie-France Garaud",
+       "percentageOfValid": 1.7
+      },
+      {
+       "name": "Huguette Bouchardeau",
+       "percentageOfValid": 1.6
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "HAUTS DE SEINE ",
+     "turnoutPercentage": 80.2,
+     "candidates": [
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 24.9
+      },
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 23.5
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 20.6
+      },
+      {
+       "name": "Georges Marchais",
+       "percentageOfValid": 16.1
+      },
+      {
+       "name": "Brice Lalonde",
+       "percentageOfValid": 4.8
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2
+      },
+      {
+       "name": "Michel Crépeau",
+       "percentageOfValid": 2.6
+      },
+      {
+       "name": "Michel Debré",
+       "percentageOfValid": 1.9
+      },
+      {
+       "name": "Marie-France Garaud",
+       "percentageOfValid": 1.9
+      },
+      {
+       "name": "Huguette Bouchardeau",
+       "percentageOfValid": 1.6
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "SEINE SAINT-DENIS",
+     "turnoutPercentage": 79.2,
+     "candidates": [
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 19.5
+      },
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 24.5
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 15.5
+      },
+      {
+       "name": "Georges Marchais",
+       "percentageOfValid": 27.3
+      },
+      {
+       "name": "Brice Lalonde",
+       "percentageOfValid": 4.4
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.5
+      },
+      {
+       "name": "Michel Crépeau",
+       "percentageOfValid": 2.4
+      },
+      {
+       "name": "Michel Debré",
+       "percentageOfValid": 1.4
+      },
+      {
+       "name": "Marie-France Garaud",
+       "percentageOfValid": 1.3
+      },
+      {
+       "name": "Huguette Bouchardeau",
+       "percentageOfValid": 1.2
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "VAL DE MARNE",
+     "turnoutPercentage": 81,
+     "candidates": [
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 21.8
+      },
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 24.6
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 18.1
+      },
+      {
+       "name": "Georges Marchais",
+       "percentageOfValid": 21.4
+      },
+      {
+       "name": "Brice Lalonde",
+       "percentageOfValid": 4.7
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.2
+      },
+      {
+       "name": "Michel Crépeau",
+       "percentageOfValid": 2.5
+      },
+      {
+       "name": "Michel Debré",
+       "percentageOfValid": 1.6
+      },
+      {
+       "name": "Marie-France Garaud",
+       "percentageOfValid": 1.6
+      },
+      {
+       "name": "Huguette Bouchardeau",
+       "percentageOfValid": 1.4
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "VAL D'OISE",
+     "turnoutPercentage": 81.7,
+     "candidates": [
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 23.3
+      },
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 25.8
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 17.3
+      },
+      {
+       "name": "Georges Marchais",
+       "percentageOfValid": 18.8
+      },
+      {
+       "name": "Brice Lalonde",
+       "percentageOfValid": 5.1
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.4
+      },
+      {
+       "name": "Michel Crépeau",
+       "percentageOfValid": 2.8
+      },
+      {
+       "name": "Michel Debré",
+       "percentageOfValid": 1.6
+      },
+      {
+       "name": "Marie-France Garaud",
+       "percentageOfValid": 1.6
+      },
+      {
+       "name": "Huguette Bouchardeau",
+       "percentageOfValid": 1.3
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "GUADELOUPE",
+     "turnoutPercentage": 39.7,
+     "candidates": [
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 70.8
+      },
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 9.8
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 10
+      },
+      {
+       "name": "Georges Marchais",
+       "percentageOfValid": 6.7
+      },
+      {
+       "name": "Brice Lalonde",
+       "percentageOfValid": 0.5
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 0.7
+      },
+      {
+       "name": "Michel Crépeau",
+       "percentageOfValid": 0.3
+      },
+      {
+       "name": "Michel Debré",
+       "percentageOfValid": 0.3
+      },
+      {
+       "name": "Marie-France Garaud",
+       "percentageOfValid": 0.6
+      },
+      {
+       "name": "Huguette Bouchardeau",
+       "percentageOfValid": 0.3
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "MARTINIQUE",
+     "turnoutPercentage": 48.3,
+     "candidates": [
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 72.1
+      },
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 12.2
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 10.1
+      },
+      {
+       "name": "Georges Marchais",
+       "percentageOfValid": 2.5
+      },
+      {
+       "name": "Brice Lalonde",
+       "percentageOfValid": 0.6
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 0.9
+      },
+      {
+       "name": "Michel Crépeau",
+       "percentageOfValid": 0.4
+      },
+      {
+       "name": "Michel Debré",
+       "percentageOfValid": 0.4
+      },
+      {
+       "name": "Marie-France Garaud",
+       "percentageOfValid": 0.5
+      },
+      {
+       "name": "Huguette Bouchardeau",
+       "percentageOfValid": 0.2
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "GUYANE",
+     "turnoutPercentage": 44,
+     "candidates": [
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 42.9
+      },
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 21.2
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 27.9
+      },
+      {
+       "name": "Georges Marchais",
+       "percentageOfValid": 1.5
+      },
+      {
+       "name": "Brice Lalonde",
+       "percentageOfValid": 1.9
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 1.2
+      },
+      {
+       "name": "Michel Crépeau",
+       "percentageOfValid": 1
+      },
+      {
+       "name": "Michel Debré",
+       "percentageOfValid": 0.8
+      },
+      {
+       "name": "Marie-France Garaud",
+       "percentageOfValid": 1.1
+      },
+      {
+       "name": "Huguette Bouchardeau",
+       "percentageOfValid": 0.6
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "LA REUNION",
+     "turnoutPercentage": 64.8,
+     "candidates": [
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 46.1
+      },
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 9.9
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 10.6
+      },
+      {
+       "name": "Georges Marchais",
+       "percentageOfValid": 22
+      },
+      {
+       "name": "Brice Lalonde",
+       "percentageOfValid": 1
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2
+      },
+      {
+       "name": "Michel Crépeau",
+       "percentageOfValid": 0.5
+      },
+      {
+       "name": "Michel Debré",
+       "percentageOfValid": 6.6
+      },
+      {
+       "name": "Marie-France Garaud",
+       "percentageOfValid": 0.8
+      },
+      {
+       "name": "Huguette Bouchardeau",
+       "percentageOfValid": 0.4
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "SAINT PIERRE ET MIQUELON",
+     "turnoutPercentage": 74.5,
+     "candidates": [
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 57.8
+      },
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 18.3
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 7.2
+      },
+      {
+       "name": "Georges Marchais",
+       "percentageOfValid": 2.8
+      },
+      {
+       "name": "Brice Lalonde",
+       "percentageOfValid": 4.2
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 3.7
+      },
+      {
+       "name": "Michel Crépeau",
+       "percentageOfValid": 2.6
+      },
+      {
+       "name": "Michel Debré",
+       "percentageOfValid": 1.3
+      },
+      {
+       "name": "Marie-France Garaud",
+       "percentageOfValid": 1.5
+      },
+      {
+       "name": "Huguette Bouchardeau",
+       "percentageOfValid": 0.5
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "MAYOTTE",
+     "turnoutPercentage": 56.5,
+     "candidates": [
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 73.3
+      },
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 2.3
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 18.7
+      },
+      {
+       "name": "Georges Marchais",
+       "percentageOfValid": 0.5
+      },
+      {
+       "name": "Brice Lalonde",
+       "percentageOfValid": 0.4
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2
+      },
+      {
+       "name": "Michel Crépeau",
+       "percentageOfValid": 0.4
+      },
+      {
+       "name": "Michel Debré",
+       "percentageOfValid": 0.8
+      },
+      {
+       "name": "Marie-France Garaud",
+       "percentageOfValid": 1.2
+      },
+      {
+       "name": "Huguette Bouchardeau",
+       "percentageOfValid": 0.6
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "WALLIS ET FUTUNA",
+     "turnoutPercentage": 73.3,
+     "candidates": [
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 60.2
+      },
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 0.5
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 38.6
+      },
+      {
+       "name": "Georges Marchais",
+       "percentageOfValid": 0.1
+      },
+      {
+       "name": "Brice Lalonde",
+       "percentageOfValid": 0.1
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 0
+      },
+      {
+       "name": "Michel Crépeau",
+       "percentageOfValid": 0
+      },
+      {
+       "name": "Michel Debré",
+       "percentageOfValid": 0.2
+      },
+      {
+       "name": "Marie-France Garaud",
+       "percentageOfValid": 0.1
+      },
+      {
+       "name": "Huguette Bouchardeau",
+       "percentageOfValid": 0.1
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "POLYNESIE FRANCAISE",
+     "turnoutPercentage": 66.3,
+     "candidates": [
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 51.4
+      },
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 8.3
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 35.9
+      },
+      {
+       "name": "Georges Marchais",
+       "percentageOfValid": 0.5
+      },
+      {
+       "name": "Brice Lalonde",
+       "percentageOfValid": 0.7
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 1
+      },
+      {
+       "name": "Michel Crépeau",
+       "percentageOfValid": 0.5
+      },
+      {
+       "name": "Michel Debré",
+       "percentageOfValid": 0.6
+      },
+      {
+       "name": "Marie-France Garaud",
+       "percentageOfValid": 0.7
+      },
+      {
+       "name": "Huguette Bouchardeau",
+       "percentageOfValid": 0.3
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "NOUVELLE CALEDONIE",
+     "turnoutPercentage": 66.1,
+     "candidates": [
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 48.8
+      },
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 23.3
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 17.6
+      },
+      {
+       "name": "Georges Marchais",
+       "percentageOfValid": 3.4
+      },
+      {
+       "name": "Brice Lalonde",
+       "percentageOfValid": 1.8
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 1.5
+      },
+      {
+       "name": "Michel Crépeau",
+       "percentageOfValid": 1
+      },
+      {
+       "name": "Michel Debré",
+       "percentageOfValid": 0.8
+      },
+      {
+       "name": "Marie-France Garaud",
+       "percentageOfValid": 1.3
+      },
+      {
+       "name": "Huguette Bouchardeau",
+       "percentageOfValid": 0.3
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "FRANCAIS DE L'ETRANGER",
+     "turnoutPercentage": 75.3,
+     "candidates": [
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 45.5
+      },
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 18.3
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 22.1
+      },
+      {
+       "name": "Georges Marchais",
+       "percentageOfValid": 1.7
+      },
+      {
+       "name": "Brice Lalonde",
+       "percentageOfValid": 4.2
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 0.9
+      },
+      {
+       "name": "Michel Crépeau",
+       "percentageOfValid": 1.6
+      },
+      {
+       "name": "Michel Debré",
+       "percentageOfValid": 1.5
+      },
+      {
+       "name": "Marie-France Garaud",
+       "percentageOfValid": 2.5
+      },
+      {
+       "name": "Huguette Bouchardeau",
+       "percentageOfValid": 1.8
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,697 @@
+{
+ "source": {
+  "name": "Wikipedia",
+  "language": "fr",
+  "title": "Élection présidentielle française de 1974",
+  "revisionId": 241412404,
+  "url": "https://fr.wikipedia.org/w/index.php?oldid=241412404",
+  "license": "CC BY-SA 4.0"
+ },
+ "polls": [
+  {
+   "id": "fr-main-1974-0001",
+   "election": 1974,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Ifop",
+   "dates": {
+    "raw": "3 mai 1974",
+    "start": "1974-05-03",
+    "end": "1974-05-03"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "François Mitterrand",
+     "party": null,
+     "percentage": 45
+    },
+    {
+     "name": "Valéry Giscard d'Estaing",
+     "party": null,
+     "percentage": 30
+    },
+    {
+     "name": "Jacques Chaban-Delmas",
+     "party": null,
+     "percentage": 15
+    },
+    {
+     "name": "Jean Royer",
+     "party": null,
+     "percentage": 4
+    }
+   ],
+   "sources": [],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le premier tour"
+   ],
+   "daysBeforeVote": 2,
+   "reliabilityScore": 1.73
+  },
+  {
+   "id": "fr-main-1974-0002",
+   "election": 1974,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Ifop",
+   "dates": {
+    "raw": "29 avril 1974",
+    "start": "1974-04-29",
+    "end": "1974-04-29"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "François Mitterrand",
+     "party": null,
+     "percentage": 42
+    },
+    {
+     "name": "Valéry Giscard d'Estaing",
+     "party": null,
+     "percentage": 31
+    },
+    {
+     "name": "Jacques Chaban-Delmas",
+     "party": null,
+     "percentage": 18
+    },
+    {
+     "name": "Jean Royer",
+     "party": null,
+     "percentage": 3
+    }
+   ],
+   "sources": [],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le premier tour"
+   ],
+   "daysBeforeVote": 6,
+   "reliabilityScore": 1.62
+  },
+  {
+   "id": "fr-main-1974-0003",
+   "election": 1974,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "TNS Sofres",
+   "dates": {
+    "raw": "29-30 avril 1974",
+    "start": "1974-04-29",
+    "end": "1974-04-30"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "François Mitterrand",
+     "party": null,
+     "percentage": 44
+    },
+    {
+     "name": "Valéry Giscard d'Estaing",
+     "party": null,
+     "percentage": 31
+    },
+    {
+     "name": "Jacques Chaban-Delmas",
+     "party": null,
+     "percentage": 17
+    },
+    {
+     "name": "Jean Royer",
+     "party": null,
+     "percentage": 3
+    }
+   ],
+   "sources": [],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le premier tour"
+   ],
+   "daysBeforeVote": 5,
+   "reliabilityScore": 1.22
+  },
+  {
+   "id": "fr-main-1974-0004",
+   "election": 1974,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Ifop",
+   "dates": {
+    "raw": "25 avril 1974",
+    "start": "1974-04-25",
+    "end": "1974-04-25"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "François Mitterrand",
+     "party": null,
+     "percentage": 42
+    },
+    {
+     "name": "Valéry Giscard d'Estaing",
+     "party": null,
+     "percentage": 31
+    },
+    {
+     "name": "Jacques Chaban-Delmas",
+     "party": null,
+     "percentage": 18
+    },
+    {
+     "name": "Jean Royer",
+     "party": null,
+     "percentage": 3
+    }
+   ],
+   "sources": [],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le premier tour"
+   ],
+   "daysBeforeVote": 10,
+   "reliabilityScore": 1.62
+  },
+  {
+   "id": "fr-main-1974-0005",
+   "election": 1974,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Ifop",
+   "dates": {
+    "raw": "22 avril 1974",
+    "start": "1974-04-22",
+    "end": "1974-04-22"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "François Mitterrand",
+     "party": null,
+     "percentage": 41
+    },
+    {
+     "name": "Valéry Giscard d'Estaing",
+     "party": null,
+     "percentage": 26
+    },
+    {
+     "name": "Jacques Chaban-Delmas",
+     "party": null,
+     "percentage": 23
+    },
+    {
+     "name": "Jean Royer",
+     "party": null,
+     "percentage": 6
+    }
+   ],
+   "sources": [],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le premier tour"
+   ],
+   "daysBeforeVote": 13,
+   "reliabilityScore": 4.65
+  },
+  {
+   "id": "fr-main-1974-0006",
+   "election": 1974,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "TNS Sofres",
+   "dates": {
+    "raw": "22 avril 1974",
+    "start": "1974-04-22",
+    "end": "1974-04-22"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "François Mitterrand",
+     "party": null,
+     "percentage": 42
+    },
+    {
+     "name": "Valéry Giscard d'Estaing",
+     "party": null,
+     "percentage": 28
+    },
+    {
+     "name": "Jacques Chaban-Delmas",
+     "party": null,
+     "percentage": 24
+    },
+    {
+     "name": "Jean Royer",
+     "party": null,
+     "percentage": 4
+    }
+   ],
+   "sources": [],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le premier tour"
+   ],
+   "daysBeforeVote": 13,
+   "reliabilityScore": 3.77
+  },
+  {
+   "id": "fr-main-1974-0007",
+   "election": 1974,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Ifop",
+   "dates": {
+    "raw": "18 avril 1974",
+    "start": "1974-04-18",
+    "end": "1974-04-18"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "François Mitterrand",
+     "party": null,
+     "percentage": 42
+    },
+    {
+     "name": "Valéry Giscard d'Estaing",
+     "party": null,
+     "percentage": 25
+    },
+    {
+     "name": "Jacques Chaban-Delmas",
+     "party": null,
+     "percentage": 23
+    },
+    {
+     "name": "Jean Royer",
+     "party": null,
+     "percentage": 5
+    }
+   ],
+   "sources": [],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le premier tour"
+   ],
+   "daysBeforeVote": 17,
+   "reliabilityScore": 4.45
+  },
+  {
+   "id": "fr-main-1974-0008",
+   "election": 1974,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Ifop",
+   "dates": {
+    "raw": "16 avril 1974",
+    "start": "1974-04-16",
+    "end": "1974-04-16"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "François Mitterrand",
+     "party": null,
+     "percentage": 43
+    },
+    {
+     "name": "Valéry Giscard d'Estaing",
+     "party": null,
+     "percentage": 27
+    },
+    {
+     "name": "Jacques Chaban-Delmas",
+     "party": null,
+     "percentage": 25
+    },
+    {
+     "name": "Jean Royer",
+     "party": null,
+     "percentage": 5
+    }
+   ],
+   "sources": [],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le premier tour"
+   ],
+   "daysBeforeVote": 19,
+   "reliabilityScore": 3.88
+  },
+  {
+   "id": "fr-main-1974-0009",
+   "election": 1974,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "TNS Sofres",
+   "dates": {
+    "raw": "12-16 avril 1974",
+    "start": "1974-04-12",
+    "end": "1974-04-16"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "François Mitterrand",
+     "party": null,
+     "percentage": 40
+    },
+    {
+     "name": "Valéry Giscard d'Estaing",
+     "party": null,
+     "percentage": 28
+    },
+    {
+     "name": "Jacques Chaban-Delmas",
+     "party": null,
+     "percentage": 26
+    },
+    {
+     "name": "Jean Royer",
+     "party": null,
+     "percentage": 5
+    }
+   ],
+   "sources": [],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le premier tour"
+   ],
+   "daysBeforeVote": 19,
+   "reliabilityScore": 5.13
+  },
+  {
+   "id": "fr-main-1974-0010",
+   "election": 1974,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Ifop",
+   "dates": {
+    "raw": "9 avril 1974",
+    "start": "1974-04-09",
+    "end": "1974-04-09"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "François Mitterrand",
+     "party": null,
+     "percentage": 40
+    },
+    {
+     "name": "Valéry Giscard d'Estaing",
+     "party": null,
+     "percentage": 27
+    },
+    {
+     "name": "Jacques Chaban-Delmas",
+     "party": null,
+     "percentage": 29
+    }
+   ],
+   "sources": [],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le premier tour"
+   ],
+   "daysBeforeVote": 26,
+   "reliabilityScore": 6.3
+  },
+  {
+   "id": "fr-main-1974-0011",
+   "election": 1974,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "TNS Sofres",
+   "dates": {
+    "raw": "8-9 avril 1974",
+    "start": "1974-04-08",
+    "end": "1974-04-09"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "François Mitterrand",
+     "party": null,
+     "percentage": 36
+    },
+    {
+     "name": "Valéry Giscard d'Estaing",
+     "party": null,
+     "percentage": 27
+    },
+    {
+     "name": "Jacques Chaban-Delmas",
+     "party": null,
+     "percentage": 26
+    },
+    {
+     "name": "Edgar Faure",
+     "party": null,
+     "percentage": 8
+    }
+   ],
+   "sources": [],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le premier tour"
+   ],
+   "daysBeforeVote": 26,
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "hypothetical line-up"
+  },
+  {
+   "id": "fr-main-1974-0012",
+   "election": 1974,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "TNS Sofres",
+   "dates": {
+    "raw": "14 mai 1974",
+    "start": "1974-05-14",
+    "end": "1974-05-14"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Valéry Giscard d'Estaing",
+     "party": null,
+     "percentage": 50
+    },
+    {
+     "name": "François Mitterrand",
+     "party": null,
+     "percentage": 50
+    }
+   ],
+   "sources": [],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le second tour"
+   ],
+   "daysBeforeVote": 5,
+   "reliabilityScore": 0.81
+  },
+  {
+   "id": "fr-main-1974-0013",
+   "election": 1974,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Ifop",
+   "dates": {
+    "raw": "13 mai 1974",
+    "start": "1974-05-13",
+    "end": "1974-05-13"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Valéry Giscard d'Estaing",
+     "party": null,
+     "percentage": 50
+    },
+    {
+     "name": "François Mitterrand",
+     "party": null,
+     "percentage": 50
+    }
+   ],
+   "sources": [],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le second tour"
+   ],
+   "daysBeforeVote": 6,
+   "reliabilityScore": 0.81
+  },
+  {
+   "id": "fr-main-1974-0014",
+   "election": 1974,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "TNS Sofres",
+   "dates": {
+    "raw": "11 mai 1974",
+    "start": "1974-05-11",
+    "end": "1974-05-11"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Valéry Giscard d'Estaing",
+     "party": null,
+     "percentage": 51.5
+    },
+    {
+     "name": "François Mitterrand",
+     "party": null,
+     "percentage": 48.5
+    }
+   ],
+   "sources": [],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le second tour"
+   ],
+   "daysBeforeVote": 8,
+   "reliabilityScore": 0.69
+  },
+  {
+   "id": "fr-main-1974-0015",
+   "election": 1974,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "TNS Sofres",
+   "dates": {
+    "raw": "7 mai 1974",
+    "start": "1974-05-07",
+    "end": "1974-05-07"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Valéry Giscard d'Estaing",
+     "party": null,
+     "percentage": 51
+    },
+    {
+     "name": "François Mitterrand",
+     "party": null,
+     "percentage": 49
+    }
+   ],
+   "sources": [],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le second tour"
+   ],
+   "daysBeforeVote": 12,
+   "reliabilityScore": 0.19
+  },
+  {
+   "id": "fr-main-1974-0016",
+   "election": 1974,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "TNS Sofres",
+   "dates": {
+    "raw": "29 avril 1974",
+    "start": "1974-04-29",
+    "end": "1974-04-29"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Valéry Giscard d'Estaing",
+     "party": null,
+     "percentage": 51
+    },
+    {
+     "name": "François Mitterrand",
+     "party": null,
+     "percentage": 49
+    }
+   ],
+   "sources": [],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le second tour"
+   ],
+   "daysBeforeVote": 20,
+   "reliabilityScore": 0.19
+  },
+  {
+   "id": "fr-main-1974-0017",
+   "election": 1974,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "TNS Sofres",
+   "dates": {
+    "raw": "22 avril 1974",
+    "start": "1974-04-22",
+    "end": "1974-04-22"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Valéry Giscard d'Estaing",
+     "party": null,
+     "percentage": 52
+    },
+    {
+     "name": "François Mitterrand",
+     "party": null,
+     "percentage": 48
+    }
+   ],
+   "sources": [],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le second tour"
+   ],
+   "daysBeforeVote": 27,
+   "reliabilityScore": 1.19
+  }
+ ],
+ "events": []
+}

@@ -1,0 +1,100 @@
+{
+ "source": {
+  "name": "Wikipedia",
+  "language": "fr",
+  "title": "Élection présidentielle française de 1995",
+  "revisionId": 241886457,
+  "url": "https://fr.wikipedia.org/w/index.php?oldid=241886457",
+  "license": "CC BY-SA 4.0"
+ },
+ "rounds": [
+  {
+   "round": 1,
+   "date": "1995-04-23",
+   "registered": 39992912,
+   "abstentions": 8647118,
+   "voters": 31345794,
+   "valid": 30462633,
+   "candidates": [
+    {
+     "name": "Lionel Jospin",
+     "party": "PS",
+     "votes": 7097786,
+     "percentageOfValid": 23.3
+    },
+    {
+     "name": "Jacques Chirac",
+     "party": "RPR",
+     "votes": 6348375,
+     "percentageOfValid": 20.84
+    },
+    {
+     "name": "Édouard Balladur",
+     "party": "RPR",
+     "votes": 5658796,
+     "percentageOfValid": 18.58
+    },
+    {
+     "name": "Jean-Marie Le Pen",
+     "party": "FN",
+     "votes": 4570838,
+     "percentageOfValid": 15
+    },
+    {
+     "name": "Robert Hue",
+     "party": "PCF",
+     "votes": 2632460,
+     "percentageOfValid": 8.64
+    },
+    {
+     "name": "Arlette Laguiller",
+     "party": "LO",
+     "votes": 1615552,
+     "percentageOfValid": 5.3
+    },
+    {
+     "name": "Philippe de Villiers",
+     "party": "MPF",
+     "votes": 1443186,
+     "percentageOfValid": 4.74
+    },
+    {
+     "name": "Dominique Voynet",
+     "party": "LV",
+     "votes": 1010681,
+     "percentageOfValid": 3.32
+    },
+    {
+     "name": "Jacques Cheminade",
+     "party": "FNS",
+     "votes": 84959,
+     "percentageOfValid": 0.28
+    }
+   ],
+   "blankAndNull": 883161
+  },
+  {
+   "round": 2,
+   "date": "1995-05-07",
+   "registered": 39976944,
+   "abstentions": 8131125,
+   "voters": 31845819,
+   "valid": 29943671,
+   "candidates": [
+    {
+     "name": "Lionel Jospin",
+     "party": "PS",
+     "votes": 14180644,
+     "percentageOfValid": 47.36
+    },
+    {
+     "name": "Jacques Chirac",
+     "party": "RPR",
+     "votes": 15763027,
+     "percentageOfValid": 52.64
+    }
+   ],
+   "blankAndNull": 1902148
+  }
+ ]
+}

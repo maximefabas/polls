@@ -1,0 +1,106 @@
+{
+ "source": {
+  "name": "Wikipedia",
+  "language": "fr",
+  "title": "Élection présidentielle française de 1981",
+  "revisionId": 242401755,
+  "url": "https://fr.wikipedia.org/w/index.php?oldid=242401755",
+  "license": "CC BY-SA 4.0"
+ },
+ "rounds": [
+  {
+   "round": 1,
+   "date": "1981-04-26",
+   "registered": 36398859,
+   "abstentions": 6882777,
+   "voters": 29516082,
+   "valid": 29038117,
+   "candidates": [
+    {
+     "name": "Valéry Giscard d'Estaing",
+     "party": "UDF",
+     "votes": 8222432,
+     "percentageOfValid": 28.32
+    },
+    {
+     "name": "François Mitterrand",
+     "party": "PS",
+     "votes": 7505960,
+     "percentageOfValid": 25.85
+    },
+    {
+     "name": "Jacques Chirac",
+     "party": "RPR",
+     "votes": 5225848,
+     "percentageOfValid": 18
+    },
+    {
+     "name": "Georges Marchais",
+     "party": "PCF",
+     "votes": 4456922,
+     "percentageOfValid": 15.35
+    },
+    {
+     "name": "Brice Lalonde",
+     "party": "MEP",
+     "votes": 1126254,
+     "percentageOfValid": 3.88
+    },
+    {
+     "name": "Arlette Laguiller",
+     "party": "LO",
+     "votes": 668057,
+     "percentageOfValid": 2.3
+    },
+    {
+     "name": "Michel Crépeau",
+     "party": "MRG",
+     "votes": 642847,
+     "percentageOfValid": 2.21
+    },
+    {
+     "name": "Michel Debré",
+     "party": "RPR",
+     "votes": 481821,
+     "percentageOfValid": 1.66
+    },
+    {
+     "name": "Marie-France Garaud",
+     "party": "RPR",
+     "votes": 386623,
+     "percentageOfValid": 1.33
+    },
+    {
+     "name": "Huguette Bouchardeau",
+     "party": "PSU",
+     "votes": 321353,
+     "percentageOfValid": 1.11
+    }
+   ],
+   "blankAndNull": 477965
+  },
+  {
+   "round": 2,
+   "date": "1981-05-10",
+   "registered": 36398762,
+   "abstentions": 5149210,
+   "voters": 31249552,
+   "valid": 30350568,
+   "candidates": [
+    {
+     "name": "Valéry Giscard d'Estaing",
+     "party": "UDF",
+     "votes": 14642306,
+     "percentageOfValid": 48.24
+    },
+    {
+     "name": "François Mitterrand",
+     "party": "PS",
+     "votes": 15708262,
+     "percentageOfValid": 51.76
+    }
+   ],
+   "blankAndNull": 898984
+  }
+ ]
+}

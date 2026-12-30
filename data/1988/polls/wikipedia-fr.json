@@ -1,0 +1,3400 @@
+{
+ "source": {
+  "name": "Wikipedia",
+  "language": "fr",
+  "title": "Élection présidentielle française de 1988",
+  "revisionId": 241406076,
+  "url": "https://fr.wikipedia.org/w/index.php?oldid=241406076",
+  "license": "CC BY-SA 4.0"
+ },
+ "polls": [
+  {
+   "id": "fr-main-1988-0001",
+   "election": 1988,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Sofres",
+   "dates": {
+    "raw": "du 20 au 21 avril 1988",
+    "start": "1988-04-20",
+    "end": "1988-04-21"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Arlette Laguiller",
+     "party": "LO",
+     "percentage": 1.5
+    },
+    {
+     "name": "André Lajoinie",
+     "party": "PCF",
+     "percentage": 7
+    },
+    {
+     "name": "Pierre Juquin",
+     "party": "DVG",
+     "percentage": 2
+    },
+    {
+     "name": "François Mitterrand",
+     "party": "PS",
+     "percentage": 35
+    },
+    {
+     "name": "Antoine Waechter",
+     "party": "LV",
+     "percentage": 2.5
+    },
+    {
+     "name": "Raymond Barre",
+     "party": "UDF",
+     "percentage": 16.5
+    },
+    {
+     "name": "Jacques Chirac",
+     "party": "RPR",
+     "percentage": 23.5
+    },
+    {
+     "name": "Jean-Marie Le Pen",
+     "party": "FN",
+     "percentage": 12
+    }
+   ],
+   "sources": [
+    "http://www.lelab2012.com/historique-election-presidentielle-1988.php"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le premier tour"
+   ],
+   "daysBeforeVote": 3,
+   "reliabilityScore": 1.48
+  },
+  {
+   "id": "fr-main-1988-0002",
+   "election": 1988,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Sofres",
+   "dates": {
+    "raw": "du 8 au 9 avril 1988",
+    "start": "1988-04-08",
+    "end": "1988-04-09"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Arlette Laguiller",
+     "party": "LO",
+     "percentage": 1
+    },
+    {
+     "name": "André Lajoinie",
+     "party": "PCF",
+     "percentage": 7
+    },
+    {
+     "name": "Pierre Juquin",
+     "party": "DVG",
+     "percentage": 2
+    },
+    {
+     "name": "François Mitterrand",
+     "party": "PS",
+     "percentage": 36
+    },
+    {
+     "name": "Antoine Waechter",
+     "party": "LV",
+     "percentage": 2.5
+    },
+    {
+     "name": "Raymond Barre",
+     "party": "UDF",
+     "percentage": 17
+    },
+    {
+     "name": "Jacques Chirac",
+     "party": "RPR",
+     "percentage": 23.5
+    },
+    {
+     "name": "Jean-Marie Le Pen",
+     "party": "FN",
+     "percentage": 11
+    }
+   ],
+   "sources": [
+    "http://www.lelab2012.com/historique-election-presidentielle-1988.php"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le premier tour"
+   ],
+   "daysBeforeVote": 15,
+   "reliabilityScore": 2.02
+  },
+  {
+   "id": "fr-main-1988-0003",
+   "election": 1988,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Sofres",
+   "dates": {
+    "raw": "du 1er au 2 avril 1988",
+    "start": "1988-04-01",
+    "end": "1988-04-02"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Arlette Laguiller",
+     "party": "LO",
+     "percentage": 1
+    },
+    {
+     "name": "André Lajoinie",
+     "party": "PCF",
+     "percentage": 6
+    },
+    {
+     "name": "Pierre Juquin",
+     "party": "DVG",
+     "percentage": 3
+    },
+    {
+     "name": "François Mitterrand",
+     "party": "PS",
+     "percentage": 37
+    },
+    {
+     "name": "Antoine Waechter",
+     "party": "LV",
+     "percentage": 2.5
+    },
+    {
+     "name": "Raymond Barre",
+     "party": "UDF",
+     "percentage": 15
+    },
+    {
+     "name": "Jacques Chirac",
+     "party": "RPR",
+     "percentage": 24
+    },
+    {
+     "name": "Jean-Marie Le Pen",
+     "party": "FN",
+     "percentage": 11.5
+    }
+   ],
+   "sources": [
+    "http://www.lelab2012.com/historique-election-presidentielle-1988.php"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le premier tour"
+   ],
+   "daysBeforeVote": 22,
+   "reliabilityScore": 2.67
+  },
+  {
+   "id": "fr-main-1988-0004",
+   "election": 1988,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Sofres",
+   "dates": {
+    "raw": "du 1er au 3 mars 1988",
+    "start": "1988-03-01",
+    "end": "1988-03-03"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Arlette Laguiller",
+     "party": "LO",
+     "percentage": 1
+    },
+    {
+     "name": "André Lajoinie",
+     "party": "PCF",
+     "percentage": 5.5
+    },
+    {
+     "name": "Pierre Juquin",
+     "party": "DVG",
+     "percentage": 2
+    },
+    {
+     "name": "François Mitterrand",
+     "party": "PS",
+     "percentage": 38
+    },
+    {
+     "name": "Antoine Waechter",
+     "party": "LV",
+     "percentage": 2
+    },
+    {
+     "name": "Raymond Barre",
+     "party": "UDF",
+     "percentage": 20
+    },
+    {
+     "name": "Jacques Chirac",
+     "party": "RPR",
+     "percentage": 21.5
+    },
+    {
+     "name": "Jean-Marie Le Pen",
+     "party": "FN",
+     "percentage": 10
+    }
+   ],
+   "sources": [
+    "http://www.lelab2012.com/historique-election-presidentielle-1988.php"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le premier tour"
+   ],
+   "daysBeforeVote": 52,
+   "reliabilityScore": 3.04
+  },
+  {
+   "id": "fr-main-1988-0005",
+   "election": 1988,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Ipsos",
+   "dates": {
+    "raw": "du 15 au 19 février 1988",
+    "start": "1988-02-15",
+    "end": "1988-02-19"
+   },
+   "sampleSize": 1900,
+   "candidates": [
+    {
+     "name": "Arlette Laguiller",
+     "party": "LO",
+     "percentage": 1
+    },
+    {
+     "name": "André Lajoinie",
+     "party": "PCF",
+     "percentage": 6.5
+    },
+    {
+     "name": "Pierre Juquin",
+     "party": "DVG",
+     "percentage": 2.5
+    },
+    {
+     "name": "François Mitterrand",
+     "party": "PS",
+     "percentage": 35.5
+    },
+    {
+     "name": "Antoine Waechter",
+     "party": "LV",
+     "percentage": 1.5
+    },
+    {
+     "name": "Raymond Barre",
+     "party": "UDF",
+     "percentage": 19
+    },
+    {
+     "name": "Jacques Chirac",
+     "party": "RPR",
+     "percentage": 23
+    },
+    {
+     "name": "Jean-Marie Le Pen",
+     "party": "FN",
+     "percentage": 11
+    }
+   ],
+   "sources": [
+    "http://www.ipsos.fr/sondages/sondage-mensuel-l-election-presiden-tielle-1"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le premier tour"
+   ],
+   "daysBeforeVote": 65,
+   "reliabilityScore": 2.11
+  },
+  {
+   "id": "fr-main-1988-0006",
+   "election": 1988,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Ipsos",
+   "dates": {
+    "raw": "du 1er au 4 février 1988",
+    "start": "1988-02-01",
+    "end": "1988-02-04"
+   },
+   "sampleSize": 1898,
+   "candidates": [
+    {
+     "name": "Arlette Laguiller",
+     "party": "LO",
+     "percentage": 1
+    },
+    {
+     "name": "André Lajoinie",
+     "party": "PCF",
+     "percentage": 5.5
+    },
+    {
+     "name": "Pierre Juquin",
+     "party": "DVG",
+     "percentage": 3
+    },
+    {
+     "name": "François Mitterrand",
+     "party": "PS",
+     "percentage": 36
+    },
+    {
+     "name": "Antoine Waechter",
+     "party": "LV",
+     "percentage": 1.5
+    },
+    {
+     "name": "Raymond Barre",
+     "party": "UDF",
+     "percentage": 19
+    },
+    {
+     "name": "Jacques Chirac",
+     "party": "RPR",
+     "percentage": 23
+    },
+    {
+     "name": "Jean-Marie Le Pen",
+     "party": "FN",
+     "percentage": 11
+    }
+   ],
+   "sources": [
+    "http://www.ipsos.fr/sondages/sondage-mensuel-l-election-presiden-tielle-2"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le premier tour"
+   ],
+   "daysBeforeVote": 80,
+   "reliabilityScore": 2.36
+  },
+  {
+   "id": "fr-main-1988-0007",
+   "election": 1988,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Sofres",
+   "dates": {
+    "raw": "du 1er au 3 février 1988",
+    "start": "1988-02-01",
+    "end": "1988-02-03"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Arlette Laguiller",
+     "party": "LO",
+     "percentage": 0.5
+    },
+    {
+     "name": "André Lajoinie",
+     "party": "PCF",
+     "percentage": 4.5
+    },
+    {
+     "name": "Pierre Juquin",
+     "party": "DVG",
+     "percentage": 2
+    },
+    {
+     "name": "François Mitterrand",
+     "party": "PS",
+     "percentage": 39
+    },
+    {
+     "name": "Antoine Waechter",
+     "party": "LV",
+     "percentage": 1
+    },
+    {
+     "name": "Raymond Barre",
+     "party": "UDF",
+     "percentage": 21
+    },
+    {
+     "name": "Jacques Chirac",
+     "party": "RPR",
+     "percentage": 22
+    },
+    {
+     "name": "Jean-Marie Le Pen",
+     "party": "FN",
+     "percentage": 10
+    }
+   ],
+   "sources": [
+    "http://www.lelab2012.com/historique-election-presidentielle-1988.php"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le premier tour"
+   ],
+   "daysBeforeVote": 81,
+   "reliabilityScore": 3.81
+  },
+  {
+   "id": "fr-main-1988-0008",
+   "election": 1988,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Ipsos",
+   "dates": {
+    "raw": "du 20 au 26 janvier 1988",
+    "start": "1988-01-20",
+    "end": "1988-01-26"
+   },
+   "sampleSize": 1500,
+   "candidates": [
+    {
+     "name": "Arlette Laguiller",
+     "party": "LO",
+     "percentage": 1
+    },
+    {
+     "name": "André Lajoinie",
+     "party": "PCF",
+     "percentage": 4
+    },
+    {
+     "name": "Pierre Juquin",
+     "party": "DVG",
+     "percentage": 2
+    },
+    {
+     "name": "François Mitterrand",
+     "party": "PS",
+     "percentage": 41.5
+    },
+    {
+     "name": "Antoine Waechter",
+     "party": "LV",
+     "percentage": 3
+    },
+    {
+     "name": "Raymond Barre",
+     "party": "UDF",
+     "percentage": 19
+    },
+    {
+     "name": "Jacques Chirac",
+     "party": "RPR",
+     "percentage": 21.5
+    },
+    {
+     "name": "Jean-Marie Le Pen",
+     "party": "FN",
+     "percentage": 10
+    }
+   ],
+   "sources": [
+    "http://www.ipsos.fr/sondages/barometre-election-presidentielle-intentions-vote-07"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le premier tour"
+   ],
+   "daysBeforeVote": 89,
+   "reliabilityScore": 4.24
+  },
+  {
+   "id": "fr-main-1988-0009",
+   "election": 1988,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Ipsos",
+   "dates": {
+    "raw": "du 11 au 20 janvier 1988",
+    "start": "1988-01-11",
+    "end": "1988-01-20"
+   },
+   "sampleSize": 3000,
+   "candidates": [
+    {
+     "name": "Arlette Laguiller",
+     "party": "LO",
+     "percentage": 1
+    },
+    {
+     "name": "André Lajoinie",
+     "party": "PCF",
+     "percentage": 4
+    },
+    {
+     "name": "Pierre Juquin",
+     "party": "DVG",
+     "percentage": 2
+    },
+    {
+     "name": "François Mitterrand",
+     "party": "PS",
+     "percentage": 37
+    },
+    {
+     "name": "Antoine Waechter",
+     "party": "LV",
+     "percentage": 3
+    },
+    {
+     "name": "Raymond Barre",
+     "party": "UDF",
+     "percentage": 21
+    },
+    {
+     "name": "Jacques Chirac",
+     "party": "RPR",
+     "percentage": 21
+    },
+    {
+     "name": "Jean-Marie Le Pen",
+     "party": "FN",
+     "percentage": 11
+    }
+   ],
+   "sources": [
+    "http://www.ipsos.fr/sondages/election-presidentielle-88-intentions-vote-et-image-candidats-27-1"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le premier tour"
+   ],
+   "daysBeforeVote": 95,
+   "reliabilityScore": 2.71
+  },
+  {
+   "id": "fr-main-1988-0010",
+   "election": 1988,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Sofres",
+   "dates": {
+    "raw": "du 8 au 12 janvier 1988",
+    "start": "1988-01-08",
+    "end": "1988-01-12"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Arlette Laguiller",
+     "party": "LO",
+     "percentage": 1
+    },
+    {
+     "name": "André Lajoinie",
+     "party": "PCF",
+     "percentage": 5
+    },
+    {
+     "name": "Pierre Juquin",
+     "party": "DVG",
+     "percentage": 2
+    },
+    {
+     "name": "François Mitterrand",
+     "party": "PS",
+     "percentage": 40
+    },
+    {
+     "name": "Antoine Waechter",
+     "party": "LV",
+     "percentage": 0.5
+    },
+    {
+     "name": "Raymond Barre",
+     "party": "UDF",
+     "percentage": 23
+    },
+    {
+     "name": "Jacques Chirac",
+     "party": "RPR",
+     "percentage": 19.5
+    },
+    {
+     "name": "Jean-Marie Le Pen",
+     "party": "FN",
+     "percentage": 9
+    }
+   ],
+   "sources": [
+    "http://www.lelab2012.com/historique-elections-presidentielles-intentions.php#1988"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le premier tour"
+   ],
+   "daysBeforeVote": 103,
+   "reliabilityScore": 4.37
+  },
+  {
+   "id": "fr-main-1988-0011",
+   "election": 1988,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Sofres",
+   "dates": {
+    "raw": "du 4 au 8 décembre 1987",
+    "start": "1987-12-04",
+    "end": "1987-12-08"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Arlette Laguiller",
+     "party": "LO",
+     "percentage": 1.5
+    },
+    {
+     "name": "André Lajoinie",
+     "party": "PCF",
+     "percentage": 4.5
+    },
+    {
+     "name": "Pierre Juquin",
+     "party": "DVG",
+     "percentage": 2
+    },
+    {
+     "name": "François Mitterrand",
+     "party": "PS",
+     "percentage": 38
+    },
+    {
+     "name": "Antoine Waechter",
+     "party": "LV",
+     "percentage": 1
+    },
+    {
+     "name": "Raymond Barre",
+     "party": "UDF",
+     "percentage": 24
+    },
+    {
+     "name": "Jacques Chirac",
+     "party": "RPR",
+     "percentage": 19
+    },
+    {
+     "name": "Jean-Marie Le Pen",
+     "party": "FN",
+     "percentage": 10
+    }
+   ],
+   "sources": [
+    "http://www.lelab2012.com/historique-election-presidentielle-1988.php"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le premier tour"
+   ],
+   "daysBeforeVote": 138,
+   "reliabilityScore": 3.84
+  },
+  {
+   "id": "fr-main-1988-0012",
+   "election": 1988,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Sofres",
+   "dates": {
+    "raw": "du 7 au 12 novembre 1987",
+    "start": "1987-11-07",
+    "end": "1987-11-12"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Arlette Laguiller",
+     "party": "LO",
+     "percentage": 2
+    },
+    {
+     "name": "André Lajoinie",
+     "party": "PCF",
+     "percentage": 4
+    },
+    {
+     "name": "Pierre Juquin",
+     "party": "DVG",
+     "percentage": 3
+    },
+    {
+     "name": "François Mitterrand",
+     "party": "PS",
+     "percentage": 38
+    },
+    {
+     "name": "Antoine Waechter",
+     "party": "LV",
+     "percentage": 0.5
+    },
+    {
+     "name": "Raymond Barre",
+     "party": "UDF",
+     "percentage": 24.5
+    },
+    {
+     "name": "Jacques Chirac",
+     "party": "RPR",
+     "percentage": 18
+    },
+    {
+     "name": "Jean-Marie Le Pen",
+     "party": "FN",
+     "percentage": 10
+    }
+   ],
+   "sources": [
+    "http://www.lelab2012.com/historique-election-presidentielle-1988.php"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le premier tour"
+   ],
+   "daysBeforeVote": 164,
+   "reliabilityScore": 4.18
+  },
+  {
+   "id": "fr-main-1988-0013",
+   "election": 1988,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Louis Harris",
+   "dates": {
+    "raw": "du 21 au 25 octobre 1987",
+    "start": "1987-10-21",
+    "end": "1987-10-25"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "François Mitterrand",
+     "party": "PS",
+     "percentage": 39
+    },
+    {
+     "name": "Raymond Barre",
+     "party": "UDF",
+     "percentage": 20
+    },
+    {
+     "name": "Jacques Chirac",
+     "party": "RPR",
+     "percentage": 21
+    },
+    {
+     "name": "Jean-Marie Le Pen",
+     "party": "FN",
+     "percentage": 11
+    }
+   ],
+   "sources": [
+    "https://www.lemonde.fr/societe/infographie/2006/09/14/les-precedents-sondages-pour-les-presidentielles_813205_3224.html"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le premier tour"
+   ],
+   "daysBeforeVote": 182,
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "hypothetical line-up"
+  },
+  {
+   "id": "fr-main-1988-0014",
+   "election": 1988,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Louis Harris",
+   "dates": {
+    "raw": "du 21 au 25 octobre 1987",
+    "start": "1987-10-21",
+    "end": "1987-10-25"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "François Mitterrand",
+     "party": "PS",
+     "percentage": 33
+    },
+    {
+     "name": "Michel Rocard",
+     "party": "PS",
+     "percentage": 9
+    },
+    {
+     "name": "Raymond Barre",
+     "party": "UDF",
+     "percentage": 20
+    },
+    {
+     "name": "Jacques Chirac",
+     "party": "RPR",
+     "percentage": 20
+    },
+    {
+     "name": "Jean-Marie Le Pen",
+     "party": "FN",
+     "percentage": 9
+    }
+   ],
+   "sources": [
+    "https://www.lemonde.fr/societe/infographie/2006/09/14/les-precedents-sondages-pour-les-presidentielles_813205_3224.html"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le premier tour"
+   ],
+   "daysBeforeVote": 182,
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "hypothetical line-up"
+  },
+  {
+   "id": "fr-main-1988-0015",
+   "election": 1988,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Louis Harris",
+   "dates": {
+    "raw": "du 21 au 25 octobre 1987",
+    "start": "1987-10-21",
+    "end": "1987-10-25"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Michel Rocard",
+     "party": "PS",
+     "percentage": 31
+    },
+    {
+     "name": "Raymond Barre",
+     "party": "UDF",
+     "percentage": 23
+    },
+    {
+     "name": "Jacques Chirac",
+     "party": "RPR",
+     "percentage": 24
+    },
+    {
+     "name": "Jean-Marie Le Pen",
+     "party": "FN",
+     "percentage": 11
+    }
+   ],
+   "sources": [
+    "https://www.lemonde.fr/societe/infographie/2006/09/14/les-precedents-sondages-pour-les-presidentielles_813205_3224.html"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le premier tour"
+   ],
+   "daysBeforeVote": 182,
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "hypothetical line-up"
+  },
+  {
+   "id": "fr-main-1988-0016",
+   "election": 1988,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Ipsos",
+   "dates": {
+    "raw": "du 18 au 22 août 1986",
+    "start": "1986-08-18",
+    "end": "1986-08-22"
+   },
+   "sampleSize": 934,
+   "candidates": [
+    {
+     "name": "André Lajoinie",
+     "party": "PCF",
+     "percentage": 4
+    },
+    {
+     "name": "François Mitterrand",
+     "party": "PS",
+     "percentage": 27
+    },
+    {
+     "name": "Michel Rocard",
+     "party": "PS",
+     "percentage": 17
+    },
+    {
+     "name": "Raymond Barre",
+     "party": "UDF",
+     "percentage": 15
+    },
+    {
+     "name": "Valéry Giscard d'Estaing",
+     "party": "UDF",
+     "percentage": 9
+    },
+    {
+     "name": "François Léotard",
+     "party": "UDF",
+     "percentage": 7
+    },
+    {
+     "name": "Jacques Chirac",
+     "party": "RPR",
+     "percentage": 14
+    },
+    {
+     "name": "Jean-Marie Le Pen",
+     "party": "FN",
+     "percentage": 7
+    }
+   ],
+   "sources": [
+    "http://www.ipsos.fr/sondages/election-presidentielle-88-candidats-et-intentions-vote-13-11"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le premier tour"
+   ],
+   "daysBeforeVote": 611,
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "hypothetical line-up"
+  },
+  {
+   "id": "fr-main-1988-0017",
+   "election": 1988,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Ipsos",
+   "dates": {
+    "raw": "du 18 au 22 août 1986",
+    "start": "1986-08-18",
+    "end": "1986-08-22"
+   },
+   "sampleSize": 934,
+   "candidates": [
+    {
+     "name": "André Lajoinie",
+     "party": "PCF",
+     "percentage": 6
+    },
+    {
+     "name": "Michel Rocard",
+     "party": "PS",
+     "percentage": 33
+    },
+    {
+     "name": "Raymond Barre",
+     "party": "UDF",
+     "percentage": 23
+    },
+    {
+     "name": "François Léotard",
+     "party": "UDF",
+     "percentage": 12
+    },
+    {
+     "name": "Jacques Chirac",
+     "party": "RPR",
+     "percentage": 18
+    },
+    {
+     "name": "Jean-Marie Le Pen",
+     "party": "FN",
+     "percentage": 8
+    }
+   ],
+   "sources": [
+    "http://www.ipsos.fr/sondages/election-presidentielle-88-candidats-et-intentions-vote-13-11"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le premier tour"
+   ],
+   "daysBeforeVote": 611,
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "hypothetical line-up"
+  },
+  {
+   "id": "fr-main-1988-0018",
+   "election": 1988,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Ipsos",
+   "dates": {
+    "raw": "du 18 au 22 août 1986",
+    "start": "1986-08-18",
+    "end": "1986-08-22"
+   },
+   "sampleSize": 934,
+   "candidates": [
+    {
+     "name": "André Lajoinie",
+     "party": "PCF",
+     "percentage": 4
+    },
+    {
+     "name": "François Mitterrand",
+     "party": "PS",
+     "percentage": 39
+    },
+    {
+     "name": "Raymond Barre",
+     "party": "UDF",
+     "percentage": 22
+    },
+    {
+     "name": "François Léotard",
+     "party": "UDF",
+     "percentage": 9
+    },
+    {
+     "name": "Jacques Chirac",
+     "party": "RPR",
+     "percentage": 18
+    },
+    {
+     "name": "Jean-Marie Le Pen",
+     "party": "FN",
+     "percentage": 8
+    }
+   ],
+   "sources": [
+    "http://www.ipsos.fr/sondages/election-presidentielle-88-candidats-et-intentions-vote-13-11"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le premier tour"
+   ],
+   "daysBeforeVote": 611,
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "hypothetical line-up"
+  },
+  {
+   "id": "fr-main-1988-0019",
+   "election": 1988,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Ipsos",
+   "dates": {
+    "raw": "du 18 au 22 août 1986",
+    "start": "1986-08-18",
+    "end": "1986-08-22"
+   },
+   "sampleSize": 934,
+   "candidates": [
+    {
+     "name": "André Lajoinie",
+     "party": "PCF",
+     "percentage": 6
+    },
+    {
+     "name": "Michel Rocard",
+     "party": "PS",
+     "percentage": 36
+    },
+    {
+     "name": "Raymond Barre",
+     "party": "UDF",
+     "percentage": 27
+    },
+    {
+     "name": "Jacques Chirac",
+     "party": "RPR",
+     "percentage": 23
+    },
+    {
+     "name": "Jean-Marie Le Pen",
+     "party": "FN",
+     "percentage": 8
+    }
+   ],
+   "sources": [
+    "http://www.ipsos.fr/sondages/election-presidentielle-88-candidats-et-intentions-vote-13-11"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le premier tour"
+   ],
+   "daysBeforeVote": 611,
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "hypothetical line-up"
+  },
+  {
+   "id": "fr-main-1988-0020",
+   "election": 1988,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Ipsos",
+   "dates": {
+    "raw": "du 20 au 25 juin 1986",
+    "start": "1986-06-20",
+    "end": "1986-06-25"
+   },
+   "sampleSize": 1000,
+   "candidates": [
+    {
+     "name": "Arlette Laguiller",
+     "party": "LO",
+     "percentage": 1
+    },
+    {
+     "name": "André Lajoinie",
+     "party": "PCF",
+     "percentage": 3
+    },
+    {
+     "name": "François Mitterrand",
+     "party": "PS",
+     "percentage": 28
+    },
+    {
+     "name": "Michel Rocard",
+     "party": "PS",
+     "percentage": 16
+    },
+    {
+     "name": "Raymond Barre",
+     "party": "UDF",
+     "percentage": 16
+    },
+    {
+     "name": "François Léotard",
+     "party": "UDF",
+     "percentage": 7
+    },
+    {
+     "name": "Jacques Chirac",
+     "party": "RPR",
+     "percentage": 21
+    },
+    {
+     "name": "Jean-Marie Le Pen",
+     "party": "FN",
+     "percentage": 6
+    }
+   ],
+   "sources": [
+    "http://www.ipsos.fr/sondages/elections-presidentielle-88-intentions-vote-et-transferts-voix"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le premier tour"
+   ],
+   "daysBeforeVote": 669,
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "hypothetical line-up"
+  },
+  {
+   "id": "fr-main-1988-0021",
+   "election": 1988,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Ipsos",
+   "dates": {
+    "raw": "du 20 au 25 juin 1986",
+    "start": "1986-06-20",
+    "end": "1986-06-25"
+   },
+   "sampleSize": 1000,
+   "candidates": [
+    {
+     "name": "Arlette Laguiller",
+     "party": "LO",
+     "percentage": 1
+    },
+    {
+     "name": "André Lajoinie",
+     "party": "PCF",
+     "percentage": 3
+    },
+    {
+     "name": "François Mitterrand",
+     "party": "PS",
+     "percentage": 42
+    },
+    {
+     "name": "Raymond Barre",
+     "party": "UDF",
+     "percentage": 20
+    },
+    {
+     "name": "Jacques Chirac",
+     "party": "RPR",
+     "percentage": 25
+    },
+    {
+     "name": "Jean-Marie Le Pen",
+     "party": "FN",
+     "percentage": 8
+    }
+   ],
+   "sources": [
+    "http://www.ipsos.fr/sondages/elections-presidentielle-88-intentions-vote-et-transferts-voix"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le premier tour"
+   ],
+   "daysBeforeVote": 669,
+   "reliabilityScore": 5.81
+  },
+  {
+   "id": "fr-main-1988-0022",
+   "election": 1988,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Ipsos",
+   "dates": {
+    "raw": "du 8 au 15 février 1986",
+    "start": "1986-02-08",
+    "end": "1986-02-15"
+   },
+   "sampleSize": 1188,
+   "candidates": [
+    {
+     "name": "André Lajoinie",
+     "party": "PCF",
+     "percentage": 3
+    },
+    {
+     "name": "François Mitterrand",
+     "party": "PS",
+     "percentage": 28
+    },
+    {
+     "name": "Michel Rocard",
+     "party": "PS",
+     "percentage": 17
+    },
+    {
+     "name": "Raymond Barre",
+     "party": "UDF",
+     "percentage": 18
+    },
+    {
+     "name": "Valéry Giscard d'Estaing",
+     "party": "UDF",
+     "percentage": 4
+    },
+    {
+     "name": "François Léotard",
+     "party": "UDF",
+     "percentage": 4
+    },
+    {
+     "name": "Jacques Chirac",
+     "party": "RPR",
+     "percentage": 20
+    },
+    {
+     "name": "Jean-Marie Le Pen",
+     "party": "FN",
+     "percentage": 6
+    }
+   ],
+   "sources": [
+    "http://www.ipsos.fr/sondages/election-presidentielle-candidatures-et-intentions-vote-1-12-11"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le premier tour"
+   ],
+   "daysBeforeVote": 799,
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "hypothetical line-up"
+  },
+  {
+   "id": "fr-main-1988-0023",
+   "election": 1988,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Sofres",
+   "dates": {
+    "raw": "6 mai 1988",
+    "start": "1988-05-06",
+    "end": "1988-05-06"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "François Mitterrand",
+     "party": null,
+     "percentage": 54
+    },
+    {
+     "name": "Jacques Chirac",
+     "party": null,
+     "percentage": 46
+    }
+   ],
+   "sources": [
+    "http://www.lelab2012.com/historique-election-presidentielle-1988.php"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le second tour",
+    "Mitterrand - Chirac"
+   ],
+   "daysBeforeVote": 2,
+   "reliabilityScore": 0.02
+  },
+  {
+   "id": "fr-main-1988-0024",
+   "election": 1988,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Sofres",
+   "dates": {
+    "raw": "4–5 mai 1988",
+    "start": "1988-05-04",
+    "end": "1988-05-05"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "François Mitterrand",
+     "party": null,
+     "percentage": 55
+    },
+    {
+     "name": "Jacques Chirac",
+     "party": null,
+     "percentage": 45
+    }
+   ],
+   "sources": [
+    "http://www.lelab2012.com/historique-election-presidentielle-1988.php"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le second tour",
+    "Mitterrand - Chirac"
+   ],
+   "daysBeforeVote": 3,
+   "reliabilityScore": 0.98
+  },
+  {
+   "id": "fr-main-1988-0025",
+   "election": 1988,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Ipsos",
+   "dates": {
+    "raw": "29 avril 1988",
+    "start": "1988-04-29",
+    "end": "1988-04-29"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "François Mitterrand",
+     "party": null,
+     "percentage": 55
+    },
+    {
+     "name": "Jacques Chirac",
+     "party": null,
+     "percentage": 45
+    }
+   ],
+   "sources": [
+    "http://www.ipsos.com/fr-fr/presidentielle-88-le-face-face-tele-vise-mitterrand-chirac.php"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le second tour",
+    "Mitterrand - Chirac"
+   ],
+   "daysBeforeVote": 9,
+   "reliabilityScore": 0.98
+  },
+  {
+   "id": "fr-main-1988-0026",
+   "election": 1988,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Sofres",
+   "dates": {
+    "raw": "29 avril 1988",
+    "start": "1988-04-29",
+    "end": "1988-04-29"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "François Mitterrand",
+     "party": null,
+     "percentage": 55
+    },
+    {
+     "name": "Jacques Chirac",
+     "party": null,
+     "percentage": 45
+    }
+   ],
+   "sources": [
+    "http://www.lelab2012.com/historique-election-presidentielle-1988.php"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le second tour",
+    "Mitterrand - Chirac"
+   ],
+   "daysBeforeVote": 9,
+   "reliabilityScore": 0.98
+  },
+  {
+   "id": "fr-main-1988-0027",
+   "election": 1988,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Sofres",
+   "dates": {
+    "raw": "26–27 avril 1988",
+    "start": "1988-04-26",
+    "end": "1988-04-27"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "François Mitterrand",
+     "party": null,
+     "percentage": 56
+    },
+    {
+     "name": "Jacques Chirac",
+     "party": null,
+     "percentage": 44
+    }
+   ],
+   "sources": [
+    "http://www.lelab2012.com/historique-election-presidentielle-1988.php"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le second tour",
+    "Mitterrand - Chirac"
+   ],
+   "daysBeforeVote": 11,
+   "reliabilityScore": 1.98
+  },
+  {
+   "id": "fr-main-1988-0028",
+   "election": 1988,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Ipsos",
+   "dates": {
+    "raw": "24 avril 1988",
+    "start": "1988-04-24",
+    "end": "1988-04-24"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "François Mitterrand",
+     "party": null,
+     "percentage": 53
+    },
+    {
+     "name": "Jacques Chirac",
+     "party": null,
+     "percentage": 47
+    }
+   ],
+   "sources": [
+    "https://www.ipsos.com/fr-fr/election-presidentielle-88-les-intentions-de-vote-au-2nd-tour"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le second tour",
+    "Mitterrand - Chirac"
+   ],
+   "daysBeforeVote": 14,
+   "reliabilityScore": 1.02
+  },
+  {
+   "id": "fr-main-1988-0029",
+   "election": 1988,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Sofres",
+   "dates": {
+    "raw": "20–21 avril 1988",
+    "start": "1988-04-20",
+    "end": "1988-04-21"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "François Mitterrand",
+     "party": null,
+     "percentage": 53
+    },
+    {
+     "name": "Jacques Chirac",
+     "party": null,
+     "percentage": 47
+    }
+   ],
+   "sources": [
+    "http://www.lelab2012.com/historique-election-presidentielle-1988.php"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le second tour",
+    "Mitterrand - Chirac"
+   ],
+   "daysBeforeVote": 17,
+   "reliabilityScore": 1.02
+  },
+  {
+   "id": "fr-main-1988-0030",
+   "election": 1988,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Ipsos",
+   "dates": {
+    "raw": "8–9 avril 1988",
+    "start": "1988-04-08",
+    "end": "1988-04-09"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "François Mitterrand",
+     "party": null,
+     "percentage": 54
+    },
+    {
+     "name": "Jacques Chirac",
+     "party": null,
+     "percentage": 46
+    }
+   ],
+   "sources": [
+    "https://www.ipsos.com/fr-fr/barometre-cote-des-presidentiables-et-intentions-de-vote"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le second tour",
+    "Mitterrand - Chirac"
+   ],
+   "daysBeforeVote": 29,
+   "reliabilityScore": 0.02
+  },
+  {
+   "id": "fr-main-1988-0031",
+   "election": 1988,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Sofres",
+   "dates": {
+    "raw": "8–9 avril 1988",
+    "start": "1988-04-08",
+    "end": "1988-04-09"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "François Mitterrand",
+     "party": null,
+     "percentage": 54
+    },
+    {
+     "name": "Jacques Chirac",
+     "party": null,
+     "percentage": 46
+    }
+   ],
+   "sources": [
+    "http://www.lelab2012.com/historique-election-presidentielle-1988.php"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le second tour",
+    "Mitterrand - Chirac"
+   ],
+   "daysBeforeVote": 29,
+   "reliabilityScore": 0.02
+  },
+  {
+   "id": "fr-main-1988-0032",
+   "election": 1988,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Ipsos",
+   "dates": {
+    "raw": "5–6 avril 1988",
+    "start": "1988-04-05",
+    "end": "1988-04-06"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "François Mitterrand",
+     "party": null,
+     "percentage": 52
+    },
+    {
+     "name": "Jacques Chirac",
+     "party": null,
+     "percentage": 48
+    }
+   ],
+   "sources": [
+    "https://www.ipsos.com/fr-fr/presidentielle-88-intentions-de-vote-et-candidature-le-pen"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le second tour",
+    "Mitterrand - Chirac"
+   ],
+   "daysBeforeVote": 32,
+   "reliabilityScore": 2.02
+  },
+  {
+   "id": "fr-main-1988-0033",
+   "election": 1988,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Sofres",
+   "dates": {
+    "raw": "1–2 avril 1988",
+    "start": "1988-04-01",
+    "end": "1988-04-02"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "François Mitterrand",
+     "party": null,
+     "percentage": 55
+    },
+    {
+     "name": "Jacques Chirac",
+     "party": null,
+     "percentage": 45
+    }
+   ],
+   "sources": [
+    "http://www.lelab2012.com/historique-election-presidentielle-1988.php"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le second tour",
+    "Mitterrand - Chirac"
+   ],
+   "daysBeforeVote": 36,
+   "reliabilityScore": 0.98
+  },
+  {
+   "id": "fr-main-1988-0034",
+   "election": 1988,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Ipsos",
+   "dates": {
+    "raw": "25–26 mars 1988",
+    "start": "1988-03-25",
+    "end": "1988-03-26"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "François Mitterrand",
+     "party": null,
+     "percentage": 55
+    },
+    {
+     "name": "Jacques Chirac",
+     "party": null,
+     "percentage": 45
+    }
+   ],
+   "sources": [
+    "https://www.ipsos.com/fr-fr/election-presidentielle-88-les-inten-tions-de-vote-0"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le second tour",
+    "Mitterrand - Chirac"
+   ],
+   "daysBeforeVote": 43,
+   "reliabilityScore": 0.98
+  },
+  {
+   "id": "fr-main-1988-0035",
+   "election": 1988,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Ipsos",
+   "dates": {
+    "raw": "23–24 mars 1988",
+    "start": "1988-03-23",
+    "end": "1988-03-24"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "François Mitterrand",
+     "party": null,
+     "percentage": 55
+    },
+    {
+     "name": "Jacques Chirac",
+     "party": null,
+     "percentage": 45
+    }
+   ],
+   "sources": [
+    "https://www.ipsos.com/fr-fr/election-presidentielle-88-candidature-mitterrand-et-intentions-de-vote"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le second tour",
+    "Mitterrand - Chirac"
+   ],
+   "daysBeforeVote": 45,
+   "reliabilityScore": 0.98
+  },
+  {
+   "id": "fr-main-1988-0036",
+   "election": 1988,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Ipsos",
+   "dates": {
+    "raw": "17–21 mars 1988",
+    "start": "1988-03-17",
+    "end": "1988-03-21"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "François Mitterrand",
+     "party": null,
+     "percentage": 53
+    },
+    {
+     "name": "Jacques Chirac",
+     "party": null,
+     "percentage": 47
+    }
+   ],
+   "sources": [
+    "https://www.ipsos.com/fr-fr/election-presidentielle-88-intentions-de-vote"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le second tour",
+    "Mitterrand - Chirac"
+   ],
+   "daysBeforeVote": 48,
+   "reliabilityScore": 1.02
+  },
+  {
+   "id": "fr-main-1988-0037",
+   "election": 1988,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Ipsos",
+   "dates": {
+    "raw": "15–17 mars 1988",
+    "start": "1988-03-15",
+    "end": "1988-03-17"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "François Mitterrand",
+     "party": null,
+     "percentage": 54
+    },
+    {
+     "name": "Jacques Chirac",
+     "party": null,
+     "percentage": 46
+    }
+   ],
+   "sources": [
+    "https://www.ipsos.com/fr-fr/barometre-election-presidentielle-intentions-de-vote-2"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le second tour",
+    "Mitterrand - Chirac"
+   ],
+   "daysBeforeVote": 52,
+   "reliabilityScore": 0.02
+  },
+  {
+   "id": "fr-main-1988-0038",
+   "election": 1988,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Sofres",
+   "dates": {
+    "raw": "1–3 mars 1988",
+    "start": "1988-03-01",
+    "end": "1988-03-03"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "François Mitterrand",
+     "party": null,
+     "percentage": 55
+    },
+    {
+     "name": "Jacques Chirac",
+     "party": null,
+     "percentage": 45
+    }
+   ],
+   "sources": [
+    "http://www.lelab2012.com/historique-election-presidentielle-1988.php"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le second tour",
+    "Mitterrand - Chirac"
+   ],
+   "daysBeforeVote": 66,
+   "reliabilityScore": 0.98
+  },
+  {
+   "id": "fr-main-1988-0039",
+   "election": 1988,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Ipsos",
+   "dates": {
+    "raw": "16–19 février 1988",
+    "start": "1988-02-16",
+    "end": "1988-02-19"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "François Mitterrand",
+     "party": null,
+     "percentage": 54
+    },
+    {
+     "name": "Jacques Chirac",
+     "party": null,
+     "percentage": 46
+    }
+   ],
+   "sources": [
+    "https://www.ipsos.com/fr-fr/election-presidentielle-88-intentions-de-vote-et-reports-de-voix"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le second tour",
+    "Mitterrand - Chirac"
+   ],
+   "daysBeforeVote": 79,
+   "reliabilityScore": 0.02
+  },
+  {
+   "id": "fr-main-1988-0040",
+   "election": 1988,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Sofres",
+   "dates": {
+    "raw": "1–3 février 1988",
+    "start": "1988-02-01",
+    "end": "1988-02-03"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "François Mitterrand",
+     "party": null,
+     "percentage": 55
+    },
+    {
+     "name": "Jacques Chirac",
+     "party": null,
+     "percentage": 45
+    }
+   ],
+   "sources": [
+    "http://www.lelab2012.com/historique-election-presidentielle-1988.php"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le second tour",
+    "Mitterrand - Chirac"
+   ],
+   "daysBeforeVote": 95,
+   "reliabilityScore": 0.98
+  },
+  {
+   "id": "fr-main-1988-0041",
+   "election": 1988,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Ipsos",
+   "dates": {
+    "raw": "11–20 janvier 1988",
+    "start": "1988-01-11",
+    "end": "1988-01-20"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "François Mitterrand",
+     "party": null,
+     "percentage": 57
+    },
+    {
+     "name": "Jacques Chirac",
+     "party": null,
+     "percentage": 43
+    }
+   ],
+   "sources": [
+    "http://www.ipsos.fr/sondages/election-presidentielle-88-intentions-vote-et-image-candidats-27-1"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le second tour",
+    "Mitterrand - Chirac"
+   ],
+   "daysBeforeVote": 109,
+   "reliabilityScore": 2.98
+  },
+  {
+   "id": "fr-main-1988-0042",
+   "election": 1988,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Sofres",
+   "dates": {
+    "raw": "8–12 janvier 1988",
+    "start": "1988-01-08",
+    "end": "1988-01-12"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "François Mitterrand",
+     "party": null,
+     "percentage": 57
+    },
+    {
+     "name": "Jacques Chirac",
+     "party": null,
+     "percentage": 43
+    }
+   ],
+   "sources": [
+    "http://www.lelab2012.com/historique-election-presidentielle-1988.php"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le second tour",
+    "Mitterrand - Chirac"
+   ],
+   "daysBeforeVote": 117,
+   "reliabilityScore": 2.98
+  },
+  {
+   "id": "fr-main-1988-0043",
+   "election": 1988,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Sofres",
+   "dates": {
+    "raw": "4–8 décembre 1987",
+    "start": "1987-12-04",
+    "end": "1987-12-08"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "François Mitterrand",
+     "party": null,
+     "percentage": 55
+    },
+    {
+     "name": "Jacques Chirac",
+     "party": null,
+     "percentage": 45
+    }
+   ],
+   "sources": [
+    "http://www.lelab2012.com/historique-election-presidentielle-1988.php"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le second tour",
+    "Mitterrand - Chirac"
+   ],
+   "daysBeforeVote": 152,
+   "reliabilityScore": 0.98
+  },
+  {
+   "id": "fr-main-1988-0044",
+   "election": 1988,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Sofres",
+   "dates": {
+    "raw": "7–12 novembre 1987",
+    "start": "1987-11-07",
+    "end": "1987-11-12"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "François Mitterrand",
+     "party": null,
+     "percentage": 56
+    },
+    {
+     "name": "Jacques Chirac",
+     "party": null,
+     "percentage": 44
+    }
+   ],
+   "sources": [
+    "http://www.lelab2012.com/historique-election-presidentielle-1988.php"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le second tour",
+    "Mitterrand - Chirac"
+   ],
+   "daysBeforeVote": 178,
+   "reliabilityScore": 1.98
+  },
+  {
+   "id": "fr-main-1988-0045",
+   "election": 1988,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Ipsos",
+   "dates": {
+    "raw": "11–16 mai 1987",
+    "start": "1987-05-11",
+    "end": "1987-05-16"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "François Mitterrand",
+     "party": null,
+     "percentage": 56
+    },
+    {
+     "name": "Jacques Chirac",
+     "party": null,
+     "percentage": 44
+    }
+   ],
+   "sources": [
+    "https://www.ipsos.com/fr-fr/barometre-election-presidentielle-intentions-de-vote-et-souhaits-5"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le second tour",
+    "Mitterrand - Chirac"
+   ],
+   "daysBeforeVote": 358,
+   "reliabilityScore": 1.98
+  },
+  {
+   "id": "fr-main-1988-0046",
+   "election": 1988,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Ipsos",
+   "dates": {
+    "raw": "18–22 août 1986",
+    "start": "1986-08-18",
+    "end": "1986-08-22"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "François Mitterrand",
+     "party": null,
+     "percentage": 55
+    },
+    {
+     "name": "Jacques Chirac",
+     "party": null,
+     "percentage": 45
+    }
+   ],
+   "sources": [
+    "http://www.ipsos.fr/sondages/election-presidentielle-88-candidats-et-intentions-vote-13-11"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le second tour",
+    "Mitterrand - Chirac"
+   ],
+   "daysBeforeVote": 625,
+   "reliabilityScore": 0.98
+  },
+  {
+   "id": "fr-main-1988-0047",
+   "election": 1988,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Ipsos",
+   "dates": {
+    "raw": "20–25 juin 1986",
+    "start": "1986-06-20",
+    "end": "1986-06-25"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "François Mitterrand",
+     "party": null,
+     "percentage": 53
+    },
+    {
+     "name": "Jacques Chirac",
+     "party": null,
+     "percentage": 47
+    }
+   ],
+   "sources": [
+    "http://www.ipsos.fr/sondages/elections-presidentielle-88-intentions-vote-et-transferts-voix"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le second tour",
+    "Mitterrand - Chirac"
+   ],
+   "daysBeforeVote": 683,
+   "reliabilityScore": 1.02
+  },
+  {
+   "id": "fr-main-1988-0048",
+   "election": 1988,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Ipsos",
+   "dates": {
+    "raw": "8–15 février 1986",
+    "start": "1986-02-08",
+    "end": "1986-02-15"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "François Mitterrand",
+     "party": null,
+     "percentage": 56
+    },
+    {
+     "name": "Jacques Chirac",
+     "party": null,
+     "percentage": 44
+    }
+   ],
+   "sources": [
+    "http://www.ipsos.fr/sondages/election-presidentielle-candidatures-et-intentions-vote-1-12-11"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le second tour",
+    "Mitterrand - Chirac"
+   ],
+   "daysBeforeVote": 813,
+   "reliabilityScore": 1.98
+  },
+  {
+   "id": "fr-main-1988-0049",
+   "election": 1988,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Ipsos",
+   "dates": {
+    "raw": "8–9 avril 1988",
+    "start": "1988-04-08",
+    "end": "1988-04-09"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "François Mitterrand",
+     "party": null,
+     "percentage": 54
+    },
+    {
+     "name": "Raymond Barre",
+     "party": null,
+     "percentage": 46
+    }
+   ],
+   "sources": [
+    "https://www.ipsos.com/fr-fr/barometre-cote-des-presidentiables-et-intentions-de-vote"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le second tour",
+    "Mitterrand - Barre"
+   ],
+   "daysBeforeVote": 29,
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "hypothetical line-up"
+  },
+  {
+   "id": "fr-main-1988-0050",
+   "election": 1988,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Ipsos",
+   "dates": {
+    "raw": "5–6 avril 1988",
+    "start": "1988-04-05",
+    "end": "1988-04-06"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "François Mitterrand",
+     "party": null,
+     "percentage": 54
+    },
+    {
+     "name": "Raymond Barre",
+     "party": null,
+     "percentage": 46
+    }
+   ],
+   "sources": [
+    "https://www.ipsos.com/fr-fr/presidentielle-88-intentions-de-vote-et-candidature-le-pen"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le second tour",
+    "Mitterrand - Barre"
+   ],
+   "daysBeforeVote": 32,
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "hypothetical line-up"
+  },
+  {
+   "id": "fr-main-1988-0051",
+   "election": 1988,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Ipsos",
+   "dates": {
+    "raw": "25–26 mars 1988",
+    "start": "1988-03-25",
+    "end": "1988-03-26"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "François Mitterrand",
+     "party": null,
+     "percentage": 55
+    },
+    {
+     "name": "Raymond Barre",
+     "party": null,
+     "percentage": 45
+    }
+   ],
+   "sources": [
+    "https://www.ipsos.com/fr-fr/election-presidentielle-88-les-inten-tions-de-vote-0"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le second tour",
+    "Mitterrand - Barre"
+   ],
+   "daysBeforeVote": 43,
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "hypothetical line-up"
+  },
+  {
+   "id": "fr-main-1988-0052",
+   "election": 1988,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Ipsos",
+   "dates": {
+    "raw": "23–24 mars 1988",
+    "start": "1988-03-23",
+    "end": "1988-03-24"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "François Mitterrand",
+     "party": null,
+     "percentage": 55
+    },
+    {
+     "name": "Raymond Barre",
+     "party": null,
+     "percentage": 45
+    }
+   ],
+   "sources": [
+    "https://www.ipsos.com/fr-fr/election-presidentielle-88-candidature-mitterrand-et-intentions-de-vote"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le second tour",
+    "Mitterrand - Barre"
+   ],
+   "daysBeforeVote": 45,
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "hypothetical line-up"
+  },
+  {
+   "id": "fr-main-1988-0053",
+   "election": 1988,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Ipsos",
+   "dates": {
+    "raw": "17–21 mars 1988",
+    "start": "1988-03-17",
+    "end": "1988-03-21"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "François Mitterrand",
+     "party": null,
+     "percentage": 52
+    },
+    {
+     "name": "Raymond Barre",
+     "party": null,
+     "percentage": 48
+    }
+   ],
+   "sources": [
+    "https://www.ipsos.com/fr-fr/election-presidentielle-88-intentions-de-vote"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le second tour",
+    "Mitterrand - Barre"
+   ],
+   "daysBeforeVote": 48,
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "hypothetical line-up"
+  },
+  {
+   "id": "fr-main-1988-0054",
+   "election": 1988,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Ipsos",
+   "dates": {
+    "raw": "15–17 mars 1988",
+    "start": "1988-03-15",
+    "end": "1988-03-17"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "François Mitterrand",
+     "party": null,
+     "percentage": 54
+    },
+    {
+     "name": "Raymond Barre",
+     "party": null,
+     "percentage": 46
+    }
+   ],
+   "sources": [
+    "https://www.ipsos.com/fr-fr/barometre-election-presidentielle-intentions-de-vote-2"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le second tour",
+    "Mitterrand - Barre"
+   ],
+   "daysBeforeVote": 52,
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "hypothetical line-up"
+  },
+  {
+   "id": "fr-main-1988-0055",
+   "election": 1988,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Ipsos",
+   "dates": {
+    "raw": "16–19 février 1988",
+    "start": "1988-02-16",
+    "end": "1988-02-19"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "François Mitterrand",
+     "party": null,
+     "percentage": 53
+    },
+    {
+     "name": "Raymond Barre",
+     "party": null,
+     "percentage": 47
+    }
+   ],
+   "sources": [
+    "https://www.ipsos.com/fr-fr/election-presidentielle-88-intentions-de-vote-et-reports-de-voix"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le second tour",
+    "Mitterrand - Barre"
+   ],
+   "daysBeforeVote": 79,
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "hypothetical line-up"
+  },
+  {
+   "id": "fr-main-1988-0056",
+   "election": 1988,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Ipsos",
+   "dates": {
+    "raw": "11–20 janvier 1988",
+    "start": "1988-01-11",
+    "end": "1988-01-20"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "François Mitterrand",
+     "party": null,
+     "percentage": 54
+    },
+    {
+     "name": "Raymond Barre",
+     "party": null,
+     "percentage": 46
+    }
+   ],
+   "sources": [
+    "http://www.ipsos.fr/sondages/election-presidentielle-88-intentions-vote-et-image-candidats-27-1"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le second tour",
+    "Mitterrand - Barre"
+   ],
+   "daysBeforeVote": 109,
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "hypothetical line-up"
+  },
+  {
+   "id": "fr-main-1988-0057",
+   "election": 1988,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Sofres",
+   "dates": {
+    "raw": "4–8 décembre 1987",
+    "start": "1987-12-04",
+    "end": "1987-12-08"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "François Mitterrand",
+     "party": null,
+     "percentage": 52
+    },
+    {
+     "name": "Raymond Barre",
+     "party": null,
+     "percentage": 48
+    }
+   ],
+   "sources": [
+    "https://www.ipsos.com/fr-fr/barometre-election-presidentiellevote-transfert-de-voix-cote-des-candidats"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le second tour",
+    "Mitterrand - Barre"
+   ],
+   "daysBeforeVote": 152,
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "hypothetical line-up"
+  },
+  {
+   "id": "fr-main-1988-0058",
+   "election": 1988,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Ipsos",
+   "dates": {
+    "raw": "14–19 novembre 1987",
+    "start": "1987-11-14",
+    "end": "1987-11-19"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "François Mitterrand",
+     "party": null,
+     "percentage": 50
+    },
+    {
+     "name": "Raymond Barre",
+     "party": null,
+     "percentage": 50
+    }
+   ],
+   "sources": [
+    "https://www.ipsos.com/fr-fr/sondage-mensuel-elections-presiden-tielle-et-legislatives-6"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le second tour",
+    "Mitterrand - Barre"
+   ],
+   "daysBeforeVote": 171,
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "hypothetical line-up"
+  },
+  {
+   "id": "fr-main-1988-0059",
+   "election": 1988,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Sofres",
+   "dates": {
+    "raw": "7–12 novembre 1987",
+    "start": "1987-11-07",
+    "end": "1987-11-12"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "François Mitterrand",
+     "party": null,
+     "percentage": 52
+    },
+    {
+     "name": "Raymond Barre",
+     "party": null,
+     "percentage": 48
+    }
+   ],
+   "sources": [
+    "https://www.ipsos.com/fr-fr/barometre-election-presidentiellevote-transfert-de-voix-cote-des-candidats-0"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le second tour",
+    "Mitterrand - Barre"
+   ],
+   "daysBeforeVote": 178,
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "hypothetical line-up"
+  },
+  {
+   "id": "fr-main-1988-0060",
+   "election": 1988,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Ipsos",
+   "dates": {
+    "raw": "31 octobre–5 novembre 1987",
+    "start": "1987-10-31",
+    "end": "1987-11-05"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "François Mitterrand",
+     "party": null,
+     "percentage": 53
+    },
+    {
+     "name": "Raymond Barre",
+     "party": null,
+     "percentage": 47
+    }
+   ],
+   "sources": [
+    "https://www.ipsos.com/fr-fr/sondage-mensuel-elections-presiden-tielle-et-legislatives-6"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le second tour",
+    "Mitterrand - Barre"
+   ],
+   "daysBeforeVote": 185,
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "hypothetical line-up"
+  },
+  {
+   "id": "fr-main-1988-0061",
+   "election": 1988,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Ipsos",
+   "dates": {
+    "raw": "15–20 juillet 1987",
+    "start": "1987-07-15",
+    "end": "1987-07-20"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "François Mitterrand",
+     "party": null,
+     "percentage": 49
+    },
+    {
+     "name": "Raymond Barre",
+     "party": null,
+     "percentage": 51
+    }
+   ],
+   "sources": [
+    "https://www.ipsos.com/fr-fr/sondage-mensuel-elections-presiden-tielle-et-legislatives-4"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le second tour",
+    "Mitterrand - Barre"
+   ],
+   "daysBeforeVote": 293,
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "hypothetical line-up"
+  },
+  {
+   "id": "fr-main-1988-0062",
+   "election": 1988,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Ipsos",
+   "dates": {
+    "raw": "1er–5 juillet 1987",
+    "start": "1987-07-01",
+    "end": "1987-07-05"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "François Mitterrand",
+     "party": null,
+     "percentage": 53
+    },
+    {
+     "name": "Raymond Barre",
+     "party": null,
+     "percentage": 47
+    }
+   ],
+   "sources": [
+    "https://www.ipsos.com/fr-fr/sondage-mensuel-elections-presiden-tielle-et-legislatives-4"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le second tour",
+    "Mitterrand - Barre"
+   ],
+   "daysBeforeVote": 308,
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "hypothetical line-up"
+  },
+  {
+   "id": "fr-main-1988-0063",
+   "election": 1988,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Ipsos",
+   "dates": {
+    "raw": "11–16 mai 1987",
+    "start": "1987-05-11",
+    "end": "1987-05-16"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "François Mitterrand",
+     "party": null,
+     "percentage": 53
+    },
+    {
+     "name": "Raymond Barre",
+     "party": null,
+     "percentage": 47
+    }
+   ],
+   "sources": [
+    "https://www.ipsos.com/fr-fr/barometre-election-presidentielle-intentions-de-vote-et-souhaits-5"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le second tour",
+    "Mitterrand - Barre"
+   ],
+   "daysBeforeVote": 358,
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "hypothetical line-up"
+  },
+  {
+   "id": "fr-main-1988-0064",
+   "election": 1988,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Ipsos",
+   "dates": {
+    "raw": "13–17 avril 1987",
+    "start": "1987-04-13",
+    "end": "1987-04-17"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "François Mitterrand",
+     "party": null,
+     "percentage": 55
+    },
+    {
+     "name": "Raymond Barre",
+     "party": null,
+     "percentage": 45
+    }
+   ],
+   "sources": [
+    "https://www.ipsos.com/fr-fr/sondage-mensuel-elections-presiden-tielle-et-legislatives-9"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le second tour",
+    "Mitterrand - Barre"
+   ],
+   "daysBeforeVote": 387,
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "hypothetical line-up"
+  },
+  {
+   "id": "fr-main-1988-0065",
+   "election": 1988,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Ipsos",
+   "dates": {
+    "raw": "31 mars–5 avril 1987",
+    "start": "1987-03-31",
+    "end": "1987-04-05"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "François Mitterrand",
+     "party": null,
+     "percentage": 49
+    },
+    {
+     "name": "Raymond Barre",
+     "party": null,
+     "percentage": 51
+    }
+   ],
+   "sources": [
+    "https://www.ipsos.com/fr-fr/sondage-mensuel-elections-presiden-tielle-et-legislatives-9"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le second tour",
+    "Mitterrand - Barre"
+   ],
+   "daysBeforeVote": 399,
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "hypothetical line-up"
+  },
+  {
+   "id": "fr-main-1988-0066",
+   "election": 1988,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Ipsos",
+   "dates": {
+    "raw": "13–18 mars 1987",
+    "start": "1987-03-13",
+    "end": "1987-03-18"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "François Mitterrand",
+     "party": null,
+     "percentage": 49
+    },
+    {
+     "name": "Raymond Barre",
+     "party": null,
+     "percentage": 51
+    }
+   ],
+   "sources": [
+    "https://www.ipsos.com/fr-fr/sondage-mensuel-elections-presiden-tielle-et-legislatives-10"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le second tour",
+    "Mitterrand - Barre"
+   ],
+   "daysBeforeVote": 417,
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "hypothetical line-up"
+  },
+  {
+   "id": "fr-main-1988-0067",
+   "election": 1988,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Ipsos",
+   "dates": {
+    "raw": "27 février–5 mars 1987",
+    "start": "1987-02-27",
+    "end": "1987-03-05"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "François Mitterrand",
+     "party": null,
+     "percentage": 50
+    },
+    {
+     "name": "Raymond Barre",
+     "party": null,
+     "percentage": 50
+    }
+   ],
+   "sources": [
+    "https://www.ipsos.com/fr-fr/sondage-mensuel-elections-presiden-tielle-et-legislatives-10"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le second tour",
+    "Mitterrand - Barre"
+   ],
+   "daysBeforeVote": 430,
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "hypothetical line-up"
+  },
+  {
+   "id": "fr-main-1988-0068",
+   "election": 1988,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Ipsos",
+   "dates": {
+    "raw": "13–18 février 1987",
+    "start": "1987-02-13",
+    "end": "1987-02-18"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "François Mitterrand",
+     "party": null,
+     "percentage": 50
+    },
+    {
+     "name": "Raymond Barre",
+     "party": null,
+     "percentage": 50
+    }
+   ],
+   "sources": [
+    "https://www.ipsos.com/fr-fr/sondage-mensuel-elections-presiden-tielle-et-legislatives-11"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le second tour",
+    "Mitterrand - Barre"
+   ],
+   "daysBeforeVote": 445,
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "hypothetical line-up"
+  },
+  {
+   "id": "fr-main-1988-0069",
+   "election": 1988,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Ipsos",
+   "dates": {
+    "raw": "30 janvier–6 février 1987",
+    "start": "1987-01-30",
+    "end": "1987-02-06"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "François Mitterrand",
+     "party": null,
+     "percentage": 50.5
+    },
+    {
+     "name": "Raymond Barre",
+     "party": null,
+     "percentage": 49.5
+    }
+   ],
+   "sources": [
+    "https://www.ipsos.com/fr-fr/sondage-mensuel-elections-presiden-tielle-et-legislatives-11"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le second tour",
+    "Mitterrand - Barre"
+   ],
+   "daysBeforeVote": 457,
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "hypothetical line-up"
+  },
+  {
+   "id": "fr-main-1988-0070",
+   "election": 1988,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Ipsos",
+   "dates": {
+    "raw": "15–20 janvier 1987",
+    "start": "1987-01-15",
+    "end": "1987-01-20"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "François Mitterrand",
+     "party": null,
+     "percentage": 50.5
+    },
+    {
+     "name": "Raymond Barre",
+     "party": null,
+     "percentage": 49.5
+    }
+   ],
+   "sources": [
+    "https://www.ipsos.com/fr-fr/sondage-mensuel-elections-presiden-tielle-et-legislatives-5"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le second tour",
+    "Mitterrand - Barre"
+   ],
+   "daysBeforeVote": 474,
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "hypothetical line-up"
+  },
+  {
+   "id": "fr-main-1988-0071",
+   "election": 1988,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Ipsos",
+   "dates": {
+    "raw": "5–10 janvier 1987",
+    "start": "1987-01-05",
+    "end": "1987-01-10"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "François Mitterrand",
+     "party": null,
+     "percentage": 53
+    },
+    {
+     "name": "Raymond Barre",
+     "party": null,
+     "percentage": 47
+    }
+   ],
+   "sources": [
+    "https://www.ipsos.com/fr-fr/sondage-mensuel-elections-presiden-tielle-et-legislatives-5"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le second tour",
+    "Mitterrand - Barre"
+   ],
+   "daysBeforeVote": 484,
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "hypothetical line-up"
+  },
+  {
+   "id": "fr-main-1988-0072",
+   "election": 1988,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Ipsos",
+   "dates": {
+    "raw": "13–17 décembre 1986",
+    "start": "1986-12-13",
+    "end": "1986-12-17"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "François Mitterrand",
+     "party": null,
+     "percentage": 53
+    },
+    {
+     "name": "Raymond Barre",
+     "party": null,
+     "percentage": 47
+    }
+   ],
+   "sources": [
+    "https://www.ipsos.com/fr-fr/sondage-mensuel-elections-presiden-tielle-et-legislatives-12"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le second tour",
+    "Mitterrand - Barre"
+   ],
+   "daysBeforeVote": 508,
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "hypothetical line-up"
+  },
+  {
+   "id": "fr-main-1988-0073",
+   "election": 1988,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Ipsos",
+   "dates": {
+    "raw": "28 novembre–4 décembre 1986",
+    "start": "1986-11-28",
+    "end": "1986-12-04"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "François Mitterrand",
+     "party": null,
+     "percentage": 53
+    },
+    {
+     "name": "Raymond Barre",
+     "party": null,
+     "percentage": 47
+    }
+   ],
+   "sources": [
+    "https://www.ipsos.com/fr-fr/sondage-mensuel-elections-presiden-tielle-et-legislatives-12"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le second tour",
+    "Mitterrand - Barre"
+   ],
+   "daysBeforeVote": 521,
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "hypothetical line-up"
+  },
+  {
+   "id": "fr-main-1988-0074",
+   "election": 1988,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Ipsos",
+   "dates": {
+    "raw": "18–22 août 1986",
+    "start": "1986-08-18",
+    "end": "1986-08-22"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "François Mitterrand",
+     "party": null,
+     "percentage": 54
+    },
+    {
+     "name": "Raymond Barre",
+     "party": null,
+     "percentage": 46
+    }
+   ],
+   "sources": [
+    "http://www.ipsos.fr/sondages/election-presidentielle-88-candidats-et-intentions-vote-13-11"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le second tour",
+    "Mitterrand - Barre"
+   ],
+   "daysBeforeVote": 625,
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "hypothetical line-up"
+  },
+  {
+   "id": "fr-main-1988-0075",
+   "election": 1988,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Ipsos",
+   "dates": {
+    "raw": "20–25 juin 1986",
+    "start": "1986-06-20",
+    "end": "1986-06-25"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "François Mitterrand",
+     "party": null,
+     "percentage": 53
+    },
+    {
+     "name": "Raymond Barre",
+     "party": null,
+     "percentage": 47
+    }
+   ],
+   "sources": [
+    "http://www.ipsos.fr/sondages/elections-presidentielle-88-intentions-vote-et-transferts-voix"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le second tour",
+    "Mitterrand - Barre"
+   ],
+   "daysBeforeVote": 683,
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "hypothetical line-up"
+  },
+  {
+   "id": "fr-main-1988-0076",
+   "election": 1988,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Ipsos",
+   "dates": {
+    "raw": "8–15 février 1986",
+    "start": "1986-02-08",
+    "end": "1986-02-15"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "François Mitterrand",
+     "party": null,
+     "percentage": 53
+    },
+    {
+     "name": "Raymond Barre",
+     "party": null,
+     "percentage": 47
+    }
+   ],
+   "sources": [
+    "http://www.ipsos.fr/sondages/election-presidentielle-candidatures-et-intentions-vote-1-12-11"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le second tour",
+    "Mitterrand - Barre"
+   ],
+   "daysBeforeVote": 813,
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "hypothetical line-up"
+  }
+ ],
+ "events": []
+}

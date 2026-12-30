@@ -1,0 +1,5490 @@
+{
+ "source": {
+  "name": "NSPPolls",
+  "url": "https://github.com/nsppolls/nsppolls",
+  "license": "MIT"
+ },
+ "transfers": [
+  {
+   "surveyId": "20220422_0422b_ips",
+   "pollster": "Ipsos",
+   "start": "22 avril 2022",
+   "end": "22 avril 2022",
+   "firstRoundCandidate": "Jean-Luc Mélenchon",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 41
+  },
+  {
+   "surveyId": "20220422_0422b_ips",
+   "pollster": "Ipsos",
+   "start": "22 avril 2022",
+   "end": "22 avril 2022",
+   "firstRoundCandidate": "Jean-Luc Mélenchon",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 21
+  },
+  {
+   "surveyId": "20220422_0422b_ips",
+   "pollster": "Ipsos",
+   "start": "22 avril 2022",
+   "end": "22 avril 2022",
+   "firstRoundCandidate": "Jean-Luc Mélenchon",
+   "secondRoundChoice": "Abstention",
+   "percentage": 38
+  },
+  {
+   "surveyId": "20220422_0422b_ips",
+   "pollster": "Ipsos",
+   "start": "22 avril 2022",
+   "end": "22 avril 2022",
+   "firstRoundCandidate": "Fabien Roussel",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 43
+  },
+  {
+   "surveyId": "20220422_0422b_ips",
+   "pollster": "Ipsos",
+   "start": "22 avril 2022",
+   "end": "22 avril 2022",
+   "firstRoundCandidate": "Fabien Roussel",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 13
+  },
+  {
+   "surveyId": "20220422_0422b_ips",
+   "pollster": "Ipsos",
+   "start": "22 avril 2022",
+   "end": "22 avril 2022",
+   "firstRoundCandidate": "Fabien Roussel",
+   "secondRoundChoice": "Abstention",
+   "percentage": 44
+  },
+  {
+   "surveyId": "20220422_0422b_ips",
+   "pollster": "Ipsos",
+   "start": "22 avril 2022",
+   "end": "22 avril 2022",
+   "firstRoundCandidate": "Anne Hidalgo",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 67
+  },
+  {
+   "surveyId": "20220422_0422b_ips",
+   "pollster": "Ipsos",
+   "start": "22 avril 2022",
+   "end": "22 avril 2022",
+   "firstRoundCandidate": "Anne Hidalgo",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 7
+  },
+  {
+   "surveyId": "20220422_0422b_ips",
+   "pollster": "Ipsos",
+   "start": "22 avril 2022",
+   "end": "22 avril 2022",
+   "firstRoundCandidate": "Anne Hidalgo",
+   "secondRoundChoice": "Abstention",
+   "percentage": 26
+  },
+  {
+   "surveyId": "20220422_0422b_ips",
+   "pollster": "Ipsos",
+   "start": "22 avril 2022",
+   "end": "22 avril 2022",
+   "firstRoundCandidate": "Yannick Jadot",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 65
+  },
+  {
+   "surveyId": "20220422_0422b_ips",
+   "pollster": "Ipsos",
+   "start": "22 avril 2022",
+   "end": "22 avril 2022",
+   "firstRoundCandidate": "Yannick Jadot",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 7
+  },
+  {
+   "surveyId": "20220422_0422b_ips",
+   "pollster": "Ipsos",
+   "start": "22 avril 2022",
+   "end": "22 avril 2022",
+   "firstRoundCandidate": "Yannick Jadot",
+   "secondRoundChoice": "Abstention",
+   "percentage": 28
+  },
+  {
+   "surveyId": "20220422_0422b_ips",
+   "pollster": "Ipsos",
+   "start": "22 avril 2022",
+   "end": "22 avril 2022",
+   "firstRoundCandidate": "Emmanuel Macron",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 98
+  },
+  {
+   "surveyId": "20220422_0422b_ips",
+   "pollster": "Ipsos",
+   "start": "22 avril 2022",
+   "end": "22 avril 2022",
+   "firstRoundCandidate": "Emmanuel Macron",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 1
+  },
+  {
+   "surveyId": "20220422_0422b_ips",
+   "pollster": "Ipsos",
+   "start": "22 avril 2022",
+   "end": "22 avril 2022",
+   "firstRoundCandidate": "Emmanuel Macron",
+   "secondRoundChoice": "Abstention",
+   "percentage": 1
+  },
+  {
+   "surveyId": "20220422_0422b_ips",
+   "pollster": "Ipsos",
+   "start": "22 avril 2022",
+   "end": "22 avril 2022",
+   "firstRoundCandidate": "Valérie Pécresse",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 50
+  },
+  {
+   "surveyId": "20220422_0422b_ips",
+   "pollster": "Ipsos",
+   "start": "22 avril 2022",
+   "end": "22 avril 2022",
+   "firstRoundCandidate": "Valérie Pécresse",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 22
+  },
+  {
+   "surveyId": "20220422_0422b_ips",
+   "pollster": "Ipsos",
+   "start": "22 avril 2022",
+   "end": "22 avril 2022",
+   "firstRoundCandidate": "Valérie Pécresse",
+   "secondRoundChoice": "Abstention",
+   "percentage": 28
+  },
+  {
+   "surveyId": "20220422_0422b_ips",
+   "pollster": "Ipsos",
+   "start": "22 avril 2022",
+   "end": "22 avril 2022",
+   "firstRoundCandidate": "Jean Lassalle",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 30
+  },
+  {
+   "surveyId": "20220422_0422b_ips",
+   "pollster": "Ipsos",
+   "start": "22 avril 2022",
+   "end": "22 avril 2022",
+   "firstRoundCandidate": "Jean Lassalle",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 32
+  },
+  {
+   "surveyId": "20220422_0422b_ips",
+   "pollster": "Ipsos",
+   "start": "22 avril 2022",
+   "end": "22 avril 2022",
+   "firstRoundCandidate": "Jean Lassalle",
+   "secondRoundChoice": "Abstention",
+   "percentage": 38
+  },
+  {
+   "surveyId": "20220422_0422b_ips",
+   "pollster": "Ipsos",
+   "start": "22 avril 2022",
+   "end": "22 avril 2022",
+   "firstRoundCandidate": "Nicolas Dupont-Aignan",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 11
+  },
+  {
+   "surveyId": "20220422_0422b_ips",
+   "pollster": "Ipsos",
+   "start": "22 avril 2022",
+   "end": "22 avril 2022",
+   "firstRoundCandidate": "Nicolas Dupont-Aignan",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 65
+  },
+  {
+   "surveyId": "20220422_0422b_ips",
+   "pollster": "Ipsos",
+   "start": "22 avril 2022",
+   "end": "22 avril 2022",
+   "firstRoundCandidate": "Nicolas Dupont-Aignan",
+   "secondRoundChoice": "Abstention",
+   "percentage": 24
+  },
+  {
+   "surveyId": "20220422_0422b_ips",
+   "pollster": "Ipsos",
+   "start": "22 avril 2022",
+   "end": "22 avril 2022",
+   "firstRoundCandidate": "Marine Le Pen",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 3
+  },
+  {
+   "surveyId": "20220422_0422b_ips",
+   "pollster": "Ipsos",
+   "start": "22 avril 2022",
+   "end": "22 avril 2022",
+   "firstRoundCandidate": "Marine Le Pen",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 93
+  },
+  {
+   "surveyId": "20220422_0422b_ips",
+   "pollster": "Ipsos",
+   "start": "22 avril 2022",
+   "end": "22 avril 2022",
+   "firstRoundCandidate": "Marine Le Pen",
+   "secondRoundChoice": "Abstention",
+   "percentage": 4
+  },
+  {
+   "surveyId": "20220422_0422b_ips",
+   "pollster": "Ipsos",
+   "start": "22 avril 2022",
+   "end": "22 avril 2022",
+   "firstRoundCandidate": "Eric Zemmour",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 9
+  },
+  {
+   "surveyId": "20220422_0422b_ips",
+   "pollster": "Ipsos",
+   "start": "22 avril 2022",
+   "end": "22 avril 2022",
+   "firstRoundCandidate": "Eric Zemmour",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 78
+  },
+  {
+   "surveyId": "20220422_0422b_ips",
+   "pollster": "Ipsos",
+   "start": "22 avril 2022",
+   "end": "22 avril 2022",
+   "firstRoundCandidate": "Eric Zemmour",
+   "secondRoundChoice": "Abstention",
+   "percentage": 13
+  },
+  {
+   "surveyId": "20220422_0422_ips",
+   "pollster": "Ipsos",
+   "start": "22 avril 2022",
+   "end": "22 avril 2022",
+   "firstRoundCandidate": "Jean-Luc Mélenchon",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 33
+  },
+  {
+   "surveyId": "20220422_0422_ips",
+   "pollster": "Ipsos",
+   "start": "22 avril 2022",
+   "end": "22 avril 2022",
+   "firstRoundCandidate": "Jean-Luc Mélenchon",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 19
+  },
+  {
+   "surveyId": "20220422_0422_ips",
+   "pollster": "Ipsos",
+   "start": "22 avril 2022",
+   "end": "22 avril 2022",
+   "firstRoundCandidate": "Jean-Luc Mélenchon",
+   "secondRoundChoice": "Abstention",
+   "percentage": 48
+  },
+  {
+   "surveyId": "20220422_0422_ips",
+   "pollster": "Ipsos",
+   "start": "22 avril 2022",
+   "end": "22 avril 2022",
+   "firstRoundCandidate": "Yannick Jadot",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 63
+  },
+  {
+   "surveyId": "20220422_0422_ips",
+   "pollster": "Ipsos",
+   "start": "22 avril 2022",
+   "end": "22 avril 2022",
+   "firstRoundCandidate": "Yannick Jadot",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 5
+  },
+  {
+   "surveyId": "20220422_0422_ips",
+   "pollster": "Ipsos",
+   "start": "22 avril 2022",
+   "end": "22 avril 2022",
+   "firstRoundCandidate": "Yannick Jadot",
+   "secondRoundChoice": "Abstention",
+   "percentage": 32
+  },
+  {
+   "surveyId": "20220422_0422_ips",
+   "pollster": "Ipsos",
+   "start": "22 avril 2022",
+   "end": "22 avril 2022",
+   "firstRoundCandidate": "Valérie Pécresse",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 48
+  },
+  {
+   "surveyId": "20220422_0422_ips",
+   "pollster": "Ipsos",
+   "start": "22 avril 2022",
+   "end": "22 avril 2022",
+   "firstRoundCandidate": "Valérie Pécresse",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 25
+  },
+  {
+   "surveyId": "20220422_0422_ips",
+   "pollster": "Ipsos",
+   "start": "22 avril 2022",
+   "end": "22 avril 2022",
+   "firstRoundCandidate": "Valérie Pécresse",
+   "secondRoundChoice": "Abstention",
+   "percentage": 27
+  },
+  {
+   "surveyId": "20220422_0422_ips",
+   "pollster": "Ipsos",
+   "start": "22 avril 2022",
+   "end": "22 avril 2022",
+   "firstRoundCandidate": "Eric Zemmour",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 5
+  },
+  {
+   "surveyId": "20220422_0422_ips",
+   "pollster": "Ipsos",
+   "start": "22 avril 2022",
+   "end": "22 avril 2022",
+   "firstRoundCandidate": "Eric Zemmour",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 79
+  },
+  {
+   "surveyId": "20220422_0422_ips",
+   "pollster": "Ipsos",
+   "start": "22 avril 2022",
+   "end": "22 avril 2022",
+   "firstRoundCandidate": "Eric Zemmour",
+   "secondRoundChoice": "Abstention",
+   "percentage": 16
+  },
+  {
+   "surveyId": "20220421_0422_hi",
+   "pollster": "Harris Interactive",
+   "start": "21 avril 2022",
+   "end": "22 avril 2022",
+   "firstRoundCandidate": "Jean-Luc Mélenchon",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 42
+  },
+  {
+   "surveyId": "20220421_0422_hi",
+   "pollster": "Harris Interactive",
+   "start": "21 avril 2022",
+   "end": "22 avril 2022",
+   "firstRoundCandidate": "Jean-Luc Mélenchon",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 19
+  },
+  {
+   "surveyId": "20220421_0422_hi",
+   "pollster": "Harris Interactive",
+   "start": "21 avril 2022",
+   "end": "22 avril 2022",
+   "firstRoundCandidate": "Jean-Luc Mélenchon",
+   "secondRoundChoice": "Abstention",
+   "percentage": 39
+  },
+  {
+   "surveyId": "20220421_0422_hi",
+   "pollster": "Harris Interactive",
+   "start": "21 avril 2022",
+   "end": "22 avril 2022",
+   "firstRoundCandidate": "Fabien Roussel",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 43
+  },
+  {
+   "surveyId": "20220421_0422_hi",
+   "pollster": "Harris Interactive",
+   "start": "21 avril 2022",
+   "end": "22 avril 2022",
+   "firstRoundCandidate": "Fabien Roussel",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 20
+  },
+  {
+   "surveyId": "20220421_0422_hi",
+   "pollster": "Harris Interactive",
+   "start": "21 avril 2022",
+   "end": "22 avril 2022",
+   "firstRoundCandidate": "Fabien Roussel",
+   "secondRoundChoice": "Abstention",
+   "percentage": 37
+  },
+  {
+   "surveyId": "20220421_0422_hi",
+   "pollster": "Harris Interactive",
+   "start": "21 avril 2022",
+   "end": "22 avril 2022",
+   "firstRoundCandidate": "Anne Hidalgo",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 51
+  },
+  {
+   "surveyId": "20220421_0422_hi",
+   "pollster": "Harris Interactive",
+   "start": "21 avril 2022",
+   "end": "22 avril 2022",
+   "firstRoundCandidate": "Anne Hidalgo",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 14
+  },
+  {
+   "surveyId": "20220421_0422_hi",
+   "pollster": "Harris Interactive",
+   "start": "21 avril 2022",
+   "end": "22 avril 2022",
+   "firstRoundCandidate": "Anne Hidalgo",
+   "secondRoundChoice": "Abstention",
+   "percentage": 35
+  },
+  {
+   "surveyId": "20220421_0422_hi",
+   "pollster": "Harris Interactive",
+   "start": "21 avril 2022",
+   "end": "22 avril 2022",
+   "firstRoundCandidate": "Yannick Jadot",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 50
+  },
+  {
+   "surveyId": "20220421_0422_hi",
+   "pollster": "Harris Interactive",
+   "start": "21 avril 2022",
+   "end": "22 avril 2022",
+   "firstRoundCandidate": "Yannick Jadot",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 14
+  },
+  {
+   "surveyId": "20220421_0422_hi",
+   "pollster": "Harris Interactive",
+   "start": "21 avril 2022",
+   "end": "22 avril 2022",
+   "firstRoundCandidate": "Yannick Jadot",
+   "secondRoundChoice": "Abstention",
+   "percentage": 36
+  },
+  {
+   "surveyId": "20220421_0422_hi",
+   "pollster": "Harris Interactive",
+   "start": "21 avril 2022",
+   "end": "22 avril 2022",
+   "firstRoundCandidate": "Emmanuel Macron",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 97
+  },
+  {
+   "surveyId": "20220421_0422_hi",
+   "pollster": "Harris Interactive",
+   "start": "21 avril 2022",
+   "end": "22 avril 2022",
+   "firstRoundCandidate": "Emmanuel Macron",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 2
+  },
+  {
+   "surveyId": "20220421_0422_hi",
+   "pollster": "Harris Interactive",
+   "start": "21 avril 2022",
+   "end": "22 avril 2022",
+   "firstRoundCandidate": "Emmanuel Macron",
+   "secondRoundChoice": "Abstention",
+   "percentage": 1
+  },
+  {
+   "surveyId": "20220421_0422_hi",
+   "pollster": "Harris Interactive",
+   "start": "21 avril 2022",
+   "end": "22 avril 2022",
+   "firstRoundCandidate": "Valérie Pécresse",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 45
+  },
+  {
+   "surveyId": "20220421_0422_hi",
+   "pollster": "Harris Interactive",
+   "start": "21 avril 2022",
+   "end": "22 avril 2022",
+   "firstRoundCandidate": "Valérie Pécresse",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 37
+  },
+  {
+   "surveyId": "20220421_0422_hi",
+   "pollster": "Harris Interactive",
+   "start": "21 avril 2022",
+   "end": "22 avril 2022",
+   "firstRoundCandidate": "Valérie Pécresse",
+   "secondRoundChoice": "Abstention",
+   "percentage": 18
+  },
+  {
+   "surveyId": "20220421_0422_hi",
+   "pollster": "Harris Interactive",
+   "start": "21 avril 2022",
+   "end": "22 avril 2022",
+   "firstRoundCandidate": "Jean Lassalle",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 29
+  },
+  {
+   "surveyId": "20220421_0422_hi",
+   "pollster": "Harris Interactive",
+   "start": "21 avril 2022",
+   "end": "22 avril 2022",
+   "firstRoundCandidate": "Jean Lassalle",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 35
+  },
+  {
+   "surveyId": "20220421_0422_hi",
+   "pollster": "Harris Interactive",
+   "start": "21 avril 2022",
+   "end": "22 avril 2022",
+   "firstRoundCandidate": "Jean Lassalle",
+   "secondRoundChoice": "Abstention",
+   "percentage": 36
+  },
+  {
+   "surveyId": "20220421_0422_hi",
+   "pollster": "Harris Interactive",
+   "start": "21 avril 2022",
+   "end": "22 avril 2022",
+   "firstRoundCandidate": "Nicolas Dupont-Aignan",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 16
+  },
+  {
+   "surveyId": "20220421_0422_hi",
+   "pollster": "Harris Interactive",
+   "start": "21 avril 2022",
+   "end": "22 avril 2022",
+   "firstRoundCandidate": "Nicolas Dupont-Aignan",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 68
+  },
+  {
+   "surveyId": "20220421_0422_hi",
+   "pollster": "Harris Interactive",
+   "start": "21 avril 2022",
+   "end": "22 avril 2022",
+   "firstRoundCandidate": "Nicolas Dupont-Aignan",
+   "secondRoundChoice": "Abstention",
+   "percentage": 16
+  },
+  {
+   "surveyId": "20220421_0422_hi",
+   "pollster": "Harris Interactive",
+   "start": "21 avril 2022",
+   "end": "22 avril 2022",
+   "firstRoundCandidate": "Marine Le Pen",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 3
+  },
+  {
+   "surveyId": "20220421_0422_hi",
+   "pollster": "Harris Interactive",
+   "start": "21 avril 2022",
+   "end": "22 avril 2022",
+   "firstRoundCandidate": "Marine Le Pen",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 94
+  },
+  {
+   "surveyId": "20220421_0422_hi",
+   "pollster": "Harris Interactive",
+   "start": "21 avril 2022",
+   "end": "22 avril 2022",
+   "firstRoundCandidate": "Marine Le Pen",
+   "secondRoundChoice": "Abstention",
+   "percentage": 3
+  },
+  {
+   "surveyId": "20220421_0422_hi",
+   "pollster": "Harris Interactive",
+   "start": "21 avril 2022",
+   "end": "22 avril 2022",
+   "firstRoundCandidate": "Eric Zemmour",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 10
+  },
+  {
+   "surveyId": "20220421_0422_hi",
+   "pollster": "Harris Interactive",
+   "start": "21 avril 2022",
+   "end": "22 avril 2022",
+   "firstRoundCandidate": "Eric Zemmour",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 81
+  },
+  {
+   "surveyId": "20220421_0422_hi",
+   "pollster": "Harris Interactive",
+   "start": "21 avril 2022",
+   "end": "22 avril 2022",
+   "firstRoundCandidate": "Eric Zemmour",
+   "secondRoundChoice": "Abstention",
+   "percentage": 9
+  },
+  {
+   "surveyId": "20220421_0422_elb",
+   "pollster": "Elabe",
+   "start": "21 avril 2022",
+   "end": "22 avril 2022",
+   "firstRoundCandidate": "Jean-Luc Mélenchon",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 45
+  },
+  {
+   "surveyId": "20220421_0422_elb",
+   "pollster": "Elabe",
+   "start": "21 avril 2022",
+   "end": "22 avril 2022",
+   "firstRoundCandidate": "Jean-Luc Mélenchon",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 24
+  },
+  {
+   "surveyId": "20220421_0422_elb",
+   "pollster": "Elabe",
+   "start": "21 avril 2022",
+   "end": "22 avril 2022",
+   "firstRoundCandidate": "Jean-Luc Mélenchon",
+   "secondRoundChoice": "Abstention",
+   "percentage": 31
+  },
+  {
+   "surveyId": "20220421_0422_elb",
+   "pollster": "Elabe",
+   "start": "21 avril 2022",
+   "end": "22 avril 2022",
+   "firstRoundCandidate": "Yannick Jadot",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 63
+  },
+  {
+   "surveyId": "20220421_0422_elb",
+   "pollster": "Elabe",
+   "start": "21 avril 2022",
+   "end": "22 avril 2022",
+   "firstRoundCandidate": "Yannick Jadot",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 12
+  },
+  {
+   "surveyId": "20220421_0422_elb",
+   "pollster": "Elabe",
+   "start": "21 avril 2022",
+   "end": "22 avril 2022",
+   "firstRoundCandidate": "Yannick Jadot",
+   "secondRoundChoice": "Abstention",
+   "percentage": 25
+  },
+  {
+   "surveyId": "20220421_0422_elb",
+   "pollster": "Elabe",
+   "start": "21 avril 2022",
+   "end": "22 avril 2022",
+   "firstRoundCandidate": "Emmanuel Macron",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 97
+  },
+  {
+   "surveyId": "20220421_0422_elb",
+   "pollster": "Elabe",
+   "start": "21 avril 2022",
+   "end": "22 avril 2022",
+   "firstRoundCandidate": "Emmanuel Macron",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 2
+  },
+  {
+   "surveyId": "20220421_0422_elb",
+   "pollster": "Elabe",
+   "start": "21 avril 2022",
+   "end": "22 avril 2022",
+   "firstRoundCandidate": "Emmanuel Macron",
+   "secondRoundChoice": "Abstention",
+   "percentage": 1
+  },
+  {
+   "surveyId": "20220421_0422_elb",
+   "pollster": "Elabe",
+   "start": "21 avril 2022",
+   "end": "22 avril 2022",
+   "firstRoundCandidate": "Valérie Pécresse",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 42
+  },
+  {
+   "surveyId": "20220421_0422_elb",
+   "pollster": "Elabe",
+   "start": "21 avril 2022",
+   "end": "22 avril 2022",
+   "firstRoundCandidate": "Valérie Pécresse",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 29
+  },
+  {
+   "surveyId": "20220421_0422_elb",
+   "pollster": "Elabe",
+   "start": "21 avril 2022",
+   "end": "22 avril 2022",
+   "firstRoundCandidate": "Valérie Pécresse",
+   "secondRoundChoice": "Abstention",
+   "percentage": 29
+  },
+  {
+   "surveyId": "20220421_0422_elb",
+   "pollster": "Elabe",
+   "start": "21 avril 2022",
+   "end": "22 avril 2022",
+   "firstRoundCandidate": "Marine Le Pen",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 4
+  },
+  {
+   "surveyId": "20220421_0422_elb",
+   "pollster": "Elabe",
+   "start": "21 avril 2022",
+   "end": "22 avril 2022",
+   "firstRoundCandidate": "Marine Le Pen",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 95
+  },
+  {
+   "surveyId": "20220421_0422_elb",
+   "pollster": "Elabe",
+   "start": "21 avril 2022",
+   "end": "22 avril 2022",
+   "firstRoundCandidate": "Marine Le Pen",
+   "secondRoundChoice": "Abstention",
+   "percentage": 1
+  },
+  {
+   "surveyId": "20220421_0422_elb",
+   "pollster": "Elabe",
+   "start": "21 avril 2022",
+   "end": "22 avril 2022",
+   "firstRoundCandidate": "Eric Zemmour",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 14
+  },
+  {
+   "surveyId": "20220421_0422_elb",
+   "pollster": "Elabe",
+   "start": "21 avril 2022",
+   "end": "22 avril 2022",
+   "firstRoundCandidate": "Eric Zemmour",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 82
+  },
+  {
+   "surveyId": "20220421_0422_elb",
+   "pollster": "Elabe",
+   "start": "21 avril 2022",
+   "end": "22 avril 2022",
+   "firstRoundCandidate": "Eric Zemmour",
+   "secondRoundChoice": "Abstention",
+   "percentage": 5
+  },
+  {
+   "surveyId": "20220421_0422_clu",
+   "pollster": "Cluster17",
+   "start": "21 avril 2022",
+   "end": "22 avril 2022",
+   "firstRoundCandidate": "Jean-Luc Mélenchon",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 33
+  },
+  {
+   "surveyId": "20220421_0422_clu",
+   "pollster": "Cluster17",
+   "start": "21 avril 2022",
+   "end": "22 avril 2022",
+   "firstRoundCandidate": "Jean-Luc Mélenchon",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 17
+  },
+  {
+   "surveyId": "20220421_0422_clu",
+   "pollster": "Cluster17",
+   "start": "21 avril 2022",
+   "end": "22 avril 2022",
+   "firstRoundCandidate": "Jean-Luc Mélenchon",
+   "secondRoundChoice": "Abstention",
+   "percentage": 50
+  },
+  {
+   "surveyId": "20220421_0422_clu",
+   "pollster": "Cluster17",
+   "start": "21 avril 2022",
+   "end": "22 avril 2022",
+   "firstRoundCandidate": "Yannick Jadot",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 71
+  },
+  {
+   "surveyId": "20220421_0422_clu",
+   "pollster": "Cluster17",
+   "start": "21 avril 2022",
+   "end": "22 avril 2022",
+   "firstRoundCandidate": "Yannick Jadot",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 3
+  },
+  {
+   "surveyId": "20220421_0422_clu",
+   "pollster": "Cluster17",
+   "start": "21 avril 2022",
+   "end": "22 avril 2022",
+   "firstRoundCandidate": "Yannick Jadot",
+   "secondRoundChoice": "Abstention",
+   "percentage": 26
+  },
+  {
+   "surveyId": "20220421_0422_clu",
+   "pollster": "Cluster17",
+   "start": "21 avril 2022",
+   "end": "22 avril 2022",
+   "firstRoundCandidate": "Emmanuel Macron",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 96
+  },
+  {
+   "surveyId": "20220421_0422_clu",
+   "pollster": "Cluster17",
+   "start": "21 avril 2022",
+   "end": "22 avril 2022",
+   "firstRoundCandidate": "Emmanuel Macron",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 2
+  },
+  {
+   "surveyId": "20220421_0422_clu",
+   "pollster": "Cluster17",
+   "start": "21 avril 2022",
+   "end": "22 avril 2022",
+   "firstRoundCandidate": "Emmanuel Macron",
+   "secondRoundChoice": "Abstention",
+   "percentage": 2
+  },
+  {
+   "surveyId": "20220421_0422_clu",
+   "pollster": "Cluster17",
+   "start": "21 avril 2022",
+   "end": "22 avril 2022",
+   "firstRoundCandidate": "Valérie Pécresse",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 51
+  },
+  {
+   "surveyId": "20220421_0422_clu",
+   "pollster": "Cluster17",
+   "start": "21 avril 2022",
+   "end": "22 avril 2022",
+   "firstRoundCandidate": "Valérie Pécresse",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 17
+  },
+  {
+   "surveyId": "20220421_0422_clu",
+   "pollster": "Cluster17",
+   "start": "21 avril 2022",
+   "end": "22 avril 2022",
+   "firstRoundCandidate": "Valérie Pécresse",
+   "secondRoundChoice": "Abstention",
+   "percentage": 32
+  },
+  {
+   "surveyId": "20220421_0422_clu",
+   "pollster": "Cluster17",
+   "start": "21 avril 2022",
+   "end": "22 avril 2022",
+   "firstRoundCandidate": "Marine Le Pen",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 2
+  },
+  {
+   "surveyId": "20220421_0422_clu",
+   "pollster": "Cluster17",
+   "start": "21 avril 2022",
+   "end": "22 avril 2022",
+   "firstRoundCandidate": "Marine Le Pen",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 88
+  },
+  {
+   "surveyId": "20220421_0422_clu",
+   "pollster": "Cluster17",
+   "start": "21 avril 2022",
+   "end": "22 avril 2022",
+   "firstRoundCandidate": "Marine Le Pen",
+   "secondRoundChoice": "Abstention",
+   "percentage": 9
+  },
+  {
+   "surveyId": "20220421_0422_clu",
+   "pollster": "Cluster17",
+   "start": "21 avril 2022",
+   "end": "22 avril 2022",
+   "firstRoundCandidate": "Eric Zemmour",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 7
+  },
+  {
+   "surveyId": "20220421_0422_clu",
+   "pollster": "Cluster17",
+   "start": "21 avril 2022",
+   "end": "22 avril 2022",
+   "firstRoundCandidate": "Eric Zemmour",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 79
+  },
+  {
+   "surveyId": "20220421_0422_clu",
+   "pollster": "Cluster17",
+   "start": "21 avril 2022",
+   "end": "22 avril 2022",
+   "firstRoundCandidate": "Eric Zemmour",
+   "secondRoundChoice": "Abstention",
+   "percentage": 14
+  },
+  {
+   "surveyId": "20220421_0421_odx",
+   "pollster": "Odoxa",
+   "start": "21 avril 2022",
+   "end": "21 avril 2022",
+   "firstRoundCandidate": "Jean-Luc Mélenchon",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 43
+  },
+  {
+   "surveyId": "20220421_0421_odx",
+   "pollster": "Odoxa",
+   "start": "21 avril 2022",
+   "end": "21 avril 2022",
+   "firstRoundCandidate": "Jean-Luc Mélenchon",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 24
+  },
+  {
+   "surveyId": "20220421_0421_odx",
+   "pollster": "Odoxa",
+   "start": "21 avril 2022",
+   "end": "21 avril 2022",
+   "firstRoundCandidate": "Jean-Luc Mélenchon",
+   "secondRoundChoice": "Abstention",
+   "percentage": 33
+  },
+  {
+   "surveyId": "20220421_0421_odx",
+   "pollster": "Odoxa",
+   "start": "21 avril 2022",
+   "end": "21 avril 2022",
+   "firstRoundCandidate": "Emmanuel Macron",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 97
+  },
+  {
+   "surveyId": "20220421_0421_odx",
+   "pollster": "Odoxa",
+   "start": "21 avril 2022",
+   "end": "21 avril 2022",
+   "firstRoundCandidate": "Emmanuel Macron",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 1
+  },
+  {
+   "surveyId": "20220421_0421_odx",
+   "pollster": "Odoxa",
+   "start": "21 avril 2022",
+   "end": "21 avril 2022",
+   "firstRoundCandidate": "Emmanuel Macron",
+   "secondRoundChoice": "Abstention",
+   "percentage": 2
+  },
+  {
+   "surveyId": "20220421_0421_odx",
+   "pollster": "Odoxa",
+   "start": "21 avril 2022",
+   "end": "21 avril 2022",
+   "firstRoundCandidate": "Valérie Pécresse",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 46
+  },
+  {
+   "surveyId": "20220421_0421_odx",
+   "pollster": "Odoxa",
+   "start": "21 avril 2022",
+   "end": "21 avril 2022",
+   "firstRoundCandidate": "Valérie Pécresse",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 31
+  },
+  {
+   "surveyId": "20220421_0421_odx",
+   "pollster": "Odoxa",
+   "start": "21 avril 2022",
+   "end": "21 avril 2022",
+   "firstRoundCandidate": "Valérie Pécresse",
+   "secondRoundChoice": "Abstention",
+   "percentage": 23
+  },
+  {
+   "surveyId": "20220421_0421_odx",
+   "pollster": "Odoxa",
+   "start": "21 avril 2022",
+   "end": "21 avril 2022",
+   "firstRoundCandidate": "Marine Le Pen",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 4
+  },
+  {
+   "surveyId": "20220421_0421_odx",
+   "pollster": "Odoxa",
+   "start": "21 avril 2022",
+   "end": "21 avril 2022",
+   "firstRoundCandidate": "Marine Le Pen",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 93
+  },
+  {
+   "surveyId": "20220421_0421_odx",
+   "pollster": "Odoxa",
+   "start": "21 avril 2022",
+   "end": "21 avril 2022",
+   "firstRoundCandidate": "Marine Le Pen",
+   "secondRoundChoice": "Abstention",
+   "percentage": 3
+  },
+  {
+   "surveyId": "20220421_0421_odx",
+   "pollster": "Odoxa",
+   "start": "21 avril 2022",
+   "end": "21 avril 2022",
+   "firstRoundCandidate": "Eric Zemmour",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 13
+  },
+  {
+   "surveyId": "20220421_0421_odx",
+   "pollster": "Odoxa",
+   "start": "21 avril 2022",
+   "end": "21 avril 2022",
+   "firstRoundCandidate": "Eric Zemmour",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 81
+  },
+  {
+   "surveyId": "20220421_0421_odx",
+   "pollster": "Odoxa",
+   "start": "21 avril 2022",
+   "end": "21 avril 2022",
+   "firstRoundCandidate": "Eric Zemmour",
+   "secondRoundChoice": "Abstention",
+   "percentage": 6
+  },
+  {
+   "surveyId": "20220421_0421_ips",
+   "pollster": "Ipsos",
+   "start": "21 avril 2022",
+   "end": "21 avril 2022",
+   "firstRoundCandidate": "Jean-Luc Mélenchon",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 34
+  },
+  {
+   "surveyId": "20220421_0421_ips",
+   "pollster": "Ipsos",
+   "start": "21 avril 2022",
+   "end": "21 avril 2022",
+   "firstRoundCandidate": "Jean-Luc Mélenchon",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 18
+  },
+  {
+   "surveyId": "20220421_0421_ips",
+   "pollster": "Ipsos",
+   "start": "21 avril 2022",
+   "end": "21 avril 2022",
+   "firstRoundCandidate": "Jean-Luc Mélenchon",
+   "secondRoundChoice": "Abstention",
+   "percentage": 48
+  },
+  {
+   "surveyId": "20220421_0421_ips",
+   "pollster": "Ipsos",
+   "start": "21 avril 2022",
+   "end": "21 avril 2022",
+   "firstRoundCandidate": "Yannick Jadot",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 65
+  },
+  {
+   "surveyId": "20220421_0421_ips",
+   "pollster": "Ipsos",
+   "start": "21 avril 2022",
+   "end": "21 avril 2022",
+   "firstRoundCandidate": "Yannick Jadot",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 5
+  },
+  {
+   "surveyId": "20220421_0421_ips",
+   "pollster": "Ipsos",
+   "start": "21 avril 2022",
+   "end": "21 avril 2022",
+   "firstRoundCandidate": "Yannick Jadot",
+   "secondRoundChoice": "Abstention",
+   "percentage": 30
+  },
+  {
+   "surveyId": "20220421_0421_ips",
+   "pollster": "Ipsos",
+   "start": "21 avril 2022",
+   "end": "21 avril 2022",
+   "firstRoundCandidate": "Valérie Pécresse",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 49
+  },
+  {
+   "surveyId": "20220421_0421_ips",
+   "pollster": "Ipsos",
+   "start": "21 avril 2022",
+   "end": "21 avril 2022",
+   "firstRoundCandidate": "Valérie Pécresse",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 13
+  },
+  {
+   "surveyId": "20220421_0421_ips",
+   "pollster": "Ipsos",
+   "start": "21 avril 2022",
+   "end": "21 avril 2022",
+   "firstRoundCandidate": "Valérie Pécresse",
+   "secondRoundChoice": "Abstention",
+   "percentage": 38
+  },
+  {
+   "surveyId": "20220421_0421_ips",
+   "pollster": "Ipsos",
+   "start": "21 avril 2022",
+   "end": "21 avril 2022",
+   "firstRoundCandidate": "Eric Zemmour",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 11
+  },
+  {
+   "surveyId": "20220421_0421_ips",
+   "pollster": "Ipsos",
+   "start": "21 avril 2022",
+   "end": "21 avril 2022",
+   "firstRoundCandidate": "Eric Zemmour",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 72
+  },
+  {
+   "surveyId": "20220421_0421_ips",
+   "pollster": "Ipsos",
+   "start": "21 avril 2022",
+   "end": "21 avril 2022",
+   "firstRoundCandidate": "Eric Zemmour",
+   "secondRoundChoice": "Abstention",
+   "percentage": 17
+  },
+  {
+   "surveyId": "20220420_0422r_ow",
+   "pollster": "Opinion Way",
+   "start": "20 avril 2022",
+   "end": "22 avril 2022",
+   "firstRoundCandidate": "Jean-Luc Mélenchon",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 54
+  },
+  {
+   "surveyId": "20220420_0422r_ow",
+   "pollster": "Opinion Way",
+   "start": "20 avril 2022",
+   "end": "22 avril 2022",
+   "firstRoundCandidate": "Jean-Luc Mélenchon",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 23
+  },
+  {
+   "surveyId": "20220420_0422r_ow",
+   "pollster": "Opinion Way",
+   "start": "20 avril 2022",
+   "end": "22 avril 2022",
+   "firstRoundCandidate": "Jean-Luc Mélenchon",
+   "secondRoundChoice": "Abstention",
+   "percentage": 23
+  },
+  {
+   "surveyId": "20220420_0422r_ow",
+   "pollster": "Opinion Way",
+   "start": "20 avril 2022",
+   "end": "22 avril 2022",
+   "firstRoundCandidate": "Yannick Jadot",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 80
+  },
+  {
+   "surveyId": "20220420_0422r_ow",
+   "pollster": "Opinion Way",
+   "start": "20 avril 2022",
+   "end": "22 avril 2022",
+   "firstRoundCandidate": "Yannick Jadot",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 10
+  },
+  {
+   "surveyId": "20220420_0422r_ow",
+   "pollster": "Opinion Way",
+   "start": "20 avril 2022",
+   "end": "22 avril 2022",
+   "firstRoundCandidate": "Yannick Jadot",
+   "secondRoundChoice": "Abstention",
+   "percentage": 10
+  },
+  {
+   "surveyId": "20220420_0422r_ow",
+   "pollster": "Opinion Way",
+   "start": "20 avril 2022",
+   "end": "22 avril 2022",
+   "firstRoundCandidate": "Valérie Pécresse",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 65
+  },
+  {
+   "surveyId": "20220420_0422r_ow",
+   "pollster": "Opinion Way",
+   "start": "20 avril 2022",
+   "end": "22 avril 2022",
+   "firstRoundCandidate": "Valérie Pécresse",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 20
+  },
+  {
+   "surveyId": "20220420_0422r_ow",
+   "pollster": "Opinion Way",
+   "start": "20 avril 2022",
+   "end": "22 avril 2022",
+   "firstRoundCandidate": "Valérie Pécresse",
+   "secondRoundChoice": "Abstention",
+   "percentage": 15
+  },
+  {
+   "surveyId": "20220420_0422r_ow",
+   "pollster": "Opinion Way",
+   "start": "20 avril 2022",
+   "end": "22 avril 2022",
+   "firstRoundCandidate": "Eric Zemmour",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 6
+  },
+  {
+   "surveyId": "20220420_0422r_ow",
+   "pollster": "Opinion Way",
+   "start": "20 avril 2022",
+   "end": "22 avril 2022",
+   "firstRoundCandidate": "Eric Zemmour",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 88
+  },
+  {
+   "surveyId": "20220420_0422r_ow",
+   "pollster": "Opinion Way",
+   "start": "20 avril 2022",
+   "end": "22 avril 2022",
+   "firstRoundCandidate": "Eric Zemmour",
+   "secondRoundChoice": "Abstention",
+   "percentage": 6
+  },
+  {
+   "surveyId": "20220420_0422r_ow",
+   "pollster": "Opinion Way",
+   "start": "20 avril 2022",
+   "end": "22 avril 2022",
+   "firstRoundCandidate": "Abstention",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 25
+  },
+  {
+   "surveyId": "20220420_0422r_ow",
+   "pollster": "Opinion Way",
+   "start": "20 avril 2022",
+   "end": "22 avril 2022",
+   "firstRoundCandidate": "Abstention",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 21
+  },
+  {
+   "surveyId": "20220420_0422r_ow",
+   "pollster": "Opinion Way",
+   "start": "20 avril 2022",
+   "end": "22 avril 2022",
+   "firstRoundCandidate": "Abstention",
+   "secondRoundChoice": "Abstention",
+   "percentage": 54
+  },
+  {
+   "surveyId": "20220420_0421r_ow",
+   "pollster": "Opinion Way",
+   "start": "20 avril 2022",
+   "end": "21 avril 2022",
+   "firstRoundCandidate": "Jean-Luc Mélenchon",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 47
+  },
+  {
+   "surveyId": "20220420_0421r_ow",
+   "pollster": "Opinion Way",
+   "start": "20 avril 2022",
+   "end": "21 avril 2022",
+   "firstRoundCandidate": "Jean-Luc Mélenchon",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 27
+  },
+  {
+   "surveyId": "20220420_0421r_ow",
+   "pollster": "Opinion Way",
+   "start": "20 avril 2022",
+   "end": "21 avril 2022",
+   "firstRoundCandidate": "Jean-Luc Mélenchon",
+   "secondRoundChoice": "Abstention",
+   "percentage": 26
+  },
+  {
+   "surveyId": "20220420_0421r_ow",
+   "pollster": "Opinion Way",
+   "start": "20 avril 2022",
+   "end": "21 avril 2022",
+   "firstRoundCandidate": "Yannick Jadot",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 84
+  },
+  {
+   "surveyId": "20220420_0421r_ow",
+   "pollster": "Opinion Way",
+   "start": "20 avril 2022",
+   "end": "21 avril 2022",
+   "firstRoundCandidate": "Yannick Jadot",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 9
+  },
+  {
+   "surveyId": "20220420_0421r_ow",
+   "pollster": "Opinion Way",
+   "start": "20 avril 2022",
+   "end": "21 avril 2022",
+   "firstRoundCandidate": "Yannick Jadot",
+   "secondRoundChoice": "Abstention",
+   "percentage": 7
+  },
+  {
+   "surveyId": "20220420_0421r_ow",
+   "pollster": "Opinion Way",
+   "start": "20 avril 2022",
+   "end": "21 avril 2022",
+   "firstRoundCandidate": "Valérie Pécresse",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 64
+  },
+  {
+   "surveyId": "20220420_0421r_ow",
+   "pollster": "Opinion Way",
+   "start": "20 avril 2022",
+   "end": "21 avril 2022",
+   "firstRoundCandidate": "Valérie Pécresse",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 24
+  },
+  {
+   "surveyId": "20220420_0421r_ow",
+   "pollster": "Opinion Way",
+   "start": "20 avril 2022",
+   "end": "21 avril 2022",
+   "firstRoundCandidate": "Valérie Pécresse",
+   "secondRoundChoice": "Abstention",
+   "percentage": 12
+  },
+  {
+   "surveyId": "20220420_0421r_ow",
+   "pollster": "Opinion Way",
+   "start": "20 avril 2022",
+   "end": "21 avril 2022",
+   "firstRoundCandidate": "Eric Zemmour",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 7
+  },
+  {
+   "surveyId": "20220420_0421r_ow",
+   "pollster": "Opinion Way",
+   "start": "20 avril 2022",
+   "end": "21 avril 2022",
+   "firstRoundCandidate": "Eric Zemmour",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 88
+  },
+  {
+   "surveyId": "20220420_0421r_ow",
+   "pollster": "Opinion Way",
+   "start": "20 avril 2022",
+   "end": "21 avril 2022",
+   "firstRoundCandidate": "Eric Zemmour",
+   "secondRoundChoice": "Abstention",
+   "percentage": 5
+  },
+  {
+   "surveyId": "20220420_0421r_ow",
+   "pollster": "Opinion Way",
+   "start": "20 avril 2022",
+   "end": "21 avril 2022",
+   "firstRoundCandidate": "Abstention",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 27
+  },
+  {
+   "surveyId": "20220420_0421r_ow",
+   "pollster": "Opinion Way",
+   "start": "20 avril 2022",
+   "end": "21 avril 2022",
+   "firstRoundCandidate": "Abstention",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 23
+  },
+  {
+   "surveyId": "20220420_0421r_ow",
+   "pollster": "Opinion Way",
+   "start": "20 avril 2022",
+   "end": "21 avril 2022",
+   "firstRoundCandidate": "Abstention",
+   "secondRoundChoice": "Abstention",
+   "percentage": 50
+  },
+  {
+   "surveyId": "20220419_0420_clu",
+   "pollster": "Cluster17",
+   "start": "19 avril 2022",
+   "end": "20 avril 2022",
+   "firstRoundCandidate": "Jean-Luc Mélenchon",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 30
+  },
+  {
+   "surveyId": "20220419_0420_clu",
+   "pollster": "Cluster17",
+   "start": "19 avril 2022",
+   "end": "20 avril 2022",
+   "firstRoundCandidate": "Jean-Luc Mélenchon",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 19
+  },
+  {
+   "surveyId": "20220419_0420_clu",
+   "pollster": "Cluster17",
+   "start": "19 avril 2022",
+   "end": "20 avril 2022",
+   "firstRoundCandidate": "Jean-Luc Mélenchon",
+   "secondRoundChoice": "Abstention",
+   "percentage": 51
+  },
+  {
+   "surveyId": "20220419_0420_clu",
+   "pollster": "Cluster17",
+   "start": "19 avril 2022",
+   "end": "20 avril 2022",
+   "firstRoundCandidate": "Yannick Jadot",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 66
+  },
+  {
+   "surveyId": "20220419_0420_clu",
+   "pollster": "Cluster17",
+   "start": "19 avril 2022",
+   "end": "20 avril 2022",
+   "firstRoundCandidate": "Yannick Jadot",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 7
+  },
+  {
+   "surveyId": "20220419_0420_clu",
+   "pollster": "Cluster17",
+   "start": "19 avril 2022",
+   "end": "20 avril 2022",
+   "firstRoundCandidate": "Yannick Jadot",
+   "secondRoundChoice": "Abstention",
+   "percentage": 27
+  },
+  {
+   "surveyId": "20220419_0420_clu",
+   "pollster": "Cluster17",
+   "start": "19 avril 2022",
+   "end": "20 avril 2022",
+   "firstRoundCandidate": "Emmanuel Macron",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 92
+  },
+  {
+   "surveyId": "20220419_0420_clu",
+   "pollster": "Cluster17",
+   "start": "19 avril 2022",
+   "end": "20 avril 2022",
+   "firstRoundCandidate": "Emmanuel Macron",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 1
+  },
+  {
+   "surveyId": "20220419_0420_clu",
+   "pollster": "Cluster17",
+   "start": "19 avril 2022",
+   "end": "20 avril 2022",
+   "firstRoundCandidate": "Emmanuel Macron",
+   "secondRoundChoice": "Abstention",
+   "percentage": 7
+  },
+  {
+   "surveyId": "20220419_0420_clu",
+   "pollster": "Cluster17",
+   "start": "19 avril 2022",
+   "end": "20 avril 2022",
+   "firstRoundCandidate": "Valérie Pécresse",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 37
+  },
+  {
+   "surveyId": "20220419_0420_clu",
+   "pollster": "Cluster17",
+   "start": "19 avril 2022",
+   "end": "20 avril 2022",
+   "firstRoundCandidate": "Valérie Pécresse",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 23
+  },
+  {
+   "surveyId": "20220419_0420_clu",
+   "pollster": "Cluster17",
+   "start": "19 avril 2022",
+   "end": "20 avril 2022",
+   "firstRoundCandidate": "Valérie Pécresse",
+   "secondRoundChoice": "Abstention",
+   "percentage": 40
+  },
+  {
+   "surveyId": "20220419_0420_clu",
+   "pollster": "Cluster17",
+   "start": "19 avril 2022",
+   "end": "20 avril 2022",
+   "firstRoundCandidate": "Marine Le Pen",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 1
+  },
+  {
+   "surveyId": "20220419_0420_clu",
+   "pollster": "Cluster17",
+   "start": "19 avril 2022",
+   "end": "20 avril 2022",
+   "firstRoundCandidate": "Marine Le Pen",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 92
+  },
+  {
+   "surveyId": "20220419_0420_clu",
+   "pollster": "Cluster17",
+   "start": "19 avril 2022",
+   "end": "20 avril 2022",
+   "firstRoundCandidate": "Marine Le Pen",
+   "secondRoundChoice": "Abstention",
+   "percentage": 7
+  },
+  {
+   "surveyId": "20220419_0420_clu",
+   "pollster": "Cluster17",
+   "start": "19 avril 2022",
+   "end": "20 avril 2022",
+   "firstRoundCandidate": "Eric Zemmour",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 6
+  },
+  {
+   "surveyId": "20220419_0420_clu",
+   "pollster": "Cluster17",
+   "start": "19 avril 2022",
+   "end": "20 avril 2022",
+   "firstRoundCandidate": "Eric Zemmour",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 78
+  },
+  {
+   "surveyId": "20220419_0420_clu",
+   "pollster": "Cluster17",
+   "start": "19 avril 2022",
+   "end": "20 avril 2022",
+   "firstRoundCandidate": "Eric Zemmour",
+   "secondRoundChoice": "Abstention",
+   "percentage": 16
+  },
+  {
+   "surveyId": "20220418_0420r_ips",
+   "pollster": "Ipsos",
+   "start": "18 avril 2022",
+   "end": "20 avril 2022",
+   "firstRoundCandidate": "Jean-Luc Mélenchon",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 39
+  },
+  {
+   "surveyId": "20220418_0420r_ips",
+   "pollster": "Ipsos",
+   "start": "18 avril 2022",
+   "end": "20 avril 2022",
+   "firstRoundCandidate": "Jean-Luc Mélenchon",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 17
+  },
+  {
+   "surveyId": "20220418_0420r_ips",
+   "pollster": "Ipsos",
+   "start": "18 avril 2022",
+   "end": "20 avril 2022",
+   "firstRoundCandidate": "Jean-Luc Mélenchon",
+   "secondRoundChoice": "Abstention",
+   "percentage": 44
+  },
+  {
+   "surveyId": "20220418_0420r_ips",
+   "pollster": "Ipsos",
+   "start": "18 avril 2022",
+   "end": "20 avril 2022",
+   "firstRoundCandidate": "Yannick Jadot",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 59
+  },
+  {
+   "surveyId": "20220418_0420r_ips",
+   "pollster": "Ipsos",
+   "start": "18 avril 2022",
+   "end": "20 avril 2022",
+   "firstRoundCandidate": "Yannick Jadot",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 9
+  },
+  {
+   "surveyId": "20220418_0420r_ips",
+   "pollster": "Ipsos",
+   "start": "18 avril 2022",
+   "end": "20 avril 2022",
+   "firstRoundCandidate": "Yannick Jadot",
+   "secondRoundChoice": "Abstention",
+   "percentage": 32
+  },
+  {
+   "surveyId": "20220418_0420r_ips",
+   "pollster": "Ipsos",
+   "start": "18 avril 2022",
+   "end": "20 avril 2022",
+   "firstRoundCandidate": "Valérie Pécresse",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 40
+  },
+  {
+   "surveyId": "20220418_0420r_ips",
+   "pollster": "Ipsos",
+   "start": "18 avril 2022",
+   "end": "20 avril 2022",
+   "firstRoundCandidate": "Valérie Pécresse",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 25
+  },
+  {
+   "surveyId": "20220418_0420r_ips",
+   "pollster": "Ipsos",
+   "start": "18 avril 2022",
+   "end": "20 avril 2022",
+   "firstRoundCandidate": "Valérie Pécresse",
+   "secondRoundChoice": "Abstention",
+   "percentage": 35
+  },
+  {
+   "surveyId": "20220418_0420r_ips",
+   "pollster": "Ipsos",
+   "start": "18 avril 2022",
+   "end": "20 avril 2022",
+   "firstRoundCandidate": "Eric Zemmour",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 7
+  },
+  {
+   "surveyId": "20220418_0420r_ips",
+   "pollster": "Ipsos",
+   "start": "18 avril 2022",
+   "end": "20 avril 2022",
+   "firstRoundCandidate": "Eric Zemmour",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 78
+  },
+  {
+   "surveyId": "20220418_0420r_ips",
+   "pollster": "Ipsos",
+   "start": "18 avril 2022",
+   "end": "20 avril 2022",
+   "firstRoundCandidate": "Eric Zemmour",
+   "secondRoundChoice": "Abstention",
+   "percentage": 15
+  },
+  {
+   "surveyId": "20220418_0419_elb",
+   "pollster": "Elabe",
+   "start": "18 avril 2022",
+   "end": "19 avril 2022",
+   "firstRoundCandidate": "Jean-Luc Mélenchon",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 42
+  },
+  {
+   "surveyId": "20220418_0419_elb",
+   "pollster": "Elabe",
+   "start": "18 avril 2022",
+   "end": "19 avril 2022",
+   "firstRoundCandidate": "Jean-Luc Mélenchon",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 25
+  },
+  {
+   "surveyId": "20220418_0419_elb",
+   "pollster": "Elabe",
+   "start": "18 avril 2022",
+   "end": "19 avril 2022",
+   "firstRoundCandidate": "Jean-Luc Mélenchon",
+   "secondRoundChoice": "Abstention",
+   "percentage": 33
+  },
+  {
+   "surveyId": "20220418_0419_elb",
+   "pollster": "Elabe",
+   "start": "18 avril 2022",
+   "end": "19 avril 2022",
+   "firstRoundCandidate": "Emmanuel Macron",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 99
+  },
+  {
+   "surveyId": "20220418_0419_elb",
+   "pollster": "Elabe",
+   "start": "18 avril 2022",
+   "end": "19 avril 2022",
+   "firstRoundCandidate": "Emmanuel Macron",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 1
+  },
+  {
+   "surveyId": "20220418_0419_elb",
+   "pollster": "Elabe",
+   "start": "18 avril 2022",
+   "end": "19 avril 2022",
+   "firstRoundCandidate": "Emmanuel Macron",
+   "secondRoundChoice": "Abstention",
+   "percentage": 0
+  },
+  {
+   "surveyId": "20220418_0419_elb",
+   "pollster": "Elabe",
+   "start": "18 avril 2022",
+   "end": "19 avril 2022",
+   "firstRoundCandidate": "Valérie Pécresse",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 47
+  },
+  {
+   "surveyId": "20220418_0419_elb",
+   "pollster": "Elabe",
+   "start": "18 avril 2022",
+   "end": "19 avril 2022",
+   "firstRoundCandidate": "Valérie Pécresse",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 28
+  },
+  {
+   "surveyId": "20220418_0419_elb",
+   "pollster": "Elabe",
+   "start": "18 avril 2022",
+   "end": "19 avril 2022",
+   "firstRoundCandidate": "Valérie Pécresse",
+   "secondRoundChoice": "Abstention",
+   "percentage": 25
+  },
+  {
+   "surveyId": "20220418_0419_elb",
+   "pollster": "Elabe",
+   "start": "18 avril 2022",
+   "end": "19 avril 2022",
+   "firstRoundCandidate": "Marine Le Pen",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 0
+  },
+  {
+   "surveyId": "20220418_0419_elb",
+   "pollster": "Elabe",
+   "start": "18 avril 2022",
+   "end": "19 avril 2022",
+   "firstRoundCandidate": "Marine Le Pen",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 98
+  },
+  {
+   "surveyId": "20220418_0419_elb",
+   "pollster": "Elabe",
+   "start": "18 avril 2022",
+   "end": "19 avril 2022",
+   "firstRoundCandidate": "Marine Le Pen",
+   "secondRoundChoice": "Abstention",
+   "percentage": 2
+  },
+  {
+   "surveyId": "20220418_0419_elb",
+   "pollster": "Elabe",
+   "start": "18 avril 2022",
+   "end": "19 avril 2022",
+   "firstRoundCandidate": "Eric Zemmour",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 8
+  },
+  {
+   "surveyId": "20220418_0419_elb",
+   "pollster": "Elabe",
+   "start": "18 avril 2022",
+   "end": "19 avril 2022",
+   "firstRoundCandidate": "Eric Zemmour",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 86
+  },
+  {
+   "surveyId": "20220418_0419_elb",
+   "pollster": "Elabe",
+   "start": "18 avril 2022",
+   "end": "19 avril 2022",
+   "firstRoundCandidate": "Eric Zemmour",
+   "secondRoundChoice": "Abstention",
+   "percentage": 6
+  },
+  {
+   "surveyId": "20220417_0420r_ow",
+   "pollster": "Opinion Way",
+   "start": "17 avril 2022",
+   "end": "20 avril 2022",
+   "firstRoundCandidate": "Jean-Luc Mélenchon",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 44
+  },
+  {
+   "surveyId": "20220417_0420r_ow",
+   "pollster": "Opinion Way",
+   "start": "17 avril 2022",
+   "end": "20 avril 2022",
+   "firstRoundCandidate": "Jean-Luc Mélenchon",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 26
+  },
+  {
+   "surveyId": "20220417_0420r_ow",
+   "pollster": "Opinion Way",
+   "start": "17 avril 2022",
+   "end": "20 avril 2022",
+   "firstRoundCandidate": "Jean-Luc Mélenchon",
+   "secondRoundChoice": "Abstention",
+   "percentage": 30
+  },
+  {
+   "surveyId": "20220417_0420r_ow",
+   "pollster": "Opinion Way",
+   "start": "17 avril 2022",
+   "end": "20 avril 2022",
+   "firstRoundCandidate": "Yannick Jadot",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 81
+  },
+  {
+   "surveyId": "20220417_0420r_ow",
+   "pollster": "Opinion Way",
+   "start": "17 avril 2022",
+   "end": "20 avril 2022",
+   "firstRoundCandidate": "Yannick Jadot",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 9
+  },
+  {
+   "surveyId": "20220417_0420r_ow",
+   "pollster": "Opinion Way",
+   "start": "17 avril 2022",
+   "end": "20 avril 2022",
+   "firstRoundCandidate": "Yannick Jadot",
+   "secondRoundChoice": "Abstention",
+   "percentage": 10
+  },
+  {
+   "surveyId": "20220417_0420r_ow",
+   "pollster": "Opinion Way",
+   "start": "17 avril 2022",
+   "end": "20 avril 2022",
+   "firstRoundCandidate": "Valérie Pécresse",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 56
+  },
+  {
+   "surveyId": "20220417_0420r_ow",
+   "pollster": "Opinion Way",
+   "start": "17 avril 2022",
+   "end": "20 avril 2022",
+   "firstRoundCandidate": "Valérie Pécresse",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 26
+  },
+  {
+   "surveyId": "20220417_0420r_ow",
+   "pollster": "Opinion Way",
+   "start": "17 avril 2022",
+   "end": "20 avril 2022",
+   "firstRoundCandidate": "Valérie Pécresse",
+   "secondRoundChoice": "Abstention",
+   "percentage": 18
+  },
+  {
+   "surveyId": "20220417_0420r_ow",
+   "pollster": "Opinion Way",
+   "start": "17 avril 2022",
+   "end": "20 avril 2022",
+   "firstRoundCandidate": "Eric Zemmour",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 8
+  },
+  {
+   "surveyId": "20220417_0420r_ow",
+   "pollster": "Opinion Way",
+   "start": "17 avril 2022",
+   "end": "20 avril 2022",
+   "firstRoundCandidate": "Eric Zemmour",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 85
+  },
+  {
+   "surveyId": "20220417_0420r_ow",
+   "pollster": "Opinion Way",
+   "start": "17 avril 2022",
+   "end": "20 avril 2022",
+   "firstRoundCandidate": "Eric Zemmour",
+   "secondRoundChoice": "Abstention",
+   "percentage": 7
+  },
+  {
+   "surveyId": "20220417_0420r_ow",
+   "pollster": "Opinion Way",
+   "start": "17 avril 2022",
+   "end": "20 avril 2022",
+   "firstRoundCandidate": "Abstention",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 32
+  },
+  {
+   "surveyId": "20220417_0420r_ow",
+   "pollster": "Opinion Way",
+   "start": "17 avril 2022",
+   "end": "20 avril 2022",
+   "firstRoundCandidate": "Abstention",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 23
+  },
+  {
+   "surveyId": "20220417_0420r_ow",
+   "pollster": "Opinion Way",
+   "start": "17 avril 2022",
+   "end": "20 avril 2022",
+   "firstRoundCandidate": "Abstention",
+   "secondRoundChoice": "Abstention",
+   "percentage": 45
+  },
+  {
+   "surveyId": "20220417_0419r_ips",
+   "pollster": "Ipsos",
+   "start": "17 avril 2022",
+   "end": "19 avril 2022",
+   "firstRoundCandidate": "Jean-Luc Mélenchon",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 39
+  },
+  {
+   "surveyId": "20220417_0419r_ips",
+   "pollster": "Ipsos",
+   "start": "17 avril 2022",
+   "end": "19 avril 2022",
+   "firstRoundCandidate": "Jean-Luc Mélenchon",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 16
+  },
+  {
+   "surveyId": "20220417_0419r_ips",
+   "pollster": "Ipsos",
+   "start": "17 avril 2022",
+   "end": "19 avril 2022",
+   "firstRoundCandidate": "Jean-Luc Mélenchon",
+   "secondRoundChoice": "Abstention",
+   "percentage": 45
+  },
+  {
+   "surveyId": "20220417_0419r_ips",
+   "pollster": "Ipsos",
+   "start": "17 avril 2022",
+   "end": "19 avril 2022",
+   "firstRoundCandidate": "Yannick Jadot",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 58
+  },
+  {
+   "surveyId": "20220417_0419r_ips",
+   "pollster": "Ipsos",
+   "start": "17 avril 2022",
+   "end": "19 avril 2022",
+   "firstRoundCandidate": "Yannick Jadot",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 11
+  },
+  {
+   "surveyId": "20220417_0419r_ips",
+   "pollster": "Ipsos",
+   "start": "17 avril 2022",
+   "end": "19 avril 2022",
+   "firstRoundCandidate": "Yannick Jadot",
+   "secondRoundChoice": "Abstention",
+   "percentage": 31
+  },
+  {
+   "surveyId": "20220417_0419r_ips",
+   "pollster": "Ipsos",
+   "start": "17 avril 2022",
+   "end": "19 avril 2022",
+   "firstRoundCandidate": "Valérie Pécresse",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 47
+  },
+  {
+   "surveyId": "20220417_0419r_ips",
+   "pollster": "Ipsos",
+   "start": "17 avril 2022",
+   "end": "19 avril 2022",
+   "firstRoundCandidate": "Valérie Pécresse",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 24
+  },
+  {
+   "surveyId": "20220417_0419r_ips",
+   "pollster": "Ipsos",
+   "start": "17 avril 2022",
+   "end": "19 avril 2022",
+   "firstRoundCandidate": "Valérie Pécresse",
+   "secondRoundChoice": "Abstention",
+   "percentage": 29
+  },
+  {
+   "surveyId": "20220417_0419r_ips",
+   "pollster": "Ipsos",
+   "start": "17 avril 2022",
+   "end": "19 avril 2022",
+   "firstRoundCandidate": "Eric Zemmour",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 8
+  },
+  {
+   "surveyId": "20220417_0419r_ips",
+   "pollster": "Ipsos",
+   "start": "17 avril 2022",
+   "end": "19 avril 2022",
+   "firstRoundCandidate": "Eric Zemmour",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 77
+  },
+  {
+   "surveyId": "20220417_0419r_ips",
+   "pollster": "Ipsos",
+   "start": "17 avril 2022",
+   "end": "19 avril 2022",
+   "firstRoundCandidate": "Eric Zemmour",
+   "secondRoundChoice": "Abstention",
+   "percentage": 15
+  },
+  {
+   "surveyId": "20220417_0418_clu",
+   "pollster": "Cluster17",
+   "start": "17 avril 2022",
+   "end": "18 avril 2022",
+   "firstRoundCandidate": "Jean-Luc Mélenchon",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 29
+  },
+  {
+   "surveyId": "20220417_0418_clu",
+   "pollster": "Cluster17",
+   "start": "17 avril 2022",
+   "end": "18 avril 2022",
+   "firstRoundCandidate": "Jean-Luc Mélenchon",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 16
+  },
+  {
+   "surveyId": "20220417_0418_clu",
+   "pollster": "Cluster17",
+   "start": "17 avril 2022",
+   "end": "18 avril 2022",
+   "firstRoundCandidate": "Jean-Luc Mélenchon",
+   "secondRoundChoice": "Abstention",
+   "percentage": 55
+  },
+  {
+   "surveyId": "20220417_0418_clu",
+   "pollster": "Cluster17",
+   "start": "17 avril 2022",
+   "end": "18 avril 2022",
+   "firstRoundCandidate": "Yannick Jadot",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 74
+  },
+  {
+   "surveyId": "20220417_0418_clu",
+   "pollster": "Cluster17",
+   "start": "17 avril 2022",
+   "end": "18 avril 2022",
+   "firstRoundCandidate": "Yannick Jadot",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 4
+  },
+  {
+   "surveyId": "20220417_0418_clu",
+   "pollster": "Cluster17",
+   "start": "17 avril 2022",
+   "end": "18 avril 2022",
+   "firstRoundCandidate": "Yannick Jadot",
+   "secondRoundChoice": "Abstention",
+   "percentage": 22
+  },
+  {
+   "surveyId": "20220417_0418_clu",
+   "pollster": "Cluster17",
+   "start": "17 avril 2022",
+   "end": "18 avril 2022",
+   "firstRoundCandidate": "Emmanuel Macron",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 94
+  },
+  {
+   "surveyId": "20220417_0418_clu",
+   "pollster": "Cluster17",
+   "start": "17 avril 2022",
+   "end": "18 avril 2022",
+   "firstRoundCandidate": "Emmanuel Macron",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 1
+  },
+  {
+   "surveyId": "20220417_0418_clu",
+   "pollster": "Cluster17",
+   "start": "17 avril 2022",
+   "end": "18 avril 2022",
+   "firstRoundCandidate": "Emmanuel Macron",
+   "secondRoundChoice": "Abstention",
+   "percentage": 5
+  },
+  {
+   "surveyId": "20220417_0418_clu",
+   "pollster": "Cluster17",
+   "start": "17 avril 2022",
+   "end": "18 avril 2022",
+   "firstRoundCandidate": "Valérie Pécresse",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 42
+  },
+  {
+   "surveyId": "20220417_0418_clu",
+   "pollster": "Cluster17",
+   "start": "17 avril 2022",
+   "end": "18 avril 2022",
+   "firstRoundCandidate": "Valérie Pécresse",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 25
+  },
+  {
+   "surveyId": "20220417_0418_clu",
+   "pollster": "Cluster17",
+   "start": "17 avril 2022",
+   "end": "18 avril 2022",
+   "firstRoundCandidate": "Valérie Pécresse",
+   "secondRoundChoice": "Abstention",
+   "percentage": 33
+  },
+  {
+   "surveyId": "20220417_0418_clu",
+   "pollster": "Cluster17",
+   "start": "17 avril 2022",
+   "end": "18 avril 2022",
+   "firstRoundCandidate": "Marine Le Pen",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 2
+  },
+  {
+   "surveyId": "20220417_0418_clu",
+   "pollster": "Cluster17",
+   "start": "17 avril 2022",
+   "end": "18 avril 2022",
+   "firstRoundCandidate": "Marine Le Pen",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 91
+  },
+  {
+   "surveyId": "20220417_0418_clu",
+   "pollster": "Cluster17",
+   "start": "17 avril 2022",
+   "end": "18 avril 2022",
+   "firstRoundCandidate": "Marine Le Pen",
+   "secondRoundChoice": "Abstention",
+   "percentage": 7
+  },
+  {
+   "surveyId": "20220417_0418_clu",
+   "pollster": "Cluster17",
+   "start": "17 avril 2022",
+   "end": "18 avril 2022",
+   "firstRoundCandidate": "Eric Zemmour",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 3
+  },
+  {
+   "surveyId": "20220417_0418_clu",
+   "pollster": "Cluster17",
+   "start": "17 avril 2022",
+   "end": "18 avril 2022",
+   "firstRoundCandidate": "Eric Zemmour",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 75
+  },
+  {
+   "surveyId": "20220417_0418_clu",
+   "pollster": "Cluster17",
+   "start": "17 avril 2022",
+   "end": "18 avril 2022",
+   "firstRoundCandidate": "Eric Zemmour",
+   "secondRoundChoice": "Abstention",
+   "percentage": 22
+  },
+  {
+   "surveyId": "20220416_0419r_ow",
+   "pollster": "Opinion Way",
+   "start": "16 avril 2022",
+   "end": "19 avril 2022",
+   "firstRoundCandidate": "Jean-Luc Mélenchon",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 40
+  },
+  {
+   "surveyId": "20220416_0419r_ow",
+   "pollster": "Opinion Way",
+   "start": "16 avril 2022",
+   "end": "19 avril 2022",
+   "firstRoundCandidate": "Jean-Luc Mélenchon",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 26
+  },
+  {
+   "surveyId": "20220416_0419r_ow",
+   "pollster": "Opinion Way",
+   "start": "16 avril 2022",
+   "end": "19 avril 2022",
+   "firstRoundCandidate": "Jean-Luc Mélenchon",
+   "secondRoundChoice": "Abstention",
+   "percentage": 34
+  },
+  {
+   "surveyId": "20220416_0419r_ow",
+   "pollster": "Opinion Way",
+   "start": "16 avril 2022",
+   "end": "19 avril 2022",
+   "firstRoundCandidate": "Yannick Jadot",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 78
+  },
+  {
+   "surveyId": "20220416_0419r_ow",
+   "pollster": "Opinion Way",
+   "start": "16 avril 2022",
+   "end": "19 avril 2022",
+   "firstRoundCandidate": "Yannick Jadot",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 9
+  },
+  {
+   "surveyId": "20220416_0419r_ow",
+   "pollster": "Opinion Way",
+   "start": "16 avril 2022",
+   "end": "19 avril 2022",
+   "firstRoundCandidate": "Yannick Jadot",
+   "secondRoundChoice": "Abstention",
+   "percentage": 13
+  },
+  {
+   "surveyId": "20220416_0419r_ow",
+   "pollster": "Opinion Way",
+   "start": "16 avril 2022",
+   "end": "19 avril 2022",
+   "firstRoundCandidate": "Valérie Pécresse",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 61
+  },
+  {
+   "surveyId": "20220416_0419r_ow",
+   "pollster": "Opinion Way",
+   "start": "16 avril 2022",
+   "end": "19 avril 2022",
+   "firstRoundCandidate": "Valérie Pécresse",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 21
+  },
+  {
+   "surveyId": "20220416_0419r_ow",
+   "pollster": "Opinion Way",
+   "start": "16 avril 2022",
+   "end": "19 avril 2022",
+   "firstRoundCandidate": "Valérie Pécresse",
+   "secondRoundChoice": "Abstention",
+   "percentage": 18
+  },
+  {
+   "surveyId": "20220416_0419r_ow",
+   "pollster": "Opinion Way",
+   "start": "16 avril 2022",
+   "end": "19 avril 2022",
+   "firstRoundCandidate": "Eric Zemmour",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 9
+  },
+  {
+   "surveyId": "20220416_0419r_ow",
+   "pollster": "Opinion Way",
+   "start": "16 avril 2022",
+   "end": "19 avril 2022",
+   "firstRoundCandidate": "Eric Zemmour",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 84
+  },
+  {
+   "surveyId": "20220416_0419r_ow",
+   "pollster": "Opinion Way",
+   "start": "16 avril 2022",
+   "end": "19 avril 2022",
+   "firstRoundCandidate": "Eric Zemmour",
+   "secondRoundChoice": "Abstention",
+   "percentage": 7
+  },
+  {
+   "surveyId": "20220416_0419r_ow",
+   "pollster": "Opinion Way",
+   "start": "16 avril 2022",
+   "end": "19 avril 2022",
+   "firstRoundCandidate": "Abstention",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 27
+  },
+  {
+   "surveyId": "20220416_0419r_ow",
+   "pollster": "Opinion Way",
+   "start": "16 avril 2022",
+   "end": "19 avril 2022",
+   "firstRoundCandidate": "Abstention",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 21
+  },
+  {
+   "surveyId": "20220416_0419r_ow",
+   "pollster": "Opinion Way",
+   "start": "16 avril 2022",
+   "end": "19 avril 2022",
+   "firstRoundCandidate": "Abstention",
+   "secondRoundChoice": "Abstention",
+   "percentage": 52
+  },
+  {
+   "surveyId": "20220415_0418r_ips",
+   "pollster": "Ipsos",
+   "start": "15 avril 2022",
+   "end": "18 avril 2022",
+   "firstRoundCandidate": "Jean-Luc Mélenchon",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 38
+  },
+  {
+   "surveyId": "20220415_0418r_ips",
+   "pollster": "Ipsos",
+   "start": "15 avril 2022",
+   "end": "18 avril 2022",
+   "firstRoundCandidate": "Jean-Luc Mélenchon",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 16
+  },
+  {
+   "surveyId": "20220415_0418r_ips",
+   "pollster": "Ipsos",
+   "start": "15 avril 2022",
+   "end": "18 avril 2022",
+   "firstRoundCandidate": "Jean-Luc Mélenchon",
+   "secondRoundChoice": "Abstention",
+   "percentage": 46
+  },
+  {
+   "surveyId": "20220415_0418r_ips",
+   "pollster": "Ipsos",
+   "start": "15 avril 2022",
+   "end": "18 avril 2022",
+   "firstRoundCandidate": "Yannick Jadot",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 61
+  },
+  {
+   "surveyId": "20220415_0418r_ips",
+   "pollster": "Ipsos",
+   "start": "15 avril 2022",
+   "end": "18 avril 2022",
+   "firstRoundCandidate": "Yannick Jadot",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 7
+  },
+  {
+   "surveyId": "20220415_0418r_ips",
+   "pollster": "Ipsos",
+   "start": "15 avril 2022",
+   "end": "18 avril 2022",
+   "firstRoundCandidate": "Yannick Jadot",
+   "secondRoundChoice": "Abstention",
+   "percentage": 32
+  },
+  {
+   "surveyId": "20220415_0418r_ips",
+   "pollster": "Ipsos",
+   "start": "15 avril 2022",
+   "end": "18 avril 2022",
+   "firstRoundCandidate": "Valérie Pécresse",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 52
+  },
+  {
+   "surveyId": "20220415_0418r_ips",
+   "pollster": "Ipsos",
+   "start": "15 avril 2022",
+   "end": "18 avril 2022",
+   "firstRoundCandidate": "Valérie Pécresse",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 17
+  },
+  {
+   "surveyId": "20220415_0418r_ips",
+   "pollster": "Ipsos",
+   "start": "15 avril 2022",
+   "end": "18 avril 2022",
+   "firstRoundCandidate": "Valérie Pécresse",
+   "secondRoundChoice": "Abstention",
+   "percentage": 31
+  },
+  {
+   "surveyId": "20220415_0418r_ips",
+   "pollster": "Ipsos",
+   "start": "15 avril 2022",
+   "end": "18 avril 2022",
+   "firstRoundCandidate": "Eric Zemmour",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 11
+  },
+  {
+   "surveyId": "20220415_0418r_ips",
+   "pollster": "Ipsos",
+   "start": "15 avril 2022",
+   "end": "18 avril 2022",
+   "firstRoundCandidate": "Eric Zemmour",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 73
+  },
+  {
+   "surveyId": "20220415_0418r_ips",
+   "pollster": "Ipsos",
+   "start": "15 avril 2022",
+   "end": "18 avril 2022",
+   "firstRoundCandidate": "Eric Zemmour",
+   "secondRoundChoice": "Abstention",
+   "percentage": 16
+  },
+  {
+   "surveyId": "20220415_0418_kat",
+   "pollster": "Kantar Public",
+   "start": "15 avril 2022",
+   "end": "18 avril 2022",
+   "firstRoundCandidate": "Jean-Luc Mélenchon",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 51
+  },
+  {
+   "surveyId": "20220415_0418_kat",
+   "pollster": "Kantar Public",
+   "start": "15 avril 2022",
+   "end": "18 avril 2022",
+   "firstRoundCandidate": "Jean-Luc Mélenchon",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 24
+  },
+  {
+   "surveyId": "20220415_0418_kat",
+   "pollster": "Kantar Public",
+   "start": "15 avril 2022",
+   "end": "18 avril 2022",
+   "firstRoundCandidate": "Jean-Luc Mélenchon",
+   "secondRoundChoice": "Abstention",
+   "percentage": 25
+  },
+  {
+   "surveyId": "20220415_0418_kat",
+   "pollster": "Kantar Public",
+   "start": "15 avril 2022",
+   "end": "18 avril 2022",
+   "firstRoundCandidate": "Yannick Jadot",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 67
+  },
+  {
+   "surveyId": "20220415_0418_kat",
+   "pollster": "Kantar Public",
+   "start": "15 avril 2022",
+   "end": "18 avril 2022",
+   "firstRoundCandidate": "Yannick Jadot",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 13
+  },
+  {
+   "surveyId": "20220415_0418_kat",
+   "pollster": "Kantar Public",
+   "start": "15 avril 2022",
+   "end": "18 avril 2022",
+   "firstRoundCandidate": "Yannick Jadot",
+   "secondRoundChoice": "Abstention",
+   "percentage": 20
+  },
+  {
+   "surveyId": "20220415_0418_kat",
+   "pollster": "Kantar Public",
+   "start": "15 avril 2022",
+   "end": "18 avril 2022",
+   "firstRoundCandidate": "Emmanuel Macron",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 97
+  },
+  {
+   "surveyId": "20220415_0418_kat",
+   "pollster": "Kantar Public",
+   "start": "15 avril 2022",
+   "end": "18 avril 2022",
+   "firstRoundCandidate": "Emmanuel Macron",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 2
+  },
+  {
+   "surveyId": "20220415_0418_kat",
+   "pollster": "Kantar Public",
+   "start": "15 avril 2022",
+   "end": "18 avril 2022",
+   "firstRoundCandidate": "Emmanuel Macron",
+   "secondRoundChoice": "Abstention",
+   "percentage": 1
+  },
+  {
+   "surveyId": "20220415_0418_kat",
+   "pollster": "Kantar Public",
+   "start": "15 avril 2022",
+   "end": "18 avril 2022",
+   "firstRoundCandidate": "Valérie Pécresse",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 54
+  },
+  {
+   "surveyId": "20220415_0418_kat",
+   "pollster": "Kantar Public",
+   "start": "15 avril 2022",
+   "end": "18 avril 2022",
+   "firstRoundCandidate": "Valérie Pécresse",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 32
+  },
+  {
+   "surveyId": "20220415_0418_kat",
+   "pollster": "Kantar Public",
+   "start": "15 avril 2022",
+   "end": "18 avril 2022",
+   "firstRoundCandidate": "Valérie Pécresse",
+   "secondRoundChoice": "Abstention",
+   "percentage": 14
+  },
+  {
+   "surveyId": "20220415_0418_kat",
+   "pollster": "Kantar Public",
+   "start": "15 avril 2022",
+   "end": "18 avril 2022",
+   "firstRoundCandidate": "Marine Le Pen",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 4
+  },
+  {
+   "surveyId": "20220415_0418_kat",
+   "pollster": "Kantar Public",
+   "start": "15 avril 2022",
+   "end": "18 avril 2022",
+   "firstRoundCandidate": "Marine Le Pen",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 95
+  },
+  {
+   "surveyId": "20220415_0418_kat",
+   "pollster": "Kantar Public",
+   "start": "15 avril 2022",
+   "end": "18 avril 2022",
+   "firstRoundCandidate": "Marine Le Pen",
+   "secondRoundChoice": "Abstention",
+   "percentage": 1
+  },
+  {
+   "surveyId": "20220415_0418_kat",
+   "pollster": "Kantar Public",
+   "start": "15 avril 2022",
+   "end": "18 avril 2022",
+   "firstRoundCandidate": "Eric Zemmour",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 10
+  },
+  {
+   "surveyId": "20220415_0418_kat",
+   "pollster": "Kantar Public",
+   "start": "15 avril 2022",
+   "end": "18 avril 2022",
+   "firstRoundCandidate": "Eric Zemmour",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 84
+  },
+  {
+   "surveyId": "20220415_0418_kat",
+   "pollster": "Kantar Public",
+   "start": "15 avril 2022",
+   "end": "18 avril 2022",
+   "firstRoundCandidate": "Eric Zemmour",
+   "secondRoundChoice": "Abstention",
+   "percentage": 6
+  },
+  {
+   "surveyId": "20220415_0418_kat",
+   "pollster": "Kantar Public",
+   "start": "15 avril 2022",
+   "end": "18 avril 2022",
+   "firstRoundCandidate": "Abstention",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 31
+  },
+  {
+   "surveyId": "20220415_0418_kat",
+   "pollster": "Kantar Public",
+   "start": "15 avril 2022",
+   "end": "18 avril 2022",
+   "firstRoundCandidate": "Abstention",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 24
+  },
+  {
+   "surveyId": "20220415_0418_kat",
+   "pollster": "Kantar Public",
+   "start": "15 avril 2022",
+   "end": "18 avril 2022",
+   "firstRoundCandidate": "Abstention",
+   "secondRoundChoice": "Abstention",
+   "percentage": 45
+  },
+  {
+   "surveyId": "20220415_0418_ips",
+   "pollster": "Ipsos",
+   "start": "15 avril 2022",
+   "end": "18 avril 2022",
+   "firstRoundCandidate": "Jean-Luc Mélenchon",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 36
+  },
+  {
+   "surveyId": "20220415_0418_ips",
+   "pollster": "Ipsos",
+   "start": "15 avril 2022",
+   "end": "18 avril 2022",
+   "firstRoundCandidate": "Jean-Luc Mélenchon",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 19
+  },
+  {
+   "surveyId": "20220415_0418_ips",
+   "pollster": "Ipsos",
+   "start": "15 avril 2022",
+   "end": "18 avril 2022",
+   "firstRoundCandidate": "Jean-Luc Mélenchon",
+   "secondRoundChoice": "Abstention",
+   "percentage": 45
+  },
+  {
+   "surveyId": "20220415_0418_ips",
+   "pollster": "Ipsos",
+   "start": "15 avril 2022",
+   "end": "18 avril 2022",
+   "firstRoundCandidate": "Fabien Roussel",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 41
+  },
+  {
+   "surveyId": "20220415_0418_ips",
+   "pollster": "Ipsos",
+   "start": "15 avril 2022",
+   "end": "18 avril 2022",
+   "firstRoundCandidate": "Fabien Roussel",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 14
+  },
+  {
+   "surveyId": "20220415_0418_ips",
+   "pollster": "Ipsos",
+   "start": "15 avril 2022",
+   "end": "18 avril 2022",
+   "firstRoundCandidate": "Fabien Roussel",
+   "secondRoundChoice": "Abstention",
+   "percentage": 45
+  },
+  {
+   "surveyId": "20220415_0418_ips",
+   "pollster": "Ipsos",
+   "start": "15 avril 2022",
+   "end": "18 avril 2022",
+   "firstRoundCandidate": "Anne Hidalgo",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 62
+  },
+  {
+   "surveyId": "20220415_0418_ips",
+   "pollster": "Ipsos",
+   "start": "15 avril 2022",
+   "end": "18 avril 2022",
+   "firstRoundCandidate": "Anne Hidalgo",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 6
+  },
+  {
+   "surveyId": "20220415_0418_ips",
+   "pollster": "Ipsos",
+   "start": "15 avril 2022",
+   "end": "18 avril 2022",
+   "firstRoundCandidate": "Anne Hidalgo",
+   "secondRoundChoice": "Abstention",
+   "percentage": 32
+  },
+  {
+   "surveyId": "20220415_0418_ips",
+   "pollster": "Ipsos",
+   "start": "15 avril 2022",
+   "end": "18 avril 2022",
+   "firstRoundCandidate": "Yannick Jadot",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 66
+  },
+  {
+   "surveyId": "20220415_0418_ips",
+   "pollster": "Ipsos",
+   "start": "15 avril 2022",
+   "end": "18 avril 2022",
+   "firstRoundCandidate": "Yannick Jadot",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 6
+  },
+  {
+   "surveyId": "20220415_0418_ips",
+   "pollster": "Ipsos",
+   "start": "15 avril 2022",
+   "end": "18 avril 2022",
+   "firstRoundCandidate": "Yannick Jadot",
+   "secondRoundChoice": "Abstention",
+   "percentage": 28
+  },
+  {
+   "surveyId": "20220415_0418_ips",
+   "pollster": "Ipsos",
+   "start": "15 avril 2022",
+   "end": "18 avril 2022",
+   "firstRoundCandidate": "Emmanuel Macron",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 98
+  },
+  {
+   "surveyId": "20220415_0418_ips",
+   "pollster": "Ipsos",
+   "start": "15 avril 2022",
+   "end": "18 avril 2022",
+   "firstRoundCandidate": "Emmanuel Macron",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 1
+  },
+  {
+   "surveyId": "20220415_0418_ips",
+   "pollster": "Ipsos",
+   "start": "15 avril 2022",
+   "end": "18 avril 2022",
+   "firstRoundCandidate": "Emmanuel Macron",
+   "secondRoundChoice": "Abstention",
+   "percentage": 1
+  },
+  {
+   "surveyId": "20220415_0418_ips",
+   "pollster": "Ipsos",
+   "start": "15 avril 2022",
+   "end": "18 avril 2022",
+   "firstRoundCandidate": "Valérie Pécresse",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 50
+  },
+  {
+   "surveyId": "20220415_0418_ips",
+   "pollster": "Ipsos",
+   "start": "15 avril 2022",
+   "end": "18 avril 2022",
+   "firstRoundCandidate": "Valérie Pécresse",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 20
+  },
+  {
+   "surveyId": "20220415_0418_ips",
+   "pollster": "Ipsos",
+   "start": "15 avril 2022",
+   "end": "18 avril 2022",
+   "firstRoundCandidate": "Valérie Pécresse",
+   "secondRoundChoice": "Abstention",
+   "percentage": 30
+  },
+  {
+   "surveyId": "20220415_0418_ips",
+   "pollster": "Ipsos",
+   "start": "15 avril 2022",
+   "end": "18 avril 2022",
+   "firstRoundCandidate": "Jean Lassalle",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 29
+  },
+  {
+   "surveyId": "20220415_0418_ips",
+   "pollster": "Ipsos",
+   "start": "15 avril 2022",
+   "end": "18 avril 2022",
+   "firstRoundCandidate": "Jean Lassalle",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 29
+  },
+  {
+   "surveyId": "20220415_0418_ips",
+   "pollster": "Ipsos",
+   "start": "15 avril 2022",
+   "end": "18 avril 2022",
+   "firstRoundCandidate": "Jean Lassalle",
+   "secondRoundChoice": "Abstention",
+   "percentage": 42
+  },
+  {
+   "surveyId": "20220415_0418_ips",
+   "pollster": "Ipsos",
+   "start": "15 avril 2022",
+   "end": "18 avril 2022",
+   "firstRoundCandidate": "Nicolas Dupont-Aignan",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 11
+  },
+  {
+   "surveyId": "20220415_0418_ips",
+   "pollster": "Ipsos",
+   "start": "15 avril 2022",
+   "end": "18 avril 2022",
+   "firstRoundCandidate": "Nicolas Dupont-Aignan",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 67
+  },
+  {
+   "surveyId": "20220415_0418_ips",
+   "pollster": "Ipsos",
+   "start": "15 avril 2022",
+   "end": "18 avril 2022",
+   "firstRoundCandidate": "Nicolas Dupont-Aignan",
+   "secondRoundChoice": "Abstention",
+   "percentage": 22
+  },
+  {
+   "surveyId": "20220415_0418_ips",
+   "pollster": "Ipsos",
+   "start": "15 avril 2022",
+   "end": "18 avril 2022",
+   "firstRoundCandidate": "Marine Le Pen",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 2
+  },
+  {
+   "surveyId": "20220415_0418_ips",
+   "pollster": "Ipsos",
+   "start": "15 avril 2022",
+   "end": "18 avril 2022",
+   "firstRoundCandidate": "Marine Le Pen",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 94
+  },
+  {
+   "surveyId": "20220415_0418_ips",
+   "pollster": "Ipsos",
+   "start": "15 avril 2022",
+   "end": "18 avril 2022",
+   "firstRoundCandidate": "Marine Le Pen",
+   "secondRoundChoice": "Abstention",
+   "percentage": 4
+  },
+  {
+   "surveyId": "20220415_0418_ips",
+   "pollster": "Ipsos",
+   "start": "15 avril 2022",
+   "end": "18 avril 2022",
+   "firstRoundCandidate": "Eric Zemmour",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 6
+  },
+  {
+   "surveyId": "20220415_0418_ips",
+   "pollster": "Ipsos",
+   "start": "15 avril 2022",
+   "end": "18 avril 2022",
+   "firstRoundCandidate": "Eric Zemmour",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 78
+  },
+  {
+   "surveyId": "20220415_0418_ips",
+   "pollster": "Ipsos",
+   "start": "15 avril 2022",
+   "end": "18 avril 2022",
+   "firstRoundCandidate": "Eric Zemmour",
+   "secondRoundChoice": "Abstention",
+   "percentage": 16
+  },
+  {
+   "surveyId": "20220415_0418_hi",
+   "pollster": "Harris Interactive",
+   "start": "15 avril 2022",
+   "end": "18 avril 2022",
+   "firstRoundCandidate": "Jean-Luc Mélenchon",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 38
+  },
+  {
+   "surveyId": "20220415_0418_hi",
+   "pollster": "Harris Interactive",
+   "start": "15 avril 2022",
+   "end": "18 avril 2022",
+   "firstRoundCandidate": "Jean-Luc Mélenchon",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 21
+  },
+  {
+   "surveyId": "20220415_0418_hi",
+   "pollster": "Harris Interactive",
+   "start": "15 avril 2022",
+   "end": "18 avril 2022",
+   "firstRoundCandidate": "Jean-Luc Mélenchon",
+   "secondRoundChoice": "Abstention",
+   "percentage": 41
+  },
+  {
+   "surveyId": "20220415_0418_hi",
+   "pollster": "Harris Interactive",
+   "start": "15 avril 2022",
+   "end": "18 avril 2022",
+   "firstRoundCandidate": "Fabien Roussel",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 35
+  },
+  {
+   "surveyId": "20220415_0418_hi",
+   "pollster": "Harris Interactive",
+   "start": "15 avril 2022",
+   "end": "18 avril 2022",
+   "firstRoundCandidate": "Fabien Roussel",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 23
+  },
+  {
+   "surveyId": "20220415_0418_hi",
+   "pollster": "Harris Interactive",
+   "start": "15 avril 2022",
+   "end": "18 avril 2022",
+   "firstRoundCandidate": "Fabien Roussel",
+   "secondRoundChoice": "Abstention",
+   "percentage": 42
+  },
+  {
+   "surveyId": "20220415_0418_hi",
+   "pollster": "Harris Interactive",
+   "start": "15 avril 2022",
+   "end": "18 avril 2022",
+   "firstRoundCandidate": "Anne Hidalgo",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 57
+  },
+  {
+   "surveyId": "20220415_0418_hi",
+   "pollster": "Harris Interactive",
+   "start": "15 avril 2022",
+   "end": "18 avril 2022",
+   "firstRoundCandidate": "Anne Hidalgo",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 15
+  },
+  {
+   "surveyId": "20220415_0418_hi",
+   "pollster": "Harris Interactive",
+   "start": "15 avril 2022",
+   "end": "18 avril 2022",
+   "firstRoundCandidate": "Anne Hidalgo",
+   "secondRoundChoice": "Abstention",
+   "percentage": 28
+  },
+  {
+   "surveyId": "20220415_0418_hi",
+   "pollster": "Harris Interactive",
+   "start": "15 avril 2022",
+   "end": "18 avril 2022",
+   "firstRoundCandidate": "Yannick Jadot",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 50
+  },
+  {
+   "surveyId": "20220415_0418_hi",
+   "pollster": "Harris Interactive",
+   "start": "15 avril 2022",
+   "end": "18 avril 2022",
+   "firstRoundCandidate": "Yannick Jadot",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 8
+  },
+  {
+   "surveyId": "20220415_0418_hi",
+   "pollster": "Harris Interactive",
+   "start": "15 avril 2022",
+   "end": "18 avril 2022",
+   "firstRoundCandidate": "Yannick Jadot",
+   "secondRoundChoice": "Abstention",
+   "percentage": 42
+  },
+  {
+   "surveyId": "20220415_0418_hi",
+   "pollster": "Harris Interactive",
+   "start": "15 avril 2022",
+   "end": "18 avril 2022",
+   "firstRoundCandidate": "Emmanuel Macron",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 97
+  },
+  {
+   "surveyId": "20220415_0418_hi",
+   "pollster": "Harris Interactive",
+   "start": "15 avril 2022",
+   "end": "18 avril 2022",
+   "firstRoundCandidate": "Emmanuel Macron",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 2
+  },
+  {
+   "surveyId": "20220415_0418_hi",
+   "pollster": "Harris Interactive",
+   "start": "15 avril 2022",
+   "end": "18 avril 2022",
+   "firstRoundCandidate": "Emmanuel Macron",
+   "secondRoundChoice": "Abstention",
+   "percentage": 1
+  },
+  {
+   "surveyId": "20220415_0418_hi",
+   "pollster": "Harris Interactive",
+   "start": "15 avril 2022",
+   "end": "18 avril 2022",
+   "firstRoundCandidate": "Valérie Pécresse",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 43
+  },
+  {
+   "surveyId": "20220415_0418_hi",
+   "pollster": "Harris Interactive",
+   "start": "15 avril 2022",
+   "end": "18 avril 2022",
+   "firstRoundCandidate": "Valérie Pécresse",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 24
+  },
+  {
+   "surveyId": "20220415_0418_hi",
+   "pollster": "Harris Interactive",
+   "start": "15 avril 2022",
+   "end": "18 avril 2022",
+   "firstRoundCandidate": "Valérie Pécresse",
+   "secondRoundChoice": "Abstention",
+   "percentage": 33
+  },
+  {
+   "surveyId": "20220415_0418_hi",
+   "pollster": "Harris Interactive",
+   "start": "15 avril 2022",
+   "end": "18 avril 2022",
+   "firstRoundCandidate": "Jean Lassalle",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 19
+  },
+  {
+   "surveyId": "20220415_0418_hi",
+   "pollster": "Harris Interactive",
+   "start": "15 avril 2022",
+   "end": "18 avril 2022",
+   "firstRoundCandidate": "Jean Lassalle",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 39
+  },
+  {
+   "surveyId": "20220415_0418_hi",
+   "pollster": "Harris Interactive",
+   "start": "15 avril 2022",
+   "end": "18 avril 2022",
+   "firstRoundCandidate": "Jean Lassalle",
+   "secondRoundChoice": "Abstention",
+   "percentage": 42
+  },
+  {
+   "surveyId": "20220415_0418_hi",
+   "pollster": "Harris Interactive",
+   "start": "15 avril 2022",
+   "end": "18 avril 2022",
+   "firstRoundCandidate": "Nicolas Dupont-Aignan",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 10
+  },
+  {
+   "surveyId": "20220415_0418_hi",
+   "pollster": "Harris Interactive",
+   "start": "15 avril 2022",
+   "end": "18 avril 2022",
+   "firstRoundCandidate": "Nicolas Dupont-Aignan",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 63
+  },
+  {
+   "surveyId": "20220415_0418_hi",
+   "pollster": "Harris Interactive",
+   "start": "15 avril 2022",
+   "end": "18 avril 2022",
+   "firstRoundCandidate": "Nicolas Dupont-Aignan",
+   "secondRoundChoice": "Abstention",
+   "percentage": 27
+  },
+  {
+   "surveyId": "20220415_0418_hi",
+   "pollster": "Harris Interactive",
+   "start": "15 avril 2022",
+   "end": "18 avril 2022",
+   "firstRoundCandidate": "Marine Le Pen",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 2
+  },
+  {
+   "surveyId": "20220415_0418_hi",
+   "pollster": "Harris Interactive",
+   "start": "15 avril 2022",
+   "end": "18 avril 2022",
+   "firstRoundCandidate": "Marine Le Pen",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 95
+  },
+  {
+   "surveyId": "20220415_0418_hi",
+   "pollster": "Harris Interactive",
+   "start": "15 avril 2022",
+   "end": "18 avril 2022",
+   "firstRoundCandidate": "Marine Le Pen",
+   "secondRoundChoice": "Abstention",
+   "percentage": 3
+  },
+  {
+   "surveyId": "20220415_0418_hi",
+   "pollster": "Harris Interactive",
+   "start": "15 avril 2022",
+   "end": "18 avril 2022",
+   "firstRoundCandidate": "Eric Zemmour",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 13
+  },
+  {
+   "surveyId": "20220415_0418_hi",
+   "pollster": "Harris Interactive",
+   "start": "15 avril 2022",
+   "end": "18 avril 2022",
+   "firstRoundCandidate": "Eric Zemmour",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 79
+  },
+  {
+   "surveyId": "20220415_0418_hi",
+   "pollster": "Harris Interactive",
+   "start": "15 avril 2022",
+   "end": "18 avril 2022",
+   "firstRoundCandidate": "Eric Zemmour",
+   "secondRoundChoice": "Abstention",
+   "percentage": 8
+  },
+  {
+   "surveyId": "20220414_0416r_ips",
+   "pollster": "Ipsos",
+   "start": "14 avril 2022",
+   "end": "16 avril 2022",
+   "firstRoundCandidate": "Jean-Luc Mélenchon",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 33
+  },
+  {
+   "surveyId": "20220414_0416r_ips",
+   "pollster": "Ipsos",
+   "start": "14 avril 2022",
+   "end": "16 avril 2022",
+   "firstRoundCandidate": "Jean-Luc Mélenchon",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 16
+  },
+  {
+   "surveyId": "20220414_0416r_ips",
+   "pollster": "Ipsos",
+   "start": "14 avril 2022",
+   "end": "16 avril 2022",
+   "firstRoundCandidate": "Jean-Luc Mélenchon",
+   "secondRoundChoice": "Abstention",
+   "percentage": 51
+  },
+  {
+   "surveyId": "20220414_0416r_ips",
+   "pollster": "Ipsos",
+   "start": "14 avril 2022",
+   "end": "16 avril 2022",
+   "firstRoundCandidate": "Yannick Jadot",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 59
+  },
+  {
+   "surveyId": "20220414_0416r_ips",
+   "pollster": "Ipsos",
+   "start": "14 avril 2022",
+   "end": "16 avril 2022",
+   "firstRoundCandidate": "Yannick Jadot",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 7
+  },
+  {
+   "surveyId": "20220414_0416r_ips",
+   "pollster": "Ipsos",
+   "start": "14 avril 2022",
+   "end": "16 avril 2022",
+   "firstRoundCandidate": "Yannick Jadot",
+   "secondRoundChoice": "Abstention",
+   "percentage": 34
+  },
+  {
+   "surveyId": "20220414_0416r_ips",
+   "pollster": "Ipsos",
+   "start": "14 avril 2022",
+   "end": "16 avril 2022",
+   "firstRoundCandidate": "Valérie Pécresse",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 55
+  },
+  {
+   "surveyId": "20220414_0416r_ips",
+   "pollster": "Ipsos",
+   "start": "14 avril 2022",
+   "end": "16 avril 2022",
+   "firstRoundCandidate": "Valérie Pécresse",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 21
+  },
+  {
+   "surveyId": "20220414_0416r_ips",
+   "pollster": "Ipsos",
+   "start": "14 avril 2022",
+   "end": "16 avril 2022",
+   "firstRoundCandidate": "Valérie Pécresse",
+   "secondRoundChoice": "Abstention",
+   "percentage": 24
+  },
+  {
+   "surveyId": "20220414_0416r_ips",
+   "pollster": "Ipsos",
+   "start": "14 avril 2022",
+   "end": "16 avril 2022",
+   "firstRoundCandidate": "Eric Zemmour",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 9
+  },
+  {
+   "surveyId": "20220414_0416r_ips",
+   "pollster": "Ipsos",
+   "start": "14 avril 2022",
+   "end": "16 avril 2022",
+   "firstRoundCandidate": "Eric Zemmour",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 76
+  },
+  {
+   "surveyId": "20220414_0416r_ips",
+   "pollster": "Ipsos",
+   "start": "14 avril 2022",
+   "end": "16 avril 2022",
+   "firstRoundCandidate": "Eric Zemmour",
+   "secondRoundChoice": "Abstention",
+   "percentage": 15
+  },
+  {
+   "surveyId": "20220414_0415_odx",
+   "pollster": "Odoxa",
+   "start": "14 avril 2022",
+   "end": "15 avril 2022",
+   "firstRoundCandidate": "Jean-Luc Mélenchon",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 31
+  },
+  {
+   "surveyId": "20220414_0415_odx",
+   "pollster": "Odoxa",
+   "start": "14 avril 2022",
+   "end": "15 avril 2022",
+   "firstRoundCandidate": "Jean-Luc Mélenchon",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 29
+  },
+  {
+   "surveyId": "20220414_0415_odx",
+   "pollster": "Odoxa",
+   "start": "14 avril 2022",
+   "end": "15 avril 2022",
+   "firstRoundCandidate": "Jean-Luc Mélenchon",
+   "secondRoundChoice": "Abstention",
+   "percentage": 40
+  },
+  {
+   "surveyId": "20220414_0415_odx",
+   "pollster": "Odoxa",
+   "start": "14 avril 2022",
+   "end": "15 avril 2022",
+   "firstRoundCandidate": "Emmanuel Macron",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 95
+  },
+  {
+   "surveyId": "20220414_0415_odx",
+   "pollster": "Odoxa",
+   "start": "14 avril 2022",
+   "end": "15 avril 2022",
+   "firstRoundCandidate": "Emmanuel Macron",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 2
+  },
+  {
+   "surveyId": "20220414_0415_odx",
+   "pollster": "Odoxa",
+   "start": "14 avril 2022",
+   "end": "15 avril 2022",
+   "firstRoundCandidate": "Emmanuel Macron",
+   "secondRoundChoice": "Abstention",
+   "percentage": 3
+  },
+  {
+   "surveyId": "20220414_0415_odx",
+   "pollster": "Odoxa",
+   "start": "14 avril 2022",
+   "end": "15 avril 2022",
+   "firstRoundCandidate": "Valérie Pécresse",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 48
+  },
+  {
+   "surveyId": "20220414_0415_odx",
+   "pollster": "Odoxa",
+   "start": "14 avril 2022",
+   "end": "15 avril 2022",
+   "firstRoundCandidate": "Valérie Pécresse",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 29
+  },
+  {
+   "surveyId": "20220414_0415_odx",
+   "pollster": "Odoxa",
+   "start": "14 avril 2022",
+   "end": "15 avril 2022",
+   "firstRoundCandidate": "Valérie Pécresse",
+   "secondRoundChoice": "Abstention",
+   "percentage": 23
+  },
+  {
+   "surveyId": "20220414_0415_odx",
+   "pollster": "Odoxa",
+   "start": "14 avril 2022",
+   "end": "15 avril 2022",
+   "firstRoundCandidate": "Marine Le Pen",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 4
+  },
+  {
+   "surveyId": "20220414_0415_odx",
+   "pollster": "Odoxa",
+   "start": "14 avril 2022",
+   "end": "15 avril 2022",
+   "firstRoundCandidate": "Marine Le Pen",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 94
+  },
+  {
+   "surveyId": "20220414_0415_odx",
+   "pollster": "Odoxa",
+   "start": "14 avril 2022",
+   "end": "15 avril 2022",
+   "firstRoundCandidate": "Marine Le Pen",
+   "secondRoundChoice": "Abstention",
+   "percentage": 2
+  },
+  {
+   "surveyId": "20220414_0415_odx",
+   "pollster": "Odoxa",
+   "start": "14 avril 2022",
+   "end": "15 avril 2022",
+   "firstRoundCandidate": "Eric Zemmour",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 10
+  },
+  {
+   "surveyId": "20220414_0415_odx",
+   "pollster": "Odoxa",
+   "start": "14 avril 2022",
+   "end": "15 avril 2022",
+   "firstRoundCandidate": "Eric Zemmour",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 70
+  },
+  {
+   "surveyId": "20220414_0415_odx",
+   "pollster": "Odoxa",
+   "start": "14 avril 2022",
+   "end": "15 avril 2022",
+   "firstRoundCandidate": "Eric Zemmour",
+   "secondRoundChoice": "Abstention",
+   "percentage": 20
+  },
+  {
+   "surveyId": "20220413_0414_bva",
+   "pollster": "BVA",
+   "start": "13 avril 2022",
+   "end": "14 avril 2022",
+   "firstRoundCandidate": "Jean-Luc Mélenchon",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 30
+  },
+  {
+   "surveyId": "20220413_0414_bva",
+   "pollster": "BVA",
+   "start": "13 avril 2022",
+   "end": "14 avril 2022",
+   "firstRoundCandidate": "Jean-Luc Mélenchon",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 18
+  },
+  {
+   "surveyId": "20220413_0414_bva",
+   "pollster": "BVA",
+   "start": "13 avril 2022",
+   "end": "14 avril 2022",
+   "firstRoundCandidate": "Jean-Luc Mélenchon",
+   "secondRoundChoice": "Abstention",
+   "percentage": 52
+  },
+  {
+   "surveyId": "20220413_0414_bva",
+   "pollster": "BVA",
+   "start": "13 avril 2022",
+   "end": "14 avril 2022",
+   "firstRoundCandidate": "Yannick Jadot",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 46
+  },
+  {
+   "surveyId": "20220413_0414_bva",
+   "pollster": "BVA",
+   "start": "13 avril 2022",
+   "end": "14 avril 2022",
+   "firstRoundCandidate": "Yannick Jadot",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 14
+  },
+  {
+   "surveyId": "20220413_0414_bva",
+   "pollster": "BVA",
+   "start": "13 avril 2022",
+   "end": "14 avril 2022",
+   "firstRoundCandidate": "Yannick Jadot",
+   "secondRoundChoice": "Abstention",
+   "percentage": 40
+  },
+  {
+   "surveyId": "20220413_0414_bva",
+   "pollster": "BVA",
+   "start": "13 avril 2022",
+   "end": "14 avril 2022",
+   "firstRoundCandidate": "Emmanuel Macron",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 90
+  },
+  {
+   "surveyId": "20220413_0414_bva",
+   "pollster": "BVA",
+   "start": "13 avril 2022",
+   "end": "14 avril 2022",
+   "firstRoundCandidate": "Emmanuel Macron",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 1
+  },
+  {
+   "surveyId": "20220413_0414_bva",
+   "pollster": "BVA",
+   "start": "13 avril 2022",
+   "end": "14 avril 2022",
+   "firstRoundCandidate": "Emmanuel Macron",
+   "secondRoundChoice": "Abstention",
+   "percentage": 9
+  },
+  {
+   "surveyId": "20220413_0414_bva",
+   "pollster": "BVA",
+   "start": "13 avril 2022",
+   "end": "14 avril 2022",
+   "firstRoundCandidate": "Valérie Pécresse",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 39
+  },
+  {
+   "surveyId": "20220413_0414_bva",
+   "pollster": "BVA",
+   "start": "13 avril 2022",
+   "end": "14 avril 2022",
+   "firstRoundCandidate": "Valérie Pécresse",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 17
+  },
+  {
+   "surveyId": "20220413_0414_bva",
+   "pollster": "BVA",
+   "start": "13 avril 2022",
+   "end": "14 avril 2022",
+   "firstRoundCandidate": "Valérie Pécresse",
+   "secondRoundChoice": "Abstention",
+   "percentage": 44
+  },
+  {
+   "surveyId": "20220413_0414_bva",
+   "pollster": "BVA",
+   "start": "13 avril 2022",
+   "end": "14 avril 2022",
+   "firstRoundCandidate": "Marine Le Pen",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 2
+  },
+  {
+   "surveyId": "20220413_0414_bva",
+   "pollster": "BVA",
+   "start": "13 avril 2022",
+   "end": "14 avril 2022",
+   "firstRoundCandidate": "Marine Le Pen",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 85
+  },
+  {
+   "surveyId": "20220413_0414_bva",
+   "pollster": "BVA",
+   "start": "13 avril 2022",
+   "end": "14 avril 2022",
+   "firstRoundCandidate": "Marine Le Pen",
+   "secondRoundChoice": "Abstention",
+   "percentage": 13
+  },
+  {
+   "surveyId": "20220413_0414_bva",
+   "pollster": "BVA",
+   "start": "13 avril 2022",
+   "end": "14 avril 2022",
+   "firstRoundCandidate": "Eric Zemmour",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 11
+  },
+  {
+   "surveyId": "20220413_0414_bva",
+   "pollster": "BVA",
+   "start": "13 avril 2022",
+   "end": "14 avril 2022",
+   "firstRoundCandidate": "Eric Zemmour",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 79
+  },
+  {
+   "surveyId": "20220413_0414_bva",
+   "pollster": "BVA",
+   "start": "13 avril 2022",
+   "end": "14 avril 2022",
+   "firstRoundCandidate": "Eric Zemmour",
+   "secondRoundChoice": "Abstention",
+   "percentage": 10
+  },
+  {
+   "surveyId": "20220412_0415r_ow",
+   "pollster": "Opinion Way",
+   "start": "12 avril 2022",
+   "end": "15 avril 2022",
+   "firstRoundCandidate": "Jean-Luc Mélenchon",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 41
+  },
+  {
+   "surveyId": "20220412_0415r_ow",
+   "pollster": "Opinion Way",
+   "start": "12 avril 2022",
+   "end": "15 avril 2022",
+   "firstRoundCandidate": "Jean-Luc Mélenchon",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 21
+  },
+  {
+   "surveyId": "20220412_0415r_ow",
+   "pollster": "Opinion Way",
+   "start": "12 avril 2022",
+   "end": "15 avril 2022",
+   "firstRoundCandidate": "Jean-Luc Mélenchon",
+   "secondRoundChoice": "Abstention",
+   "percentage": 38
+  },
+  {
+   "surveyId": "20220412_0415r_ow",
+   "pollster": "Opinion Way",
+   "start": "12 avril 2022",
+   "end": "15 avril 2022",
+   "firstRoundCandidate": "Yannick Jadot",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 65
+  },
+  {
+   "surveyId": "20220412_0415r_ow",
+   "pollster": "Opinion Way",
+   "start": "12 avril 2022",
+   "end": "15 avril 2022",
+   "firstRoundCandidate": "Yannick Jadot",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 20
+  },
+  {
+   "surveyId": "20220412_0415r_ow",
+   "pollster": "Opinion Way",
+   "start": "12 avril 2022",
+   "end": "15 avril 2022",
+   "firstRoundCandidate": "Yannick Jadot",
+   "secondRoundChoice": "Abstention",
+   "percentage": 15
+  },
+  {
+   "surveyId": "20220412_0415r_ow",
+   "pollster": "Opinion Way",
+   "start": "12 avril 2022",
+   "end": "15 avril 2022",
+   "firstRoundCandidate": "Valérie Pécresse",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 53
+  },
+  {
+   "surveyId": "20220412_0415r_ow",
+   "pollster": "Opinion Way",
+   "start": "12 avril 2022",
+   "end": "15 avril 2022",
+   "firstRoundCandidate": "Valérie Pécresse",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 22
+  },
+  {
+   "surveyId": "20220412_0415r_ow",
+   "pollster": "Opinion Way",
+   "start": "12 avril 2022",
+   "end": "15 avril 2022",
+   "firstRoundCandidate": "Valérie Pécresse",
+   "secondRoundChoice": "Abstention",
+   "percentage": 25
+  },
+  {
+   "surveyId": "20220412_0415r_ow",
+   "pollster": "Opinion Way",
+   "start": "12 avril 2022",
+   "end": "15 avril 2022",
+   "firstRoundCandidate": "Eric Zemmour",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 6
+  },
+  {
+   "surveyId": "20220412_0415r_ow",
+   "pollster": "Opinion Way",
+   "start": "12 avril 2022",
+   "end": "15 avril 2022",
+   "firstRoundCandidate": "Eric Zemmour",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 89
+  },
+  {
+   "surveyId": "20220412_0415r_ow",
+   "pollster": "Opinion Way",
+   "start": "12 avril 2022",
+   "end": "15 avril 2022",
+   "firstRoundCandidate": "Eric Zemmour",
+   "secondRoundChoice": "Abstention",
+   "percentage": 5
+  },
+  {
+   "surveyId": "20220412_0415r_ow",
+   "pollster": "Opinion Way",
+   "start": "12 avril 2022",
+   "end": "15 avril 2022",
+   "firstRoundCandidate": "Abstention",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 28
+  },
+  {
+   "surveyId": "20220412_0415r_ow",
+   "pollster": "Opinion Way",
+   "start": "12 avril 2022",
+   "end": "15 avril 2022",
+   "firstRoundCandidate": "Abstention",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 24
+  },
+  {
+   "surveyId": "20220412_0415r_ow",
+   "pollster": "Opinion Way",
+   "start": "12 avril 2022",
+   "end": "15 avril 2022",
+   "firstRoundCandidate": "Abstention",
+   "secondRoundChoice": "Abstention",
+   "percentage": 48
+  },
+  {
+   "surveyId": "20220412_0414r_ips",
+   "pollster": "Ipsos",
+   "start": "12 avril 2022",
+   "end": "14 avril 2022",
+   "firstRoundCandidate": "Jean-Luc Mélenchon",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 33
+  },
+  {
+   "surveyId": "20220412_0414r_ips",
+   "pollster": "Ipsos",
+   "start": "12 avril 2022",
+   "end": "14 avril 2022",
+   "firstRoundCandidate": "Jean-Luc Mélenchon",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 18
+  },
+  {
+   "surveyId": "20220412_0414r_ips",
+   "pollster": "Ipsos",
+   "start": "12 avril 2022",
+   "end": "14 avril 2022",
+   "firstRoundCandidate": "Jean-Luc Mélenchon",
+   "secondRoundChoice": "Abstention",
+   "percentage": 49
+  },
+  {
+   "surveyId": "20220412_0414r_ips",
+   "pollster": "Ipsos",
+   "start": "12 avril 2022",
+   "end": "14 avril 2022",
+   "firstRoundCandidate": "Yannick Jadot",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 61
+  },
+  {
+   "surveyId": "20220412_0414r_ips",
+   "pollster": "Ipsos",
+   "start": "12 avril 2022",
+   "end": "14 avril 2022",
+   "firstRoundCandidate": "Yannick Jadot",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 12
+  },
+  {
+   "surveyId": "20220412_0414r_ips",
+   "pollster": "Ipsos",
+   "start": "12 avril 2022",
+   "end": "14 avril 2022",
+   "firstRoundCandidate": "Yannick Jadot",
+   "secondRoundChoice": "Abstention",
+   "percentage": 27
+  },
+  {
+   "surveyId": "20220412_0414r_ips",
+   "pollster": "Ipsos",
+   "start": "12 avril 2022",
+   "end": "14 avril 2022",
+   "firstRoundCandidate": "Valérie Pécresse",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 48
+  },
+  {
+   "surveyId": "20220412_0414r_ips",
+   "pollster": "Ipsos",
+   "start": "12 avril 2022",
+   "end": "14 avril 2022",
+   "firstRoundCandidate": "Valérie Pécresse",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 16
+  },
+  {
+   "surveyId": "20220412_0414r_ips",
+   "pollster": "Ipsos",
+   "start": "12 avril 2022",
+   "end": "14 avril 2022",
+   "firstRoundCandidate": "Valérie Pécresse",
+   "secondRoundChoice": "Abstention",
+   "percentage": 36
+  },
+  {
+   "surveyId": "20220412_0414r_ips",
+   "pollster": "Ipsos",
+   "start": "12 avril 2022",
+   "end": "14 avril 2022",
+   "firstRoundCandidate": "Eric Zemmour",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 9
+  },
+  {
+   "surveyId": "20220412_0414r_ips",
+   "pollster": "Ipsos",
+   "start": "12 avril 2022",
+   "end": "14 avril 2022",
+   "firstRoundCandidate": "Eric Zemmour",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 78
+  },
+  {
+   "surveyId": "20220412_0414r_ips",
+   "pollster": "Ipsos",
+   "start": "12 avril 2022",
+   "end": "14 avril 2022",
+   "firstRoundCandidate": "Eric Zemmour",
+   "secondRoundChoice": "Abstention",
+   "percentage": 13
+  },
+  {
+   "surveyId": "20220412_0413_elb",
+   "pollster": "Elabe",
+   "start": "12 avril 2022",
+   "end": "13 avril 2022",
+   "firstRoundCandidate": "Jean-Luc Mélenchon",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 35
+  },
+  {
+   "surveyId": "20220412_0413_elb",
+   "pollster": "Elabe",
+   "start": "12 avril 2022",
+   "end": "13 avril 2022",
+   "firstRoundCandidate": "Jean-Luc Mélenchon",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 27
+  },
+  {
+   "surveyId": "20220412_0413_elb",
+   "pollster": "Elabe",
+   "start": "12 avril 2022",
+   "end": "13 avril 2022",
+   "firstRoundCandidate": "Jean-Luc Mélenchon",
+   "secondRoundChoice": "Abstention",
+   "percentage": 38
+  },
+  {
+   "surveyId": "20220412_0413_elb",
+   "pollster": "Elabe",
+   "start": "12 avril 2022",
+   "end": "13 avril 2022",
+   "firstRoundCandidate": "Emmanuel Macron",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 97
+  },
+  {
+   "surveyId": "20220412_0413_elb",
+   "pollster": "Elabe",
+   "start": "12 avril 2022",
+   "end": "13 avril 2022",
+   "firstRoundCandidate": "Emmanuel Macron",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 2
+  },
+  {
+   "surveyId": "20220412_0413_elb",
+   "pollster": "Elabe",
+   "start": "12 avril 2022",
+   "end": "13 avril 2022",
+   "firstRoundCandidate": "Emmanuel Macron",
+   "secondRoundChoice": "Abstention",
+   "percentage": 1
+  },
+  {
+   "surveyId": "20220412_0413_elb",
+   "pollster": "Elabe",
+   "start": "12 avril 2022",
+   "end": "13 avril 2022",
+   "firstRoundCandidate": "Valérie Pécresse",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 42
+  },
+  {
+   "surveyId": "20220412_0413_elb",
+   "pollster": "Elabe",
+   "start": "12 avril 2022",
+   "end": "13 avril 2022",
+   "firstRoundCandidate": "Valérie Pécresse",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 29
+  },
+  {
+   "surveyId": "20220412_0413_elb",
+   "pollster": "Elabe",
+   "start": "12 avril 2022",
+   "end": "13 avril 2022",
+   "firstRoundCandidate": "Valérie Pécresse",
+   "secondRoundChoice": "Abstention",
+   "percentage": 29
+  },
+  {
+   "surveyId": "20220412_0413_elb",
+   "pollster": "Elabe",
+   "start": "12 avril 2022",
+   "end": "13 avril 2022",
+   "firstRoundCandidate": "Marine Le Pen",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 5
+  },
+  {
+   "surveyId": "20220412_0413_elb",
+   "pollster": "Elabe",
+   "start": "12 avril 2022",
+   "end": "13 avril 2022",
+   "firstRoundCandidate": "Marine Le Pen",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 95
+  },
+  {
+   "surveyId": "20220412_0413_elb",
+   "pollster": "Elabe",
+   "start": "12 avril 2022",
+   "end": "13 avril 2022",
+   "firstRoundCandidate": "Marine Le Pen",
+   "secondRoundChoice": "Abstention",
+   "percentage": 0
+  },
+  {
+   "surveyId": "20220412_0413_elb",
+   "pollster": "Elabe",
+   "start": "12 avril 2022",
+   "end": "13 avril 2022",
+   "firstRoundCandidate": "Eric Zemmour",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 15
+  },
+  {
+   "surveyId": "20220412_0413_elb",
+   "pollster": "Elabe",
+   "start": "12 avril 2022",
+   "end": "13 avril 2022",
+   "firstRoundCandidate": "Eric Zemmour",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 76
+  },
+  {
+   "surveyId": "20220412_0413_elb",
+   "pollster": "Elabe",
+   "start": "12 avril 2022",
+   "end": "13 avril 2022",
+   "firstRoundCandidate": "Eric Zemmour",
+   "secondRoundChoice": "Abstention",
+   "percentage": 9
+  },
+  {
+   "surveyId": "20220411_0414r_ifp",
+   "pollster": "Ifop",
+   "start": "11 avril 2022",
+   "end": "14 avril 2022",
+   "firstRoundCandidate": "Jean-Luc Mélenchon",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 34
+  },
+  {
+   "surveyId": "20220411_0414r_ifp",
+   "pollster": "Ifop",
+   "start": "11 avril 2022",
+   "end": "14 avril 2022",
+   "firstRoundCandidate": "Jean-Luc Mélenchon",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 21
+  },
+  {
+   "surveyId": "20220411_0414r_ifp",
+   "pollster": "Ifop",
+   "start": "11 avril 2022",
+   "end": "14 avril 2022",
+   "firstRoundCandidate": "Jean-Luc Mélenchon",
+   "secondRoundChoice": "Abstention",
+   "percentage": 45
+  },
+  {
+   "surveyId": "20220411_0414r_ifp",
+   "pollster": "Ifop",
+   "start": "11 avril 2022",
+   "end": "14 avril 2022",
+   "firstRoundCandidate": "Yannick Jadot",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 62
+  },
+  {
+   "surveyId": "20220411_0414r_ifp",
+   "pollster": "Ifop",
+   "start": "11 avril 2022",
+   "end": "14 avril 2022",
+   "firstRoundCandidate": "Yannick Jadot",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 5
+  },
+  {
+   "surveyId": "20220411_0414r_ifp",
+   "pollster": "Ifop",
+   "start": "11 avril 2022",
+   "end": "14 avril 2022",
+   "firstRoundCandidate": "Yannick Jadot",
+   "secondRoundChoice": "Abstention",
+   "percentage": 33
+  },
+  {
+   "surveyId": "20220411_0414r_ifp",
+   "pollster": "Ifop",
+   "start": "11 avril 2022",
+   "end": "14 avril 2022",
+   "firstRoundCandidate": "Emmanuel Macron",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 97
+  },
+  {
+   "surveyId": "20220411_0414r_ifp",
+   "pollster": "Ifop",
+   "start": "11 avril 2022",
+   "end": "14 avril 2022",
+   "firstRoundCandidate": "Emmanuel Macron",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 2
+  },
+  {
+   "surveyId": "20220411_0414r_ifp",
+   "pollster": "Ifop",
+   "start": "11 avril 2022",
+   "end": "14 avril 2022",
+   "firstRoundCandidate": "Emmanuel Macron",
+   "secondRoundChoice": "Abstention",
+   "percentage": 1
+  },
+  {
+   "surveyId": "20220411_0414r_ifp",
+   "pollster": "Ifop",
+   "start": "11 avril 2022",
+   "end": "14 avril 2022",
+   "firstRoundCandidate": "Valérie Pécresse",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 43
+  },
+  {
+   "surveyId": "20220411_0414r_ifp",
+   "pollster": "Ifop",
+   "start": "11 avril 2022",
+   "end": "14 avril 2022",
+   "firstRoundCandidate": "Valérie Pécresse",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 23
+  },
+  {
+   "surveyId": "20220411_0414r_ifp",
+   "pollster": "Ifop",
+   "start": "11 avril 2022",
+   "end": "14 avril 2022",
+   "firstRoundCandidate": "Valérie Pécresse",
+   "secondRoundChoice": "Abstention",
+   "percentage": 34
+  },
+  {
+   "surveyId": "20220411_0414r_ifp",
+   "pollster": "Ifop",
+   "start": "11 avril 2022",
+   "end": "14 avril 2022",
+   "firstRoundCandidate": "Marine Le Pen",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 3
+  },
+  {
+   "surveyId": "20220411_0414r_ifp",
+   "pollster": "Ifop",
+   "start": "11 avril 2022",
+   "end": "14 avril 2022",
+   "firstRoundCandidate": "Marine Le Pen",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 95
+  },
+  {
+   "surveyId": "20220411_0414r_ifp",
+   "pollster": "Ifop",
+   "start": "11 avril 2022",
+   "end": "14 avril 2022",
+   "firstRoundCandidate": "Marine Le Pen",
+   "secondRoundChoice": "Abstention",
+   "percentage": 2
+  },
+  {
+   "surveyId": "20220411_0414r_ifp",
+   "pollster": "Ifop",
+   "start": "11 avril 2022",
+   "end": "14 avril 2022",
+   "firstRoundCandidate": "Eric Zemmour",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 8
+  },
+  {
+   "surveyId": "20220411_0414r_ifp",
+   "pollster": "Ifop",
+   "start": "11 avril 2022",
+   "end": "14 avril 2022",
+   "firstRoundCandidate": "Eric Zemmour",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 82
+  },
+  {
+   "surveyId": "20220411_0414r_ifp",
+   "pollster": "Ifop",
+   "start": "11 avril 2022",
+   "end": "14 avril 2022",
+   "firstRoundCandidate": "Eric Zemmour",
+   "secondRoundChoice": "Abstention",
+   "percentage": 10
+  },
+  {
+   "surveyId": "20220411_0414r_ifp",
+   "pollster": "Ifop",
+   "start": "11 avril 2022",
+   "end": "14 avril 2022",
+   "firstRoundCandidate": "Abstention",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 26
+  },
+  {
+   "surveyId": "20220411_0414r_ifp",
+   "pollster": "Ifop",
+   "start": "11 avril 2022",
+   "end": "14 avril 2022",
+   "firstRoundCandidate": "Abstention",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 24
+  },
+  {
+   "surveyId": "20220411_0414r_ifp",
+   "pollster": "Ifop",
+   "start": "11 avril 2022",
+   "end": "14 avril 2022",
+   "firstRoundCandidate": "Abstention",
+   "secondRoundChoice": "Abstention",
+   "percentage": 50
+  },
+  {
+   "surveyId": "20220411_0413r_ips",
+   "pollster": "Ipsos",
+   "start": "11 avril 2022",
+   "end": "13 avril 2022",
+   "firstRoundCandidate": "Jean-Luc Mélenchon",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 37
+  },
+  {
+   "surveyId": "20220411_0413r_ips",
+   "pollster": "Ipsos",
+   "start": "11 avril 2022",
+   "end": "13 avril 2022",
+   "firstRoundCandidate": "Jean-Luc Mélenchon",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 18
+  },
+  {
+   "surveyId": "20220411_0413r_ips",
+   "pollster": "Ipsos",
+   "start": "11 avril 2022",
+   "end": "13 avril 2022",
+   "firstRoundCandidate": "Jean-Luc Mélenchon",
+   "secondRoundChoice": "Abstention",
+   "percentage": 45
+  },
+  {
+   "surveyId": "20220411_0413r_ips",
+   "pollster": "Ipsos",
+   "start": "11 avril 2022",
+   "end": "13 avril 2022",
+   "firstRoundCandidate": "Yannick Jadot",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 59
+  },
+  {
+   "surveyId": "20220411_0413r_ips",
+   "pollster": "Ipsos",
+   "start": "11 avril 2022",
+   "end": "13 avril 2022",
+   "firstRoundCandidate": "Yannick Jadot",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 7
+  },
+  {
+   "surveyId": "20220411_0413r_ips",
+   "pollster": "Ipsos",
+   "start": "11 avril 2022",
+   "end": "13 avril 2022",
+   "firstRoundCandidate": "Yannick Jadot",
+   "secondRoundChoice": "Abstention",
+   "percentage": 34
+  },
+  {
+   "surveyId": "20220411_0413r_ips",
+   "pollster": "Ipsos",
+   "start": "11 avril 2022",
+   "end": "13 avril 2022",
+   "firstRoundCandidate": "Valérie Pécresse",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 47
+  },
+  {
+   "surveyId": "20220411_0413r_ips",
+   "pollster": "Ipsos",
+   "start": "11 avril 2022",
+   "end": "13 avril 2022",
+   "firstRoundCandidate": "Valérie Pécresse",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 25
+  },
+  {
+   "surveyId": "20220411_0413r_ips",
+   "pollster": "Ipsos",
+   "start": "11 avril 2022",
+   "end": "13 avril 2022",
+   "firstRoundCandidate": "Valérie Pécresse",
+   "secondRoundChoice": "Abstention",
+   "percentage": 28
+  },
+  {
+   "surveyId": "20220411_0413r_ips",
+   "pollster": "Ipsos",
+   "start": "11 avril 2022",
+   "end": "13 avril 2022",
+   "firstRoundCandidate": "Eric Zemmour",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 4
+  },
+  {
+   "surveyId": "20220411_0413r_ips",
+   "pollster": "Ipsos",
+   "start": "11 avril 2022",
+   "end": "13 avril 2022",
+   "firstRoundCandidate": "Eric Zemmour",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 81
+  },
+  {
+   "surveyId": "20220411_0413r_ips",
+   "pollster": "Ipsos",
+   "start": "11 avril 2022",
+   "end": "13 avril 2022",
+   "firstRoundCandidate": "Eric Zemmour",
+   "secondRoundChoice": "Abstention",
+   "percentage": 15
+  },
+  {
+   "surveyId": "20220410_0411r_ifp",
+   "pollster": "Ifop",
+   "start": "10 avril 2022",
+   "end": "11 avril 2022",
+   "firstRoundCandidate": "Jean-Luc Mélenchon",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 39
+  },
+  {
+   "surveyId": "20220410_0411r_ifp",
+   "pollster": "Ifop",
+   "start": "10 avril 2022",
+   "end": "11 avril 2022",
+   "firstRoundCandidate": "Jean-Luc Mélenchon",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 20
+  },
+  {
+   "surveyId": "20220410_0411r_ifp",
+   "pollster": "Ifop",
+   "start": "10 avril 2022",
+   "end": "11 avril 2022",
+   "firstRoundCandidate": "Jean-Luc Mélenchon",
+   "secondRoundChoice": "Abstention",
+   "percentage": 41
+  },
+  {
+   "surveyId": "20220410_0411r_ifp",
+   "pollster": "Ifop",
+   "start": "10 avril 2022",
+   "end": "11 avril 2022",
+   "firstRoundCandidate": "Yannick Jadot",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 39
+  },
+  {
+   "surveyId": "20220410_0411r_ifp",
+   "pollster": "Ifop",
+   "start": "10 avril 2022",
+   "end": "11 avril 2022",
+   "firstRoundCandidate": "Yannick Jadot",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 18
+  },
+  {
+   "surveyId": "20220410_0411r_ifp",
+   "pollster": "Ifop",
+   "start": "10 avril 2022",
+   "end": "11 avril 2022",
+   "firstRoundCandidate": "Yannick Jadot",
+   "secondRoundChoice": "Abstention",
+   "percentage": 43
+  },
+  {
+   "surveyId": "20220410_0411r_ifp",
+   "pollster": "Ifop",
+   "start": "10 avril 2022",
+   "end": "11 avril 2022",
+   "firstRoundCandidate": "Emmanuel Macron",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 98
+  },
+  {
+   "surveyId": "20220410_0411r_ifp",
+   "pollster": "Ifop",
+   "start": "10 avril 2022",
+   "end": "11 avril 2022",
+   "firstRoundCandidate": "Emmanuel Macron",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 1
+  },
+  {
+   "surveyId": "20220410_0411r_ifp",
+   "pollster": "Ifop",
+   "start": "10 avril 2022",
+   "end": "11 avril 2022",
+   "firstRoundCandidate": "Emmanuel Macron",
+   "secondRoundChoice": "Abstention",
+   "percentage": 1
+  },
+  {
+   "surveyId": "20220410_0411r_ifp",
+   "pollster": "Ifop",
+   "start": "10 avril 2022",
+   "end": "11 avril 2022",
+   "firstRoundCandidate": "Valérie Pécresse",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 43
+  },
+  {
+   "surveyId": "20220410_0411r_ifp",
+   "pollster": "Ifop",
+   "start": "10 avril 2022",
+   "end": "11 avril 2022",
+   "firstRoundCandidate": "Valérie Pécresse",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 24
+  },
+  {
+   "surveyId": "20220410_0411r_ifp",
+   "pollster": "Ifop",
+   "start": "10 avril 2022",
+   "end": "11 avril 2022",
+   "firstRoundCandidate": "Valérie Pécresse",
+   "secondRoundChoice": "Abstention",
+   "percentage": 33
+  },
+  {
+   "surveyId": "20220410_0411r_ifp",
+   "pollster": "Ifop",
+   "start": "10 avril 2022",
+   "end": "11 avril 2022",
+   "firstRoundCandidate": "Marine Le Pen",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 1
+  },
+  {
+   "surveyId": "20220410_0411r_ifp",
+   "pollster": "Ifop",
+   "start": "10 avril 2022",
+   "end": "11 avril 2022",
+   "firstRoundCandidate": "Marine Le Pen",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 98
+  },
+  {
+   "surveyId": "20220410_0411r_ifp",
+   "pollster": "Ifop",
+   "start": "10 avril 2022",
+   "end": "11 avril 2022",
+   "firstRoundCandidate": "Marine Le Pen",
+   "secondRoundChoice": "Abstention",
+   "percentage": 1
+  },
+  {
+   "surveyId": "20220410_0411r_ifp",
+   "pollster": "Ifop",
+   "start": "10 avril 2022",
+   "end": "11 avril 2022",
+   "firstRoundCandidate": "Eric Zemmour",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 4
+  },
+  {
+   "surveyId": "20220410_0411r_ifp",
+   "pollster": "Ifop",
+   "start": "10 avril 2022",
+   "end": "11 avril 2022",
+   "firstRoundCandidate": "Eric Zemmour",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 85
+  },
+  {
+   "surveyId": "20220410_0411r_ifp",
+   "pollster": "Ifop",
+   "start": "10 avril 2022",
+   "end": "11 avril 2022",
+   "firstRoundCandidate": "Eric Zemmour",
+   "secondRoundChoice": "Abstention",
+   "percentage": 11
+  },
+  {
+   "surveyId": "20220410_0411_hi",
+   "pollster": "Harris Interactive",
+   "start": "10 avril 2022",
+   "end": "11 avril 2022",
+   "firstRoundCandidate": "Jean-Luc Mélenchon",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 34
+  },
+  {
+   "surveyId": "20220410_0411_hi",
+   "pollster": "Harris Interactive",
+   "start": "10 avril 2022",
+   "end": "11 avril 2022",
+   "firstRoundCandidate": "Jean-Luc Mélenchon",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 20
+  },
+  {
+   "surveyId": "20220410_0411_hi",
+   "pollster": "Harris Interactive",
+   "start": "10 avril 2022",
+   "end": "11 avril 2022",
+   "firstRoundCandidate": "Jean-Luc Mélenchon",
+   "secondRoundChoice": "Abstention",
+   "percentage": 46
+  },
+  {
+   "surveyId": "20220410_0411_hi",
+   "pollster": "Harris Interactive",
+   "start": "10 avril 2022",
+   "end": "11 avril 2022",
+   "firstRoundCandidate": "Fabien Roussel",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 28
+  },
+  {
+   "surveyId": "20220410_0411_hi",
+   "pollster": "Harris Interactive",
+   "start": "10 avril 2022",
+   "end": "11 avril 2022",
+   "firstRoundCandidate": "Fabien Roussel",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 31
+  },
+  {
+   "surveyId": "20220410_0411_hi",
+   "pollster": "Harris Interactive",
+   "start": "10 avril 2022",
+   "end": "11 avril 2022",
+   "firstRoundCandidate": "Fabien Roussel",
+   "secondRoundChoice": "Abstention",
+   "percentage": 41
+  },
+  {
+   "surveyId": "20220410_0411_hi",
+   "pollster": "Harris Interactive",
+   "start": "10 avril 2022",
+   "end": "11 avril 2022",
+   "firstRoundCandidate": "Anne Hidalgo",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 52
+  },
+  {
+   "surveyId": "20220410_0411_hi",
+   "pollster": "Harris Interactive",
+   "start": "10 avril 2022",
+   "end": "11 avril 2022",
+   "firstRoundCandidate": "Anne Hidalgo",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 12
+  },
+  {
+   "surveyId": "20220410_0411_hi",
+   "pollster": "Harris Interactive",
+   "start": "10 avril 2022",
+   "end": "11 avril 2022",
+   "firstRoundCandidate": "Anne Hidalgo",
+   "secondRoundChoice": "Abstention",
+   "percentage": 36
+  },
+  {
+   "surveyId": "20220410_0411_hi",
+   "pollster": "Harris Interactive",
+   "start": "10 avril 2022",
+   "end": "11 avril 2022",
+   "firstRoundCandidate": "Yannick Jadot",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 54
+  },
+  {
+   "surveyId": "20220410_0411_hi",
+   "pollster": "Harris Interactive",
+   "start": "10 avril 2022",
+   "end": "11 avril 2022",
+   "firstRoundCandidate": "Yannick Jadot",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 11
+  },
+  {
+   "surveyId": "20220410_0411_hi",
+   "pollster": "Harris Interactive",
+   "start": "10 avril 2022",
+   "end": "11 avril 2022",
+   "firstRoundCandidate": "Yannick Jadot",
+   "secondRoundChoice": "Abstention",
+   "percentage": 35
+  },
+  {
+   "surveyId": "20220410_0411_hi",
+   "pollster": "Harris Interactive",
+   "start": "10 avril 2022",
+   "end": "11 avril 2022",
+   "firstRoundCandidate": "Emmanuel Macron",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 96
+  },
+  {
+   "surveyId": "20220410_0411_hi",
+   "pollster": "Harris Interactive",
+   "start": "10 avril 2022",
+   "end": "11 avril 2022",
+   "firstRoundCandidate": "Emmanuel Macron",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 2
+  },
+  {
+   "surveyId": "20220410_0411_hi",
+   "pollster": "Harris Interactive",
+   "start": "10 avril 2022",
+   "end": "11 avril 2022",
+   "firstRoundCandidate": "Emmanuel Macron",
+   "secondRoundChoice": "Abstention",
+   "percentage": 2
+  },
+  {
+   "surveyId": "20220410_0411_hi",
+   "pollster": "Harris Interactive",
+   "start": "10 avril 2022",
+   "end": "11 avril 2022",
+   "firstRoundCandidate": "Valérie Pécresse",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 46
+  },
+  {
+   "surveyId": "20220410_0411_hi",
+   "pollster": "Harris Interactive",
+   "start": "10 avril 2022",
+   "end": "11 avril 2022",
+   "firstRoundCandidate": "Valérie Pécresse",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 24
+  },
+  {
+   "surveyId": "20220410_0411_hi",
+   "pollster": "Harris Interactive",
+   "start": "10 avril 2022",
+   "end": "11 avril 2022",
+   "firstRoundCandidate": "Valérie Pécresse",
+   "secondRoundChoice": "Abstention",
+   "percentage": 30
+  },
+  {
+   "surveyId": "20220410_0411_hi",
+   "pollster": "Harris Interactive",
+   "start": "10 avril 2022",
+   "end": "11 avril 2022",
+   "firstRoundCandidate": "Jean Lassalle",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 44
+  },
+  {
+   "surveyId": "20220410_0411_hi",
+   "pollster": "Harris Interactive",
+   "start": "10 avril 2022",
+   "end": "11 avril 2022",
+   "firstRoundCandidate": "Jean Lassalle",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 20
+  },
+  {
+   "surveyId": "20220410_0411_hi",
+   "pollster": "Harris Interactive",
+   "start": "10 avril 2022",
+   "end": "11 avril 2022",
+   "firstRoundCandidate": "Jean Lassalle",
+   "secondRoundChoice": "Abstention",
+   "percentage": 36
+  },
+  {
+   "surveyId": "20220410_0411_hi",
+   "pollster": "Harris Interactive",
+   "start": "10 avril 2022",
+   "end": "11 avril 2022",
+   "firstRoundCandidate": "Nicolas Dupont-Aignan",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 26
+  },
+  {
+   "surveyId": "20220410_0411_hi",
+   "pollster": "Harris Interactive",
+   "start": "10 avril 2022",
+   "end": "11 avril 2022",
+   "firstRoundCandidate": "Nicolas Dupont-Aignan",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 56
+  },
+  {
+   "surveyId": "20220410_0411_hi",
+   "pollster": "Harris Interactive",
+   "start": "10 avril 2022",
+   "end": "11 avril 2022",
+   "firstRoundCandidate": "Nicolas Dupont-Aignan",
+   "secondRoundChoice": "Abstention",
+   "percentage": 18
+  },
+  {
+   "surveyId": "20220410_0411_hi",
+   "pollster": "Harris Interactive",
+   "start": "10 avril 2022",
+   "end": "11 avril 2022",
+   "firstRoundCandidate": "Marine Le Pen",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 1
+  },
+  {
+   "surveyId": "20220410_0411_hi",
+   "pollster": "Harris Interactive",
+   "start": "10 avril 2022",
+   "end": "11 avril 2022",
+   "firstRoundCandidate": "Marine Le Pen",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 97
+  },
+  {
+   "surveyId": "20220410_0411_hi",
+   "pollster": "Harris Interactive",
+   "start": "10 avril 2022",
+   "end": "11 avril 2022",
+   "firstRoundCandidate": "Marine Le Pen",
+   "secondRoundChoice": "Abstention",
+   "percentage": 2
+  },
+  {
+   "surveyId": "20220410_0411_hi",
+   "pollster": "Harris Interactive",
+   "start": "10 avril 2022",
+   "end": "11 avril 2022",
+   "firstRoundCandidate": "Eric Zemmour",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 8
+  },
+  {
+   "surveyId": "20220410_0411_hi",
+   "pollster": "Harris Interactive",
+   "start": "10 avril 2022",
+   "end": "11 avril 2022",
+   "firstRoundCandidate": "Eric Zemmour",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 82
+  },
+  {
+   "surveyId": "20220410_0411_hi",
+   "pollster": "Harris Interactive",
+   "start": "10 avril 2022",
+   "end": "11 avril 2022",
+   "firstRoundCandidate": "Eric Zemmour",
+   "secondRoundChoice": "Abstention",
+   "percentage": 10
+  },
+  {
+   "surveyId": "20220410_0410_ow",
+   "pollster": "Opinion Way",
+   "start": "10 avril 2022",
+   "end": "10 avril 2022",
+   "firstRoundCandidate": "Jean-Luc Mélenchon",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 27
+  },
+  {
+   "surveyId": "20220410_0410_ow",
+   "pollster": "Opinion Way",
+   "start": "10 avril 2022",
+   "end": "10 avril 2022",
+   "firstRoundCandidate": "Jean-Luc Mélenchon",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 21
+  },
+  {
+   "surveyId": "20220410_0410_ow",
+   "pollster": "Opinion Way",
+   "start": "10 avril 2022",
+   "end": "10 avril 2022",
+   "firstRoundCandidate": "Jean-Luc Mélenchon",
+   "secondRoundChoice": "Abstention",
+   "percentage": 52
+  },
+  {
+   "surveyId": "20220410_0410_ow",
+   "pollster": "Opinion Way",
+   "start": "10 avril 2022",
+   "end": "10 avril 2022",
+   "firstRoundCandidate": "Yannick Jadot",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 59
+  },
+  {
+   "surveyId": "20220410_0410_ow",
+   "pollster": "Opinion Way",
+   "start": "10 avril 2022",
+   "end": "10 avril 2022",
+   "firstRoundCandidate": "Yannick Jadot",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 8
+  },
+  {
+   "surveyId": "20220410_0410_ow",
+   "pollster": "Opinion Way",
+   "start": "10 avril 2022",
+   "end": "10 avril 2022",
+   "firstRoundCandidate": "Yannick Jadot",
+   "secondRoundChoice": "Abstention",
+   "percentage": 33
+  },
+  {
+   "surveyId": "20220410_0410_ow",
+   "pollster": "Opinion Way",
+   "start": "10 avril 2022",
+   "end": "10 avril 2022",
+   "firstRoundCandidate": "Valérie Pécresse",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 43
+  },
+  {
+   "surveyId": "20220410_0410_ow",
+   "pollster": "Opinion Way",
+   "start": "10 avril 2022",
+   "end": "10 avril 2022",
+   "firstRoundCandidate": "Valérie Pécresse",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 27
+  },
+  {
+   "surveyId": "20220410_0410_ow",
+   "pollster": "Opinion Way",
+   "start": "10 avril 2022",
+   "end": "10 avril 2022",
+   "firstRoundCandidate": "Valérie Pécresse",
+   "secondRoundChoice": "Abstention",
+   "percentage": 30
+  },
+  {
+   "surveyId": "20220410_0410_ow",
+   "pollster": "Opinion Way",
+   "start": "10 avril 2022",
+   "end": "10 avril 2022",
+   "firstRoundCandidate": "Eric Zemmour",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 7
+  },
+  {
+   "surveyId": "20220410_0410_ow",
+   "pollster": "Opinion Way",
+   "start": "10 avril 2022",
+   "end": "10 avril 2022",
+   "firstRoundCandidate": "Eric Zemmour",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 79
+  },
+  {
+   "surveyId": "20220410_0410_ow",
+   "pollster": "Opinion Way",
+   "start": "10 avril 2022",
+   "end": "10 avril 2022",
+   "firstRoundCandidate": "Eric Zemmour",
+   "secondRoundChoice": "Abstention",
+   "percentage": 14
+  },
+  {
+   "surveyId": "20220410_0410_odx",
+   "pollster": "Odoxa",
+   "start": "10 avril 2022",
+   "end": "10 avril 2022",
+   "firstRoundCandidate": "Jean-Luc Mélenchon",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 32
+  },
+  {
+   "surveyId": "20220410_0410_odx",
+   "pollster": "Odoxa",
+   "start": "10 avril 2022",
+   "end": "10 avril 2022",
+   "firstRoundCandidate": "Jean-Luc Mélenchon",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 22
+  },
+  {
+   "surveyId": "20220410_0410_odx",
+   "pollster": "Odoxa",
+   "start": "10 avril 2022",
+   "end": "10 avril 2022",
+   "firstRoundCandidate": "Jean-Luc Mélenchon",
+   "secondRoundChoice": "Abstention",
+   "percentage": 46
+  },
+  {
+   "surveyId": "20220410_0410_odx",
+   "pollster": "Odoxa",
+   "start": "10 avril 2022",
+   "end": "10 avril 2022",
+   "firstRoundCandidate": "Emmanuel Macron",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 98
+  },
+  {
+   "surveyId": "20220410_0410_odx",
+   "pollster": "Odoxa",
+   "start": "10 avril 2022",
+   "end": "10 avril 2022",
+   "firstRoundCandidate": "Emmanuel Macron",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 1
+  },
+  {
+   "surveyId": "20220410_0410_odx",
+   "pollster": "Odoxa",
+   "start": "10 avril 2022",
+   "end": "10 avril 2022",
+   "firstRoundCandidate": "Emmanuel Macron",
+   "secondRoundChoice": "Abstention",
+   "percentage": 1
+  },
+  {
+   "surveyId": "20220410_0410_odx",
+   "pollster": "Odoxa",
+   "start": "10 avril 2022",
+   "end": "10 avril 2022",
+   "firstRoundCandidate": "Valérie Pécresse",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 42
+  },
+  {
+   "surveyId": "20220410_0410_odx",
+   "pollster": "Odoxa",
+   "start": "10 avril 2022",
+   "end": "10 avril 2022",
+   "firstRoundCandidate": "Valérie Pécresse",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 16
+  },
+  {
+   "surveyId": "20220410_0410_odx",
+   "pollster": "Odoxa",
+   "start": "10 avril 2022",
+   "end": "10 avril 2022",
+   "firstRoundCandidate": "Valérie Pécresse",
+   "secondRoundChoice": "Abstention",
+   "percentage": 42
+  },
+  {
+   "surveyId": "20220410_0410_odx",
+   "pollster": "Odoxa",
+   "start": "10 avril 2022",
+   "end": "10 avril 2022",
+   "firstRoundCandidate": "Marine Le Pen",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 0
+  },
+  {
+   "surveyId": "20220410_0410_odx",
+   "pollster": "Odoxa",
+   "start": "10 avril 2022",
+   "end": "10 avril 2022",
+   "firstRoundCandidate": "Marine Le Pen",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 97
+  },
+  {
+   "surveyId": "20220410_0410_odx",
+   "pollster": "Odoxa",
+   "start": "10 avril 2022",
+   "end": "10 avril 2022",
+   "firstRoundCandidate": "Marine Le Pen",
+   "secondRoundChoice": "Abstention",
+   "percentage": 3
+  },
+  {
+   "surveyId": "20220410_0410_odx",
+   "pollster": "Odoxa",
+   "start": "10 avril 2022",
+   "end": "10 avril 2022",
+   "firstRoundCandidate": "Eric Zemmour",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 14
+  },
+  {
+   "surveyId": "20220410_0410_odx",
+   "pollster": "Odoxa",
+   "start": "10 avril 2022",
+   "end": "10 avril 2022",
+   "firstRoundCandidate": "Eric Zemmour",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 67
+  },
+  {
+   "surveyId": "20220410_0410_odx",
+   "pollster": "Odoxa",
+   "start": "10 avril 2022",
+   "end": "10 avril 2022",
+   "firstRoundCandidate": "Eric Zemmour",
+   "secondRoundChoice": "Abstention",
+   "percentage": 19
+  },
+  {
+   "surveyId": "20220410_0410_ips",
+   "pollster": "Ipsos",
+   "start": "10 avril 2022",
+   "end": "10 avril 2022",
+   "firstRoundCandidate": "Jean-Luc Mélenchon",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 34
+  },
+  {
+   "surveyId": "20220410_0410_ips",
+   "pollster": "Ipsos",
+   "start": "10 avril 2022",
+   "end": "10 avril 2022",
+   "firstRoundCandidate": "Jean-Luc Mélenchon",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 30
+  },
+  {
+   "surveyId": "20220410_0410_ips",
+   "pollster": "Ipsos",
+   "start": "10 avril 2022",
+   "end": "10 avril 2022",
+   "firstRoundCandidate": "Jean-Luc Mélenchon",
+   "secondRoundChoice": "Abstention",
+   "percentage": 36
+  },
+  {
+   "surveyId": "20220410_0410_ips",
+   "pollster": "Ipsos",
+   "start": "10 avril 2022",
+   "end": "10 avril 2022",
+   "firstRoundCandidate": "Yannick Jadot",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 59
+  },
+  {
+   "surveyId": "20220410_0410_ips",
+   "pollster": "Ipsos",
+   "start": "10 avril 2022",
+   "end": "10 avril 2022",
+   "firstRoundCandidate": "Yannick Jadot",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 12
+  },
+  {
+   "surveyId": "20220410_0410_ips",
+   "pollster": "Ipsos",
+   "start": "10 avril 2022",
+   "end": "10 avril 2022",
+   "firstRoundCandidate": "Yannick Jadot",
+   "secondRoundChoice": "Abstention",
+   "percentage": 29
+  },
+  {
+   "surveyId": "20220410_0410_ips",
+   "pollster": "Ipsos",
+   "start": "10 avril 2022",
+   "end": "10 avril 2022",
+   "firstRoundCandidate": "Emmanuel Macron",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 100
+  },
+  {
+   "surveyId": "20220410_0410_ips",
+   "pollster": "Ipsos",
+   "start": "10 avril 2022",
+   "end": "10 avril 2022",
+   "firstRoundCandidate": "Emmanuel Macron",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 0
+  },
+  {
+   "surveyId": "20220410_0410_ips",
+   "pollster": "Ipsos",
+   "start": "10 avril 2022",
+   "end": "10 avril 2022",
+   "firstRoundCandidate": "Emmanuel Macron",
+   "secondRoundChoice": "Abstention",
+   "percentage": 0
+  },
+  {
+   "surveyId": "20220410_0410_ips",
+   "pollster": "Ipsos",
+   "start": "10 avril 2022",
+   "end": "10 avril 2022",
+   "firstRoundCandidate": "Valérie Pécresse",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 45
+  },
+  {
+   "surveyId": "20220410_0410_ips",
+   "pollster": "Ipsos",
+   "start": "10 avril 2022",
+   "end": "10 avril 2022",
+   "firstRoundCandidate": "Valérie Pécresse",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 28
+  },
+  {
+   "surveyId": "20220410_0410_ips",
+   "pollster": "Ipsos",
+   "start": "10 avril 2022",
+   "end": "10 avril 2022",
+   "firstRoundCandidate": "Valérie Pécresse",
+   "secondRoundChoice": "Abstention",
+   "percentage": 27
+  },
+  {
+   "surveyId": "20220410_0410_ips",
+   "pollster": "Ipsos",
+   "start": "10 avril 2022",
+   "end": "10 avril 2022",
+   "firstRoundCandidate": "Marine Le Pen",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 1
+  },
+  {
+   "surveyId": "20220410_0410_ips",
+   "pollster": "Ipsos",
+   "start": "10 avril 2022",
+   "end": "10 avril 2022",
+   "firstRoundCandidate": "Marine Le Pen",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 98
+  },
+  {
+   "surveyId": "20220410_0410_ips",
+   "pollster": "Ipsos",
+   "start": "10 avril 2022",
+   "end": "10 avril 2022",
+   "firstRoundCandidate": "Marine Le Pen",
+   "secondRoundChoice": "Abstention",
+   "percentage": 1
+  },
+  {
+   "surveyId": "20220410_0410_ips",
+   "pollster": "Ipsos",
+   "start": "10 avril 2022",
+   "end": "10 avril 2022",
+   "firstRoundCandidate": "Eric Zemmour",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 9
+  },
+  {
+   "surveyId": "20220410_0410_ips",
+   "pollster": "Ipsos",
+   "start": "10 avril 2022",
+   "end": "10 avril 2022",
+   "firstRoundCandidate": "Eric Zemmour",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 85
+  },
+  {
+   "surveyId": "20220410_0410_ips",
+   "pollster": "Ipsos",
+   "start": "10 avril 2022",
+   "end": "10 avril 2022",
+   "firstRoundCandidate": "Eric Zemmour",
+   "secondRoundChoice": "Abstention",
+   "percentage": 6
+  },
+  {
+   "surveyId": "20220410_0410_ifp",
+   "pollster": "Ifop",
+   "start": "10 avril 2022",
+   "end": "10 avril 2022",
+   "firstRoundCandidate": "Jean-Luc Mélenchon",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 33
+  },
+  {
+   "surveyId": "20220410_0410_ifp",
+   "pollster": "Ifop",
+   "start": "10 avril 2022",
+   "end": "10 avril 2022",
+   "firstRoundCandidate": "Jean-Luc Mélenchon",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 23
+  },
+  {
+   "surveyId": "20220410_0410_ifp",
+   "pollster": "Ifop",
+   "start": "10 avril 2022",
+   "end": "10 avril 2022",
+   "firstRoundCandidate": "Jean-Luc Mélenchon",
+   "secondRoundChoice": "Abstention",
+   "percentage": 44
+  },
+  {
+   "surveyId": "20220410_0410_ifp",
+   "pollster": "Ifop",
+   "start": "10 avril 2022",
+   "end": "10 avril 2022",
+   "firstRoundCandidate": "Yannick Jadot",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 56
+  },
+  {
+   "surveyId": "20220410_0410_ifp",
+   "pollster": "Ifop",
+   "start": "10 avril 2022",
+   "end": "10 avril 2022",
+   "firstRoundCandidate": "Yannick Jadot",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 6
+  },
+  {
+   "surveyId": "20220410_0410_ifp",
+   "pollster": "Ifop",
+   "start": "10 avril 2022",
+   "end": "10 avril 2022",
+   "firstRoundCandidate": "Yannick Jadot",
+   "secondRoundChoice": "Abstention",
+   "percentage": 38
+  },
+  {
+   "surveyId": "20220410_0410_ifp",
+   "pollster": "Ifop",
+   "start": "10 avril 2022",
+   "end": "10 avril 2022",
+   "firstRoundCandidate": "Emmanuel Macron",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 96
+  },
+  {
+   "surveyId": "20220410_0410_ifp",
+   "pollster": "Ifop",
+   "start": "10 avril 2022",
+   "end": "10 avril 2022",
+   "firstRoundCandidate": "Emmanuel Macron",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 1
+  },
+  {
+   "surveyId": "20220410_0410_ifp",
+   "pollster": "Ifop",
+   "start": "10 avril 2022",
+   "end": "10 avril 2022",
+   "firstRoundCandidate": "Emmanuel Macron",
+   "secondRoundChoice": "Abstention",
+   "percentage": 3
+  },
+  {
+   "surveyId": "20220410_0410_ifp",
+   "pollster": "Ifop",
+   "start": "10 avril 2022",
+   "end": "10 avril 2022",
+   "firstRoundCandidate": "Valérie Pécresse",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 35
+  },
+  {
+   "surveyId": "20220410_0410_ifp",
+   "pollster": "Ifop",
+   "start": "10 avril 2022",
+   "end": "10 avril 2022",
+   "firstRoundCandidate": "Valérie Pécresse",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 35
+  },
+  {
+   "surveyId": "20220410_0410_ifp",
+   "pollster": "Ifop",
+   "start": "10 avril 2022",
+   "end": "10 avril 2022",
+   "firstRoundCandidate": "Valérie Pécresse",
+   "secondRoundChoice": "Abstention",
+   "percentage": 30
+  },
+  {
+   "surveyId": "20220410_0410_ifp",
+   "pollster": "Ifop",
+   "start": "10 avril 2022",
+   "end": "10 avril 2022",
+   "firstRoundCandidate": "Marine Le Pen",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 1
+  },
+  {
+   "surveyId": "20220410_0410_ifp",
+   "pollster": "Ifop",
+   "start": "10 avril 2022",
+   "end": "10 avril 2022",
+   "firstRoundCandidate": "Marine Le Pen",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 99
+  },
+  {
+   "surveyId": "20220410_0410_ifp",
+   "pollster": "Ifop",
+   "start": "10 avril 2022",
+   "end": "10 avril 2022",
+   "firstRoundCandidate": "Marine Le Pen",
+   "secondRoundChoice": "Abstention",
+   "percentage": 0
+  },
+  {
+   "surveyId": "20220410_0410_ifp",
+   "pollster": "Ifop",
+   "start": "10 avril 2022",
+   "end": "10 avril 2022",
+   "firstRoundCandidate": "Eric Zemmour",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 4
+  },
+  {
+   "surveyId": "20220410_0410_ifp",
+   "pollster": "Ifop",
+   "start": "10 avril 2022",
+   "end": "10 avril 2022",
+   "firstRoundCandidate": "Eric Zemmour",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 20
+  },
+  {
+   "surveyId": "20220410_0410_ifp",
+   "pollster": "Ifop",
+   "start": "10 avril 2022",
+   "end": "10 avril 2022",
+   "firstRoundCandidate": "Eric Zemmour",
+   "secondRoundChoice": "Abstention",
+   "percentage": 76
+  },
+  {
+   "surveyId": "20220410_0410_elb",
+   "pollster": "Elabe",
+   "start": "10 avril 2022",
+   "end": "10 avril 2022",
+   "firstRoundCandidate": "Jean-Luc Mélenchon",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 35
+  },
+  {
+   "surveyId": "20220410_0410_elb",
+   "pollster": "Elabe",
+   "start": "10 avril 2022",
+   "end": "10 avril 2022",
+   "firstRoundCandidate": "Jean-Luc Mélenchon",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 34
+  },
+  {
+   "surveyId": "20220410_0410_elb",
+   "pollster": "Elabe",
+   "start": "10 avril 2022",
+   "end": "10 avril 2022",
+   "firstRoundCandidate": "Jean-Luc Mélenchon",
+   "secondRoundChoice": "Abstention",
+   "percentage": 31
+  },
+  {
+   "surveyId": "20220410_0410_elb",
+   "pollster": "Elabe",
+   "start": "10 avril 2022",
+   "end": "10 avril 2022",
+   "firstRoundCandidate": "Emmanuel Macron",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 98
+  },
+  {
+   "surveyId": "20220410_0410_elb",
+   "pollster": "Elabe",
+   "start": "10 avril 2022",
+   "end": "10 avril 2022",
+   "firstRoundCandidate": "Emmanuel Macron",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 2
+  },
+  {
+   "surveyId": "20220410_0410_elb",
+   "pollster": "Elabe",
+   "start": "10 avril 2022",
+   "end": "10 avril 2022",
+   "firstRoundCandidate": "Emmanuel Macron",
+   "secondRoundChoice": "Abstention",
+   "percentage": 0
+  },
+  {
+   "surveyId": "20220410_0410_elb",
+   "pollster": "Elabe",
+   "start": "10 avril 2022",
+   "end": "10 avril 2022",
+   "firstRoundCandidate": "Valérie Pécresse",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 44
+  },
+  {
+   "surveyId": "20220410_0410_elb",
+   "pollster": "Elabe",
+   "start": "10 avril 2022",
+   "end": "10 avril 2022",
+   "firstRoundCandidate": "Valérie Pécresse",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 40
+  },
+  {
+   "surveyId": "20220410_0410_elb",
+   "pollster": "Elabe",
+   "start": "10 avril 2022",
+   "end": "10 avril 2022",
+   "firstRoundCandidate": "Valérie Pécresse",
+   "secondRoundChoice": "Abstention",
+   "percentage": 16
+  },
+  {
+   "surveyId": "20220410_0410_elb",
+   "pollster": "Elabe",
+   "start": "10 avril 2022",
+   "end": "10 avril 2022",
+   "firstRoundCandidate": "Marine Le Pen",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 3
+  },
+  {
+   "surveyId": "20220410_0410_elb",
+   "pollster": "Elabe",
+   "start": "10 avril 2022",
+   "end": "10 avril 2022",
+   "firstRoundCandidate": "Marine Le Pen",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 97
+  },
+  {
+   "surveyId": "20220410_0410_elb",
+   "pollster": "Elabe",
+   "start": "10 avril 2022",
+   "end": "10 avril 2022",
+   "firstRoundCandidate": "Marine Le Pen",
+   "secondRoundChoice": "Abstention",
+   "percentage": 0
+  },
+  {
+   "surveyId": "20220410_0410_elb",
+   "pollster": "Elabe",
+   "start": "10 avril 2022",
+   "end": "10 avril 2022",
+   "firstRoundCandidate": "Eric Zemmour",
+   "secondRoundChoice": "Emmanuel Macron",
+   "percentage": 9
+  },
+  {
+   "surveyId": "20220410_0410_elb",
+   "pollster": "Elabe",
+   "start": "10 avril 2022",
+   "end": "10 avril 2022",
+   "firstRoundCandidate": "Eric Zemmour",
+   "secondRoundChoice": "Marine Le Pen",
+   "percentage": 86
+  },
+  {
+   "surveyId": "20220410_0410_elb",
+   "pollster": "Elabe",
+   "start": "10 avril 2022",
+   "end": "10 avril 2022",
+   "firstRoundCandidate": "Eric Zemmour",
+   "secondRoundChoice": "Abstention",
+   "percentage": 6
+  }
+ ]
+}

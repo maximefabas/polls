@@ -1,0 +1,100 @@
+{
+ "source": {
+  "name": "Wikipedia",
+  "language": "fr",
+  "title": "Élection présidentielle française de 1988",
+  "revisionId": 241406076,
+  "url": "https://fr.wikipedia.org/w/index.php?oldid=241406076",
+  "license": "CC BY-SA 4.0"
+ },
+ "rounds": [
+  {
+   "round": 1,
+   "date": "1988-04-24",
+   "registered": 38128507,
+   "abstentions": 7100535,
+   "voters": 31027972,
+   "valid": 30406038,
+   "candidates": [
+    {
+     "name": "François Mitterrand",
+     "party": "PS",
+     "votes": 10367220,
+     "percentageOfValid": 34.1
+    },
+    {
+     "name": "Jacques Chirac",
+     "party": "RPR",
+     "votes": 6063514,
+     "percentageOfValid": 19.94
+    },
+    {
+     "name": "Raymond Barre",
+     "party": "UDF",
+     "votes": 5031849,
+     "percentageOfValid": 16.55
+    },
+    {
+     "name": "Jean-Marie Le Pen",
+     "party": "FN",
+     "votes": 4375894,
+     "percentageOfValid": 14.39
+    },
+    {
+     "name": "André Lajoinie",
+     "party": "PCF",
+     "votes": 2055995,
+     "percentageOfValid": 6.76
+    },
+    {
+     "name": "Antoine Waechter",
+     "party": "LV",
+     "votes": 1149642,
+     "percentageOfValid": 3.78
+    },
+    {
+     "name": "Pierre Juquin",
+     "party": "NGSEA",
+     "votes": 639084,
+     "percentageOfValid": 2.1
+    },
+    {
+     "name": "Arlette Laguiller",
+     "party": "LO",
+     "votes": 606017,
+     "percentageOfValid": 1.99
+    },
+    {
+     "name": "Pierre Boussel",
+     "party": "MPPT",
+     "votes": 116823,
+     "percentageOfValid": 0.38
+    }
+   ],
+   "blankAndNull": 621934
+  },
+  {
+   "round": 2,
+   "date": "1988-05-08",
+   "registered": 38168869,
+   "abstentions": 6083798,
+   "voters": 32085071,
+   "valid": 30923249,
+   "candidates": [
+    {
+     "name": "François Mitterrand",
+     "party": "PS",
+     "votes": 16704279,
+     "percentageOfValid": 54.02
+    },
+    {
+     "name": "Jacques Chirac",
+     "party": "RPR",
+     "votes": 14218970,
+     "percentageOfValid": 45.98
+    }
+   ],
+   "blankAndNull": 1161822
+  }
+ ]
+}

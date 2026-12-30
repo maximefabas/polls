@@ -1,0 +1,6624 @@
+{
+ "source": {
+  "name": "Wikipedia",
+  "language": "fr",
+  "title": "Élection présidentielle française de 1995",
+  "revisionId": 241886457,
+  "url": "https://fr.wikipedia.org/w/index.php?oldid=241886457",
+  "license": "CC BY-SA 4.0"
+ },
+ "polls": [
+  {
+   "id": "fr-main-1995-0001",
+   "election": 1995,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Résultats",
+   "dates": {
+    "raw": "23 Avril 1995",
+    "start": "1995-04-23",
+    "end": "1995-04-23"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Arlette Laguiller",
+     "party": "LO",
+     "percentage": 5.3
+    },
+    {
+     "name": "Robert Hue",
+     "party": "PCF",
+     "percentage": 8.64
+    },
+    {
+     "name": "Lionel Jospin",
+     "party": "PS",
+     "percentage": 23.3
+    },
+    {
+     "name": "Dominique Voynet",
+     "party": "Verts",
+     "percentage": 3.32
+    },
+    {
+     "name": "Édouard Balladur",
+     "party": "RPR",
+     "percentage": 18.58
+    },
+    {
+     "name": "Jacques Chirac",
+     "party": "RPR",
+     "percentage": 20.84
+    },
+    {
+     "name": "Philippe de Villiers",
+     "party": "MPF",
+     "percentage": 4.74
+    },
+    {
+     "name": "Jean-Marie Le Pen",
+     "party": "FN",
+     "percentage": 15
+    },
+    {
+     "name": "Jacques Cheminade",
+     "party": "FNS",
+     "percentage": 0.28
+    }
+   ],
+   "sources": [],
+   "isResult": true,
+   "section": [
+    "Sondages",
+    "Sondages concernant le premier tour",
+    "En 1995"
+   ]
+  },
+  {
+   "id": "fr-main-1995-0002",
+   "election": 1995,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "TNS Sofres",
+   "dates": {
+    "raw": "20 et 21 avril",
+    "start": "1995-04-20",
+    "end": "1995-04-21"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Arlette Laguiller",
+     "party": "LO",
+     "percentage": 5
+    },
+    {
+     "name": "Robert Hue",
+     "party": "PCF",
+     "percentage": 9.5
+    },
+    {
+     "name": "Lionel Jospin",
+     "party": "PS",
+     "percentage": 20.5
+    },
+    {
+     "name": "Dominique Voynet",
+     "party": "Verts",
+     "percentage": 4
+    },
+    {
+     "name": "Édouard Balladur",
+     "party": "RPR",
+     "percentage": 16.5
+    },
+    {
+     "name": "Jacques Chirac",
+     "party": "RPR",
+     "percentage": 24
+    },
+    {
+     "name": "Philippe de Villiers",
+     "party": "MPF",
+     "percentage": 6
+    },
+    {
+     "name": "Jean-Marie Le Pen",
+     "party": "FN",
+     "percentage": 14
+    },
+    {
+     "name": "Jacques Cheminade",
+     "party": "FNS",
+     "percentage": 0.5
+    }
+   ],
+   "sources": [],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le premier tour",
+    "En 1995"
+   ],
+   "daysBeforeVote": 2,
+   "reliabilityScore": 2.02
+  },
+  {
+   "id": "fr-main-1995-0003",
+   "election": 1995,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Ipsos",
+   "dates": {
+    "raw": "14 et 15 avril",
+    "start": "1995-04-14",
+    "end": "1995-04-15"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Arlette Laguiller",
+     "party": "LO",
+     "percentage": 5.5
+    },
+    {
+     "name": "Robert Hue",
+     "party": "PCF",
+     "percentage": 9.5
+    },
+    {
+     "name": "Lionel Jospin",
+     "party": "PS",
+     "percentage": 20.5
+    },
+    {
+     "name": "Dominique Voynet",
+     "party": "Verts",
+     "percentage": 2.5
+    },
+    {
+     "name": "Édouard Balladur",
+     "party": "RPR",
+     "percentage": 16.5
+    },
+    {
+     "name": "Jacques Chirac",
+     "party": "RPR",
+     "percentage": 26.5
+    },
+    {
+     "name": "Philippe de Villiers",
+     "party": "MPF",
+     "percentage": 6
+    },
+    {
+     "name": "Jean-Marie Le Pen",
+     "party": "FN",
+     "percentage": 13
+    },
+    {
+     "name": "Jacques Cheminade",
+     "party": "FNS",
+     "percentage": 0
+    }
+   ],
+   "sources": [],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le premier tour",
+    "En 1995"
+   ],
+   "daysBeforeVote": 8,
+   "reliabilityScore": 2.78
+  },
+  {
+   "id": "fr-main-1995-0004",
+   "election": 1995,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "TNS Sofres",
+   "dates": {
+    "raw": "13 et 14 avril",
+    "start": "1995-04-13",
+    "end": "1995-04-14"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Arlette Laguiller",
+     "party": "LO",
+     "percentage": 5
+    },
+    {
+     "name": "Robert Hue",
+     "party": "PCF",
+     "percentage": 8.5
+    },
+    {
+     "name": "Lionel Jospin",
+     "party": "PS",
+     "percentage": 21
+    },
+    {
+     "name": "Dominique Voynet",
+     "party": "Verts",
+     "percentage": 3.5
+    },
+    {
+     "name": "Édouard Balladur",
+     "party": "RPR",
+     "percentage": 16
+    },
+    {
+     "name": "Jacques Chirac",
+     "party": "RPR",
+     "percentage": 26
+    },
+    {
+     "name": "Philippe de Villiers",
+     "party": "MPF",
+     "percentage": 6.5
+    },
+    {
+     "name": "Jean-Marie Le Pen",
+     "party": "FN",
+     "percentage": 13
+    },
+    {
+     "name": "Jacques Cheminade",
+     "party": "FNS",
+     "percentage": 0.5
+    }
+   ],
+   "sources": [],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le premier tour",
+    "En 1995"
+   ],
+   "daysBeforeVote": 9,
+   "reliabilityScore": 2.58
+  },
+  {
+   "id": "fr-main-1995-0005",
+   "election": 1995,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "TNS Sofres",
+   "dates": {
+    "raw": "du 8 au 10 avril",
+    "start": "1995-04-08",
+    "end": "1995-04-10"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Arlette Laguiller",
+     "party": "LO",
+     "percentage": 4.5
+    },
+    {
+     "name": "Robert Hue",
+     "party": "PCF",
+     "percentage": 8.5
+    },
+    {
+     "name": "Lionel Jospin",
+     "party": "PS",
+     "percentage": 21
+    },
+    {
+     "name": "Dominique Voynet",
+     "party": "Verts",
+     "percentage": 3
+    },
+    {
+     "name": "Édouard Balladur",
+     "party": "RPR",
+     "percentage": 19
+    },
+    {
+     "name": "Jacques Chirac",
+     "party": "RPR",
+     "percentage": 26
+    },
+    {
+     "name": "Philippe de Villiers",
+     "party": "MPF",
+     "percentage": 5
+    },
+    {
+     "name": "Jean-Marie Le Pen",
+     "party": "FN",
+     "percentage": 13
+    },
+    {
+     "name": "Jacques Cheminade",
+     "party": "FNS",
+     "percentage": 0
+    }
+   ],
+   "sources": [],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le premier tour",
+    "En 1995"
+   ],
+   "daysBeforeVote": 13,
+   "reliabilityScore": 2.15
+  },
+  {
+   "id": "fr-main-1995-0006",
+   "election": 1995,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "TNS Sofres",
+   "dates": {
+    "raw": "4 et 5 avril",
+    "start": "1995-04-04",
+    "end": "1995-04-05"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Arlette Laguiller",
+     "party": "LO",
+     "percentage": 4.5
+    },
+    {
+     "name": "Robert Hue",
+     "party": "PCF",
+     "percentage": 8
+    },
+    {
+     "name": "Lionel Jospin",
+     "party": "PS",
+     "percentage": 22
+    },
+    {
+     "name": "Dominique Voynet",
+     "party": "Verts",
+     "percentage": 3.5
+    },
+    {
+     "name": "Édouard Balladur",
+     "party": "RPR",
+     "percentage": 20
+    },
+    {
+     "name": "Jacques Chirac",
+     "party": "RPR",
+     "percentage": 24
+    },
+    {
+     "name": "Philippe de Villiers",
+     "party": "MPF",
+     "percentage": 5.5
+    },
+    {
+     "name": "Jean-Marie Le Pen",
+     "party": "FN",
+     "percentage": 12
+    },
+    {
+     "name": "Jacques Cheminade",
+     "party": "FNS",
+     "percentage": 0.5
+    }
+   ],
+   "sources": [],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le premier tour",
+    "En 1995"
+   ],
+   "daysBeforeVote": 18,
+   "reliabilityScore": 1.82
+  },
+  {
+   "id": "fr-main-1995-0007",
+   "election": 1995,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "TNS Sofres",
+   "dates": {
+    "raw": "du 25 au 27 mars",
+    "start": "1995-03-25",
+    "end": "1995-03-27"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Arlette Laguiller",
+     "party": "LO",
+     "percentage": 3.5
+    },
+    {
+     "name": "Robert Hue",
+     "party": "PCF",
+     "percentage": 8
+    },
+    {
+     "name": "Lionel Jospin",
+     "party": "PS",
+     "percentage": 21
+    },
+    {
+     "name": "Dominique Voynet",
+     "party": "Verts",
+     "percentage": 3.5
+    },
+    {
+     "name": "Édouard Balladur",
+     "party": "RPR",
+     "percentage": 18
+    },
+    {
+     "name": "Jacques Chirac",
+     "party": "RPR",
+     "percentage": 26
+    },
+    {
+     "name": "Philippe de Villiers",
+     "party": "MPF",
+     "percentage": 6.5
+    },
+    {
+     "name": "Jean-Marie Le Pen",
+     "party": "FN",
+     "percentage": 13
+    },
+    {
+     "name": "Jacques Cheminade",
+     "party": "FNS",
+     "percentage": 0
+    }
+   ],
+   "sources": [],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le premier tour",
+    "En 1995"
+   ],
+   "daysBeforeVote": 27,
+   "reliabilityScore": 2.35
+  },
+  {
+   "id": "fr-main-1995-0008",
+   "election": 1995,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "TNS Sofres",
+   "dates": {
+    "raw": "21 et 22 mars",
+    "start": "1995-03-21",
+    "end": "1995-03-22"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Arlette Laguiller",
+     "party": "LO",
+     "percentage": 3
+    },
+    {
+     "name": "Robert Hue",
+     "party": "PCF",
+     "percentage": 8.5
+    },
+    {
+     "name": "Lionel Jospin",
+     "party": "PS",
+     "percentage": 22
+    },
+    {
+     "name": "Dominique Voynet",
+     "party": "Verts",
+     "percentage": 2.5
+    },
+    {
+     "name": "Édouard Balladur",
+     "party": "RPR",
+     "percentage": 17
+    },
+    {
+     "name": "Jacques Chirac",
+     "party": "RPR",
+     "percentage": 26
+    },
+    {
+     "name": "Philippe de Villiers",
+     "party": "MPF",
+     "percentage": 7
+    },
+    {
+     "name": "Jean-Marie Le Pen",
+     "party": "FN",
+     "percentage": 13
+    }
+   ],
+   "sources": [],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le premier tour",
+    "En 1995"
+   ],
+   "daysBeforeVote": 32,
+   "reliabilityScore": 2.34
+  },
+  {
+   "id": "fr-main-1995-0009",
+   "election": 1995,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "TNS Sofres",
+   "dates": {
+    "raw": "du 11 au 13 mars",
+    "start": "1995-03-11",
+    "end": "1995-03-13"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Arlette Laguiller",
+     "party": "LO",
+     "percentage": 3.5
+    },
+    {
+     "name": "Robert Hue",
+     "party": "PCF",
+     "percentage": 8
+    },
+    {
+     "name": "Lionel Jospin",
+     "party": "PS",
+     "percentage": 20
+    },
+    {
+     "name": "Dominique Voynet",
+     "party": "Verts",
+     "percentage": 2.5
+    },
+    {
+     "name": "Édouard Balladur",
+     "party": "RPR",
+     "percentage": 20
+    },
+    {
+     "name": "Jacques Chirac",
+     "party": "RPR",
+     "percentage": 27
+    },
+    {
+     "name": "Philippe de Villiers",
+     "party": "MPF",
+     "percentage": 6.5
+    },
+    {
+     "name": "Jean-Marie Le Pen",
+     "party": "FN",
+     "percentage": 12
+    }
+   ],
+   "sources": [],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le premier tour",
+    "En 1995"
+   ],
+   "daysBeforeVote": 41,
+   "reliabilityScore": 3.13
+  },
+  {
+   "id": "fr-main-1995-0010",
+   "election": 1995,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "TNS Sofres",
+   "dates": {
+    "raw": "8 et 9 mars",
+    "start": "1995-03-08",
+    "end": "1995-03-09"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Arlette Laguiller",
+     "party": "LO",
+     "percentage": 4
+    },
+    {
+     "name": "Robert Hue",
+     "party": "PCF",
+     "percentage": 9
+    },
+    {
+     "name": "Lionel Jospin",
+     "party": "PS",
+     "percentage": 21
+    },
+    {
+     "name": "Dominique Voynet",
+     "party": "Verts",
+     "percentage": 3.5
+    },
+    {
+     "name": "Édouard Balladur",
+     "party": "RPR",
+     "percentage": 20
+    },
+    {
+     "name": "Jacques Chirac",
+     "party": "RPR",
+     "percentage": 24
+    },
+    {
+     "name": "Philippe de Villiers",
+     "party": "MPF",
+     "percentage": 7.5
+    },
+    {
+     "name": "Jean-Marie Le Pen",
+     "party": "FN",
+     "percentage": 10.5
+    }
+   ],
+   "sources": [],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le premier tour",
+    "En 1995"
+   ],
+   "daysBeforeVote": 45,
+   "reliabilityScore": 2.34
+  },
+  {
+   "id": "fr-main-1995-0011",
+   "election": 1995,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "TNS Sofres",
+   "dates": {
+    "raw": "du 21 au 23 février",
+    "start": "1995-02-21",
+    "end": "1995-02-23"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Arlette Laguiller",
+     "party": "LO",
+     "percentage": 3
+    },
+    {
+     "name": "Robert Hue",
+     "party": "PCF",
+     "percentage": 7
+    },
+    {
+     "name": "Lionel Jospin",
+     "party": "PS",
+     "percentage": 24
+    },
+    {
+     "name": "Dominique Voynet",
+     "party": "Verts",
+     "percentage": 5
+    },
+    {
+     "name": "Édouard Balladur",
+     "party": "RPR",
+     "percentage": 23.5
+    },
+    {
+     "name": "Jacques Chirac",
+     "party": "RPR",
+     "percentage": 19
+    },
+    {
+     "name": "Philippe de Villiers",
+     "party": "MPF",
+     "percentage": 7.5
+    },
+    {
+     "name": "Jean-Marie Le Pen",
+     "party": "FN",
+     "percentage": 11
+    }
+   ],
+   "sources": [],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le premier tour",
+    "En 1995"
+   ],
+   "daysBeforeVote": 59,
+   "reliabilityScore": 2.55
+  },
+  {
+   "id": "fr-main-1995-0012",
+   "election": 1995,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "TNS Sofres",
+   "dates": {
+    "raw": "du 7 au 9 février",
+    "start": "1995-02-07",
+    "end": "1995-02-09"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Arlette Laguiller",
+     "party": "LO",
+     "percentage": 3
+    },
+    {
+     "name": "Robert Hue",
+     "party": "PCF",
+     "percentage": 7
+    },
+    {
+     "name": "Lionel Jospin",
+     "party": "PS",
+     "percentage": 22.5
+    },
+    {
+     "name": "Dominique Voynet",
+     "party": "Verts",
+     "percentage": 4
+    },
+    {
+     "name": "Édouard Balladur",
+     "party": "RPR",
+     "percentage": 28
+    },
+    {
+     "name": "Jacques Chirac",
+     "party": "RPR",
+     "percentage": 17.5
+    },
+    {
+     "name": "Philippe de Villiers",
+     "party": "MPF",
+     "percentage": 6.5
+    },
+    {
+     "name": "Jean-Marie Le Pen",
+     "party": "FN",
+     "percentage": 10.5
+    }
+   ],
+   "sources": [],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le premier tour",
+    "En 1995"
+   ],
+   "daysBeforeVote": 73,
+   "reliabilityScore": 3.96
+  },
+  {
+   "id": "fr-main-1995-0013",
+   "election": 1995,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "TNS Sofres",
+   "dates": {
+    "raw": "du 24 au 26 janvier",
+    "start": "1995-01-24",
+    "end": "1995-01-26"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Arlette Laguiller",
+     "party": "LO",
+     "percentage": 3
+    },
+    {
+     "name": "Robert Hue",
+     "party": "PCF",
+     "percentage": 7
+    },
+    {
+     "name": "Lionel Jospin",
+     "party": "PS",
+     "percentage": 17
+    },
+    {
+     "name": "Dominique Voynet",
+     "party": "Verts",
+     "percentage": 3
+    },
+    {
+     "name": "Édouard Balladur",
+     "party": "RPR",
+     "percentage": 32
+    },
+    {
+     "name": "Jacques Chirac",
+     "party": "RPR",
+     "percentage": 18
+    },
+    {
+     "name": "Philippe de Villiers",
+     "party": "MPF",
+     "percentage": 7
+    },
+    {
+     "name": "Jean-Marie Le Pen",
+     "party": "FN",
+     "percentage": 12
+    }
+   ],
+   "sources": [],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le premier tour",
+    "En 1995"
+   ],
+   "daysBeforeVote": 87,
+   "reliabilityScore": 6.02
+  },
+  {
+   "id": "fr-main-1995-0014",
+   "election": 1995,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "TNS Sofres",
+   "dates": {
+    "raw": "du 10 au 12 janvier",
+    "start": "1995-01-10",
+    "end": "1995-01-12"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Arlette Laguiller",
+     "party": "LO",
+     "percentage": 2.5
+    },
+    {
+     "name": "Robert Hue",
+     "party": "PCF",
+     "percentage": 6
+    },
+    {
+     "name": "Lionel Jospin",
+     "party": "PS",
+     "percentage": 20
+    },
+    {
+     "name": "Dominique Voynet",
+     "party": "Verts",
+     "percentage": 4
+    },
+    {
+     "name": "Édouard Balladur",
+     "party": "RPR",
+     "percentage": 29
+    },
+    {
+     "name": "Jacques Chirac",
+     "party": "RPR",
+     "percentage": 17
+    },
+    {
+     "name": "Philippe de Villiers",
+     "party": "MPF",
+     "percentage": 9
+    },
+    {
+     "name": "Jean-Marie Le Pen",
+     "party": "FN",
+     "percentage": 11.5
+    }
+   ],
+   "sources": [],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le premier tour",
+    "En 1995"
+   ],
+   "daysBeforeVote": 101,
+   "reliabilityScore": 5.03
+  },
+  {
+   "id": "fr-main-1995-0015",
+   "election": 1995,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Ipsos",
+   "dates": {
+    "raw": "12 décembre 1994",
+    "start": "1994-12-12",
+    "end": "1994-12-12"
+   },
+   "sampleSize": 800,
+   "candidates": [
+    {
+     "name": "Arlette Laguiller",
+     "party": "LO",
+     "percentage": 4
+    },
+    {
+     "name": "Robert Hue",
+     "party": "PCF",
+     "percentage": 6
+    },
+    {
+     "name": "Michel Rocard",
+     "party": "PS",
+     "percentage": 11
+    },
+    {
+     "name": "Bernard Tapie",
+     "party": "MRG RAD",
+     "percentage": 9
+    },
+    {
+     "name": "Dominique Voynet",
+     "party": "Verts",
+     "percentage": 1
+    },
+    {
+     "name": "Brice Lalonde",
+     "party": "GE",
+     "percentage": 2
+    },
+    {
+     "name": "Raymond Barre",
+     "party": "UDF",
+     "percentage": 10
+    },
+    {
+     "name": "Édouard Balladur",
+     "party": "RPR",
+     "percentage": 25
+    },
+    {
+     "name": "Jacques Chirac",
+     "party": "RPR",
+     "percentage": 17
+    },
+    {
+     "name": "Philippe de Villiers",
+     "party": "MPF",
+     "percentage": 5
+    },
+    {
+     "name": "Jean-Marie Le Pen",
+     "party": "FN",
+     "percentage": 10
+    }
+   ],
+   "marginOfErrorColumn": "NC",
+   "sources": [
+    "https://www.ipsos.com/fr-fr/les-presidentiables-apres-delors"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le premier tour",
+    "En 1993 et 1994",
+    "Sondages réalisés en 1994"
+   ],
+   "daysBeforeVote": 132,
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "hypothetical line-up"
+  },
+  {
+   "id": "fr-main-1995-0016",
+   "election": 1995,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Ipsos",
+   "dates": {
+    "raw": "12 décembre 1994",
+    "start": "1994-12-12",
+    "end": "1994-12-12"
+   },
+   "sampleSize": 800,
+   "candidates": [
+    {
+     "name": "Arlette Laguiller",
+     "party": "LO",
+     "percentage": 5
+    },
+    {
+     "name": "Robert Hue",
+     "party": "PCF",
+     "percentage": 7
+    },
+    {
+     "name": "Michel Rocard",
+     "party": "PS",
+     "percentage": 14
+    },
+    {
+     "name": "Dominique Voynet",
+     "party": "Verts",
+     "percentage": 2
+    },
+    {
+     "name": "Brice Lalonde",
+     "party": "GE",
+     "percentage": 2
+    },
+    {
+     "name": "Raymond Barre",
+     "party": "UDF",
+     "percentage": 12
+    },
+    {
+     "name": "Édouard Balladur",
+     "party": "RPR",
+     "percentage": 27
+    },
+    {
+     "name": "Jacques Chirac",
+     "party": "RPR",
+     "percentage": 17
+    },
+    {
+     "name": "Philippe de Villiers",
+     "party": "MPF",
+     "percentage": 5
+    },
+    {
+     "name": "Jean-Marie Le Pen",
+     "party": "FN",
+     "percentage": 9
+    }
+   ],
+   "marginOfErrorColumn": "NC",
+   "sources": [
+    "https://www.ipsos.com/fr-fr/les-presidentiables-apres-delors"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le premier tour",
+    "En 1993 et 1994",
+    "Sondages réalisés en 1994"
+   ],
+   "daysBeforeVote": 132,
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "hypothetical line-up"
+  },
+  {
+   "id": "fr-main-1995-0017",
+   "election": 1995,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Ipsos",
+   "dates": {
+    "raw": "12 décembre 1994",
+    "start": "1994-12-12",
+    "end": "1994-12-12"
+   },
+   "sampleSize": 800,
+   "candidates": [
+    {
+     "name": "Arlette Laguiller",
+     "party": "LO",
+     "percentage": 4
+    },
+    {
+     "name": "Robert Hue",
+     "party": "PCF",
+     "percentage": 6
+    },
+    {
+     "name": "Jack Lang",
+     "party": "PS",
+     "percentage": 14
+    },
+    {
+     "name": "Bernard Tapie",
+     "party": "MRG RAD",
+     "percentage": 9
+    },
+    {
+     "name": "Dominique Voynet",
+     "party": "Verts",
+     "percentage": 1
+    },
+    {
+     "name": "Brice Lalonde",
+     "party": "GE",
+     "percentage": 1
+    },
+    {
+     "name": "Raymond Barre",
+     "party": "UDF",
+     "percentage": 10
+    },
+    {
+     "name": "Édouard Balladur",
+     "party": "RPR",
+     "percentage": 25
+    },
+    {
+     "name": "Jacques Chirac",
+     "party": "RPR",
+     "percentage": 16
+    },
+    {
+     "name": "Philippe de Villiers",
+     "party": "MPF",
+     "percentage": 5
+    },
+    {
+     "name": "Jean-Marie Le Pen",
+     "party": "FN",
+     "percentage": 9
+    }
+   ],
+   "marginOfErrorColumn": "NC",
+   "sources": [
+    "https://www.ipsos.com/fr-fr/les-presidentiables-apres-delors"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le premier tour",
+    "En 1993 et 1994",
+    "Sondages réalisés en 1994"
+   ],
+   "daysBeforeVote": 132,
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "hypothetical line-up"
+  },
+  {
+   "id": "fr-main-1995-0018",
+   "election": 1995,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Ipsos",
+   "dates": {
+    "raw": "12 décembre 1994",
+    "start": "1994-12-12",
+    "end": "1994-12-12"
+   },
+   "sampleSize": 800,
+   "candidates": [
+    {
+     "name": "Arlette Laguiller",
+     "party": "LO",
+     "percentage": 5
+    },
+    {
+     "name": "Robert Hue",
+     "party": "PCF",
+     "percentage": 6
+    },
+    {
+     "name": "Jack Lang",
+     "party": "PS",
+     "percentage": 15
+    },
+    {
+     "name": "Dominique Voynet",
+     "party": "Verts",
+     "percentage": 2
+    },
+    {
+     "name": "Brice Lalonde",
+     "party": "GE",
+     "percentage": 2
+    },
+    {
+     "name": "Raymond Barre",
+     "party": "UDF",
+     "percentage": 11
+    },
+    {
+     "name": "Édouard Balladur",
+     "party": "RPR",
+     "percentage": 28
+    },
+    {
+     "name": "Jacques Chirac",
+     "party": "RPR",
+     "percentage": 17
+    },
+    {
+     "name": "Philippe de Villiers",
+     "party": "MPF",
+     "percentage": 5
+    },
+    {
+     "name": "Jean-Marie Le Pen",
+     "party": "FN",
+     "percentage": 9
+    }
+   ],
+   "marginOfErrorColumn": "NC",
+   "sources": [
+    "https://www.ipsos.com/fr-fr/les-presidentiables-apres-delors"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le premier tour",
+    "En 1993 et 1994",
+    "Sondages réalisés en 1994"
+   ],
+   "daysBeforeVote": 132,
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "hypothetical line-up"
+  },
+  {
+   "id": "fr-main-1995-0019",
+   "election": 1995,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "TNS Sofres",
+   "dates": {
+    "raw": "7 décembre 1994",
+    "start": "1994-12-07",
+    "end": "1994-12-07"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Arlette Laguiller",
+     "party": "LO",
+     "percentage": 3
+    },
+    {
+     "name": "Robert Hue",
+     "party": "PCF",
+     "percentage": 5
+    },
+    {
+     "name": "Jacques Delors",
+     "party": "PS",
+     "percentage": 32
+    },
+    {
+     "name": "Dominique Voynet",
+     "party": "Verts",
+     "percentage": 3
+    },
+    {
+     "name": "Valéry Giscard d'Estaing",
+     "party": "UDF",
+     "percentage": 5
+    },
+    {
+     "name": "Édouard Balladur",
+     "party": "RPR",
+     "percentage": 25
+    },
+    {
+     "name": "Jacques Chirac",
+     "party": "RPR",
+     "percentage": 12
+    },
+    {
+     "name": "Philippe de Villiers",
+     "party": "MPF",
+     "percentage": 5
+    },
+    {
+     "name": "Jean-Marie Le Pen",
+     "party": "FN",
+     "percentage": 10
+    }
+   ],
+   "marginOfErrorColumn": "NC",
+   "sources": [],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le premier tour",
+    "En 1993 et 1994",
+    "Sondages réalisés en 1994"
+   ],
+   "daysBeforeVote": 137,
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "hypothetical line-up"
+  },
+  {
+   "id": "fr-main-1995-0020",
+   "election": 1995,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Ipsos",
+   "dates": {
+    "raw": "24 novembre 1994",
+    "start": "1994-11-24",
+    "end": "1994-11-24"
+   },
+   "sampleSize": 1004,
+   "candidates": [
+    {
+     "name": "Arlette Laguiller",
+     "party": "LO",
+     "percentage": 3
+    },
+    {
+     "name": "Robert Hue",
+     "party": "PCF",
+     "percentage": 5
+    },
+    {
+     "name": "Jacques Delors",
+     "party": "PS",
+     "percentage": 32
+    },
+    {
+     "name": "Dominique Voynet",
+     "party": "Verts",
+     "percentage": 1
+    },
+    {
+     "name": "Brice Lalonde",
+     "party": "GE",
+     "percentage": 1
+    },
+    {
+     "name": "Valéry Giscard d'Estaing",
+     "party": "UDF",
+     "percentage": 4
+    },
+    {
+     "name": "Édouard Balladur",
+     "party": "RPR",
+     "percentage": 26
+    },
+    {
+     "name": "Jacques Chirac",
+     "party": "RPR",
+     "percentage": 14
+    },
+    {
+     "name": "Philippe de Villiers",
+     "party": "MPF",
+     "percentage": 4
+    },
+    {
+     "name": "Jean-Marie Le Pen",
+     "party": "FN",
+     "percentage": 9
+    }
+   ],
+   "marginOfErrorColumn": "NC",
+   "sources": [
+    "https://www.ipsos.com/fr-fr/les-presidentiables-delors-en-tete"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le premier tour",
+    "En 1993 et 1994",
+    "Sondages réalisés en 1994"
+   ],
+   "daysBeforeVote": 150,
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "hypothetical line-up"
+  },
+  {
+   "id": "fr-main-1995-0021",
+   "election": 1995,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Ipsos",
+   "dates": {
+    "raw": "24 novembre 1994",
+    "start": "1994-11-24",
+    "end": "1994-11-24"
+   },
+   "sampleSize": 1004,
+   "candidates": [
+    {
+     "name": "Arlette Laguiller",
+     "party": "LO",
+     "percentage": 3
+    },
+    {
+     "name": "Robert Hue",
+     "party": "PCF",
+     "percentage": 5
+    },
+    {
+     "name": "Jacques Delors",
+     "party": "PS",
+     "percentage": 27
+    },
+    {
+     "name": "Bernard Tapie",
+     "party": "MRG RAD",
+     "percentage": 7
+    },
+    {
+     "name": "Dominique Voynet",
+     "party": "Verts",
+     "percentage": 1
+    },
+    {
+     "name": "Brice Lalonde",
+     "party": "GE",
+     "percentage": 2
+    },
+    {
+     "name": "Valéry Giscard d'Estaing",
+     "party": "UDF",
+     "percentage": 5
+    },
+    {
+     "name": "Édouard Balladur",
+     "party": "RPR",
+     "percentage": 24
+    },
+    {
+     "name": "Jacques Chirac",
+     "party": "RPR",
+     "percentage": 14
+    },
+    {
+     "name": "Philippe de Villiers",
+     "party": "MPF",
+     "percentage": 4
+    },
+    {
+     "name": "Jean-Marie Le Pen",
+     "party": "FN",
+     "percentage": 7
+    }
+   ],
+   "marginOfErrorColumn": "NC",
+   "sources": [
+    "https://www.ipsos.com/fr-fr/les-presidentiables-delors-en-tete"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le premier tour",
+    "En 1993 et 1994",
+    "Sondages réalisés en 1994"
+   ],
+   "daysBeforeVote": 150,
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "hypothetical line-up"
+  },
+  {
+   "id": "fr-main-1995-0022",
+   "election": 1995,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Ipsos",
+   "dates": {
+    "raw": "21 novembre 1994",
+    "start": "1994-11-21",
+    "end": "1994-11-21"
+   },
+   "sampleSize": 1000,
+   "candidates": [
+    {
+     "name": "Arlette Laguiller",
+     "party": "LO",
+     "percentage": 3
+    },
+    {
+     "name": "Robert Hue",
+     "party": "PCF",
+     "percentage": 5
+    },
+    {
+     "name": "Jacques Delors",
+     "party": "PS",
+     "percentage": 32
+    },
+    {
+     "name": "Dominique Voynet",
+     "party": "Verts",
+     "percentage": 2
+    },
+    {
+     "name": "Brice Lalonde",
+     "party": "GE",
+     "percentage": 3
+    },
+    {
+     "name": "Édouard Balladur",
+     "party": "RPR",
+     "percentage": 27
+    },
+    {
+     "name": "Jacques Chirac",
+     "party": "RPR",
+     "percentage": 18
+    },
+    {
+     "name": "Jean-Marie Le Pen",
+     "party": "FN",
+     "percentage": 10
+    }
+   ],
+   "marginOfErrorColumn": "NC",
+   "sources": [
+    "https://www.ipsos.com/fr-fr/les-presidentiables-53"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le premier tour",
+    "En 1993 et 1994",
+    "Sondages réalisés en 1994"
+   ],
+   "daysBeforeVote": 153,
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "hypothetical line-up"
+  },
+  {
+   "id": "fr-main-1995-0023",
+   "election": 1995,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Ipsos",
+   "dates": {
+    "raw": "21 novembre 1994",
+    "start": "1994-11-21",
+    "end": "1994-11-21"
+   },
+   "sampleSize": 1000,
+   "candidates": [
+    {
+     "name": "Arlette Laguiller",
+     "party": "LO",
+     "percentage": 3
+    },
+    {
+     "name": "Robert Hue",
+     "party": "PCF",
+     "percentage": 3
+    },
+    {
+     "name": "Jacques Delors",
+     "party": "PS",
+     "percentage": 28
+    },
+    {
+     "name": "Bernard Tapie",
+     "party": "MRG RAD",
+     "percentage": 10
+    },
+    {
+     "name": "Dominique Voynet",
+     "party": "Verts",
+     "percentage": 2
+    },
+    {
+     "name": "Brice Lalonde",
+     "party": "GE",
+     "percentage": 3
+    },
+    {
+     "name": "Édouard Balladur",
+     "party": "RPR",
+     "percentage": 26
+    },
+    {
+     "name": "Jacques Chirac",
+     "party": "RPR",
+     "percentage": 17
+    },
+    {
+     "name": "Jean-Marie Le Pen",
+     "party": "FN",
+     "percentage": 8
+    }
+   ],
+   "marginOfErrorColumn": "NC",
+   "sources": [
+    "https://www.ipsos.com/fr-fr/les-presidentiables-53"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le premier tour",
+    "En 1993 et 1994",
+    "Sondages réalisés en 1994"
+   ],
+   "daysBeforeVote": 153,
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "hypothetical line-up"
+  },
+  {
+   "id": "fr-main-1995-0024",
+   "election": 1995,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Ipsos",
+   "dates": {
+    "raw": "21 novembre 1994",
+    "start": "1994-11-21",
+    "end": "1994-11-21"
+   },
+   "sampleSize": 1000,
+   "candidates": [
+    {
+     "name": "Arlette Laguiller",
+     "party": "LO",
+     "percentage": 3
+    },
+    {
+     "name": "Robert Hue",
+     "party": "PCF",
+     "percentage": 5
+    },
+    {
+     "name": "Jacques Delors",
+     "party": "PS",
+     "percentage": 28
+    },
+    {
+     "name": "Bernard Tapie",
+     "party": "MRG RAD",
+     "percentage": 9
+    },
+    {
+     "name": "Dominique Voynet",
+     "party": "Verts",
+     "percentage": 2
+    },
+    {
+     "name": "Brice Lalonde",
+     "party": "GE",
+     "percentage": 3
+    },
+    {
+     "name": "Édouard Balladur",
+     "party": "RPR",
+     "percentage": 24
+    },
+    {
+     "name": "Jacques Chirac",
+     "party": "RPR",
+     "percentage": 15
+    },
+    {
+     "name": "Philippe de Villiers",
+     "party": "MPF",
+     "percentage": 4
+    },
+    {
+     "name": "Jean-Marie Le Pen",
+     "party": "FN",
+     "percentage": 7
+    }
+   ],
+   "marginOfErrorColumn": "NC",
+   "sources": [
+    "https://www.ipsos.com/fr-fr/les-presidentiables-53"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le premier tour",
+    "En 1993 et 1994",
+    "Sondages réalisés en 1994"
+   ],
+   "daysBeforeVote": 153,
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "hypothetical line-up"
+  },
+  {
+   "id": "fr-main-1995-0025",
+   "election": 1995,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "TNS Sofres",
+   "dates": {
+    "raw": "9 novembre 1994",
+    "start": "1994-11-09",
+    "end": "1994-11-09"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Arlette Laguiller",
+     "party": "LO",
+     "percentage": 3.5
+    },
+    {
+     "name": "Robert Hue",
+     "party": "PCF",
+     "percentage": 5
+    },
+    {
+     "name": "Jacques Delors",
+     "party": "PS",
+     "percentage": 26
+    },
+    {
+     "name": "Dominique Voynet",
+     "party": "Verts",
+     "percentage": 3
+    },
+    {
+     "name": "Valéry Giscard d'Estaing",
+     "party": "UDF",
+     "percentage": 4.5
+    },
+    {
+     "name": "Édouard Balladur",
+     "party": "RPR",
+     "percentage": 28
+    },
+    {
+     "name": "Jacques Chirac",
+     "party": "RPR",
+     "percentage": 18
+    },
+    {
+     "name": "Philippe de Villiers",
+     "party": "MPF",
+     "percentage": 4
+    },
+    {
+     "name": "Jean-Marie Le Pen",
+     "party": "FN",
+     "percentage": 9
+    }
+   ],
+   "marginOfErrorColumn": "NC",
+   "sources": [],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le premier tour",
+    "En 1993 et 1994",
+    "Sondages réalisés en 1994"
+   ],
+   "daysBeforeVote": 165,
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "hypothetical line-up"
+  },
+  {
+   "id": "fr-main-1995-0026",
+   "election": 1995,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Ipsos",
+   "dates": {
+    "raw": "2 novembre 1994",
+    "start": "1994-11-02",
+    "end": "1994-11-02"
+   },
+   "sampleSize": 935,
+   "candidates": [
+    {
+     "name": "Arlette Laguiller",
+     "party": "LO",
+     "percentage": 2
+    },
+    {
+     "name": "Robert Hue",
+     "party": "PCF",
+     "percentage": 4
+    },
+    {
+     "name": "Jacques Delors",
+     "party": "PS",
+     "percentage": 28
+    },
+    {
+     "name": "Bernard Tapie",
+     "party": "MRG RAD",
+     "percentage": 8
+    },
+    {
+     "name": "Dominique Voynet",
+     "party": "Verts",
+     "percentage": 1
+    },
+    {
+     "name": "Valéry Giscard d'Estaing",
+     "party": "UDF",
+     "percentage": 3
+    },
+    {
+     "name": "Édouard Balladur",
+     "party": "RPR",
+     "percentage": 26
+    },
+    {
+     "name": "Jacques Chirac",
+     "party": "RPR",
+     "percentage": 17
+    },
+    {
+     "name": "Philippe de Villiers",
+     "party": "MPF",
+     "percentage": 3
+    },
+    {
+     "name": "Jean-Marie Le Pen",
+     "party": "FN",
+     "percentage": 8
+    }
+   ],
+   "marginOfErrorColumn": "NC",
+   "sources": [
+    "https://www.ipsos.com/fr-fr/les-presidentiables-50"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le premier tour",
+    "En 1993 et 1994",
+    "Sondages réalisés en 1994"
+   ],
+   "daysBeforeVote": 172,
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "hypothetical line-up"
+  },
+  {
+   "id": "fr-main-1995-0027",
+   "election": 1995,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Ipsos",
+   "dates": {
+    "raw": "2 novembre 1994",
+    "start": "1994-11-02",
+    "end": "1994-11-02"
+   },
+   "sampleSize": 935,
+   "candidates": [
+    {
+     "name": "Arlette Laguiller",
+     "party": "LO",
+     "percentage": 3
+    },
+    {
+     "name": "Robert Hue",
+     "party": "PCF",
+     "percentage": 4
+    },
+    {
+     "name": "Jacques Delors",
+     "party": "PS",
+     "percentage": 29
+    },
+    {
+     "name": "Dominique Voynet",
+     "party": "Verts",
+     "percentage": 1
+    },
+    {
+     "name": "Valéry Giscard d'Estaing",
+     "party": "UDF",
+     "percentage": 8
+    },
+    {
+     "name": "Édouard Balladur",
+     "party": "RPR",
+     "percentage": 25
+    },
+    {
+     "name": "Jacques Chirac",
+     "party": "RPR",
+     "percentage": 21
+    },
+    {
+     "name": "Jean-Marie Le Pen",
+     "party": "FN",
+     "percentage": 9
+    }
+   ],
+   "marginOfErrorColumn": "NC",
+   "sources": [
+    "https://www.ipsos.com/fr-fr/les-presidentiables-50"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le premier tour",
+    "En 1993 et 1994",
+    "Sondages réalisés en 1994"
+   ],
+   "daysBeforeVote": 172,
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "hypothetical line-up"
+  },
+  {
+   "id": "fr-main-1995-0028",
+   "election": 1995,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Ipsos",
+   "dates": {
+    "raw": "2 novembre 1994",
+    "start": "1994-11-02",
+    "end": "1994-11-02"
+   },
+   "sampleSize": 935,
+   "candidates": [
+    {
+     "name": "Arlette Laguiller",
+     "party": "LO",
+     "percentage": 4
+    },
+    {
+     "name": "Robert Hue",
+     "party": "PCF",
+     "percentage": 6
+    },
+    {
+     "name": "Jacques Delors",
+     "party": "PS",
+     "percentage": 33
+    },
+    {
+     "name": "Dominique Voynet",
+     "party": "Verts",
+     "percentage": 1
+    },
+    {
+     "name": "Édouard Balladur",
+     "party": "RPR",
+     "percentage": 26
+    },
+    {
+     "name": "Jacques Chirac",
+     "party": "RPR",
+     "percentage": 20
+    },
+    {
+     "name": "Jean-Marie Le Pen",
+     "party": "FN",
+     "percentage": 10
+    }
+   ],
+   "marginOfErrorColumn": "NC",
+   "sources": [
+    "https://www.ipsos.com/fr-fr/les-presidentiables-50"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le premier tour",
+    "En 1993 et 1994",
+    "Sondages réalisés en 1994"
+   ],
+   "daysBeforeVote": 172,
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "hypothetical line-up"
+  },
+  {
+   "id": "fr-main-1995-0029",
+   "election": 1995,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "TNS Sofres",
+   "dates": {
+    "raw": "6 octobre 1994",
+    "start": "1994-10-06",
+    "end": "1994-10-06"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Arlette Laguiller",
+     "party": "LO",
+     "percentage": 4
+    },
+    {
+     "name": "Robert Hue",
+     "party": "PCF",
+     "percentage": 5
+    },
+    {
+     "name": "Jacques Delors",
+     "party": "PS",
+     "percentage": 29.5
+    },
+    {
+     "name": "Dominique Voynet",
+     "party": "Verts",
+     "percentage": 1.5
+    },
+    {
+     "name": "Valéry Giscard d'Estaing",
+     "party": "UDF",
+     "percentage": 6
+    },
+    {
+     "name": "Édouard Balladur",
+     "party": "RPR",
+     "percentage": 28
+    },
+    {
+     "name": "Jacques Chirac",
+     "party": "RPR",
+     "percentage": 14
+    },
+    {
+     "name": "Philippe de Villiers",
+     "party": "MPF",
+     "percentage": 3
+    },
+    {
+     "name": "Jean-Marie Le Pen",
+     "party": "FN",
+     "percentage": 9
+    }
+   ],
+   "marginOfErrorColumn": "NC",
+   "sources": [],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le premier tour",
+    "En 1993 et 1994",
+    "Sondages réalisés en 1994"
+   ],
+   "daysBeforeVote": 199,
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "hypothetical line-up"
+  },
+  {
+   "id": "fr-main-1995-0030",
+   "election": 1995,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Ipsos",
+   "dates": {
+    "raw": "16 septembre 1994",
+    "start": "1994-09-16",
+    "end": "1994-09-16"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Arlette Laguiller",
+     "party": "LO",
+     "percentage": 2
+    },
+    {
+     "name": "Robert Hue",
+     "party": "PCF",
+     "percentage": 5
+    },
+    {
+     "name": "Jacques Delors",
+     "party": "PS",
+     "percentage": 25
+    },
+    {
+     "name": "Bernard Tapie",
+     "party": "MRG RAD",
+     "percentage": 9
+    },
+    {
+     "name": "Dominique Voynet",
+     "party": "Verts",
+     "percentage": 1
+    },
+    {
+     "name": "Valéry Giscard d'Estaing",
+     "party": "UDF",
+     "percentage": 3
+    },
+    {
+     "name": "Édouard Balladur",
+     "party": "RPR",
+     "percentage": 31
+    },
+    {
+     "name": "Jacques Chirac",
+     "party": "RPR",
+     "percentage": 13
+    },
+    {
+     "name": "Philippe de Villiers",
+     "party": "MPF",
+     "percentage": 3
+    },
+    {
+     "name": "Jean-Marie Le Pen",
+     "party": "FN",
+     "percentage": 8
+    }
+   ],
+   "marginOfErrorColumn": "NC",
+   "sources": [
+    "https://www.ipsos.com/fr-fr/les-presidentiables-40"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le premier tour",
+    "En 1993 et 1994",
+    "Sondages réalisés en 1994"
+   ],
+   "daysBeforeVote": 219,
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "hypothetical line-up"
+  },
+  {
+   "id": "fr-main-1995-0031",
+   "election": 1995,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Ipsos",
+   "dates": {
+    "raw": "16 septembre 1994",
+    "start": "1994-09-16",
+    "end": "1994-09-16"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Arlette Laguiller",
+     "party": "LO",
+     "percentage": 2
+    },
+    {
+     "name": "Robert Hue",
+     "party": "PCF",
+     "percentage": 5
+    },
+    {
+     "name": "Jacques Delors",
+     "party": "PS",
+     "percentage": 29
+    },
+    {
+     "name": "Dominique Voynet",
+     "party": "Verts",
+     "percentage": 1
+    },
+    {
+     "name": "Valéry Giscard d'Estaing",
+     "party": "UDF",
+     "percentage": 5
+    },
+    {
+     "name": "Édouard Balladur",
+     "party": "RPR",
+     "percentage": 32
+    },
+    {
+     "name": "Jacques Chirac",
+     "party": "RPR",
+     "percentage": 17
+    },
+    {
+     "name": "Jean-Marie Le Pen",
+     "party": "FN",
+     "percentage": 9
+    }
+   ],
+   "marginOfErrorColumn": "NC",
+   "sources": [
+    "https://www.ipsos.com/fr-fr/les-presidentiables-40"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le premier tour",
+    "En 1993 et 1994",
+    "Sondages réalisés en 1994"
+   ],
+   "daysBeforeVote": 219,
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "hypothetical line-up"
+  },
+  {
+   "id": "fr-main-1995-0032",
+   "election": 1995,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Ipsos",
+   "dates": {
+    "raw": "16 septembre 1994",
+    "start": "1994-09-16",
+    "end": "1994-09-16"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Arlette Laguiller",
+     "party": "LO",
+     "percentage": 2
+    },
+    {
+     "name": "Robert Hue",
+     "party": "PCF",
+     "percentage": 6
+    },
+    {
+     "name": "Jacques Delors",
+     "party": "PS",
+     "percentage": 29
+    },
+    {
+     "name": "Dominique Voynet",
+     "party": "Verts",
+     "percentage": 1
+    },
+    {
+     "name": "Édouard Balladur",
+     "party": "RPR",
+     "percentage": 35
+    },
+    {
+     "name": "Jacques Chirac",
+     "party": "RPR",
+     "percentage": 19
+    },
+    {
+     "name": "Jean-Marie Le Pen",
+     "party": "FN",
+     "percentage": 8
+    }
+   ],
+   "marginOfErrorColumn": "NC",
+   "sources": [
+    "https://www.ipsos.com/fr-fr/les-presidentiables-40"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le premier tour",
+    "En 1993 et 1994",
+    "Sondages réalisés en 1994"
+   ],
+   "daysBeforeVote": 219,
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "hypothetical line-up"
+  },
+  {
+   "id": "fr-main-1995-0033",
+   "election": 1995,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "TNS Sofres",
+   "dates": {
+    "raw": "8 septembre 1994",
+    "start": "1994-09-08",
+    "end": "1994-09-08"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Arlette Laguiller",
+     "party": "LO",
+     "percentage": 2.5
+    },
+    {
+     "name": "Robert Hue",
+     "party": "PCF",
+     "percentage": 3.5
+    },
+    {
+     "name": "Jacques Delors",
+     "party": "PS",
+     "percentage": 27
+    },
+    {
+     "name": "Dominique Voynet",
+     "party": "Verts",
+     "percentage": 2
+    },
+    {
+     "name": "Valéry Giscard d'Estaing",
+     "party": "UDF",
+     "percentage": 5
+    },
+    {
+     "name": "Édouard Balladur",
+     "party": "RPR",
+     "percentage": 30
+    },
+    {
+     "name": "Jacques Chirac",
+     "party": "RPR",
+     "percentage": 16
+    },
+    {
+     "name": "Philippe de Villiers",
+     "party": "MPF",
+     "percentage": 4
+    },
+    {
+     "name": "Jean-Marie Le Pen",
+     "party": "FN",
+     "percentage": 10
+    }
+   ],
+   "marginOfErrorColumn": "NC",
+   "sources": [],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le premier tour",
+    "En 1993 et 1994",
+    "Sondages réalisés en 1994"
+   ],
+   "daysBeforeVote": 227,
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "hypothetical line-up"
+  },
+  {
+   "id": "fr-main-1995-0034",
+   "election": 1995,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "TNS Sofres",
+   "dates": {
+    "raw": "5 juillet 1994",
+    "start": "1994-07-05",
+    "end": "1994-07-05"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Arlette Laguiller",
+     "party": "LO",
+     "percentage": 3
+    },
+    {
+     "name": "Robert Hue",
+     "party": "PCF",
+     "percentage": 4
+    },
+    {
+     "name": "Jacques Delors",
+     "party": "PS",
+     "percentage": 26
+    },
+    {
+     "name": "Dominique Voynet",
+     "party": "Verts",
+     "percentage": 4
+    },
+    {
+     "name": "Valéry Giscard d'Estaing",
+     "party": "UDF",
+     "percentage": 8
+    },
+    {
+     "name": "Édouard Balladur",
+     "party": "RPR",
+     "percentage": 28
+    },
+    {
+     "name": "Jacques Chirac",
+     "party": "RPR",
+     "percentage": 16
+    },
+    {
+     "name": "Jean-Marie Le Pen",
+     "party": "FN",
+     "percentage": 11
+    }
+   ],
+   "marginOfErrorColumn": "NC",
+   "sources": [],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le premier tour",
+    "En 1993 et 1994",
+    "Sondages réalisés en 1994"
+   ],
+   "daysBeforeVote": 292,
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "hypothetical line-up"
+  },
+  {
+   "id": "fr-main-1995-0035",
+   "election": 1995,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "TNS Sofres",
+   "dates": {
+    "raw": "9 mai 1994",
+    "start": "1994-05-09",
+    "end": "1994-05-09"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Arlette Laguiller",
+     "party": "LO",
+     "percentage": 2.5
+    },
+    {
+     "name": "Robert Hue",
+     "party": "PCF",
+     "percentage": 6
+    },
+    {
+     "name": "Michel Rocard",
+     "party": "PS",
+     "percentage": 26
+    },
+    {
+     "name": "Dominique Voynet",
+     "party": "Verts",
+     "percentage": 4.5
+    },
+    {
+     "name": "Valéry Giscard d'Estaing",
+     "party": "UDF",
+     "percentage": 6
+    },
+    {
+     "name": "Édouard Balladur",
+     "party": "RPR",
+     "percentage": 28
+    },
+    {
+     "name": "Jacques Chirac",
+     "party": "RPR",
+     "percentage": 17
+    },
+    {
+     "name": "Jean-Marie Le Pen",
+     "party": "FN",
+     "percentage": 10
+    }
+   ],
+   "marginOfErrorColumn": "NC",
+   "sources": [],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le premier tour",
+    "En 1993 et 1994",
+    "Sondages réalisés en 1994"
+   ],
+   "daysBeforeVote": 349,
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "hypothetical line-up"
+  },
+  {
+   "id": "fr-main-1995-0036",
+   "election": 1995,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "TNS Sofres",
+   "dates": {
+    "raw": "25 mars 1994",
+    "start": "1994-03-25",
+    "end": "1994-03-25"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Arlette Laguiller",
+     "party": "LO",
+     "percentage": 2
+    },
+    {
+     "name": "Robert Hue",
+     "party": "PCF",
+     "percentage": 5
+    },
+    {
+     "name": "Michel Rocard",
+     "party": "PS",
+     "percentage": 25
+    },
+    {
+     "name": "Dominique Voynet",
+     "party": "Verts",
+     "percentage": 4
+    },
+    {
+     "name": "Valéry Giscard d'Estaing",
+     "party": "UDF",
+     "percentage": 7
+    },
+    {
+     "name": "Édouard Balladur",
+     "party": "RPR",
+     "percentage": 29
+    },
+    {
+     "name": "Jacques Chirac",
+     "party": "RPR",
+     "percentage": 17
+    },
+    {
+     "name": "Jean-Marie Le Pen",
+     "party": "FN",
+     "percentage": 11
+    }
+   ],
+   "marginOfErrorColumn": "NC",
+   "sources": [],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le premier tour",
+    "En 1993 et 1994",
+    "Sondages réalisés en 1994"
+   ],
+   "daysBeforeVote": 394,
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "hypothetical line-up"
+  },
+  {
+   "id": "fr-main-1995-0037",
+   "election": 1995,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "TNS Sofres",
+   "dates": {
+    "raw": "5 mars 1994",
+    "start": "1994-03-05",
+    "end": "1994-03-05"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Arlette Laguiller",
+     "party": "LO",
+     "percentage": 2.5
+    },
+    {
+     "name": "Robert Hue",
+     "party": "PCF",
+     "percentage": 4.5
+    },
+    {
+     "name": "Jacques Delors",
+     "party": "PS",
+     "percentage": 24
+    },
+    {
+     "name": "Dominique Voynet",
+     "party": "Verts",
+     "percentage": 4
+    },
+    {
+     "name": "Valéry Giscard d'Estaing",
+     "party": "UDF",
+     "percentage": 7
+    },
+    {
+     "name": "Édouard Balladur",
+     "party": "RPR",
+     "percentage": 33
+    },
+    {
+     "name": "Jacques Chirac",
+     "party": "RPR",
+     "percentage": 14
+    },
+    {
+     "name": "Jean-Marie Le Pen",
+     "party": "FN",
+     "percentage": 11
+    }
+   ],
+   "marginOfErrorColumn": "NC",
+   "sources": [],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le premier tour",
+    "En 1993 et 1994",
+    "Sondages réalisés en 1994"
+   ],
+   "daysBeforeVote": 414,
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "hypothetical line-up"
+  },
+  {
+   "id": "fr-main-1995-0038",
+   "election": 1995,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Ipsos",
+   "dates": {
+    "raw": "2 octobre 1993",
+    "start": "1993-10-02",
+    "end": "1993-10-02"
+   },
+   "sampleSize": 1004,
+   "candidates": [
+    {
+     "name": "Arlette Laguiller",
+     "party": "LO",
+     "percentage": 2
+    },
+    {
+     "name": "André Lajoinie",
+     "party": "PCF",
+     "percentage": 8
+    },
+    {
+     "name": "Jean-Pierre Chevènement",
+     "party": "MDC",
+     "percentage": 4
+    },
+    {
+     "name": "Michel Rocard",
+     "party": "PS",
+     "percentage": 23
+    },
+    {
+     "name": "Brice Lalonde",
+     "party": "GE",
+     "percentage": 7
+    },
+    {
+     "name": "Valéry Giscard d'Estaing",
+     "party": "UDF",
+     "percentage": 14
+    },
+    {
+     "name": "Jacques Chirac",
+     "party": "RPR",
+     "percentage": 29
+    },
+    {
+     "name": "Jean-Marie Le Pen",
+     "party": "FN",
+     "percentage": 12
+    }
+   ],
+   "marginOfErrorColumn": "NC",
+   "sources": [
+    "https://www.ipsos.com/fr-fr/la-cote-de-lopinion-0"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le premier tour",
+    "En 1993 et 1994",
+    "Sondages réalisés en 1993"
+   ],
+   "daysBeforeVote": 568,
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "hypothetical line-up"
+  },
+  {
+   "id": "fr-main-1995-0039",
+   "election": 1995,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Ipsos",
+   "dates": {
+    "raw": "2 octobre 1993",
+    "start": "1993-10-02",
+    "end": "1993-10-02"
+   },
+   "sampleSize": 1004,
+   "candidates": [
+    {
+     "name": "Arlette Laguiller",
+     "party": "LO",
+     "percentage": 2
+    },
+    {
+     "name": "André Lajoinie",
+     "party": "PCF",
+     "percentage": 8
+    },
+    {
+     "name": "Jean-Pierre Chevènement",
+     "party": "MDC",
+     "percentage": 5
+    },
+    {
+     "name": "Jacques Delors",
+     "party": "PS",
+     "percentage": 28
+    },
+    {
+     "name": "Brice Lalonde",
+     "party": "GE",
+     "percentage": 7
+    },
+    {
+     "name": "Valéry Giscard d'Estaing",
+     "party": "UDF",
+     "percentage": 12
+    },
+    {
+     "name": "Jacques Chirac",
+     "party": "RPR",
+     "percentage": 25
+    },
+    {
+     "name": "Jean-Marie Le Pen",
+     "party": "FN",
+     "percentage": 12
+    }
+   ],
+   "marginOfErrorColumn": "NC",
+   "sources": [
+    "https://www.ipsos.com/fr-fr/la-cote-de-lopinion-0"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le premier tour",
+    "En 1993 et 1994",
+    "Sondages réalisés en 1993"
+   ],
+   "daysBeforeVote": 568,
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "hypothetical line-up"
+  },
+  {
+   "id": "fr-main-1995-0040",
+   "election": 1995,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Ipsos",
+   "dates": {
+    "raw": "2 octobre 1993",
+    "start": "1993-10-02",
+    "end": "1993-10-02"
+   },
+   "sampleSize": 1004,
+   "candidates": [
+    {
+     "name": "Arlette Laguiller",
+     "party": "LO",
+     "percentage": 1
+    },
+    {
+     "name": "André Lajoinie",
+     "party": "PCF",
+     "percentage": 8
+    },
+    {
+     "name": "Jean-Pierre Chevènement",
+     "party": "MDC",
+     "percentage": 4
+    },
+    {
+     "name": "Michel Rocard",
+     "party": "PS",
+     "percentage": 21
+    },
+    {
+     "name": "Brice Lalonde",
+     "party": "GE",
+     "percentage": 7
+    },
+    {
+     "name": "Valéry Giscard d'Estaing",
+     "party": "UDF",
+     "percentage": 9
+    },
+    {
+     "name": "Édouard Balladur",
+     "party": "RPR",
+     "percentage": 39
+    },
+    {
+     "name": "Jean-Marie Le Pen",
+     "party": "FN",
+     "percentage": 10
+    }
+   ],
+   "marginOfErrorColumn": "NC",
+   "sources": [
+    "https://www.ipsos.com/fr-fr/la-cote-de-lopinion-0"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le premier tour",
+    "En 1993 et 1994",
+    "Sondages réalisés en 1993"
+   ],
+   "daysBeforeVote": 568,
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "hypothetical line-up"
+  },
+  {
+   "id": "fr-main-1995-0041",
+   "election": 1995,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Ipsos",
+   "dates": {
+    "raw": "2 octobre 1993",
+    "start": "1993-10-02",
+    "end": "1993-10-02"
+   },
+   "sampleSize": 1004,
+   "candidates": [
+    {
+     "name": "Arlette Laguiller",
+     "party": "LO",
+     "percentage": 1
+    },
+    {
+     "name": "André Lajoinie",
+     "party": "PCF",
+     "percentage": 8
+    },
+    {
+     "name": "Jean-Pierre Chevènement",
+     "party": "MDC",
+     "percentage": 4
+    },
+    {
+     "name": "Michel Rocard",
+     "party": "PS",
+     "percentage": 24
+    },
+    {
+     "name": "Brice Lalonde",
+     "party": "GE",
+     "percentage": 7
+    },
+    {
+     "name": "Valéry Giscard d'Estaing",
+     "party": "UDF",
+     "percentage": 9
+    },
+    {
+     "name": "Édouard Balladur",
+     "party": "RPR",
+     "percentage": 35
+    },
+    {
+     "name": "Jean-Marie Le Pen",
+     "party": "FN",
+     "percentage": 11
+    }
+   ],
+   "marginOfErrorColumn": "NC",
+   "sources": [
+    "https://www.ipsos.com/fr-fr/la-cote-de-lopinion-0"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le premier tour",
+    "En 1993 et 1994",
+    "Sondages réalisés en 1993"
+   ],
+   "daysBeforeVote": 568,
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "hypothetical line-up"
+  },
+  {
+   "id": "fr-main-1995-0042",
+   "election": 1995,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Ipsos",
+   "dates": {
+    "raw": "26 juin 1993",
+    "start": "1993-06-26",
+    "end": "1993-06-26"
+   },
+   "sampleSize": 1004,
+   "candidates": [
+    {
+     "name": "Arlette Laguiller",
+     "party": "LO",
+     "percentage": 2
+    },
+    {
+     "name": "André Lajoinie",
+     "party": "PCF",
+     "percentage": 7
+    },
+    {
+     "name": "Jean-Pierre Chevènement",
+     "party": "MDC",
+     "percentage": 5
+    },
+    {
+     "name": "Michel Rocard",
+     "party": "PS",
+     "percentage": 22
+    },
+    {
+     "name": "Brice Lalonde",
+     "party": "GE",
+     "percentage": 9
+    },
+    {
+     "name": "Valéry Giscard d'Estaing",
+     "party": "UDF",
+     "percentage": 15
+    },
+    {
+     "name": "Jacques Chirac",
+     "party": "RPR",
+     "percentage": 29
+    },
+    {
+     "name": "Jean-Marie Le Pen",
+     "party": "FN",
+     "percentage": 11
+    }
+   ],
+   "marginOfErrorColumn": "NC",
+   "sources": [
+    "https://www.ipsos.com/fr-fr/les-presidentiables-6"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le premier tour",
+    "En 1993 et 1994",
+    "Sondages réalisés en 1993"
+   ],
+   "daysBeforeVote": 666,
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "hypothetical line-up"
+  },
+  {
+   "id": "fr-main-1995-0043",
+   "election": 1995,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Ipsos",
+   "dates": {
+    "raw": "26 juin 1993",
+    "start": "1993-06-26",
+    "end": "1993-06-26"
+   },
+   "sampleSize": 1004,
+   "candidates": [
+    {
+     "name": "Arlette Laguiller",
+     "party": "LO",
+     "percentage": 2
+    },
+    {
+     "name": "André Lajoinie",
+     "party": "PCF",
+     "percentage": 7
+    },
+    {
+     "name": "Jean-Pierre Chevènement",
+     "party": "MDC",
+     "percentage": 5
+    },
+    {
+     "name": "Jacques Delors",
+     "party": "PS",
+     "percentage": 27
+    },
+    {
+     "name": "Brice Lalonde",
+     "party": "GE",
+     "percentage": 8
+    },
+    {
+     "name": "Valéry Giscard d'Estaing",
+     "party": "UDF",
+     "percentage": 13
+    },
+    {
+     "name": "Jacques Chirac",
+     "party": "RPR",
+     "percentage": 26
+    },
+    {
+     "name": "Jean-Marie Le Pen",
+     "party": "FN",
+     "percentage": 11
+    }
+   ],
+   "marginOfErrorColumn": "NC",
+   "sources": [
+    "https://www.ipsos.com/fr-fr/les-presidentiables-6"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le premier tour",
+    "En 1993 et 1994",
+    "Sondages réalisés en 1993"
+   ],
+   "daysBeforeVote": 666,
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "hypothetical line-up"
+  },
+  {
+   "id": "fr-main-1995-0044",
+   "election": 1995,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Ipsos",
+   "dates": {
+    "raw": "26 juin 1993",
+    "start": "1993-06-26",
+    "end": "1993-06-26"
+   },
+   "sampleSize": 1004,
+   "candidates": [
+    {
+     "name": "Arlette Laguiller",
+     "party": "LO",
+     "percentage": 2
+    },
+    {
+     "name": "André Lajoinie",
+     "party": "PCF",
+     "percentage": 7
+    },
+    {
+     "name": "Jean-Pierre Chevènement",
+     "party": "MDC",
+     "percentage": 5
+    },
+    {
+     "name": "Michel Rocard",
+     "party": "PS",
+     "percentage": 19
+    },
+    {
+     "name": "Brice Lalonde",
+     "party": "GE",
+     "percentage": 9
+    },
+    {
+     "name": "Valéry Giscard d'Estaing",
+     "party": "UDF",
+     "percentage": 10
+    },
+    {
+     "name": "Édouard Balladur",
+     "party": "RPR",
+     "percentage": 36
+    },
+    {
+     "name": "Jean-Marie Le Pen",
+     "party": "FN",
+     "percentage": 12
+    }
+   ],
+   "marginOfErrorColumn": "NC",
+   "sources": [
+    "https://www.ipsos.com/fr-fr/les-presidentiables-6"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le premier tour",
+    "En 1993 et 1994",
+    "Sondages réalisés en 1993"
+   ],
+   "daysBeforeVote": 666,
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "hypothetical line-up"
+  },
+  {
+   "id": "fr-main-1995-0045",
+   "election": 1995,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Ipsos",
+   "dates": {
+    "raw": "26 juin 1993",
+    "start": "1993-06-26",
+    "end": "1993-06-26"
+   },
+   "sampleSize": 1004,
+   "candidates": [
+    {
+     "name": "Arlette Laguiller",
+     "party": "LO",
+     "percentage": 2
+    },
+    {
+     "name": "André Lajoinie",
+     "party": "PCF",
+     "percentage": 7
+    },
+    {
+     "name": "Jean-Pierre Chevènement",
+     "party": "MDC",
+     "percentage": 5
+    },
+    {
+     "name": "Jacques Delors",
+     "party": "PS",
+     "percentage": 24
+    },
+    {
+     "name": "Brice Lalonde",
+     "party": "GE",
+     "percentage": 7
+    },
+    {
+     "name": "Valéry Giscard d'Estaing",
+     "party": "UDF",
+     "percentage": 10
+    },
+    {
+     "name": "Édouard Balladur",
+     "party": "RPR",
+     "percentage": 33
+    },
+    {
+     "name": "Jean-Marie Le Pen",
+     "party": "FN",
+     "percentage": 12
+    }
+   ],
+   "marginOfErrorColumn": "NC",
+   "sources": [
+    "https://www.ipsos.com/fr-fr/les-presidentiables-6"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le premier tour",
+    "En 1993 et 1994",
+    "Sondages réalisés en 1993"
+   ],
+   "daysBeforeVote": 666,
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "hypothetical line-up"
+  },
+  {
+   "id": "fr-main-1995-0046",
+   "election": 1995,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Ipsos",
+   "dates": {
+    "raw": "13 mai 1993",
+    "start": "1993-05-13",
+    "end": "1993-05-13"
+   },
+   "sampleSize": 965,
+   "candidates": [
+    {
+     "name": "André Lajoinie",
+     "party": "PCF",
+     "percentage": 7
+    },
+    {
+     "name": "Michel Rocard",
+     "party": "PS",
+     "percentage": 24
+    },
+    {
+     "name": "Antoine Waechter",
+     "party": "Verts",
+     "percentage": 2
+    },
+    {
+     "name": "Brice Lalonde",
+     "party": "GE",
+     "percentage": 4
+    },
+    {
+     "name": "Valéry Giscard d'Estaing",
+     "party": "UDF",
+     "percentage": 16
+    },
+    {
+     "name": "Jacques Chirac",
+     "party": "RPR",
+     "percentage": 36
+    },
+    {
+     "name": "Jean-Marie Le Pen",
+     "party": "FN",
+     "percentage": 11
+    }
+   ],
+   "marginOfErrorColumn": "NC",
+   "sources": [
+    "https://www.ipsos.com/fr-fr/les-presidentiables-5"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le premier tour",
+    "En 1993 et 1994",
+    "Sondages réalisés en 1993"
+   ],
+   "daysBeforeVote": 710,
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "hypothetical line-up"
+  },
+  {
+   "id": "fr-main-1995-0047",
+   "election": 1995,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Ipsos",
+   "dates": {
+    "raw": "13 mai 1993",
+    "start": "1993-05-13",
+    "end": "1993-05-13"
+   },
+   "sampleSize": 965,
+   "candidates": [
+    {
+     "name": "André Lajoinie",
+     "party": "PCF",
+     "percentage": 7
+    },
+    {
+     "name": "Michel Rocard",
+     "party": "PS",
+     "percentage": 23
+    },
+    {
+     "name": "Antoine Waechter",
+     "party": "Verts",
+     "percentage": 2
+    },
+    {
+     "name": "Brice Lalonde",
+     "party": "GE",
+     "percentage": 3
+    },
+    {
+     "name": "Valéry Giscard d'Estaing",
+     "party": "UDF",
+     "percentage": 16
+    },
+    {
+     "name": "Édouard Balladur",
+     "party": "RPR",
+     "percentage": 37
+    },
+    {
+     "name": "Jean-Marie Le Pen",
+     "party": "FN",
+     "percentage": 11
+    }
+   ],
+   "marginOfErrorColumn": "NC",
+   "sources": [
+    "https://www.ipsos.com/fr-fr/les-presidentiables-5"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le premier tour",
+    "En 1993 et 1994",
+    "Sondages réalisés en 1993"
+   ],
+   "daysBeforeVote": 710,
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "hypothetical line-up"
+  },
+  {
+   "id": "fr-main-1995-0048",
+   "election": 1995,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Ipsos",
+   "dates": {
+    "raw": "11–13 avril 1995",
+    "start": "1995-04-11",
+    "end": "1995-04-13"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Édouard Balladur",
+     "party": null,
+     "percentage": 41
+    },
+    {
+     "name": "Jacques Chirac",
+     "party": null,
+     "percentage": 59
+    }
+   ],
+   "sources": [
+    "https://www.ipsos.com/fr-fr/intentions-de-vote-la-presidentielle-21"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le second tour",
+    "Balladur - Chirac"
+   ],
+   "daysBeforeVote": 24,
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "hypothetical line-up"
+  },
+  {
+   "id": "fr-main-1995-0049",
+   "election": 1995,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Sofres",
+   "dates": {
+    "raw": "25–27 mars 1995",
+    "start": "1995-03-25",
+    "end": "1995-03-27"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Édouard Balladur",
+     "party": null,
+     "percentage": 39
+    },
+    {
+     "name": "Jacques Chirac",
+     "party": null,
+     "percentage": 61
+    }
+   ],
+   "sources": [
+    "https://www.liberation.fr/france-archive/1995/03/30/sondage-derriere-chirac-jospin-devance-balladur-de-trois-points_125427"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le second tour",
+    "Balladur - Chirac"
+   ],
+   "daysBeforeVote": 41,
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "hypothetical line-up"
+  },
+  {
+   "id": "fr-main-1995-0050",
+   "election": 1995,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Ifop",
+   "dates": {
+    "raw": "23–24 mars 1995",
+    "start": "1995-03-23",
+    "end": "1995-03-24"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Édouard Balladur",
+     "party": null,
+     "percentage": 38
+    },
+    {
+     "name": "Jacques Chirac",
+     "party": null,
+     "percentage": 62
+    }
+   ],
+   "sources": [
+    "https://www.liberation.fr/france-archive/1995/03/29/sondages-chirac-fait-du-sur-place-balladur-en-profite-un-peu_125598"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le second tour",
+    "Balladur - Chirac"
+   ],
+   "daysBeforeVote": 44,
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "hypothetical line-up"
+  },
+  {
+   "id": "fr-main-1995-0051",
+   "election": 1995,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Louis Harris",
+   "dates": {
+    "raw": "22 mars 1995",
+    "start": "1995-03-22",
+    "end": "1995-03-22"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Édouard Balladur",
+     "party": null,
+     "percentage": 38
+    },
+    {
+     "name": "Jacques Chirac",
+     "party": null,
+     "percentage": 62
+    }
+   ],
+   "sources": [
+    "https://www.liberation.fr/france-archive/1995/03/24/sondages-chirac-recule-mais-gagne-dans-tous-les-cas-de-figure_126037"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le second tour",
+    "Balladur - Chirac"
+   ],
+   "daysBeforeVote": 46,
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "hypothetical line-up"
+  },
+  {
+   "id": "fr-main-1995-0052",
+   "election": 1995,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Louis Harris",
+   "dates": {
+    "raw": "15 mars 1995",
+    "start": "1995-03-15",
+    "end": "1995-03-15"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Édouard Balladur",
+     "party": null,
+     "percentage": 35
+    },
+    {
+     "name": "Jacques Chirac",
+     "party": null,
+     "percentage": 65
+    }
+   ],
+   "sources": [
+    "https://www.liberation.fr/france-archive/1995/03/17/chirac-toujours-en-hausse-balladur-perd-cinq-points-selon-un-sondage_126709"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le second tour",
+    "Balladur - Chirac"
+   ],
+   "daysBeforeVote": 53,
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "hypothetical line-up"
+  },
+  {
+   "id": "fr-main-1995-0053",
+   "election": 1995,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Sofres",
+   "dates": {
+    "raw": "11–13 mars 1995",
+    "start": "1995-03-11",
+    "end": "1995-03-13"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Édouard Balladur",
+     "party": null,
+     "percentage": 40
+    },
+    {
+     "name": "Jacques Chirac",
+     "party": null,
+     "percentage": 60
+    }
+   ],
+   "sources": [
+    "https://www.liberation.fr/france-archive/1995/03/16/sondage-62-des-francais-pensent-que-chirac-ferait-un-bon-president_126872"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le second tour",
+    "Balladur - Chirac"
+   ],
+   "daysBeforeVote": 55,
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "hypothetical line-up"
+  },
+  {
+   "id": "fr-main-1995-0054",
+   "election": 1995,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Louis Harris",
+   "dates": {
+    "raw": "10–11 mars 1995",
+    "start": "1995-03-10",
+    "end": "1995-03-11"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Édouard Balladur",
+     "party": null,
+     "percentage": 36
+    },
+    {
+     "name": "Jacques Chirac",
+     "party": null,
+     "percentage": 64
+    }
+   ],
+   "sources": [
+    "https://www.liberation.fr/france-archive/1995/03/15/chirac-reste-en-tete-selon-un-sondage_127015"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le second tour",
+    "Balladur - Chirac"
+   ],
+   "daysBeforeVote": 57,
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "hypothetical line-up"
+  },
+  {
+   "id": "fr-main-1995-0055",
+   "election": 1995,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Ipsos",
+   "dates": {
+    "raw": "6 mars 1995",
+    "start": "1995-03-06",
+    "end": "1995-03-06"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Édouard Balladur",
+     "party": null,
+     "percentage": 40
+    },
+    {
+     "name": "Jacques Chirac",
+     "party": null,
+     "percentage": 60
+    }
+   ],
+   "sources": [
+    "https://www.ipsos.com/fr-fr/lelection-presidentielle-4"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le second tour",
+    "Balladur - Chirac"
+   ],
+   "daysBeforeVote": 62,
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "hypothetical line-up"
+  },
+  {
+   "id": "fr-main-1995-0056",
+   "election": 1995,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "BVA",
+   "dates": {
+    "raw": "2–5 mars 1995",
+    "start": "1995-03-02",
+    "end": "1995-03-05"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Édouard Balladur",
+     "party": null,
+     "percentage": 41
+    },
+    {
+     "name": "Jacques Chirac",
+     "party": null,
+     "percentage": 59
+    }
+   ],
+   "sources": [
+    "https://www.liberation.fr/france-archive/1995/03/08/sondages-chirac-donne-vainqueur-dans-tous-les-cas-de-figure_127767"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le second tour",
+    "Balladur - Chirac"
+   ],
+   "daysBeforeVote": 63,
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "hypothetical line-up"
+  },
+  {
+   "id": "fr-main-1995-0057",
+   "election": 1995,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Ifop",
+   "dates": {
+    "raw": "2–3 mars 1995",
+    "start": "1995-03-02",
+    "end": "1995-03-03"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Édouard Balladur",
+     "party": null,
+     "percentage": 44
+    },
+    {
+     "name": "Jacques Chirac",
+     "party": null,
+     "percentage": 56
+    }
+   ],
+   "sources": [
+    "https://www.liberation.fr/france-archive/1995/03/08/sondages-chirac-donne-vainqueur-dans-tous-les-cas-de-figure_127767"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le second tour",
+    "Balladur - Chirac"
+   ],
+   "daysBeforeVote": 65,
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "hypothetical line-up"
+  },
+  {
+   "id": "fr-main-1995-0058",
+   "election": 1995,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Louis Harris",
+   "dates": {
+    "raw": "1er mars 1995",
+    "start": "1995-03-01",
+    "end": "1995-03-01"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Édouard Balladur",
+     "party": null,
+     "percentage": 49
+    },
+    {
+     "name": "Jacques Chirac",
+     "party": null,
+     "percentage": 51
+    }
+   ],
+   "sources": [
+    "https://www.liberation.fr/evenement/1995/03/03/sondages-chirac-devance-balladur-au-second-tour_128284"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le second tour",
+    "Balladur - Chirac"
+   ],
+   "daysBeforeVote": 67,
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "hypothetical line-up"
+  },
+  {
+   "id": "fr-main-1995-0059",
+   "election": 1995,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "CSA",
+   "dates": {
+    "raw": "28 février–1er mars 1995",
+    "start": "1995-02-28",
+    "end": "1995-03-01"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Édouard Balladur",
+     "party": null,
+     "percentage": 41
+    },
+    {
+     "name": "Jacques Chirac",
+     "party": null,
+     "percentage": 59
+    }
+   ],
+   "sources": [
+    "https://www.liberation.fr/evenement/1995/03/03/sondages-chirac-devance-balladur-au-second-tour_128284"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le second tour",
+    "Balladur - Chirac"
+   ],
+   "daysBeforeVote": 67,
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "hypothetical line-up"
+  },
+  {
+   "id": "fr-main-1995-0060",
+   "election": 1995,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "BVA",
+   "dates": {
+    "raw": "17–20 février 1995",
+    "start": "1995-02-17",
+    "end": "1995-02-20"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Édouard Balladur",
+     "party": null,
+     "percentage": 50
+    },
+    {
+     "name": "Jacques Chirac",
+     "party": null,
+     "percentage": 50
+    }
+   ],
+   "sources": [
+    "https://www.liberation.fr/france-archive/1995/02/22/sondages-credite-de-22-jospin-coiffe-balladur-et-chirac-au-premier-tour-ou-talonne-le-premier-minist_122506"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le second tour",
+    "Balladur - Chirac"
+   ],
+   "daysBeforeVote": 76,
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "hypothetical line-up"
+  },
+  {
+   "id": "fr-main-1995-0061",
+   "election": 1995,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Louis Harris",
+   "dates": {
+    "raw": "17–18 février 1995",
+    "start": "1995-02-17",
+    "end": "1995-02-18"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Édouard Balladur",
+     "party": null,
+     "percentage": 53
+    },
+    {
+     "name": "Jacques Chirac",
+     "party": null,
+     "percentage": 47
+    }
+   ],
+   "sources": [
+    "https://www.liberation.fr/evenement/1995/03/03/sondages-chirac-devance-balladur-au-second-tour_128284"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le second tour",
+    "Balladur - Chirac"
+   ],
+   "daysBeforeVote": 78,
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "hypothetical line-up"
+  },
+  {
+   "id": "fr-main-1995-0062",
+   "election": 1995,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "CSA",
+   "dates": {
+    "raw": "6 février 1995",
+    "start": "1995-02-06",
+    "end": "1995-02-06"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Édouard Balladur",
+     "party": null,
+     "percentage": 61
+    },
+    {
+     "name": "Jacques Chirac",
+     "party": null,
+     "percentage": 39
+    }
+   ],
+   "sources": [
+    "https://www.liberation.fr/france-archive/1995/02/08/sondage-le-candidat-socialiste-coiffe-chirac-et-accede-au-second-tour_124117"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le second tour",
+    "Balladur - Chirac"
+   ],
+   "daysBeforeVote": 90,
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "hypothetical line-up"
+  },
+  {
+   "id": "fr-main-1995-0063",
+   "election": 1995,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Louis Harris",
+   "dates": {
+    "raw": "4–5 février 1995",
+    "start": "1995-02-04",
+    "end": "1995-02-05"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Édouard Balladur",
+     "party": null,
+     "percentage": 55
+    },
+    {
+     "name": "Jacques Chirac",
+     "party": null,
+     "percentage": 45
+    }
+   ],
+   "sources": [
+    "https://www.liberation.fr/france-archive/1995/02/10/sondages-jospin-et-chirac-au-coude-a-coude-pour-le-premier-tour_123980"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le second tour",
+    "Balladur - Chirac"
+   ],
+   "daysBeforeVote": 91,
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "hypothetical line-up"
+  },
+  {
+   "id": "fr-main-1995-0064",
+   "election": 1995,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Ifop",
+   "dates": {
+    "raw": "19–20 janvier 1995",
+    "start": "1995-01-19",
+    "end": "1995-01-20"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Édouard Balladur",
+     "party": null,
+     "percentage": 64
+    },
+    {
+     "name": "Jacques Chirac",
+     "party": null,
+     "percentage": 36
+    }
+   ],
+   "sources": [
+    "https://www.liberation.fr/france-archive/1995/01/25/sondage-balladur-fait-toujours-la-course-en-tete_118654"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le second tour",
+    "Balladur - Chirac"
+   ],
+   "daysBeforeVote": 107,
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "hypothetical line-up"
+  },
+  {
+   "id": "fr-main-1995-0065",
+   "election": 1995,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Ipsos",
+   "dates": {
+    "raw": "11 janvier 1995",
+    "start": "1995-01-11",
+    "end": "1995-01-11"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Édouard Balladur",
+     "party": null,
+     "percentage": 66
+    },
+    {
+     "name": "Jacques Chirac",
+     "party": null,
+     "percentage": 34
+    }
+   ],
+   "sources": [
+    "https://www.ipsos.com/fr-fr/les-presidentielles-1"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le second tour",
+    "Balladur - Chirac"
+   ],
+   "daysBeforeVote": 116,
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "hypothetical line-up"
+  },
+  {
+   "id": "fr-main-1995-0066",
+   "election": 1995,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Ipsos",
+   "dates": {
+    "raw": "15–19 décembre 1994",
+    "start": "1994-12-15",
+    "end": "1994-12-19"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Édouard Balladur",
+     "party": null,
+     "percentage": 58
+    },
+    {
+     "name": "Jacques Chirac",
+     "party": null,
+     "percentage": 42
+    }
+   ],
+   "sources": [
+    "https://www.ipsos.com/fr-fr/election-presidentielle-anticipeeles-francais-ny-croient-pas"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le second tour",
+    "Balladur - Chirac"
+   ],
+   "daysBeforeVote": 139,
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "hypothetical line-up"
+  },
+  {
+   "id": "fr-main-1995-0067",
+   "election": 1995,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Ipsos",
+   "dates": {
+    "raw": "1er–2 juillet 1994",
+    "start": "1994-07-01",
+    "end": "1994-07-02"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Édouard Balladur",
+     "party": null,
+     "percentage": 65
+    },
+    {
+     "name": "Jacques Chirac",
+     "party": null,
+     "percentage": 35
+    }
+   ],
+   "sources": [
+    "https://www.ipsos.com/fr-fr/les-presidentiables-29"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le second tour",
+    "Balladur - Chirac"
+   ],
+   "daysBeforeVote": 309,
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "hypothetical line-up"
+  },
+  {
+   "id": "fr-main-1995-0068",
+   "election": 1995,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Ipsos",
+   "dates": {
+    "raw": "11–13 avril 1995",
+    "start": "1995-04-11",
+    "end": "1995-04-13"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Édouard Balladur",
+     "party": null,
+     "percentage": 57
+    },
+    {
+     "name": "Lionel Jospin",
+     "party": null,
+     "percentage": 43
+    }
+   ],
+   "sources": [
+    "https://www.ipsos.com/fr-fr/intentions-de-vote-la-presidentielle-21"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le second tour",
+    "Balladur - Jospin"
+   ],
+   "daysBeforeVote": 24,
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "hypothetical line-up"
+  },
+  {
+   "id": "fr-main-1995-0069",
+   "election": 1995,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Sofres",
+   "dates": {
+    "raw": "25–27 mars 1995",
+    "start": "1995-03-25",
+    "end": "1995-03-27"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Édouard Balladur",
+     "party": null,
+     "percentage": 51.5
+    },
+    {
+     "name": "Lionel Jospin",
+     "party": null,
+     "percentage": 48.5
+    }
+   ],
+   "sources": [
+    "https://www.liberation.fr/france-archive/1995/03/30/sondage-derriere-chirac-jospin-devance-balladur-de-trois-points_125427"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le second tour",
+    "Balladur - Jospin"
+   ],
+   "daysBeforeVote": 41,
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "hypothetical line-up"
+  },
+  {
+   "id": "fr-main-1995-0070",
+   "election": 1995,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Ifop",
+   "dates": {
+    "raw": "23–24 mars 1995",
+    "start": "1995-03-23",
+    "end": "1995-03-24"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Édouard Balladur",
+     "party": null,
+     "percentage": 51
+    },
+    {
+     "name": "Lionel Jospin",
+     "party": null,
+     "percentage": 49
+    }
+   ],
+   "sources": [
+    "https://www.liberation.fr/france-archive/1995/03/29/sondages-chirac-fait-du-sur-place-balladur-en-profite-un-peu_125598"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le second tour",
+    "Balladur - Jospin"
+   ],
+   "daysBeforeVote": 44,
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "hypothetical line-up"
+  },
+  {
+   "id": "fr-main-1995-0071",
+   "election": 1995,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Louis Harris",
+   "dates": {
+    "raw": "10–11 mars 1995",
+    "start": "1995-03-10",
+    "end": "1995-03-11"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Édouard Balladur",
+     "party": null,
+     "percentage": 53
+    },
+    {
+     "name": "Lionel Jospin",
+     "party": null,
+     "percentage": 47
+    }
+   ],
+   "sources": [
+    "https://www.liberation.fr/france-archive/1995/03/15/chirac-reste-en-tete-selon-un-sondage_127015"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le second tour",
+    "Balladur - Jospin"
+   ],
+   "daysBeforeVote": 57,
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "hypothetical line-up"
+  },
+  {
+   "id": "fr-main-1995-0072",
+   "election": 1995,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Ifop",
+   "dates": {
+    "raw": "9–10 mars 1995",
+    "start": "1995-03-09",
+    "end": "1995-03-10"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Édouard Balladur",
+     "party": null,
+     "percentage": 52
+    },
+    {
+     "name": "Lionel Jospin",
+     "party": null,
+     "percentage": 48
+    }
+   ],
+   "sources": [
+    "https://www.liberation.fr/france/1995/03/13/une-mauvaise-pente-difficile-a-remonter_127339"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le second tour",
+    "Balladur - Jospin"
+   ],
+   "daysBeforeVote": 58,
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "hypothetical line-up"
+  },
+  {
+   "id": "fr-main-1995-0073",
+   "election": 1995,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Ipsos",
+   "dates": {
+    "raw": "6 mars 1995",
+    "start": "1995-03-06",
+    "end": "1995-03-06"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Édouard Balladur",
+     "party": null,
+     "percentage": 52
+    },
+    {
+     "name": "Lionel Jospin",
+     "party": null,
+     "percentage": 48
+    }
+   ],
+   "sources": [
+    "https://www.ipsos.com/fr-fr/lelection-presidentielle-4"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le second tour",
+    "Balladur - Jospin"
+   ],
+   "daysBeforeVote": 62,
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "hypothetical line-up"
+  },
+  {
+   "id": "fr-main-1995-0074",
+   "election": 1995,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "BVA",
+   "dates": {
+    "raw": "2–5 mars 1995",
+    "start": "1995-03-02",
+    "end": "1995-03-05"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Édouard Balladur",
+     "party": null,
+     "percentage": 54
+    },
+    {
+     "name": "Lionel Jospin",
+     "party": null,
+     "percentage": 46
+    }
+   ],
+   "sources": [
+    "https://www.liberation.fr/france-archive/1995/03/08/sondages-chirac-donne-vainqueur-dans-tous-les-cas-de-figure_127767"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le second tour",
+    "Balladur - Jospin"
+   ],
+   "daysBeforeVote": 63,
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "hypothetical line-up"
+  },
+  {
+   "id": "fr-main-1995-0075",
+   "election": 1995,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Ifop",
+   "dates": {
+    "raw": "2–3 mars 1995",
+    "start": "1995-03-02",
+    "end": "1995-03-03"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Édouard Balladur",
+     "party": null,
+     "percentage": 53
+    },
+    {
+     "name": "Lionel Jospin",
+     "party": null,
+     "percentage": 47
+    }
+   ],
+   "sources": [
+    "https://www.liberation.fr/france-archive/1995/03/08/sondages-chirac-donne-vainqueur-dans-tous-les-cas-de-figure_127767"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le second tour",
+    "Balladur - Jospin"
+   ],
+   "daysBeforeVote": 65,
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "hypothetical line-up"
+  },
+  {
+   "id": "fr-main-1995-0076",
+   "election": 1995,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Louis Harris",
+   "dates": {
+    "raw": "1er mars 1995",
+    "start": "1995-03-01",
+    "end": "1995-03-01"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Édouard Balladur",
+     "party": null,
+     "percentage": 55
+    },
+    {
+     "name": "Lionel Jospin",
+     "party": null,
+     "percentage": 45
+    }
+   ],
+   "sources": [
+    "https://www.liberation.fr/evenement/1995/03/03/sondages-chirac-devance-balladur-au-second-tour_128284"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le second tour",
+    "Balladur - Jospin"
+   ],
+   "daysBeforeVote": 67,
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "hypothetical line-up"
+  },
+  {
+   "id": "fr-main-1995-0077",
+   "election": 1995,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "CSA",
+   "dates": {
+    "raw": "28 février–1er mars 1995",
+    "start": "1995-02-28",
+    "end": "1995-03-01"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Édouard Balladur",
+     "party": null,
+     "percentage": 55
+    },
+    {
+     "name": "Lionel Jospin",
+     "party": null,
+     "percentage": 45
+    }
+   ],
+   "sources": [
+    "https://www.liberation.fr/evenement/1995/03/03/sondages-chirac-devance-balladur-au-second-tour_128284"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le second tour",
+    "Balladur - Jospin"
+   ],
+   "daysBeforeVote": 67,
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "hypothetical line-up"
+  },
+  {
+   "id": "fr-main-1995-0078",
+   "election": 1995,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "BVA",
+   "dates": {
+    "raw": "17–20 février 1995",
+    "start": "1995-02-17",
+    "end": "1995-02-20"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Édouard Balladur",
+     "party": null,
+     "percentage": 53
+    },
+    {
+     "name": "Lionel Jospin",
+     "party": null,
+     "percentage": 47
+    }
+   ],
+   "sources": [
+    "https://www.liberation.fr/france-archive/1995/02/22/sondages-credite-de-22-jospin-coiffe-balladur-et-chirac-au-premier-tour-ou-talonne-le-premier-minist_122506"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le second tour",
+    "Balladur - Jospin"
+   ],
+   "daysBeforeVote": 76,
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "hypothetical line-up"
+  },
+  {
+   "id": "fr-main-1995-0079",
+   "election": 1995,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Louis Harris",
+   "dates": {
+    "raw": "17–20 février 1995",
+    "start": "1995-02-17",
+    "end": "1995-02-20"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Édouard Balladur",
+     "party": null,
+     "percentage": 54
+    },
+    {
+     "name": "Lionel Jospin",
+     "party": null,
+     "percentage": 46
+    }
+   ],
+   "sources": [
+    "https://www.liberation.fr/france-archive/1995/02/22/sondages-credite-de-22-jospin-coiffe-balladur-et-chirac-au-premier-tour-ou-talonne-le-premier-minist_122506"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le second tour",
+    "Balladur - Jospin"
+   ],
+   "daysBeforeVote": 76,
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "hypothetical line-up"
+  },
+  {
+   "id": "fr-main-1995-0080",
+   "election": 1995,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "CSA",
+   "dates": {
+    "raw": "6 février 1995",
+    "start": "1995-02-06",
+    "end": "1995-02-06"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Édouard Balladur",
+     "party": null,
+     "percentage": 61
+    },
+    {
+     "name": "Lionel Jospin",
+     "party": null,
+     "percentage": 39
+    }
+   ],
+   "sources": [
+    "https://www.liberation.fr/france-archive/1995/02/08/sondage-le-candidat-socialiste-coiffe-chirac-et-accede-au-second-tour_124117"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le second tour",
+    "Balladur - Jospin"
+   ],
+   "daysBeforeVote": 90,
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "hypothetical line-up"
+  },
+  {
+   "id": "fr-main-1995-0081",
+   "election": 1995,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Louis Harris",
+   "dates": {
+    "raw": "4–5 février 1995",
+    "start": "1995-02-04",
+    "end": "1995-02-05"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Édouard Balladur",
+     "party": null,
+     "percentage": 61
+    },
+    {
+     "name": "Lionel Jospin",
+     "party": null,
+     "percentage": 39
+    }
+   ],
+   "sources": [
+    "https://www.liberation.fr/france-archive/1995/02/10/sondages-jospin-et-chirac-au-coude-a-coude-pour-le-premier-tour_123980"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le second tour",
+    "Balladur - Jospin"
+   ],
+   "daysBeforeVote": 91,
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "hypothetical line-up"
+  },
+  {
+   "id": "fr-main-1995-0082",
+   "election": 1995,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Ifop",
+   "dates": {
+    "raw": "19–20 janvier 1995",
+    "start": "1995-01-19",
+    "end": "1995-01-20"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Édouard Balladur",
+     "party": null,
+     "percentage": 64
+    },
+    {
+     "name": "Lionel Jospin",
+     "party": null,
+     "percentage": 36
+    }
+   ],
+   "sources": [
+    "https://www.liberation.fr/france-archive/1995/01/25/sondage-balladur-fait-toujours-la-course-en-tete_118654"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le second tour",
+    "Balladur - Jospin"
+   ],
+   "daysBeforeVote": 107,
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "hypothetical line-up"
+  },
+  {
+   "id": "fr-main-1995-0083",
+   "election": 1995,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Ipsos",
+   "dates": {
+    "raw": "11 janvier 1995",
+    "start": "1995-01-11",
+    "end": "1995-01-11"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Édouard Balladur",
+     "party": null,
+     "percentage": 66
+    },
+    {
+     "name": "Lionel Jospin",
+     "party": null,
+     "percentage": 34
+    }
+   ],
+   "sources": [
+    "https://www.ipsos.com/fr-fr/les-presidentielles-1"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le second tour",
+    "Balladur - Jospin"
+   ],
+   "daysBeforeVote": 116,
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "hypothetical line-up"
+  },
+  {
+   "id": "fr-main-1995-0084",
+   "election": 1995,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Louis Harris",
+   "dates": {
+    "raw": "6–7 janvier 1995",
+    "start": "1995-01-06",
+    "end": "1995-01-07"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Édouard Balladur",
+     "party": null,
+     "percentage": 61
+    },
+    {
+     "name": "Lionel Jospin",
+     "party": null,
+     "percentage": 39
+    }
+   ],
+   "sources": [
+    "https://www.ipsos.com/fr-fr/les-presidentielles-0"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le second tour",
+    "Balladur - Jospin"
+   ],
+   "daysBeforeVote": 120,
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "hypothetical line-up"
+  },
+  {
+   "id": "fr-main-1995-0085",
+   "election": 1995,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Sofres",
+   "dates": {
+    "raw": "4–5 mai 1995",
+    "start": "1995-05-04",
+    "end": "1995-05-05"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Jacques Chirac",
+     "party": null,
+     "percentage": 53
+    },
+    {
+     "name": "Lionel Jospin",
+     "party": null,
+     "percentage": 47
+    }
+   ],
+   "sources": [
+    "https://lelab2012.com/historique-election-presidentielle-1995.php"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le second tour",
+    "Chirac - Jospin"
+   ],
+   "daysBeforeVote": 2,
+   "reliabilityScore": 0.36
+  },
+  {
+   "id": "fr-main-1995-0086",
+   "election": 1995,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Sofres",
+   "dates": {
+    "raw": "28–29 avril 1995",
+    "start": "1995-04-28",
+    "end": "1995-04-29"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Jacques Chirac",
+     "party": null,
+     "percentage": 54
+    },
+    {
+     "name": "Lionel Jospin",
+     "party": null,
+     "percentage": 46
+    }
+   ],
+   "sources": [
+    "https://lelab2012.com/historique-election-presidentielle-1995.php"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le second tour",
+    "Chirac - Jospin"
+   ],
+   "daysBeforeVote": 8,
+   "reliabilityScore": 1.36
+  },
+  {
+   "id": "fr-main-1995-0087",
+   "election": 1995,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Ipsos",
+   "dates": {
+    "raw": "28 avril 1995",
+    "start": "1995-04-28",
+    "end": "1995-04-28"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Jacques Chirac",
+     "party": null,
+     "percentage": 54
+    },
+    {
+     "name": "Lionel Jospin",
+     "party": null,
+     "percentage": 46
+    }
+   ],
+   "sources": [
+    "https://www.ipsos.com/fr-fr/intentions-de-vote-au-second-tour-de-lelection-presidentielle-0"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le second tour",
+    "Chirac - Jospin"
+   ],
+   "daysBeforeVote": 9,
+   "reliabilityScore": 1.36
+  },
+  {
+   "id": "fr-main-1995-0088",
+   "election": 1995,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Sofres",
+   "dates": {
+    "raw": "24 avril 1995",
+    "start": "1995-04-24",
+    "end": "1995-04-24"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Jacques Chirac",
+     "party": null,
+     "percentage": 55
+    },
+    {
+     "name": "Lionel Jospin",
+     "party": null,
+     "percentage": 45
+    }
+   ],
+   "sources": [
+    "https://lelab2012.com/historique-election-presidentielle-1995.php"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le second tour",
+    "Chirac - Jospin"
+   ],
+   "daysBeforeVote": 13,
+   "reliabilityScore": 2.36
+  },
+  {
+   "id": "fr-main-1995-0089",
+   "election": 1995,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Sofres",
+   "dates": {
+    "raw": "20–21 avril 1995",
+    "start": "1995-04-20",
+    "end": "1995-04-21"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Jacques Chirac",
+     "party": null,
+     "percentage": 57
+    },
+    {
+     "name": "Lionel Jospin",
+     "party": null,
+     "percentage": 43
+    }
+   ],
+   "sources": [
+    "https://lelab2012.com/historique-election-presidentielle-1995.php"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le second tour",
+    "Chirac - Jospin"
+   ],
+   "daysBeforeVote": 16,
+   "reliabilityScore": 4.36
+  },
+  {
+   "id": "fr-main-1995-0090",
+   "election": 1995,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Sofres",
+   "dates": {
+    "raw": "13–14 avril 1995",
+    "start": "1995-04-13",
+    "end": "1995-04-14"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Jacques Chirac",
+     "party": null,
+     "percentage": 52
+    },
+    {
+     "name": "Lionel Jospin",
+     "party": null,
+     "percentage": 48
+    }
+   ],
+   "sources": [
+    "https://lelab2012.com/historique-election-presidentielle-1995.php"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le second tour",
+    "Chirac - Jospin"
+   ],
+   "daysBeforeVote": 23,
+   "reliabilityScore": 0.64
+  },
+  {
+   "id": "fr-main-1995-0091",
+   "election": 1995,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Ipsos",
+   "dates": {
+    "raw": "11–13 avril 1995",
+    "start": "1995-04-11",
+    "end": "1995-04-13"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Jacques Chirac",
+     "party": null,
+     "percentage": 59
+    },
+    {
+     "name": "Lionel Jospin",
+     "party": null,
+     "percentage": 41
+    }
+   ],
+   "sources": [
+    "https://www.ipsos.com/fr-fr/intentions-de-vote-la-presidentielle-21"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le second tour",
+    "Chirac - Jospin"
+   ],
+   "daysBeforeVote": 24,
+   "reliabilityScore": 6.36
+  },
+  {
+   "id": "fr-main-1995-0092",
+   "election": 1995,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Sofres",
+   "dates": {
+    "raw": "4–5 avril 1995",
+    "start": "1995-04-04",
+    "end": "1995-04-05"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Jacques Chirac",
+     "party": null,
+     "percentage": 57
+    },
+    {
+     "name": "Lionel Jospin",
+     "party": null,
+     "percentage": 43
+    }
+   ],
+   "sources": [
+    "https://lelab2012.com/historique-election-presidentielle-1995.php"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le second tour",
+    "Chirac - Jospin"
+   ],
+   "daysBeforeVote": 32,
+   "reliabilityScore": 4.36
+  },
+  {
+   "id": "fr-main-1995-0093",
+   "election": 1995,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Sofres",
+   "dates": {
+    "raw": "25–27 mars 1995",
+    "start": "1995-03-25",
+    "end": "1995-03-27"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Jacques Chirac",
+     "party": null,
+     "percentage": 57
+    },
+    {
+     "name": "Lionel Jospin",
+     "party": null,
+     "percentage": 43
+    }
+   ],
+   "sources": [
+    "https://lelab2012.com/historique-election-presidentielle-1995.php"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le second tour",
+    "Chirac - Jospin"
+   ],
+   "daysBeforeVote": 41,
+   "reliabilityScore": 4.36
+  },
+  {
+   "id": "fr-main-1995-0094",
+   "election": 1995,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Ifop",
+   "dates": {
+    "raw": "23–24 mars 1995",
+    "start": "1995-03-23",
+    "end": "1995-03-24"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Jacques Chirac",
+     "party": null,
+     "percentage": 58
+    },
+    {
+     "name": "Lionel Jospin",
+     "party": null,
+     "percentage": 42
+    }
+   ],
+   "sources": [
+    "https://www.liberation.fr/france-archive/1995/03/29/sondages-chirac-fait-du-sur-place-balladur-en-profite-un-peu_125598"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le second tour",
+    "Chirac - Jospin"
+   ],
+   "daysBeforeVote": 44,
+   "reliabilityScore": 5.36
+  },
+  {
+   "id": "fr-main-1995-0095",
+   "election": 1995,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Louis Harris",
+   "dates": {
+    "raw": "22 mars 1995",
+    "start": "1995-03-22",
+    "end": "1995-03-22"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Jacques Chirac",
+     "party": null,
+     "percentage": 55
+    },
+    {
+     "name": "Lionel Jospin",
+     "party": null,
+     "percentage": 45
+    }
+   ],
+   "sources": [
+    "https://www.liberation.fr/france-archive/1995/03/24/sondages-chirac-recule-mais-gagne-dans-tous-les-cas-de-figure_126037"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le second tour",
+    "Chirac - Jospin"
+   ],
+   "daysBeforeVote": 46,
+   "reliabilityScore": 2.36
+  },
+  {
+   "id": "fr-main-1995-0096",
+   "election": 1995,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Sofres",
+   "dates": {
+    "raw": "21–22 mars 1995",
+    "start": "1995-03-21",
+    "end": "1995-03-22"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Jacques Chirac",
+     "party": null,
+     "percentage": 58
+    },
+    {
+     "name": "Lionel Jospin",
+     "party": null,
+     "percentage": 42
+    }
+   ],
+   "sources": [
+    "https://lelab2012.com/historique-election-presidentielle-1995.php"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le second tour",
+    "Chirac - Jospin"
+   ],
+   "daysBeforeVote": 46,
+   "reliabilityScore": 5.36
+  },
+  {
+   "id": "fr-main-1995-0097",
+   "election": 1995,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Louis Harris",
+   "dates": {
+    "raw": "15 mars 1995",
+    "start": "1995-03-15",
+    "end": "1995-03-15"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Jacques Chirac",
+     "party": null,
+     "percentage": 56
+    },
+    {
+     "name": "Lionel Jospin",
+     "party": null,
+     "percentage": 44
+    }
+   ],
+   "sources": [
+    "https://www.liberation.fr/france-archive/1995/03/17/chirac-toujours-en-hausse-balladur-perd-cinq-points-selon-un-sondage_126709"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le second tour",
+    "Chirac - Jospin"
+   ],
+   "daysBeforeVote": 53,
+   "reliabilityScore": 3.36
+  },
+  {
+   "id": "fr-main-1995-0098",
+   "election": 1995,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Sofres",
+   "dates": {
+    "raw": "11–13 mars 1995",
+    "start": "1995-03-11",
+    "end": "1995-03-13"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Jacques Chirac",
+     "party": null,
+     "percentage": 60
+    },
+    {
+     "name": "Lionel Jospin",
+     "party": null,
+     "percentage": 40
+    }
+   ],
+   "sources": [
+    "https://lelab2012.com/historique-election-presidentielle-1995.php"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le second tour",
+    "Chirac - Jospin"
+   ],
+   "daysBeforeVote": 55,
+   "reliabilityScore": 7.36
+  },
+  {
+   "id": "fr-main-1995-0099",
+   "election": 1995,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Louis Harris",
+   "dates": {
+    "raw": "10–11 mars 1995",
+    "start": "1995-03-10",
+    "end": "1995-03-11"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Jacques Chirac",
+     "party": null,
+     "percentage": 59
+    },
+    {
+     "name": "Lionel Jospin",
+     "party": null,
+     "percentage": 41
+    }
+   ],
+   "sources": [
+    "https://www.liberation.fr/france-archive/1995/03/15/chirac-reste-en-tete-selon-un-sondage_127015"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le second tour",
+    "Chirac - Jospin"
+   ],
+   "daysBeforeVote": 57,
+   "reliabilityScore": 6.36
+  },
+  {
+   "id": "fr-main-1995-0100",
+   "election": 1995,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Ifop",
+   "dates": {
+    "raw": "9–10 mars 1995",
+    "start": "1995-03-09",
+    "end": "1995-03-10"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Jacques Chirac",
+     "party": null,
+     "percentage": 59
+    },
+    {
+     "name": "Lionel Jospin",
+     "party": null,
+     "percentage": 41
+    }
+   ],
+   "sources": [
+    "https://www.liberation.fr/france/1995/03/13/une-mauvaise-pente-difficile-a-remonter_127339"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le second tour",
+    "Chirac - Jospin"
+   ],
+   "daysBeforeVote": 58,
+   "reliabilityScore": 6.36
+  },
+  {
+   "id": "fr-main-1995-0101",
+   "election": 1995,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Sofres",
+   "dates": {
+    "raw": "8–9 mars 1995",
+    "start": "1995-03-08",
+    "end": "1995-03-09"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Jacques Chirac",
+     "party": null,
+     "percentage": 57
+    },
+    {
+     "name": "Lionel Jospin",
+     "party": null,
+     "percentage": 43
+    }
+   ],
+   "sources": [
+    "https://lelab2012.com/historique-election-presidentielle-1995.php"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le second tour",
+    "Chirac - Jospin"
+   ],
+   "daysBeforeVote": 59,
+   "reliabilityScore": 4.36
+  },
+  {
+   "id": "fr-main-1995-0102",
+   "election": 1995,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Ipsos",
+   "dates": {
+    "raw": "6 mars 1995",
+    "start": "1995-03-06",
+    "end": "1995-03-06"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Jacques Chirac",
+     "party": null,
+     "percentage": 56
+    },
+    {
+     "name": "Lionel Jospin",
+     "party": null,
+     "percentage": 44
+    }
+   ],
+   "sources": [
+    "https://www.ipsos.com/fr-fr/lelection-presidentielle-4"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le second tour",
+    "Chirac - Jospin"
+   ],
+   "daysBeforeVote": 62,
+   "reliabilityScore": 3.36
+  },
+  {
+   "id": "fr-main-1995-0103",
+   "election": 1995,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "BVA",
+   "dates": {
+    "raw": "2–5 mars 1995",
+    "start": "1995-03-02",
+    "end": "1995-03-05"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Jacques Chirac",
+     "party": null,
+     "percentage": 57
+    },
+    {
+     "name": "Lionel Jospin",
+     "party": null,
+     "percentage": 43
+    }
+   ],
+   "sources": [
+    "https://www.liberation.fr/france-archive/1995/03/08/sondages-chirac-donne-vainqueur-dans-tous-les-cas-de-figure_127767"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le second tour",
+    "Chirac - Jospin"
+   ],
+   "daysBeforeVote": 63,
+   "reliabilityScore": 4.36
+  },
+  {
+   "id": "fr-main-1995-0104",
+   "election": 1995,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Ifop",
+   "dates": {
+    "raw": "2–3 mars 1995",
+    "start": "1995-03-02",
+    "end": "1995-03-03"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Jacques Chirac",
+     "party": null,
+     "percentage": 57
+    },
+    {
+     "name": "Lionel Jospin",
+     "party": null,
+     "percentage": 43
+    }
+   ],
+   "sources": [
+    "https://www.liberation.fr/france-archive/1995/03/08/sondages-chirac-donne-vainqueur-dans-tous-les-cas-de-figure_127767"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le second tour",
+    "Chirac - Jospin"
+   ],
+   "daysBeforeVote": 65,
+   "reliabilityScore": 4.36
+  },
+  {
+   "id": "fr-main-1995-0105",
+   "election": 1995,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Louis Harris",
+   "dates": {
+    "raw": "1er mars 1995",
+    "start": "1995-03-01",
+    "end": "1995-03-01"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Jacques Chirac",
+     "party": null,
+     "percentage": 56
+    },
+    {
+     "name": "Lionel Jospin",
+     "party": null,
+     "percentage": 44
+    }
+   ],
+   "sources": [
+    "https://www.liberation.fr/evenement/1995/03/03/sondages-chirac-devance-balladur-au-second-tour_128284"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le second tour",
+    "Chirac - Jospin"
+   ],
+   "daysBeforeVote": 67,
+   "reliabilityScore": 3.36
+  },
+  {
+   "id": "fr-main-1995-0106",
+   "election": 1995,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "CSA",
+   "dates": {
+    "raw": "28 février–1er mars 1995",
+    "start": "1995-02-28",
+    "end": "1995-03-01"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Jacques Chirac",
+     "party": null,
+     "percentage": 56
+    },
+    {
+     "name": "Lionel Jospin",
+     "party": null,
+     "percentage": 44
+    }
+   ],
+   "sources": [
+    "https://www.liberation.fr/evenement/1995/03/03/sondages-chirac-devance-balladur-au-second-tour_128284"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le second tour",
+    "Chirac - Jospin"
+   ],
+   "daysBeforeVote": 67,
+   "reliabilityScore": 3.36
+  },
+  {
+   "id": "fr-main-1995-0107",
+   "election": 1995,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Sofres",
+   "dates": {
+    "raw": "21–23 février 1995",
+    "start": "1995-02-21",
+    "end": "1995-02-23"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Jacques Chirac",
+     "party": null,
+     "percentage": 53
+    },
+    {
+     "name": "Lionel Jospin",
+     "party": null,
+     "percentage": 47
+    }
+   ],
+   "sources": [
+    "https://lelab2012.com/historique-election-presidentielle-1995.php"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le second tour",
+    "Chirac - Jospin"
+   ],
+   "daysBeforeVote": 73,
+   "reliabilityScore": 0.36
+  },
+  {
+   "id": "fr-main-1995-0108",
+   "election": 1995,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "BVA",
+   "dates": {
+    "raw": "17–20 février 1995",
+    "start": "1995-02-17",
+    "end": "1995-02-20"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Jacques Chirac",
+     "party": null,
+     "percentage": 54
+    },
+    {
+     "name": "Lionel Jospin",
+     "party": null,
+     "percentage": 46
+    }
+   ],
+   "sources": [
+    "https://www.liberation.fr/france-archive/1995/02/22/sondages-credite-de-22-jospin-coiffe-balladur-et-chirac-au-premier-tour-ou-talonne-le-premier-minist_122506"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le second tour",
+    "Chirac - Jospin"
+   ],
+   "daysBeforeVote": 76,
+   "reliabilityScore": 1.36
+  },
+  {
+   "id": "fr-main-1995-0109",
+   "election": 1995,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Louis Harris",
+   "dates": {
+    "raw": "17–20 février 1995",
+    "start": "1995-02-17",
+    "end": "1995-02-20"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Jacques Chirac",
+     "party": null,
+     "percentage": 53
+    },
+    {
+     "name": "Lionel Jospin",
+     "party": null,
+     "percentage": 47
+    }
+   ],
+   "sources": [
+    "https://www.liberation.fr/france-archive/1995/02/22/sondages-credite-de-22-jospin-coiffe-balladur-et-chirac-au-premier-tour-ou-talonne-le-premier-minist_122506"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le second tour",
+    "Chirac - Jospin"
+   ],
+   "daysBeforeVote": 76,
+   "reliabilityScore": 0.36
+  },
+  {
+   "id": "fr-main-1995-0110",
+   "election": 1995,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Sofres",
+   "dates": {
+    "raw": "7–9 février 1995",
+    "start": "1995-02-07",
+    "end": "1995-02-09"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Jacques Chirac",
+     "party": null,
+     "percentage": 52
+    },
+    {
+     "name": "Lionel Jospin",
+     "party": null,
+     "percentage": 48
+    }
+   ],
+   "sources": [
+    "https://lelab2012.com/historique-election-presidentielle-1995.php"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le second tour",
+    "Chirac - Jospin"
+   ],
+   "daysBeforeVote": 87,
+   "reliabilityScore": 0.64
+  },
+  {
+   "id": "fr-main-1995-0111",
+   "election": 1995,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Louis Harris",
+   "dates": {
+    "raw": "4–5 février 1995",
+    "start": "1995-02-04",
+    "end": "1995-02-05"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Jacques Chirac",
+     "party": null,
+     "percentage": 57
+    },
+    {
+     "name": "Lionel Jospin",
+     "party": null,
+     "percentage": 43
+    }
+   ],
+   "sources": [
+    "https://www.liberation.fr/france-archive/1995/02/10/sondages-jospin-et-chirac-au-coude-a-coude-pour-le-premier-tour_123980"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le second tour",
+    "Chirac - Jospin"
+   ],
+   "daysBeforeVote": 91,
+   "reliabilityScore": 4.36
+  },
+  {
+   "id": "fr-main-1995-0112",
+   "election": 1995,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Sofres",
+   "dates": {
+    "raw": "24–26 janvier 1995",
+    "start": "1995-01-24",
+    "end": "1995-01-26"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Jacques Chirac",
+     "party": null,
+     "percentage": 54
+    },
+    {
+     "name": "Lionel Jospin",
+     "party": null,
+     "percentage": 46
+    }
+   ],
+   "sources": [
+    "https://lelab2012.com/historique-election-presidentielle-1995.php"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le second tour",
+    "Chirac - Jospin"
+   ],
+   "daysBeforeVote": 101,
+   "reliabilityScore": 1.36
+  },
+  {
+   "id": "fr-main-1995-0113",
+   "election": 1995,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Sofres",
+   "dates": {
+    "raw": "10–12 janvier 1995",
+    "start": "1995-01-10",
+    "end": "1995-01-12"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Jacques Chirac",
+     "party": null,
+     "percentage": 51
+    },
+    {
+     "name": "Lionel Jospin",
+     "party": null,
+     "percentage": 49
+    }
+   ],
+   "sources": [
+    "https://lelab2012.com/historique-election-presidentielle-1995.php"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le second tour",
+    "Chirac - Jospin"
+   ],
+   "daysBeforeVote": 115,
+   "reliabilityScore": 1.64
+  },
+  {
+   "id": "fr-main-1995-0114",
+   "election": 1995,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Sofres",
+   "dates": {
+    "raw": "26–28 décembre 1994",
+    "start": "1994-12-26",
+    "end": "1994-12-28"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Jacques Chirac",
+     "party": null,
+     "percentage": 51
+    },
+    {
+     "name": "Jacques Delors",
+     "party": null,
+     "percentage": 49
+    }
+   ],
+   "sources": [
+    "https://lelab2012.com/historique-election-presidentielle-1995.php"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le second tour",
+    "Chirac - Delors"
+   ],
+   "daysBeforeVote": 130,
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "hypothetical line-up"
+  },
+  {
+   "id": "fr-main-1995-0115",
+   "election": 1995,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Sofres",
+   "dates": {
+    "raw": "5–7 décembre 1994",
+    "start": "1994-12-05",
+    "end": "1994-12-07"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Jacques Chirac",
+     "party": null,
+     "percentage": 39
+    },
+    {
+     "name": "Jacques Delors",
+     "party": null,
+     "percentage": 61
+    }
+   ],
+   "sources": [
+    "https://lelab2012.com/historique-election-presidentielle-1995.php"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le second tour",
+    "Chirac - Delors"
+   ],
+   "daysBeforeVote": 151,
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "hypothetical line-up"
+  },
+  {
+   "id": "fr-main-1995-0116",
+   "election": 1995,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Sofres",
+   "dates": {
+    "raw": "22–24 novembre 1994",
+    "start": "1994-11-22",
+    "end": "1994-11-24"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Jacques Chirac",
+     "party": null,
+     "percentage": 40
+    },
+    {
+     "name": "Jacques Delors",
+     "party": null,
+     "percentage": 60
+    }
+   ],
+   "sources": [
+    "https://lelab2012.com/historique-election-presidentielle-1995.php"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le second tour",
+    "Chirac - Delors"
+   ],
+   "daysBeforeVote": 164,
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "hypothetical line-up"
+  },
+  {
+   "id": "fr-main-1995-0117",
+   "election": 1995,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Sofres",
+   "dates": {
+    "raw": "5–9 novembre 1994",
+    "start": "1994-11-05",
+    "end": "1994-11-09"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Jacques Chirac",
+     "party": null,
+     "percentage": 45
+    },
+    {
+     "name": "Jacques Delors",
+     "party": null,
+     "percentage": 55
+    }
+   ],
+   "sources": [
+    "https://lelab2012.com/historique-election-presidentielle-1995.php"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le second tour",
+    "Chirac - Delors"
+   ],
+   "daysBeforeVote": 179,
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "hypothetical line-up"
+  },
+  {
+   "id": "fr-main-1995-0118",
+   "election": 1995,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Sofres",
+   "dates": {
+    "raw": "octobre 1994",
+    "start": "1994-10",
+    "end": "1994-10"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Jacques Chirac",
+     "party": null,
+     "percentage": 46
+    },
+    {
+     "name": "Jacques Delors",
+     "party": null,
+     "percentage": 54
+    }
+   ],
+   "sources": [
+    "https://lelab2012.com/historique-election-presidentielle-1995.php"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le second tour",
+    "Chirac - Delors"
+   ],
+   "daysBeforeVote": 188,
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "hypothetical line-up"
+  },
+  {
+   "id": "fr-main-1995-0119",
+   "election": 1995,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Ipsos",
+   "dates": {
+    "raw": "9–12 septembre 1994",
+    "start": "1994-09-09",
+    "end": "1994-09-12"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Jacques Chirac",
+     "party": null,
+     "percentage": 48
+    },
+    {
+     "name": "Jacques Delors",
+     "party": null,
+     "percentage": 52
+    }
+   ],
+   "sources": [
+    "https://www.ipsos.com/fr-fr/les-presidentiables-39"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le second tour",
+    "Chirac - Delors"
+   ],
+   "daysBeforeVote": 237,
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "hypothetical line-up"
+  },
+  {
+   "id": "fr-main-1995-0120",
+   "election": 1995,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Sofres",
+   "dates": {
+    "raw": "septembre 1994",
+    "start": "1994-09",
+    "end": "1994-09"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Jacques Chirac",
+     "party": null,
+     "percentage": 48.5
+    },
+    {
+     "name": "Jacques Delors",
+     "party": null,
+     "percentage": 51.5
+    }
+   ],
+   "sources": [
+    "https://lelab2012.com/historique-election-presidentielle-1995.php"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le second tour",
+    "Chirac - Delors"
+   ],
+   "daysBeforeVote": 219,
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "hypothetical line-up"
+  },
+  {
+   "id": "fr-main-1995-0121",
+   "election": 1995,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Ipsos",
+   "dates": {
+    "raw": "2–5 juillet 1994",
+    "start": "1994-07-02",
+    "end": "1994-07-05"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Jacques Chirac",
+     "party": null,
+     "percentage": 46
+    },
+    {
+     "name": "Jacques Delors",
+     "party": null,
+     "percentage": 54
+    }
+   ],
+   "sources": [
+    "https://www.ipsos.com/fr-fr/les-presidentiables-31"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le second tour",
+    "Chirac - Delors"
+   ],
+   "daysBeforeVote": 306,
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "hypothetical line-up"
+  },
+  {
+   "id": "fr-main-1995-0122",
+   "election": 1995,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Ipsos",
+   "dates": {
+    "raw": "1er–2 juillet 1994",
+    "start": "1994-07-01",
+    "end": "1994-07-02"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Jacques Chirac",
+     "party": null,
+     "percentage": 48
+    },
+    {
+     "name": "Jacques Delors",
+     "party": null,
+     "percentage": 52
+    }
+   ],
+   "sources": [
+    "https://www.ipsos.com/fr-fr/les-presidentiables-29"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le second tour",
+    "Chirac - Delors"
+   ],
+   "daysBeforeVote": 309,
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "hypothetical line-up"
+  },
+  {
+   "id": "fr-main-1995-0123",
+   "election": 1995,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Sofres",
+   "dates": {
+    "raw": "juillet 1994",
+    "start": "1994-07",
+    "end": "1994-07"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Jacques Chirac",
+     "party": null,
+     "percentage": 46
+    },
+    {
+     "name": "Jacques Delors",
+     "party": null,
+     "percentage": 54
+    }
+   ],
+   "sources": [
+    "https://lelab2012.com/historique-election-presidentielle-1995.php"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le second tour",
+    "Chirac - Delors"
+   ],
+   "daysBeforeVote": 280,
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "hypothetical line-up"
+  },
+  {
+   "id": "fr-main-1995-0124",
+   "election": 1995,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Sofres",
+   "dates": {
+    "raw": "juin 1994",
+    "start": "1994-06",
+    "end": "1994-06"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Jacques Chirac",
+     "party": null,
+     "percentage": 48
+    },
+    {
+     "name": "Jacques Delors",
+     "party": null,
+     "percentage": 52
+    }
+   ],
+   "sources": [
+    "https://lelab2012.com/historique-election-presidentielle-1995.php"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le second tour",
+    "Chirac - Delors"
+   ],
+   "daysBeforeVote": 311,
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "hypothetical line-up"
+  },
+  {
+   "id": "fr-main-1995-0125",
+   "election": 1995,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Ipsos",
+   "dates": {
+    "raw": "16–21 juin 1994",
+    "start": "1994-06-16",
+    "end": "1994-06-21"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Jacques Chirac",
+     "party": null,
+     "percentage": 54
+    },
+    {
+     "name": "Jacques Delors",
+     "party": null,
+     "percentage": 46
+    }
+   ],
+   "sources": [
+    "https://www.ipsos.com/fr-fr/intentions-de-vote-aux-presidentielles-de-1995"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le second tour",
+    "Chirac - Delors"
+   ],
+   "daysBeforeVote": 320,
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "hypothetical line-up"
+  },
+  {
+   "id": "fr-main-1995-0126",
+   "election": 1995,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Sofres",
+   "dates": {
+    "raw": "mai 1994",
+    "start": "1994-05",
+    "end": "1994-05"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Jacques Chirac",
+     "party": null,
+     "percentage": 50
+    },
+    {
+     "name": "Jacques Delors",
+     "party": null,
+     "percentage": 50
+    }
+   ],
+   "sources": [
+    "https://lelab2012.com/historique-election-presidentielle-1995.php"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le second tour",
+    "Chirac - Delors"
+   ],
+   "daysBeforeVote": 341,
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "hypothetical line-up"
+  },
+  {
+   "id": "fr-main-1995-0127",
+   "election": 1995,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Sofres",
+   "dates": {
+    "raw": "mars 1994",
+    "start": "1994-03",
+    "end": "1994-03"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Jacques Chirac",
+     "party": null,
+     "percentage": 49
+    },
+    {
+     "name": "Jacques Delors",
+     "party": null,
+     "percentage": 51
+    }
+   ],
+   "sources": [
+    "https://lelab2012.com/historique-election-presidentielle-1995.php"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le second tour",
+    "Chirac - Delors"
+   ],
+   "daysBeforeVote": 402,
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "hypothetical line-up"
+  },
+  {
+   "id": "fr-main-1995-0128",
+   "election": 1995,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Ipsos",
+   "dates": {
+    "raw": "15–18 février 1994",
+    "start": "1994-02-15",
+    "end": "1994-02-18"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Jacques Chirac",
+     "party": null,
+     "percentage": 52
+    },
+    {
+     "name": "Jacques Delors",
+     "party": null,
+     "percentage": 48
+    }
+   ],
+   "sources": [
+    "https://www.ipsos.com/fr-fr/les-intentions-de-vote-lelection-presidentielle-de-95"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le second tour",
+    "Chirac - Delors"
+   ],
+   "daysBeforeVote": 443,
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "hypothetical line-up"
+  },
+  {
+   "id": "fr-main-1995-0129",
+   "election": 1995,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Sofres",
+   "dates": {
+    "raw": "janvier 1994",
+    "start": "1994-01",
+    "end": "1994-01"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Jacques Chirac",
+     "party": null,
+     "percentage": 49
+    },
+    {
+     "name": "Jacques Delors",
+     "party": null,
+     "percentage": 51
+    }
+   ],
+   "sources": [
+    "https://lelab2012.com/historique-election-presidentielle-1995.php"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le second tour",
+    "Chirac - Delors"
+   ],
+   "daysBeforeVote": 461,
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "hypothetical line-up"
+  },
+  {
+   "id": "fr-main-1995-0130",
+   "election": 1995,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Sofres",
+   "dates": {
+    "raw": "novembre 1993",
+    "start": "1993-11",
+    "end": "1993-11"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Jacques Chirac",
+     "party": null,
+     "percentage": 50
+    },
+    {
+     "name": "Jacques Delors",
+     "party": null,
+     "percentage": 50
+    }
+   ],
+   "sources": [
+    "https://lelab2012.com/historique-election-presidentielle-1995.php"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le second tour",
+    "Chirac - Delors"
+   ],
+   "daysBeforeVote": 523,
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "hypothetical line-up"
+  },
+  {
+   "id": "fr-main-1995-0131",
+   "election": 1995,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Ipsos",
+   "dates": {
+    "raw": "1–2 octobre 1993",
+    "start": "1993-10-01",
+    "end": "1993-10-02"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Jacques Chirac",
+     "party": null,
+     "percentage": 47
+    },
+    {
+     "name": "Jacques Delors",
+     "party": null,
+     "percentage": 53
+    }
+   ],
+   "sources": [
+    "https://www.ipsos.com/fr-fr/la-cote-de-lopinion-0"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le second tour",
+    "Chirac - Delors"
+   ],
+   "daysBeforeVote": 582,
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "hypothetical line-up"
+  },
+  {
+   "id": "fr-main-1995-0132",
+   "election": 1995,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Sofres",
+   "dates": {
+    "raw": "septembre 1993",
+    "start": "1993-09",
+    "end": "1993-09"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Jacques Chirac",
+     "party": null,
+     "percentage": 47
+    },
+    {
+     "name": "Jacques Delors",
+     "party": null,
+     "percentage": 53
+    }
+   ],
+   "sources": [
+    "https://lelab2012.com/historique-election-presidentielle-1995.php"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le second tour",
+    "Chirac - Delors"
+   ],
+   "daysBeforeVote": 584,
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "hypothetical line-up"
+  },
+  {
+   "id": "fr-main-1995-0133",
+   "election": 1995,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Sofres",
+   "dates": {
+    "raw": "juillet 1993",
+    "start": "1993-07",
+    "end": "1993-07"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Jacques Chirac",
+     "party": null,
+     "percentage": 49
+    },
+    {
+     "name": "Jacques Delors",
+     "party": null,
+     "percentage": 51
+    }
+   ],
+   "sources": [
+    "https://lelab2012.com/historique-election-presidentielle-1995.php"
+   ],
+   "isResult": false,
+   "section": [
+    "Sondages",
+    "Sondages concernant le second tour",
+    "Chirac - Delors"
+   ],
+   "daysBeforeVote": 645,
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "hypothetical line-up"
+  }
+ ],
+ "events": [
+  {
+   "text": "Jacques Delors annonce à 7 sur 7 qu'il renonce à se présenter (11 décembre 1994)",
+   "section": [
+    "Sondages",
+    "Sondages concernant le premier tour",
+    "En 1993 et 1994"
+   ]
+  },
+  {
+   "text": "Michel Rocard démissionne à titre de premier secrétaire du PS (19 juin 1994)",
+   "section": [
+    "Sondages",
+    "Sondages concernant le premier tour",
+    "En 1993 et 1994"
+   ]
+  },
+  {
+   "text": "Élections européennes : la liste socialiste de Michel Rocard est talonée par la liste menée par Bernard Tapie et réalise un score historiquement faible (12 juin 1994)",
+   "section": [
+    "Sondages",
+    "Sondages concernant le premier tour",
+    "En 1993 et 1994"
+   ]
+  }
+ ]
+}

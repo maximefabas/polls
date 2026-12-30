@@ -1,0 +1,6543 @@
+{
+ "source": {
+  "name": "Wikipedia",
+  "language": "fr",
+  "title": "Sondages sur la primaire présidentielle française de la droite et du centre de 2016",
+  "revisionId": 241649740,
+  "url": "https://fr.wikipedia.org/w/index.php?oldid=241649740",
+  "license": "CC BY-SA 4.0"
+ },
+ "polls": [
+  {
+   "id": "fr-primary-2016-0001",
+   "election": 2017,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "LH2",
+   "dates": {
+    "raw": "5 au 6 juin 2014",
+    "start": "2014-06-05",
+    "end": "2014-06-06"
+   },
+   "sampleSize": 988,
+   "candidates": [
+    {
+     "name": "Alain Juppé",
+     "party": null,
+     "percentage": 29
+    },
+    {
+     "name": "Nicolas Sarkozy",
+     "party": null,
+     "percentage": 31
+    },
+    {
+     "name": "Bruno Le Maire",
+     "party": null,
+     "percentage": 8
+    },
+    {
+     "name": "François Fillon",
+     "party": null,
+     "percentage": 10
+    },
+    {
+     "name": "Xavier Bertrand",
+     "party": null,
+     "percentage": 2
+    },
+    {
+     "name": "Nathalie Kosciusko-Morizet",
+     "party": null,
+     "percentage": 2
+    },
+    {
+     "name": "Jean-François Copé",
+     "party": null,
+     "percentage": 3
+    },
+    {
+     "name": "Laurent Wauquiez",
+     "party": null,
+     "percentage": 8,
+     "columnLabel": "Autres"
+    },
+    {
+     "name": "François Baroin",
+     "party": null,
+     "percentage": 3,
+     "columnLabel": "Autres"
+    }
+   ],
+   "sources": [
+    "http://tempsreel.nouvelobs.com/politique/20140606.OBS9750/sondage-exclusif-sarkozy-ne-doit-pas-echapper-a-la-primaire-ump.html"
+   ],
+   "isResult": false,
+   "section": [
+    "Premier tour",
+    "Avant la validation des candidatures",
+    "2014-2015"
+   ],
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "primary election"
+  },
+  {
+   "id": "fr-primary-2016-0002",
+   "election": 2017,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "LH2",
+   "dates": {
+    "raw": "10 au 11 juillet 2014",
+    "start": "2014-07-10",
+    "end": "2014-07-11"
+   },
+   "sampleSize": 242,
+   "candidates": [
+    {
+     "name": "Alain Juppé",
+     "party": null,
+     "percentage": 32
+    },
+    {
+     "name": "Nicolas Sarkozy",
+     "party": null,
+     "percentage": 38
+    },
+    {
+     "name": "Bruno Le Maire",
+     "party": null,
+     "percentage": 8
+    },
+    {
+     "name": "François Fillon",
+     "party": null,
+     "percentage": 8
+    },
+    {
+     "name": "Xavier Bertrand",
+     "party": null,
+     "percentage": 3
+    },
+    {
+     "name": "Nathalie Kosciusko-Morizet",
+     "party": null,
+     "percentage": 2
+    },
+    {
+     "name": "Jean-François Copé",
+     "party": null,
+     "percentage": 0.5
+    },
+    {
+     "name": "Laurent Wauquiez",
+     "party": null,
+     "percentage": 6,
+     "columnLabel": "Autres"
+    },
+    {
+     "name": "François Baroin",
+     "party": null,
+     "percentage": 2,
+     "columnLabel": "Autres"
+    }
+   ],
+   "sources": [
+    "http://tempsreel.nouvelobs.com/politique/20140711.OBS3531/sondage-nicolas-sarkozy-indemne-alain-juppe-seul-challenger.html"
+   ],
+   "isResult": false,
+   "section": [
+    "Premier tour",
+    "Avant la validation des candidatures",
+    "2014-2015"
+   ],
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "primary election"
+  },
+  {
+   "id": "fr-primary-2016-0003",
+   "election": 2017,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Harris Interactive",
+   "dates": {
+    "raw": "10 au 11 septembre 2014",
+    "start": "2014-09-10",
+    "end": "2014-09-11"
+   },
+   "sampleSize": 1225,
+   "candidates": [
+    {
+     "name": "Alain Juppé",
+     "party": null,
+     "percentage": 37
+    },
+    {
+     "name": "Nicolas Sarkozy",
+     "party": null,
+     "percentage": 37
+    },
+    {
+     "name": "Bruno Le Maire",
+     "party": null,
+     "percentage": 8
+    },
+    {
+     "name": "François Fillon",
+     "party": null,
+     "percentage": 7
+    },
+    {
+     "name": "Xavier Bertrand",
+     "party": null,
+     "percentage": 3
+    }
+   ],
+   "sources": [
+    "http://harris-interactive.fr/wp-content/uploads/sites/6/2015/09/Results_HIFR_LCP_12092014.pdf"
+   ],
+   "isResult": false,
+   "section": [
+    "Premier tour",
+    "Avant la validation des candidatures",
+    "2014-2015"
+   ],
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "primary election"
+  },
+  {
+   "id": "fr-primary-2016-0004",
+   "election": 2017,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "LH2",
+   "dates": {
+    "raw": "8 au 9 octobre 2014",
+    "start": "2014-10-08",
+    "end": "2014-10-09"
+   },
+   "sampleSize": 1224,
+   "candidates": [
+    {
+     "name": "Alain Juppé",
+     "party": null,
+     "percentage": 47
+    },
+    {
+     "name": "Nicolas Sarkozy",
+     "party": null,
+     "percentage": 35
+    },
+    {
+     "name": "Bruno Le Maire",
+     "party": null,
+     "percentage": 10
+    },
+    {
+     "name": "François Fillon",
+     "party": null,
+     "percentage": 5
+    },
+    {
+     "name": "Xavier Bertrand",
+     "party": null,
+     "percentage": 2
+    }
+   ],
+   "sources": [
+    "http://tempsreel.nouvelobs.com/politique/20141009.OBS1709/exclusif-primaire-ump-juppe-passe-devant-sarkozy.html"
+   ],
+   "isResult": false,
+   "section": [
+    "Premier tour",
+    "Avant la validation des candidatures",
+    "2014-2015"
+   ],
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "primary election"
+  },
+  {
+   "id": "fr-primary-2016-0005",
+   "election": 2017,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Ifop",
+   "dates": {
+    "raw": "30 novembre au 1er décembre 2014",
+    "start": "2014-11-30",
+    "end": "2014-12-01"
+   },
+   "sampleSize": 1803,
+   "candidates": [
+    {
+     "name": "Alain Juppé",
+     "party": null,
+     "percentage": 22
+    },
+    {
+     "name": "Nicolas Sarkozy",
+     "party": null,
+     "percentage": 30
+    },
+    {
+     "name": "François Fillon",
+     "party": null,
+     "percentage": 6
+    },
+    {
+     "name": "Xavier Bertrand",
+     "party": null,
+     "percentage": 4
+    }
+   ],
+   "sources": [
+    "http://www.lefigaro.fr/politique/2014/12/04/01002-20141204ARTFIG00422-nicolas-sarkozy-toujours-favori-des-sympathisants-ump-pour-la-primaire.php"
+   ],
+   "isResult": false,
+   "section": [
+    "Premier tour",
+    "Avant la validation des candidatures",
+    "2014-2015"
+   ],
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "primary election"
+  },
+  {
+   "id": "fr-primary-2016-0006",
+   "election": 2017,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Odoxa",
+   "dates": {
+    "raw": "5 au 6 février 2015",
+    "start": "2015-02-05",
+    "end": "2015-02-06"
+   },
+   "sampleSize": 1008,
+   "candidates": [
+    {
+     "name": "Alain Juppé",
+     "party": null,
+     "percentage": 29
+    },
+    {
+     "name": "Nicolas Sarkozy",
+     "party": null,
+     "percentage": 35
+    },
+    {
+     "name": "Bruno Le Maire",
+     "party": null,
+     "percentage": 7
+    },
+    {
+     "name": "François Fillon",
+     "party": null,
+     "percentage": 6
+    },
+    {
+     "name": "Xavier Bertrand",
+     "party": null,
+     "percentage": 2
+    }
+   ],
+   "sources": [
+    "http://www.odoxa.fr/sarkozy-tres-abime-mais-toujours-favori/"
+   ],
+   "isResult": false,
+   "section": [
+    "Premier tour",
+    "Avant la validation des candidatures",
+    "2014-2015"
+   ],
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "primary election"
+  },
+  {
+   "id": "fr-primary-2016-0007",
+   "election": 2017,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Odoxa",
+   "dates": {
+    "raw": "16 au 17 avril 2015",
+    "start": "2015-04-16",
+    "end": "2015-04-17"
+   },
+   "sampleSize": 1003,
+   "candidates": [
+    {
+     "name": "Alain Juppé",
+     "party": null,
+     "percentage": 35
+    },
+    {
+     "name": "Nicolas Sarkozy",
+     "party": null,
+     "percentage": 45
+    },
+    {
+     "name": "Bruno Le Maire",
+     "party": null,
+     "percentage": 11
+    },
+    {
+     "name": "François Fillon",
+     "party": null,
+     "percentage": 7
+    },
+    {
+     "name": "Xavier Bertrand",
+     "party": null,
+     "percentage": 1
+    },
+    {
+     "name": "Nathalie Kosciusko-Morizet",
+     "party": null,
+     "percentage": 1
+    }
+   ],
+   "sources": [
+    "http://www.odoxa.fr/barometre-politique-avril-2015/"
+   ],
+   "isResult": false,
+   "section": [
+    "Premier tour",
+    "Avant la validation des candidatures",
+    "2014-2015"
+   ],
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "primary election"
+  },
+  {
+   "id": "fr-primary-2016-0008",
+   "election": 2017,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Odoxa",
+   "dates": {
+    "raw": "21 au 22 mai 2015",
+    "start": "2015-05-21",
+    "end": "2015-05-22"
+   },
+   "sampleSize": 911,
+   "candidates": [
+    {
+     "name": "Alain Juppé",
+     "party": null,
+     "percentage": 39
+    },
+    {
+     "name": "Nicolas Sarkozy",
+     "party": null,
+     "percentage": 39
+    },
+    {
+     "name": "Bruno Le Maire",
+     "party": null,
+     "percentage": 12
+    },
+    {
+     "name": "François Fillon",
+     "party": null,
+     "percentage": 5
+    },
+    {
+     "name": "Xavier Bertrand",
+     "party": null,
+     "percentage": 3
+    },
+    {
+     "name": "Nathalie Kosciusko-Morizet",
+     "party": null,
+     "percentage": 2
+    }
+   ],
+   "sources": [
+    "http://www.odoxa.fr/wp-content/uploads/2015/05/Odoxa-pour-le-Parisien-Aujourdhui-en-France-2017-lhypoth%C3%A8se-Jupp%C3%A9.pdf"
+   ],
+   "isResult": false,
+   "section": [
+    "Premier tour",
+    "Avant la validation des candidatures",
+    "2014-2015"
+   ],
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "primary election"
+  },
+  {
+   "id": "fr-primary-2016-0009",
+   "election": 2017,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Ifop",
+   "dates": {
+    "raw": "4 au 9 septembre 2015",
+    "start": "2015-09-04",
+    "end": "2015-09-09"
+   },
+   "sampleSize": 3001,
+   "candidates": [
+    {
+     "name": "Alain Juppé",
+     "party": null,
+     "percentage": 36
+    },
+    {
+     "name": "Nicolas Sarkozy",
+     "party": null,
+     "percentage": 39
+    },
+    {
+     "name": "Bruno Le Maire",
+     "party": null,
+     "percentage": 9
+    },
+    {
+     "name": "François Fillon",
+     "party": null,
+     "percentage": 9
+    },
+    {
+     "name": "Xavier Bertrand",
+     "party": null,
+     "percentage": 3
+    },
+    {
+     "name": "Nathalie Kosciusko-Morizet",
+     "party": null,
+     "percentage": 3
+    },
+    {
+     "name": "Nadine Morano",
+     "party": null,
+     "percentage": 1,
+     "columnLabel": "Autres"
+    }
+   ],
+   "sources": [
+    "http://www.lefigaro.fr/politique/2015/09/11/01002-20150911ARTFIG00290-sondage-nicolas-sarkozy-devance-alain-juppe-au-premier-tour.php"
+   ],
+   "isResult": false,
+   "section": [
+    "Premier tour",
+    "Avant la validation des candidatures",
+    "2014-2015"
+   ],
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "primary election"
+  },
+  {
+   "id": "fr-primary-2016-0010",
+   "election": 2017,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Ifop",
+   "dates": {
+    "raw": "25 septembre au 9 octobre 2015",
+    "start": "2015-09-25",
+    "end": "2015-10-09"
+   },
+   "sampleSize": 5220,
+   "candidates": [
+    {
+     "name": "Alain Juppé",
+     "party": null,
+     "percentage": 37
+    },
+    {
+     "name": "Nicolas Sarkozy",
+     "party": null,
+     "percentage": 37
+    },
+    {
+     "name": "Bruno Le Maire",
+     "party": null,
+     "percentage": 6
+    },
+    {
+     "name": "François Fillon",
+     "party": null,
+     "percentage": 8
+    },
+    {
+     "name": "Xavier Bertrand",
+     "party": null,
+     "percentage": 3
+    },
+    {
+     "name": "Nathalie Kosciusko-Morizet",
+     "party": null,
+     "percentage": 2
+    },
+    {
+     "name": "Jean-Frédéric Poisson",
+     "party": null,
+     "percentage": 1
+    },
+    {
+     "name": "Nadine Morano",
+     "party": null,
+     "percentage": 5,
+     "columnLabel": "Autres"
+    },
+    {
+     "name": "Hervé Mariton",
+     "party": null,
+     "percentage": 1,
+     "columnLabel": "Autres"
+    }
+   ],
+   "sources": [
+    "http://www.ifop.com/media/poll/3166-1-study_file.pdf"
+   ],
+   "isResult": false,
+   "section": [
+    "Premier tour",
+    "Avant la validation des candidatures",
+    "2014-2015"
+   ],
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "primary election"
+  },
+  {
+   "id": "fr-primary-2016-0011",
+   "election": 2017,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Ifop",
+   "dates": {
+    "raw": "9 octobre au 16 novembre 2015",
+    "start": "2015-10-09",
+    "end": "2015-11-16"
+   },
+   "sampleSize": 5274,
+   "candidates": [
+    {
+     "name": "Alain Juppé",
+     "party": null,
+     "percentage": 35
+    },
+    {
+     "name": "Nicolas Sarkozy",
+     "party": null,
+     "percentage": 34
+    },
+    {
+     "name": "Bruno Le Maire",
+     "party": null,
+     "percentage": 9
+    },
+    {
+     "name": "François Fillon",
+     "party": null,
+     "percentage": 9
+    },
+    {
+     "name": "Xavier Bertrand",
+     "party": null,
+     "percentage": 3
+    },
+    {
+     "name": "Nathalie Kosciusko-Morizet",
+     "party": null,
+     "percentage": 2
+    },
+    {
+     "name": "Jean-Frédéric Poisson",
+     "party": null,
+     "percentage": 2
+    },
+    {
+     "name": "Nadine Morano",
+     "party": null,
+     "percentage": 5,
+     "columnLabel": "Autres"
+    },
+    {
+     "name": "Hervé Mariton",
+     "party": null,
+     "percentage": 1,
+     "columnLabel": "Autres"
+    }
+   ],
+   "sources": [
+    "http://ifop.fr/media/poll/3212-1-study_file.pdf"
+   ],
+   "isResult": false,
+   "section": [
+    "Premier tour",
+    "Avant la validation des candidatures",
+    "2014-2015"
+   ],
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "primary election"
+  },
+  {
+   "id": "fr-primary-2016-0012",
+   "election": 2017,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Ifop",
+   "dates": {
+    "raw": "16 décembre 2015 au 7 janvier 2016",
+    "start": "2015-12-16",
+    "end": "2016-01-07"
+   },
+   "sampleSize": 5989,
+   "candidates": [
+    {
+     "name": "Alain Juppé",
+     "party": null,
+     "percentage": 38
+    },
+    {
+     "name": "Nicolas Sarkozy",
+     "party": null,
+     "percentage": 29
+    },
+    {
+     "name": "Bruno Le Maire",
+     "party": null,
+     "percentage": 12
+    },
+    {
+     "name": "François Fillon",
+     "party": null,
+     "percentage": 12
+    },
+    {
+     "name": "Nathalie Kosciusko-Morizet",
+     "party": null,
+     "percentage": 4
+    },
+    {
+     "name": "Nadine Morano",
+     "party": null,
+     "percentage": 2
+    },
+    {
+     "name": "Hervé Mariton",
+     "party": null,
+     "percentage": 1
+    },
+    {
+     "name": "Jean-Frédéric Poisson",
+     "party": null,
+     "percentage": 2
+    }
+   ],
+   "sources": [
+    "http://www.bienpublic.com/actualite/2016/01/10/alain-juppe-candidat-de-la-droite-en-2017"
+   ],
+   "isResult": false,
+   "section": [
+    "Premier tour",
+    "Avant la validation des candidatures",
+    "Janvier-septembre 2016"
+   ],
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "primary election"
+  },
+  {
+   "id": "fr-primary-2016-0013",
+   "election": 2017,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Ifop",
+   "dates": {
+    "raw": "12 au 22 janvier 2016",
+    "start": "2016-01-12",
+    "end": "2016-01-22"
+   },
+   "sampleSize": 4974,
+   "candidates": [
+    {
+     "name": "Alain Juppé",
+     "party": null,
+     "percentage": 41
+    },
+    {
+     "name": "Nicolas Sarkozy",
+     "party": null,
+     "percentage": 30
+    },
+    {
+     "name": "Bruno Le Maire",
+     "party": null,
+     "percentage": 10
+    },
+    {
+     "name": "François Fillon",
+     "party": null,
+     "percentage": 12
+    },
+    {
+     "name": "Nathalie Kosciusko-Morizet",
+     "party": null,
+     "percentage": 2
+    },
+    {
+     "name": "Nadine Morano",
+     "party": null,
+     "percentage": 3
+    },
+    {
+     "name": "Hervé Mariton",
+     "party": null,
+     "percentage": 1
+    },
+    {
+     "name": "Jean-Frédéric Poisson",
+     "party": null,
+     "percentage": 1
+    }
+   ],
+   "sources": [
+    "http://ifop.fr/media/poll/3283-1-study_file.pdf"
+   ],
+   "isResult": false,
+   "section": [
+    "Premier tour",
+    "Avant la validation des candidatures",
+    "Janvier-septembre 2016"
+   ],
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "primary election"
+  },
+  {
+   "id": "fr-primary-2016-0014",
+   "election": 2017,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Ipsos",
+   "dates": {
+    "raw": "22 au 31 janvier 2016",
+    "start": "2016-01-22",
+    "end": "2016-01-31"
+   },
+   "sampleSize": 21326,
+   "candidates": [
+    {
+     "name": "Alain Juppé",
+     "party": null,
+     "percentage": 44
+    },
+    {
+     "name": "Nicolas Sarkozy",
+     "party": null,
+     "percentage": 32
+    },
+    {
+     "name": "Bruno Le Maire",
+     "party": null,
+     "percentage": 11
+    },
+    {
+     "name": "François Fillon",
+     "party": null,
+     "percentage": 9
+    },
+    {
+     "name": "Nathalie Kosciusko-Morizet",
+     "party": null,
+     "percentage": 2
+    },
+    {
+     "name": "Nadine Morano",
+     "party": null,
+     "percentage": 1
+    },
+    {
+     "name": "Frédéric Lefebvre",
+     "party": null,
+     "percentage": 0.5
+    },
+    {
+     "name": "Hervé Mariton",
+     "party": null,
+     "percentage": 0.5
+    }
+   ],
+   "sources": [
+    "https://www.lemonde.fr/election-presidentielle-2017/article/2016/02/09/alain-juppe-en-position-de-force-avant-la-primaire-et-la-presidentielle_4861992_4854003.html"
+   ],
+   "isResult": false,
+   "section": [
+    "Premier tour",
+    "Avant la validation des candidatures",
+    "Janvier-septembre 2016"
+   ],
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "primary election"
+  },
+  {
+   "id": "fr-primary-2016-0015",
+   "election": 2017,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Ifop",
+   "dates": {
+    "raw": "1er au 15 février 2016",
+    "start": "2016-02-01",
+    "end": "2016-02-15"
+   },
+   "sampleSize": 4967,
+   "candidates": [
+    {
+     "name": "Alain Juppé",
+     "party": null,
+     "percentage": 39
+    },
+    {
+     "name": "Nicolas Sarkozy",
+     "party": null,
+     "percentage": 32
+    },
+    {
+     "name": "Bruno Le Maire",
+     "party": null,
+     "percentage": 11
+    },
+    {
+     "name": "François Fillon",
+     "party": null,
+     "percentage": 11
+    },
+    {
+     "name": "Nathalie Kosciusko-Morizet",
+     "party": null,
+     "percentage": 3
+    },
+    {
+     "name": "Nadine Morano",
+     "party": null,
+     "percentage": 2
+    },
+    {
+     "name": "Frédéric Lefebvre",
+     "party": null,
+     "percentage": 1
+    },
+    {
+     "name": "Jean-Frédéric Poisson",
+     "party": null,
+     "percentage": 1
+    }
+   ],
+   "sources": [
+    "http://www.ifop.com/media/poll/3305-1-study_file.pdf"
+   ],
+   "isResult": false,
+   "section": [
+    "Premier tour",
+    "Avant la validation des candidatures",
+    "Janvier-septembre 2016"
+   ],
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "primary election"
+  },
+  {
+   "id": "fr-primary-2016-0016",
+   "election": 2017,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Odoxa",
+   "dates": {
+    "raw": "18 février au 10 mars 2016",
+    "start": "2016-02-18",
+    "end": "2016-03-10"
+   },
+   "sampleSize": 4036,
+   "candidates": [
+    {
+     "name": "Alain Juppé",
+     "party": null,
+     "percentage": 41
+    },
+    {
+     "name": "Nicolas Sarkozy",
+     "party": null,
+     "percentage": 23
+    },
+    {
+     "name": "Bruno Le Maire",
+     "party": null,
+     "percentage": 16
+    },
+    {
+     "name": "François Fillon",
+     "party": null,
+     "percentage": 9
+    },
+    {
+     "name": "Nathalie Kosciusko-Morizet",
+     "party": null,
+     "percentage": 3
+    },
+    {
+     "name": null,
+     "party": null,
+     "percentage": 8,
+     "columnLabel": "Autres"
+    }
+   ],
+   "sources": [
+    "http://www.odoxa.fr/primaire-de-droite-a-juppe-plus-que-jamais-favori-n-sarkozy-en-baisse-voit-b-le-maire-se-rapprocher-dangereusement/"
+   ],
+   "isResult": false,
+   "section": [
+    "Premier tour",
+    "Avant la validation des candidatures",
+    "Janvier-septembre 2016"
+   ],
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "primary election"
+  },
+  {
+   "id": "fr-primary-2016-0017",
+   "election": 2017,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Elabe",
+   "dates": {
+    "raw": "16 février au 16 mars 2016",
+    "start": "2016-02-16",
+    "end": "2016-03-16"
+   },
+   "sampleSize": 5001,
+   "candidates": [
+    {
+     "name": "Alain Juppé",
+     "party": null,
+     "percentage": 41
+    },
+    {
+     "name": "Nicolas Sarkozy",
+     "party": null,
+     "percentage": 23
+    },
+    {
+     "name": "Bruno Le Maire",
+     "party": null,
+     "percentage": 13
+    },
+    {
+     "name": "François Fillon",
+     "party": null,
+     "percentage": 11
+    },
+    {
+     "name": "Nathalie Kosciusko-Morizet",
+     "party": null,
+     "percentage": 4
+    },
+    {
+     "name": "Nadine Morano",
+     "party": null,
+     "percentage": 3
+    },
+    {
+     "name": "Jean-François Copé",
+     "party": null,
+     "percentage": 3
+    },
+    {
+     "name": "Frédéric Lefebvre",
+     "party": null,
+     "percentage": 0.5
+    },
+    {
+     "name": "Hervé Mariton",
+     "party": null,
+     "percentage": 1
+    },
+    {
+     "name": "Jean-Frédéric Poisson",
+     "party": null,
+     "percentage": 0.5
+    }
+   ],
+   "sources": [
+    "http://elabe.fr/les-intentions-de-vote-a-la-primaire-de-la-droite-et-du-centre-sondage-pour-bfmtv-et-lopinion/"
+   ],
+   "isResult": false,
+   "section": [
+    "Premier tour",
+    "Avant la validation des candidatures",
+    "Janvier-septembre 2016"
+   ],
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "primary election"
+  },
+  {
+   "id": "fr-primary-2016-0018",
+   "election": 2017,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Ifop",
+   "dates": {
+    "raw": "23 février au 18 mars 2016",
+    "start": "2016-02-23",
+    "end": "2016-03-18"
+   },
+   "sampleSize": 768,
+   "candidates": [
+    {
+     "name": "Alain Juppé",
+     "party": null,
+     "percentage": 38
+    },
+    {
+     "name": "Nicolas Sarkozy",
+     "party": null,
+     "percentage": 27
+    },
+    {
+     "name": "Bruno Le Maire",
+     "party": null,
+     "percentage": 16
+    },
+    {
+     "name": "François Fillon",
+     "party": null,
+     "percentage": 8
+    },
+    {
+     "name": "Nathalie Kosciusko-Morizet",
+     "party": null,
+     "percentage": 3
+    },
+    {
+     "name": "Nadine Morano",
+     "party": null,
+     "percentage": 3
+    },
+    {
+     "name": "Jean-François Copé",
+     "party": null,
+     "percentage": 2
+    },
+    {
+     "name": "Frédéric Lefebvre",
+     "party": null,
+     "percentage": 1
+    },
+    {
+     "name": "Hervé Mariton",
+     "party": null,
+     "percentage": 1
+    },
+    {
+     "name": "Jean-Frédéric Poisson",
+     "party": null,
+     "percentage": 1
+    }
+   ],
+   "sources": [
+    "http://www.ifop.com/media/poll/3336-1-study_file.pdf"
+   ],
+   "isResult": false,
+   "section": [
+    "Premier tour",
+    "Avant la validation des candidatures",
+    "Janvier-septembre 2016"
+   ],
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "primary election"
+  },
+  {
+   "id": "fr-primary-2016-0019",
+   "election": 2017,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Ipsos",
+   "dates": {
+    "raw": "11 au 20 mars 2016",
+    "start": "2016-03-11",
+    "end": "2016-03-20"
+   },
+   "sampleSize": 20319,
+   "candidates": [
+    {
+     "name": "Alain Juppé",
+     "party": null,
+     "percentage": 42
+    },
+    {
+     "name": "Nicolas Sarkozy",
+     "party": null,
+     "percentage": 26
+    },
+    {
+     "name": "Bruno Le Maire",
+     "party": null,
+     "percentage": 17
+    },
+    {
+     "name": "François Fillon",
+     "party": null,
+     "percentage": 8
+    },
+    {
+     "name": "Nathalie Kosciusko-Morizet",
+     "party": null,
+     "percentage": 2.5
+    },
+    {
+     "name": "Nadine Morano",
+     "party": null,
+     "percentage": 1.5
+    },
+    {
+     "name": "Jean-François Copé",
+     "party": null,
+     "percentage": 1
+    },
+    {
+     "name": "Frédéric Lefebvre",
+     "party": null,
+     "percentage": 1
+    },
+    {
+     "name": "Hervé Mariton",
+     "party": null,
+     "percentage": 1
+    }
+   ],
+   "sources": [
+    "http://www.enef.fr/données-et-résultats/"
+   ],
+   "isResult": false,
+   "section": [
+    "Premier tour",
+    "Avant la validation des candidatures",
+    "Janvier-septembre 2016"
+   ],
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "primary election"
+  },
+  {
+   "id": "fr-primary-2016-0020",
+   "election": 2017,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Ifop",
+   "dates": {
+    "raw": "29 mars au 14 avril 2016",
+    "start": "2016-03-29",
+    "end": "2016-04-14"
+   },
+   "sampleSize": 548,
+   "candidates": [
+    {
+     "name": "Alain Juppé",
+     "party": null,
+     "percentage": 37
+    },
+    {
+     "name": "Nicolas Sarkozy",
+     "party": null,
+     "percentage": 26
+    },
+    {
+     "name": "Bruno Le Maire",
+     "party": null,
+     "percentage": 12
+    },
+    {
+     "name": "François Fillon",
+     "party": null,
+     "percentage": 15
+    },
+    {
+     "name": "Nathalie Kosciusko-Morizet",
+     "party": null,
+     "percentage": 3
+    },
+    {
+     "name": "Nadine Morano",
+     "party": null,
+     "percentage": 2
+    },
+    {
+     "name": "Jean-François Copé",
+     "party": null,
+     "percentage": 2
+    },
+    {
+     "name": "Frédéric Lefebvre",
+     "party": null,
+     "percentage": 1
+    },
+    {
+     "name": "Hervé Mariton",
+     "party": null,
+     "percentage": 1
+    },
+    {
+     "name": "Jean-Frédéric Poisson",
+     "party": null,
+     "percentage": 1
+    }
+   ],
+   "sources": [
+    "https://www.valeursactuelles.com/sites/default/files/2015/113862_-_rapport_primaire_lr.pdf"
+   ],
+   "isResult": false,
+   "section": [
+    "Premier tour",
+    "Avant la validation des candidatures",
+    "Janvier-septembre 2016"
+   ],
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "primary election"
+  },
+  {
+   "id": "fr-primary-2016-0021",
+   "election": 2017,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Odoxa",
+   "dates": {
+    "raw": "17 mars au 29 avril 2016",
+    "start": "2016-03-17",
+    "end": "2016-04-29"
+   },
+   "sampleSize": 7088,
+   "candidates": [
+    {
+     "name": "Alain Juppé",
+     "party": null,
+     "percentage": 41
+    },
+    {
+     "name": "Nicolas Sarkozy",
+     "party": null,
+     "percentage": 24
+    },
+    {
+     "name": "Bruno Le Maire",
+     "party": null,
+     "percentage": 15
+    },
+    {
+     "name": "François Fillon",
+     "party": null,
+     "percentage": 9
+    },
+    {
+     "name": "Nathalie Kosciusko-Morizet",
+     "party": null,
+     "percentage": 4
+    },
+    {
+     "name": "Nadine Morano",
+     "party": null,
+     "percentage": 1
+    },
+    {
+     "name": "Jean-François Copé",
+     "party": null,
+     "percentage": 2
+    },
+    {
+     "name": "Frédéric Lefebvre",
+     "party": null,
+     "percentage": 1
+    },
+    {
+     "name": "Hervé Mariton",
+     "party": null,
+     "percentage": 1
+    },
+    {
+     "name": "Jean-Frédéric Poisson",
+     "party": null,
+     "percentage": 1
+    },
+    {
+     "name": "Geoffroy Didier",
+     "party": null,
+     "percentage": 1
+    },
+    {
+     "name": "Jacques Myard",
+     "party": null,
+     "percentage": 0
+    }
+   ],
+   "sources": [
+    "http://www.odoxa.fr/primaire-de-droite-juppe-domine-toujours-largement-au-1er-tour-et-ecraserait-tous-ses-concurrents-au-2nd-tour/"
+   ],
+   "isResult": false,
+   "section": [
+    "Premier tour",
+    "Avant la validation des candidatures",
+    "Janvier-septembre 2016"
+   ],
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "primary election"
+  },
+  {
+   "id": "fr-primary-2016-0022",
+   "election": 2017,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Ifop",
+   "dates": {
+    "raw": "28 avril au 20 mai 2016",
+    "start": "2016-04-28",
+    "end": "2016-05-20"
+   },
+   "sampleSize": 808,
+   "candidates": [
+    {
+     "name": "Alain Juppé",
+     "party": null,
+     "percentage": 35
+    },
+    {
+     "name": "Nicolas Sarkozy",
+     "party": null,
+     "percentage": 27
+    },
+    {
+     "name": "Bruno Le Maire",
+     "party": null,
+     "percentage": 13
+    },
+    {
+     "name": "François Fillon",
+     "party": null,
+     "percentage": 12
+    },
+    {
+     "name": "Nathalie Kosciusko-Morizet",
+     "party": null,
+     "percentage": 4
+    },
+    {
+     "name": "Nadine Morano",
+     "party": null,
+     "percentage": 3
+    },
+    {
+     "name": "Jean-François Copé",
+     "party": null,
+     "percentage": 2
+    },
+    {
+     "name": "Frédéric Lefebvre",
+     "party": null,
+     "percentage": 1
+    },
+    {
+     "name": "Hervé Mariton",
+     "party": null,
+     "percentage": 1
+    },
+    {
+     "name": "Jean-Frédéric Poisson",
+     "party": null,
+     "percentage": 1
+    },
+    {
+     "name": "Geoffroy Didier",
+     "party": null,
+     "percentage": 1
+    },
+    {
+     "name": "Jacques Myard",
+     "party": null,
+     "percentage": 0
+    }
+   ],
+   "sources": [
+    "http://www.ifop.com/media/poll/3399-1-study_file.pdf"
+   ],
+   "isResult": false,
+   "section": [
+    "Premier tour",
+    "Avant la validation des candidatures",
+    "Janvier-septembre 2016"
+   ],
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "primary election"
+  },
+  {
+   "id": "fr-primary-2016-0023",
+   "election": 2017,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "OpinionWay",
+   "dates": {
+    "raw": "19 au 23 mai 2016",
+    "start": "2016-05-19",
+    "end": "2016-05-23"
+   },
+   "sampleSize": 808,
+   "candidates": [
+    {
+     "name": "Alain Juppé",
+     "party": null,
+     "percentage": 49
+    },
+    {
+     "name": "Bruno Le Maire",
+     "party": null,
+     "percentage": 20
+    },
+    {
+     "name": "François Fillon",
+     "party": null,
+     "percentage": 20
+    },
+    {
+     "name": "Nathalie Kosciusko-Morizet",
+     "party": null,
+     "percentage": 4
+    },
+    {
+     "name": "Nadine Morano",
+     "party": null,
+     "percentage": 1,
+     "qualifier": "<"
+    },
+    {
+     "name": "Jean-François Copé",
+     "party": null,
+     "percentage": 3
+    },
+    {
+     "name": "Frédéric Lefebvre",
+     "party": null,
+     "percentage": 1,
+     "qualifier": "<"
+    },
+    {
+     "name": "Hervé Mariton",
+     "party": null,
+     "percentage": 1,
+     "qualifier": "<"
+    },
+    {
+     "name": "Jean-Frédéric Poisson",
+     "party": null,
+     "percentage": 1,
+     "qualifier": "<"
+    },
+    {
+     "name": "Geoffroy Didier",
+     "party": null,
+     "percentage": 1,
+     "qualifier": "<"
+    },
+    {
+     "name": "Jacques Myard",
+     "party": null,
+     "percentage": 1,
+     "qualifier": "<"
+    }
+   ],
+   "sources": [
+    "http://www.opinion-way.com/pdf/opinionway_pour_marianne_-_les_intentions_de_vote_aux_primaires_les_republicains_-_mai_2016_2_.pdf"
+   ],
+   "isResult": false,
+   "section": [
+    "Premier tour",
+    "Avant la validation des candidatures",
+    "Janvier-septembre 2016"
+   ],
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "primary election"
+  },
+  {
+   "id": "fr-primary-2016-0024",
+   "election": 2017,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "OpinionWay",
+   "dates": {
+    "raw": "19 au 23 mai 2016",
+    "start": "2016-05-19",
+    "end": "2016-05-23"
+   },
+   "sampleSize": 808,
+   "candidates": [
+    {
+     "name": "Alain Juppé",
+     "party": null,
+     "percentage": 39
+    },
+    {
+     "name": "Nicolas Sarkozy",
+     "party": null,
+     "percentage": 27
+    },
+    {
+     "name": "Bruno Le Maire",
+     "party": null,
+     "percentage": 13
+    },
+    {
+     "name": "François Fillon",
+     "party": null,
+     "percentage": 13
+    },
+    {
+     "name": "Nathalie Kosciusko-Morizet",
+     "party": null,
+     "percentage": 3
+    },
+    {
+     "name": "Nadine Morano",
+     "party": null,
+     "percentage": 1,
+     "qualifier": "<"
+    },
+    {
+     "name": "Jean-François Copé",
+     "party": null,
+     "percentage": 2
+    },
+    {
+     "name": "Henri Guaino",
+     "party": null,
+     "percentage": 1,
+     "qualifier": "<"
+    },
+    {
+     "name": "Frédéric Lefebvre",
+     "party": null,
+     "percentage": 1,
+     "qualifier": "<"
+    },
+    {
+     "name": "Hervé Mariton",
+     "party": null,
+     "percentage": 1,
+     "qualifier": "<"
+    },
+    {
+     "name": "Jean-Frédéric Poisson",
+     "party": null,
+     "percentage": 1,
+     "qualifier": "<"
+    },
+    {
+     "name": "Geoffroy Didier",
+     "party": null,
+     "percentage": 1,
+     "qualifier": "<"
+    },
+    {
+     "name": "Michèle Alliot-Marie",
+     "party": null,
+     "percentage": 1,
+     "qualifier": "<",
+     "columnLabel": "Autres"
+    }
+   ],
+   "sources": [
+    "http://www.opinion-way.com/pdf/opinionway_pour_marianne_-_les_intentions_de_vote_aux_primaires_les_republicains_-_mai_2016_2_.pdf"
+   ],
+   "isResult": false,
+   "section": [
+    "Premier tour",
+    "Avant la validation des candidatures",
+    "Janvier-septembre 2016"
+   ],
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "primary election"
+  },
+  {
+   "id": "fr-primary-2016-0025",
+   "election": 2017,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Ipsos",
+   "dates": {
+    "raw": "13 au 22 mai 2016",
+    "start": "2016-05-13",
+    "end": "2016-05-22"
+   },
+   "sampleSize": 19455,
+   "candidates": [
+    {
+     "name": "Alain Juppé",
+     "party": null,
+     "percentage": 41
+    },
+    {
+     "name": "Nicolas Sarkozy",
+     "party": null,
+     "percentage": 27
+    },
+    {
+     "name": "Bruno Le Maire",
+     "party": null,
+     "percentage": 16
+    },
+    {
+     "name": "François Fillon",
+     "party": null,
+     "percentage": 10
+    },
+    {
+     "name": "Nathalie Kosciusko-Morizet",
+     "party": null,
+     "percentage": 2
+    },
+    {
+     "name": "Nadine Morano",
+     "party": null,
+     "percentage": 1
+    },
+    {
+     "name": "Jean-François Copé",
+     "party": null,
+     "percentage": 1
+    },
+    {
+     "name": "Frédéric Lefebvre",
+     "party": null,
+     "percentage": 0.5
+    },
+    {
+     "name": "Hervé Mariton",
+     "party": null,
+     "percentage": 0.5
+    },
+    {
+     "name": "Jean-Frédéric Poisson",
+     "party": null,
+     "percentage": 0.5
+    },
+    {
+     "name": "Geoffroy Didier",
+     "party": null,
+     "percentage": 0.5
+    },
+    {
+     "name": "Jacques Myard",
+     "party": null,
+     "percentage": 0
+    }
+   ],
+   "sources": [
+    "http://www.enef.fr/donn%C3%A9es-et-r%C3%A9sultats/"
+   ],
+   "isResult": false,
+   "section": [
+    "Premier tour",
+    "Avant la validation des candidatures",
+    "Janvier-septembre 2016"
+   ],
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "primary election"
+  },
+  {
+   "id": "fr-primary-2016-0026",
+   "election": 2017,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Odoxa",
+   "dates": {
+    "raw": "3 au 24 juin 2016",
+    "start": "2016-06-03",
+    "end": "2016-06-24"
+   },
+   "sampleSize": 4068,
+   "candidates": [
+    {
+     "name": "Alain Juppé",
+     "party": null,
+     "percentage": 38
+    },
+    {
+     "name": "Nicolas Sarkozy",
+     "party": null,
+     "percentage": 26
+    },
+    {
+     "name": "Bruno Le Maire",
+     "party": null,
+     "percentage": 13
+    },
+    {
+     "name": "François Fillon",
+     "party": null,
+     "percentage": 10
+    },
+    {
+     "name": "Nathalie Kosciusko-Morizet",
+     "party": null,
+     "percentage": 4
+    },
+    {
+     "name": "Nadine Morano",
+     "party": null,
+     "percentage": 3
+    },
+    {
+     "name": "Jean-François Copé",
+     "party": null,
+     "percentage": 2
+    },
+    {
+     "name": "Henri Guaino",
+     "party": null,
+     "percentage": 1
+    },
+    {
+     "name": "Frédéric Lefebvre",
+     "party": null,
+     "percentage": 0
+    },
+    {
+     "name": "Hervé Mariton",
+     "party": null,
+     "percentage": 1
+    },
+    {
+     "name": "Jean-Frédéric Poisson",
+     "party": null,
+     "percentage": 1
+    },
+    {
+     "name": "Geoffroy Didier",
+     "party": null,
+     "percentage": 1
+    },
+    {
+     "name": "Jacques Myard",
+     "party": null,
+     "percentage": 0
+    }
+   ],
+   "sources": [
+    "http://www.odoxa.fr/juppe-toujours-favori-de-la-primaire-recule-au-profit-de-sarkozy-et-passe-derriere-lui-au-1er-tour-aupres-des-sympathisants-de-droite/"
+   ],
+   "isResult": false,
+   "section": [
+    "Premier tour",
+    "Avant la validation des candidatures",
+    "Janvier-septembre 2016"
+   ],
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "primary election"
+  },
+  {
+   "id": "fr-primary-2016-0027",
+   "election": 2017,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Ipsos",
+   "dates": {
+    "raw": "17 au 26 juin 2016",
+    "start": "2016-06-17",
+    "end": "2016-06-26"
+   },
+   "sampleSize": 1234,
+   "candidates": [
+    {
+     "name": "Alain Juppé",
+     "party": null,
+     "percentage": 38
+    },
+    {
+     "name": "Nicolas Sarkozy",
+     "party": null,
+     "percentage": 30
+    },
+    {
+     "name": "Bruno Le Maire",
+     "party": null,
+     "percentage": 16
+    },
+    {
+     "name": "François Fillon",
+     "party": null,
+     "percentage": 9
+    },
+    {
+     "name": "Nathalie Kosciusko-Morizet",
+     "party": null,
+     "percentage": 2
+    },
+    {
+     "name": "Nadine Morano",
+     "party": null,
+     "percentage": 1.5
+    },
+    {
+     "name": "Jean-François Copé",
+     "party": null,
+     "percentage": 1
+    },
+    {
+     "name": "Henri Guaino",
+     "party": null,
+     "percentage": 1
+    },
+    {
+     "name": "Frédéric Lefebvre",
+     "party": null,
+     "percentage": 0.5
+    },
+    {
+     "name": "Hervé Mariton",
+     "party": null,
+     "percentage": 0.5
+    },
+    {
+     "name": "Jean-Frédéric Poisson",
+     "party": null,
+     "percentage": 0
+    },
+    {
+     "name": "Geoffroy Didier",
+     "party": null,
+     "percentage": 0.5
+    },
+    {
+     "name": "Jacques Myard",
+     "party": null,
+     "percentage": 0
+    }
+   ],
+   "sources": [
+    "https://www.lemonde.fr/election-presidentielle-2017/article/2016/07/06/primaire-a-droite-sarkozy-se-rapproche-de-juppe_4964725_4854003.html"
+   ],
+   "isResult": false,
+   "section": [
+    "Premier tour",
+    "Avant la validation des candidatures",
+    "Janvier-septembre 2016"
+   ],
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "primary election"
+  },
+  {
+   "id": "fr-primary-2016-0028",
+   "election": 2017,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "TNS Sofres",
+   "dates": {
+    "raw": "24 au 29 juin 2016",
+    "start": "2016-06-24",
+    "end": "2016-06-29"
+   },
+   "sampleSize": 296,
+   "candidates": [
+    {
+     "name": "Alain Juppé",
+     "party": null,
+     "percentage": 37
+    },
+    {
+     "name": "Nicolas Sarkozy",
+     "party": null,
+     "percentage": 30
+    },
+    {
+     "name": "Bruno Le Maire",
+     "party": null,
+     "percentage": 15
+    },
+    {
+     "name": "François Fillon",
+     "party": null,
+     "percentage": 8
+    },
+    {
+     "name": "Nathalie Kosciusko-Morizet",
+     "party": null,
+     "percentage": 3
+    },
+    {
+     "name": "Nadine Morano",
+     "party": null,
+     "percentage": 2
+    },
+    {
+     "name": "Jean-François Copé",
+     "party": null,
+     "percentage": 1
+    },
+    {
+     "name": "Henri Guaino",
+     "party": null,
+     "percentage": 2
+    },
+    {
+     "name": "Frédéric Lefebvre",
+     "party": null,
+     "percentage": 0.5
+    },
+    {
+     "name": "Hervé Mariton",
+     "party": null,
+     "percentage": 0.5
+    },
+    {
+     "name": "Jean-Frédéric Poisson",
+     "party": null,
+     "percentage": 0.5
+    },
+    {
+     "name": "Geoffroy Didier",
+     "party": null,
+     "percentage": 0
+    },
+    {
+     "name": "Jacques Myard",
+     "party": null,
+     "percentage": 0.5
+    }
+   ],
+   "sources": [
+    "http://www.tns-sofres.com/publications/barometre-primaire-de-la-droite-et-du-centre-juin-2016#"
+   ],
+   "isResult": false,
+   "section": [
+    "Premier tour",
+    "Avant la validation des candidatures",
+    "Janvier-septembre 2016"
+   ],
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "primary election"
+  },
+  {
+   "id": "fr-primary-2016-0029",
+   "election": 2017,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "TNS Sofres",
+   "dates": {
+    "raw": "22 au 25 août 2016",
+    "start": "2016-08-22",
+    "end": "2016-08-25"
+   },
+   "sampleSize": 5006,
+   "candidates": [
+    {
+     "name": "Alain Juppé",
+     "party": null,
+     "percentage": 34
+    },
+    {
+     "name": "Nicolas Sarkozy",
+     "party": null,
+     "percentage": 34
+    },
+    {
+     "name": "Bruno Le Maire",
+     "party": null,
+     "percentage": 17
+    },
+    {
+     "name": "François Fillon",
+     "party": null,
+     "percentage": 9
+    },
+    {
+     "name": "Nathalie Kosciusko-Morizet",
+     "party": null,
+     "percentage": 2.5
+    },
+    {
+     "name": "Nadine Morano",
+     "party": null,
+     "percentage": 0.5
+    },
+    {
+     "name": "Jean-François Copé",
+     "party": null,
+     "percentage": 1
+    },
+    {
+     "name": "Henri Guaino",
+     "party": null,
+     "percentage": 0
+    },
+    {
+     "name": "Frédéric Lefebvre",
+     "party": null,
+     "percentage": 0.5
+    },
+    {
+     "name": "Hervé Mariton",
+     "party": null,
+     "percentage": 0.5
+    },
+    {
+     "name": "Jean-Frédéric Poisson",
+     "party": null,
+     "percentage": 0.5
+    },
+    {
+     "name": "Geoffroy Didier",
+     "party": null,
+     "percentage": 0
+    },
+    {
+     "name": "Jacques Myard",
+     "party": null,
+     "percentage": 0.5
+    }
+   ],
+   "sources": [
+    "http://www.tns-sofres.com/publications/barometre-primaire-de-la-droite-et-du-centre-aout-2016#"
+   ],
+   "isResult": false,
+   "section": [
+    "Premier tour",
+    "Avant la validation des candidatures",
+    "Janvier-septembre 2016"
+   ],
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "primary election"
+  },
+  {
+   "id": "fr-primary-2016-0030",
+   "election": 2017,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Odoxa",
+   "dates": {
+    "raw": "1er au 22 juillet 2016",
+    "start": "2016-07-01",
+    "end": "2016-07-22"
+   },
+   "sampleSize": 5053,
+   "candidates": [
+    {
+     "name": "Alain Juppé",
+     "party": null,
+     "percentage": 38
+    },
+    {
+     "name": "Nicolas Sarkozy",
+     "party": null,
+     "percentage": 24
+    },
+    {
+     "name": "Bruno Le Maire",
+     "party": null,
+     "percentage": 15
+    },
+    {
+     "name": "François Fillon",
+     "party": null,
+     "percentage": 10
+    },
+    {
+     "name": "Nathalie Kosciusko-Morizet",
+     "party": null,
+     "percentage": 4
+    },
+    {
+     "name": "Nadine Morano",
+     "party": null,
+     "percentage": 2.5
+    },
+    {
+     "name": "Jean-François Copé",
+     "party": null,
+     "percentage": 2
+    },
+    {
+     "name": "Henri Guaino",
+     "party": null,
+     "percentage": 1
+    },
+    {
+     "name": "Frédéric Lefebvre",
+     "party": null,
+     "percentage": 1
+    },
+    {
+     "name": "Hervé Mariton",
+     "party": null,
+     "percentage": 1
+    },
+    {
+     "name": "Jean-Frédéric Poisson",
+     "party": null,
+     "percentage": 0.5
+    },
+    {
+     "name": "Geoffroy Didier",
+     "party": null,
+     "percentage": 0.5
+    },
+    {
+     "name": "Jacques Myard",
+     "party": null,
+     "percentage": 0.5
+    },
+    {
+     "name": "Hammou",
+     "party": null,
+     "percentage": 0,
+     "columnLabel": "Autres"
+    }
+   ],
+   "sources": [
+    "http://www.odoxa.fr/le-blast-mediatique-de-nicolas-sarkozy-fait-pschitt-dans-lopinion/"
+   ],
+   "isResult": false,
+   "section": [
+    "Premier tour",
+    "Avant la validation des candidatures",
+    "Janvier-septembre 2016"
+   ],
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "primary election"
+  },
+  {
+   "id": "fr-primary-2016-0031",
+   "election": 2017,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Ifop",
+   "dates": {
+    "raw": "26 août au 2 septembre 2016",
+    "start": "2016-08-26",
+    "end": "2016-09-02"
+   },
+   "sampleSize": 788,
+   "candidates": [
+    {
+     "name": "Alain Juppé",
+     "party": null,
+     "percentage": 37
+    },
+    {
+     "name": "Nicolas Sarkozy",
+     "party": null,
+     "percentage": 31
+    },
+    {
+     "name": "Bruno Le Maire",
+     "party": null,
+     "percentage": 13
+    },
+    {
+     "name": "François Fillon",
+     "party": null,
+     "percentage": 10
+    },
+    {
+     "name": "Nathalie Kosciusko-Morizet",
+     "party": null,
+     "percentage": 5
+    },
+    {
+     "name": "Nadine Morano",
+     "party": null,
+     "percentage": 0
+    },
+    {
+     "name": "Jean-François Copé",
+     "party": null,
+     "percentage": 1
+    },
+    {
+     "name": null,
+     "party": null,
+     "percentage": 3,
+     "columnLabel": "Autres"
+    }
+   ],
+   "sources": [
+    "http://www.ifop.com/media/poll/3465-1-study_file.pdf"
+   ],
+   "isResult": false,
+   "section": [
+    "Premier tour",
+    "Avant la validation des candidatures",
+    "Janvier-septembre 2016"
+   ],
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "primary election"
+  },
+  {
+   "id": "fr-primary-2016-0032",
+   "election": 2017,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Ifop",
+   "dates": {
+    "raw": "22 août au 5 septembre 2016",
+    "start": "2016-08-22",
+    "end": "2016-09-05"
+   },
+   "sampleSize": 629,
+   "candidates": [
+    {
+     "name": "Alain Juppé",
+     "party": null,
+     "percentage": 35
+    },
+    {
+     "name": "Nicolas Sarkozy",
+     "party": null,
+     "percentage": 33
+    },
+    {
+     "name": "Bruno Le Maire",
+     "party": null,
+     "percentage": 10
+    },
+    {
+     "name": "François Fillon",
+     "party": null,
+     "percentage": 10
+    },
+    {
+     "name": "Nathalie Kosciusko-Morizet",
+     "party": null,
+     "percentage": 4
+    },
+    {
+     "name": "Nadine Morano",
+     "party": null,
+     "percentage": 2
+    },
+    {
+     "name": "Jean-François Copé",
+     "party": null,
+     "percentage": 2
+    },
+    {
+     "name": "Henri Guaino",
+     "party": null,
+     "percentage": 0
+    },
+    {
+     "name": "Frédéric Lefebvre",
+     "party": null,
+     "percentage": 1
+    },
+    {
+     "name": "Hervé Mariton",
+     "party": null,
+     "percentage": 1
+    },
+    {
+     "name": "Jean-Frédéric Poisson",
+     "party": null,
+     "percentage": 1
+    },
+    {
+     "name": "Geoffroy Didier",
+     "party": null,
+     "percentage": 1
+    },
+    {
+     "name": "Jacques Myard",
+     "party": null,
+     "percentage": 0
+    }
+   ],
+   "sources": [
+    "http://www.ifop.com/media/poll/3469-1-study_file.pdf"
+   ],
+   "isResult": false,
+   "section": [
+    "Premier tour",
+    "Avant la validation des candidatures",
+    "Janvier-septembre 2016"
+   ],
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "primary election"
+  },
+  {
+   "id": "fr-primary-2016-0033",
+   "election": 2017,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Harris Interactive",
+   "dates": {
+    "raw": "12 au 14 septembre 2016",
+    "start": "2016-09-12",
+    "end": "2016-09-14"
+   },
+   "sampleSize": 563,
+   "candidates": [
+    {
+     "name": "Alain Juppé",
+     "party": null,
+     "percentage": 37
+    },
+    {
+     "name": "Nicolas Sarkozy",
+     "party": null,
+     "percentage": 37
+    },
+    {
+     "name": "Bruno Le Maire",
+     "party": null,
+     "percentage": 9
+    },
+    {
+     "name": "François Fillon",
+     "party": null,
+     "percentage": 10
+    },
+    {
+     "name": "Nathalie Kosciusko-Morizet",
+     "party": null,
+     "percentage": 3
+    },
+    {
+     "name": "Jean-François Copé",
+     "party": null,
+     "percentage": 2
+    },
+    {
+     "name": "Hervé Mariton",
+     "party": null,
+     "percentage": 1
+    },
+    {
+     "name": "Jean-Frédéric Poisson",
+     "party": null,
+     "percentage": 1
+    }
+   ],
+   "sources": [
+    "http://harris-interactive.fr/wp-content/uploads/sites/6/2016/09/Rapport-Harris-Intentions-de-vote-%C3%A0-la-primaire-de-la-droite-et-du-centre-France-TV.pdf"
+   ],
+   "isResult": false,
+   "section": [
+    "Premier tour",
+    "Avant la validation des candidatures",
+    "Janvier-septembre 2016"
+   ],
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "primary election"
+  },
+  {
+   "id": "fr-primary-2016-0034",
+   "election": 2017,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Ipsos",
+   "dates": {
+    "raw": "9 au 18 septembre 2016",
+    "start": "2016-09-09",
+    "end": "2016-09-18"
+   },
+   "sampleSize": 1216,
+   "candidates": [
+    {
+     "name": "Alain Juppé",
+     "party": null,
+     "percentage": 37
+    },
+    {
+     "name": "Nicolas Sarkozy",
+     "party": null,
+     "percentage": 33
+    },
+    {
+     "name": "Bruno Le Maire",
+     "party": null,
+     "percentage": 13
+    },
+    {
+     "name": "François Fillon",
+     "party": null,
+     "percentage": 10
+    },
+    {
+     "name": "Nathalie Kosciusko-Morizet",
+     "party": null,
+     "percentage": 4
+    },
+    {
+     "name": "Jean-François Copé",
+     "party": null,
+     "percentage": 1.5
+    },
+    {
+     "name": "Hervé Mariton",
+     "party": null,
+     "percentage": 1
+    },
+    {
+     "name": "Jean-Frédéric Poisson",
+     "party": null,
+     "percentage": 0.5
+    }
+   ],
+   "sources": [
+    "http://www.datapressepremium.com/rmdiff/2008641/Rapport_Ipsos_SopraSteria_EEF2017_Vague6_sept_2016.pdf"
+   ],
+   "isResult": false,
+   "section": [
+    "Premier tour",
+    "Avant la validation des candidatures",
+    "Janvier-septembre 2016"
+   ],
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "primary election"
+  },
+  {
+   "id": "fr-primary-2016-0035",
+   "election": 2017,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "BVA",
+   "dates": {
+    "raw": "13 au 20 septembre 2016",
+    "start": "2016-09-13",
+    "end": "2016-09-20"
+   },
+   "sampleSize": 774,
+   "candidates": [
+    {
+     "name": "Alain Juppé",
+     "party": null,
+     "percentage": 38
+    },
+    {
+     "name": "Nicolas Sarkozy",
+     "party": null,
+     "percentage": 34
+    },
+    {
+     "name": "Bruno Le Maire",
+     "party": null,
+     "percentage": 11
+    },
+    {
+     "name": "François Fillon",
+     "party": null,
+     "percentage": 11
+    },
+    {
+     "name": "Nathalie Kosciusko-Morizet",
+     "party": null,
+     "percentage": 4
+    },
+    {
+     "name": "Jean-François Copé",
+     "party": null,
+     "percentage": 1
+    },
+    {
+     "name": "Jean-Frédéric Poisson",
+     "party": null,
+     "percentage": 1
+    }
+   ],
+   "sources": [
+    "http://www.bva.fr/data/sondage/sondage_fiche/1904/fichier_vague_6_-_primaire_de_la_droite_et_du_centre_-_pop2017_-_septembre_20161fb25.pdf"
+   ],
+   "isResult": false,
+   "section": [
+    "Premier tour",
+    "Avant la validation des candidatures",
+    "Janvier-septembre 2016"
+   ],
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "primary election"
+  },
+  {
+   "id": "fr-primary-2016-0036",
+   "election": 2017,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Ifop",
+   "dates": {
+    "raw": "9 au 26 septembre 2016",
+    "start": "2016-09-09",
+    "end": "2016-09-26"
+   },
+   "sampleSize": 6595,
+   "candidates": [
+    {
+     "name": "François Fillon",
+     "party": null,
+     "percentage": 12
+    },
+    {
+     "name": "Alain Juppé",
+     "party": null,
+     "percentage": 35
+    },
+    {
+     "name": "Nicolas Sarkozy",
+     "party": null,
+     "percentage": 31
+    },
+    {
+     "name": "Nathalie Kosciusko-Morizet",
+     "party": null,
+     "percentage": 4
+    },
+    {
+     "name": "Bruno Le Maire",
+     "party": null,
+     "percentage": 13
+    },
+    {
+     "name": "Jean-Frédéric Poisson",
+     "party": null,
+     "percentage": 2
+    },
+    {
+     "name": "Jean-François Copé",
+     "party": null,
+     "percentage": 3
+    }
+   ],
+   "certainToVote": 8,
+   "sampleSizeRaw": "[6595] / 527",
+   "notes": "marge d'erreur environ 4 % [1]",
+   "sources": [
+    "http://www.ifop.com/media/poll/3503-1-study_file.pdf"
+   ],
+   "isResult": false,
+   "section": [
+    "Premier tour",
+    "Campagne officielle"
+   ],
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "primary election"
+  },
+  {
+   "id": "fr-primary-2016-0037",
+   "election": 2017,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Kantar TNS - Sofres",
+   "dates": {
+    "raw": "21 au 26 septembre 2016",
+    "start": "2016-09-21",
+    "end": "2016-09-26"
+   },
+   "sampleSize": 8031,
+   "candidates": [
+    {
+     "name": "François Fillon",
+     "party": null,
+     "percentage": 8
+    },
+    {
+     "name": "Alain Juppé",
+     "party": null,
+     "percentage": 39
+    },
+    {
+     "name": "Nicolas Sarkozy",
+     "party": null,
+     "percentage": 33
+    },
+    {
+     "name": "Nathalie Kosciusko-Morizet",
+     "party": null,
+     "percentage": 5
+    },
+    {
+     "name": "Bruno Le Maire",
+     "party": null,
+     "percentage": 13
+    },
+    {
+     "name": "Jean-Frédéric Poisson",
+     "party": null,
+     "percentage": 1
+    },
+    {
+     "name": "Jean-François Copé",
+     "party": null,
+     "percentage": 1
+    }
+   ],
+   "certainToVote": 7,
+   "sampleSizeRaw": "[8031] / 577",
+   "notes": "Base : 2,9M de participants [2]",
+   "sources": [
+    "http://www.tns-sofres.com/publications?etudes_publiees"
+   ],
+   "isResult": false,
+   "section": [
+    "Premier tour",
+    "Campagne officielle"
+   ],
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "primary election"
+  },
+  {
+   "id": "fr-primary-2016-0038",
+   "election": 2017,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Harris Interactive",
+   "dates": {
+    "raw": "3 au 5 octobre 2016",
+    "start": "2016-10-03",
+    "end": "2016-10-05"
+   },
+   "sampleSize": 5869,
+   "candidates": [
+    {
+     "name": "François Fillon",
+     "party": null,
+     "percentage": 12
+    },
+    {
+     "name": "Alain Juppé",
+     "party": null,
+     "percentage": 39
+    },
+    {
+     "name": "Nicolas Sarkozy",
+     "party": null,
+     "percentage": 35
+    },
+    {
+     "name": "Nathalie Kosciusko-Morizet",
+     "party": null,
+     "percentage": 3
+    },
+    {
+     "name": "Bruno Le Maire",
+     "party": null,
+     "percentage": 8
+    },
+    {
+     "name": "Jean-Frédéric Poisson",
+     "party": null,
+     "percentage": 2
+    },
+    {
+     "name": "Jean-François Copé",
+     "party": null,
+     "percentage": 1
+    }
+   ],
+   "certainToVote": 12,
+   "sampleSizeRaw": "[5869] / 651",
+   "notes": "[3], [4]",
+   "sources": [
+    "http://harris-interactive.fr/wp-content/uploads/sites/6/2016/10/Rapport-Harris-Intentions-de-vote-%C3%A0-la-primaire-de-la-droite-et-du-centre-France-TV.pdf"
+   ],
+   "isResult": false,
+   "section": [
+    "Premier tour",
+    "Campagne officielle"
+   ],
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "primary election"
+  },
+  {
+   "id": "fr-primary-2016-0039",
+   "election": 2017,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Odoxa",
+   "dates": {
+    "raw": "1er septembre au 6 octobre 2016",
+    "start": "2016-09-01",
+    "end": "2016-10-06"
+   },
+   "sampleSize": 6089,
+   "candidates": [
+    {
+     "name": "François Fillon",
+     "party": null,
+     "percentage": 11
+    },
+    {
+     "name": "Alain Juppé",
+     "party": null,
+     "percentage": 39
+    },
+    {
+     "name": "Nicolas Sarkozy",
+     "party": null,
+     "percentage": 31
+    },
+    {
+     "name": "Nathalie Kosciusko-Morizet",
+     "party": null,
+     "percentage": 4.5
+    },
+    {
+     "name": "Bruno Le Maire",
+     "party": null,
+     "percentage": 12
+    },
+    {
+     "name": "Jean-Frédéric Poisson",
+     "party": null,
+     "percentage": 1.5
+    },
+    {
+     "name": "Jean-François Copé",
+     "party": null,
+     "percentage": 1
+    }
+   ],
+   "certainToVote": 13,
+   "sampleSizeRaw": "[6089] / 680",
+   "notes": "[5]",
+   "sources": [
+    "http://www.odoxa.fr/primaire-sarkozy-est-le-plus-visible-mais-juppe-est-plus-que-jamais-le-favori/"
+   ],
+   "isResult": false,
+   "section": [
+    "Premier tour",
+    "Campagne officielle"
+   ],
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "primary election"
+  },
+  {
+   "id": "fr-primary-2016-0040",
+   "election": 2017,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Kantar TNS - Sofres",
+   "dates": {
+    "raw": "30 septembre au 7 octobre 2016",
+    "start": "2016-09-30",
+    "end": "2016-10-07"
+   },
+   "sampleSize": 8023,
+   "candidates": [
+    {
+     "name": "François Fillon",
+     "party": null,
+     "percentage": 11
+    },
+    {
+     "name": "Alain Juppé",
+     "party": null,
+     "percentage": 42
+    },
+    {
+     "name": "Nicolas Sarkozy",
+     "party": null,
+     "percentage": 28
+    },
+    {
+     "name": "Nathalie Kosciusko-Morizet",
+     "party": null,
+     "percentage": 4
+    },
+    {
+     "name": "Bruno Le Maire",
+     "party": null,
+     "percentage": 11
+    },
+    {
+     "name": "Jean-Frédéric Poisson",
+     "party": null,
+     "percentage": 2
+    },
+    {
+     "name": "Jean-François Copé",
+     "party": null,
+     "percentage": 2
+    }
+   ],
+   "certainToVote": 8,
+   "sampleSizeRaw": "[8023] / 586",
+   "notes": "[6]",
+   "sources": [
+    "http://www.rtl.fr/actu/politique/primaire-les-republicains-sarkozy-degringole-juppe-large-vainqueur-selon-notre-sondage-7785182797"
+   ],
+   "isResult": false,
+   "section": [
+    "Premier tour",
+    "Campagne officielle"
+   ],
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "primary election"
+  },
+  {
+   "id": "fr-primary-2016-0041",
+   "election": 2017,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "OpinionWay",
+   "dates": {
+    "raw": "7 au 11 octobre 2016",
+    "start": "2016-10-07",
+    "end": "2016-10-11"
+   },
+   "sampleSize": 7154,
+   "candidates": [
+    {
+     "name": "François Fillon",
+     "party": null,
+     "percentage": 11
+    },
+    {
+     "name": "Alain Juppé",
+     "party": null,
+     "percentage": 42
+    },
+    {
+     "name": "Nicolas Sarkozy",
+     "party": null,
+     "percentage": 28
+    },
+    {
+     "name": "Nathalie Kosciusko-Morizet",
+     "party": null,
+     "percentage": 4
+    },
+    {
+     "name": "Bruno Le Maire",
+     "party": null,
+     "percentage": 13
+    },
+    {
+     "name": "Jean-Frédéric Poisson",
+     "party": null,
+     "percentage": 0
+    },
+    {
+     "name": "Jean-François Copé",
+     "party": null,
+     "percentage": 2
+    }
+   ],
+   "certainToVote": 10,
+   "sampleSizeRaw": "[7154] / 700",
+   "notes": "Base : 2,6 à 3,1M de participants [7]",
+   "sources": [
+    "http://www.opinion-way.com/pdf/opinionway_pour_atlantico_-_les_intentions_de_vote_a_la_primaire_les_republicains_-_octobre_2016.pdf"
+   ],
+   "isResult": false,
+   "section": [
+    "Premier tour",
+    "Campagne officielle"
+   ],
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "primary election"
+  },
+  {
+   "id": "fr-primary-2016-0042",
+   "election": 2017,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Cevipof Ipsos-Sopra Steria",
+   "dates": {
+    "raw": "14 octobre 2016",
+    "start": "2016-10-14",
+    "end": "2016-10-14"
+   },
+   "sampleSize": 7450,
+   "candidates": [
+    {
+     "name": "François Fillon",
+     "party": null,
+     "percentage": 12
+    },
+    {
+     "name": "Alain Juppé",
+     "party": null,
+     "percentage": 42
+    },
+    {
+     "name": "Nicolas Sarkozy",
+     "party": null,
+     "percentage": 30
+    },
+    {
+     "name": "Nathalie Kosciusko-Morizet",
+     "party": null,
+     "percentage": 3
+    },
+    {
+     "name": "Bruno Le Maire",
+     "party": null,
+     "percentage": 11
+    },
+    {
+     "name": "Jean-Frédéric Poisson",
+     "party": null,
+     "percentage": 1
+    },
+    {
+     "name": "Jean-François Copé",
+     "party": null,
+     "percentage": 1
+    }
+   ],
+   "certainToVote": 6,
+   "sampleSizeRaw": "[7450] / 650",
+   "notes": "[8]",
+   "sources": [
+    "http://www.datapressepremium.com/rmdiff/2008641/Rapport_Ipsos_SopraSteria_EEF2017_Vague6_sept_2016.pdf"
+   ],
+   "isResult": false,
+   "section": [
+    "Premier tour",
+    "Campagne officielle"
+   ],
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "primary election"
+  },
+  {
+   "id": "fr-primary-2016-0043",
+   "election": 2017,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Ifop",
+   "dates": {
+    "raw": "30 septembre au 17 octobre 2016",
+    "start": "2016-09-30",
+    "end": "2016-10-17"
+   },
+   "sampleSize": 10802,
+   "candidates": [
+    {
+     "name": "François Fillon",
+     "party": null,
+     "percentage": 11
+    },
+    {
+     "name": "Alain Juppé",
+     "party": null,
+     "percentage": 41
+    },
+    {
+     "name": "Nicolas Sarkozy",
+     "party": null,
+     "percentage": 29
+    },
+    {
+     "name": "Nathalie Kosciusko-Morizet",
+     "party": null,
+     "percentage": 4
+    },
+    {
+     "name": "Bruno Le Maire",
+     "party": null,
+     "percentage": 11
+    },
+    {
+     "name": "Jean-Frédéric Poisson",
+     "party": null,
+     "percentage": 2
+    },
+    {
+     "name": "Jean-François Copé",
+     "party": null,
+     "percentage": 2
+    }
+   ],
+   "certainToVote": 7,
+   "sampleSizeRaw": "[10802] / 754",
+   "notes": "[9]",
+   "sources": [
+    "http://www.ifop.com/media/poll/3526-1-study_file.pdf"
+   ],
+   "isResult": false,
+   "section": [
+    "Premier tour",
+    "Campagne officielle"
+   ],
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "primary election"
+  },
+  {
+   "id": "fr-primary-2016-0044",
+   "election": 2017,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Harris Interactive",
+   "dates": {
+    "raw": "17 au 19 octobre 2016",
+    "start": "2016-10-17",
+    "end": "2016-10-19"
+   },
+   "sampleSize": 6827,
+   "candidates": [
+    {
+     "name": "François Fillon",
+     "party": null,
+     "percentage": 13
+    },
+    {
+     "name": "Alain Juppé",
+     "party": null,
+     "percentage": 40
+    },
+    {
+     "name": "Nicolas Sarkozy",
+     "party": null,
+     "percentage": 34
+    },
+    {
+     "name": "Nathalie Kosciusko-Morizet",
+     "party": null,
+     "percentage": 2
+    },
+    {
+     "name": "Bruno Le Maire",
+     "party": null,
+     "percentage": 7
+    },
+    {
+     "name": "Jean-Frédéric Poisson",
+     "party": null,
+     "percentage": 2
+    },
+    {
+     "name": "Jean-François Copé",
+     "party": null,
+     "percentage": 2
+    }
+   ],
+   "certainToVote": 11,
+   "sampleSizeRaw": "[6827] / 746",
+   "notes": "[10]",
+   "sources": [
+    "http://harris-interactive.fr/wp-content/uploads/sites/6/2016/10/Rapport-Harris-Intentions-et-motivations-de-vote-%c3%a0-la-primaire-de-la-droite-et-du-centre-France-TV.pdf"
+   ],
+   "isResult": false,
+   "section": [
+    "Premier tour",
+    "Campagne officielle"
+   ],
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "primary election"
+  },
+  {
+   "id": "fr-primary-2016-0045",
+   "election": 2017,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Cevipof Ipsos-Sopra Steria",
+   "dates": {
+    "raw": "14 au 19 octobre 2016",
+    "start": "2016-10-14",
+    "end": "2016-10-19"
+   },
+   "sampleSize": 17047,
+   "candidates": [
+    {
+     "name": "François Fillon",
+     "party": null,
+     "percentage": 12
+    },
+    {
+     "name": "Alain Juppé",
+     "party": null,
+     "percentage": 41
+    },
+    {
+     "name": "Nicolas Sarkozy",
+     "party": null,
+     "percentage": 30
+    },
+    {
+     "name": "Nathalie Kosciusko-Morizet",
+     "party": null,
+     "percentage": 4
+    },
+    {
+     "name": "Bruno Le Maire",
+     "party": null,
+     "percentage": 11
+    },
+    {
+     "name": "Jean-Frédéric Poisson",
+     "party": null,
+     "percentage": 1
+    },
+    {
+     "name": "Jean-François Copé",
+     "party": null,
+     "percentage": 1
+    }
+   ],
+   "certainToVote": 7,
+   "sampleSizeRaw": "[17047] / 1217",
+   "notes": "[11]</ref><ref>[12]",
+   "sources": [
+    "http://www.ipsos.fr/sites/default/files/doc_associe/rapport_cevipof_-_eef2017_vague_7_octobre_2016_ipsos_le_monde.pdf"
+   ],
+   "isResult": false,
+   "section": [
+    "Premier tour",
+    "Campagne officielle"
+   ],
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "primary election"
+  },
+  {
+   "id": "fr-primary-2016-0046",
+   "election": 2017,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Odoxa",
+   "dates": {
+    "raw": "10 au 20 octobre 2016",
+    "start": "2016-10-10",
+    "end": "2016-10-20"
+   },
+   "sampleSize": 4042,
+   "candidates": [
+    {
+     "name": "François Fillon",
+     "party": null,
+     "percentage": 13
+    },
+    {
+     "name": "Alain Juppé",
+     "party": null,
+     "percentage": 43
+    },
+    {
+     "name": "Nicolas Sarkozy",
+     "party": null,
+     "percentage": 26
+    },
+    {
+     "name": "Nathalie Kosciusko-Morizet",
+     "party": null,
+     "percentage": 4
+    },
+    {
+     "name": "Bruno Le Maire",
+     "party": null,
+     "percentage": 11
+    },
+    {
+     "name": "Jean-Frédéric Poisson",
+     "party": null,
+     "percentage": 2
+    },
+    {
+     "name": "Jean-François Copé",
+     "party": null,
+     "percentage": 1
+    }
+   ],
+   "certainToVote": 15,
+   "sampleSizeRaw": "[4042] / 621",
+   "notes": null,
+   "sources": [
+    "http://www.odoxa.fr/intention-de-vote-a-la-primaire-de-la-droite-et-du-centre/"
+   ],
+   "isResult": false,
+   "section": [
+    "Premier tour",
+    "Campagne officielle"
+   ],
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "primary election"
+  },
+  {
+   "id": "fr-primary-2016-0047",
+   "election": 2017,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Harris Interactive",
+   "dates": {
+    "raw": "24 au 26 octobre 2016",
+    "start": "2016-10-24",
+    "end": "2016-10-26"
+   },
+   "sampleSize": 7049,
+   "candidates": [
+    {
+     "name": "François Fillon",
+     "party": null,
+     "percentage": 14
+    },
+    {
+     "name": "Alain Juppé",
+     "party": null,
+     "percentage": 40
+    },
+    {
+     "name": "Nicolas Sarkozy",
+     "party": null,
+     "percentage": 31
+    },
+    {
+     "name": "Nathalie Kosciusko-Morizet",
+     "party": null,
+     "percentage": 3
+    },
+    {
+     "name": "Bruno Le Maire",
+     "party": null,
+     "percentage": 10
+    },
+    {
+     "name": "Jean-Frédéric Poisson",
+     "party": null,
+     "percentage": 1
+    },
+    {
+     "name": "Jean-François Copé",
+     "party": null,
+     "percentage": 1
+    }
+   ],
+   "certainToVote": 13,
+   "sampleSizeRaw": "[7049] / 874",
+   "notes": null,
+   "sources": [
+    "http://harris-interactive.fr/wp-content/uploads/sites/6/2016/10/Rapport-Harris-Intentions-de-vote-%C3%A0-la-primaire-de-la-droite-et-du-centre-France-TV1.pdf"
+   ],
+   "isResult": false,
+   "section": [
+    "Premier tour",
+    "Campagne officielle"
+   ],
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "primary election"
+  },
+  {
+   "id": "fr-primary-2016-0048",
+   "election": 2017,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Ifop",
+   "dates": {
+    "raw": "18 au 31 octobre 2016",
+    "start": "2016-10-18",
+    "end": "2016-10-31"
+   },
+   "sampleSize": 8860,
+   "candidates": [
+    {
+     "name": "François Fillon",
+     "party": null,
+     "percentage": 12
+    },
+    {
+     "name": "Alain Juppé",
+     "party": null,
+     "percentage": 37
+    },
+    {
+     "name": "Nicolas Sarkozy",
+     "party": null,
+     "percentage": 31
+    },
+    {
+     "name": "Nathalie Kosciusko-Morizet",
+     "party": null,
+     "percentage": 3
+    },
+    {
+     "name": "Bruno Le Maire",
+     "party": null,
+     "percentage": 11
+    },
+    {
+     "name": "Jean-Frédéric Poisson",
+     "party": null,
+     "percentage": 3
+    },
+    {
+     "name": "Jean-François Copé",
+     "party": null,
+     "percentage": 3
+    }
+   ],
+   "certainToVote": 8,
+   "sampleSizeRaw": "[8860] / 709",
+   "notes": "[13]",
+   "sources": [
+    "http://www.ifop.com/media/poll/3541-1-study_file.pdf"
+   ],
+   "isResult": false,
+   "section": [
+    "Premier tour",
+    "Campagne officielle"
+   ],
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "primary election"
+  },
+  {
+   "id": "fr-primary-2016-0049",
+   "election": 2017,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Elabe",
+   "dates": {
+    "raw": "18 octobre au 2 novembre 2016",
+    "start": "2016-10-18",
+    "end": "2016-11-02"
+   },
+   "sampleSize": 7251,
+   "candidates": [
+    {
+     "name": "François Fillon",
+     "party": null,
+     "percentage": 15
+    },
+    {
+     "name": "Alain Juppé",
+     "party": null,
+     "percentage": 39
+    },
+    {
+     "name": "Nicolas Sarkozy",
+     "party": null,
+     "percentage": 27
+    },
+    {
+     "name": "Nathalie Kosciusko-Morizet",
+     "party": null,
+     "percentage": 5
+    },
+    {
+     "name": "Bruno Le Maire",
+     "party": null,
+     "percentage": 11
+    },
+    {
+     "name": "Jean-Frédéric Poisson",
+     "party": null,
+     "percentage": 2
+    },
+    {
+     "name": "Jean-François Copé",
+     "party": null,
+     "percentage": 1
+    }
+   ],
+   "certainToVote": 8,
+   "sampleSizeRaw": "[7251] / 645",
+   "notes": "[14]",
+   "sources": [
+    "http://elabe.fr/wp-content/uploads/2016/11/02112016_bfmtv_lopinion_les-intentions-de-vote-a-la-primaire-de-la-droite-et-du-centre.pdf"
+   ],
+   "isResult": false,
+   "section": [
+    "Premier tour",
+    "Campagne officielle"
+   ],
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "primary election"
+  },
+  {
+   "id": "fr-primary-2016-0050",
+   "election": 2017,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Harris Interactive",
+   "dates": {
+    "raw": "7 au 9 novembre 2016",
+    "start": "2016-11-07",
+    "end": "2016-11-09"
+   },
+   "sampleSize": 8011,
+   "candidates": [
+    {
+     "name": "François Fillon",
+     "party": null,
+     "percentage": 17
+    },
+    {
+     "name": "Alain Juppé",
+     "party": null,
+     "percentage": 39
+    },
+    {
+     "name": "Nicolas Sarkozy",
+     "party": null,
+     "percentage": 31
+    },
+    {
+     "name": "Nathalie Kosciusko-Morizet",
+     "party": null,
+     "percentage": 4
+    },
+    {
+     "name": "Bruno Le Maire",
+     "party": null,
+     "percentage": 7
+    },
+    {
+     "name": "Jean-Frédéric Poisson",
+     "party": null,
+     "percentage": 1
+    },
+    {
+     "name": "Jean-François Copé",
+     "party": null,
+     "percentage": 1
+    }
+   ],
+   "certainToVote": 13,
+   "sampleSizeRaw": "[8011] / 975",
+   "notes": "[15]",
+   "sources": [
+    "http://harris-interactive.fr/wp-content/uploads/sites/6/2016/11/Rapport-Harris-Intentions-de-vote-%c3%a0-la-primaire-de-la-droite-et-du-centre-France-TV.pdf"
+   ],
+   "isResult": false,
+   "section": [
+    "Premier tour",
+    "Campagne officielle"
+   ],
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "primary election"
+  },
+  {
+   "id": "fr-primary-2016-0051",
+   "election": 2017,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Kantar Sofres",
+   "dates": {
+    "raw": "7 au 10 novembre 2016",
+    "start": "2016-11-07",
+    "end": "2016-11-10"
+   },
+   "sampleSize": 8019,
+   "candidates": [
+    {
+     "name": "François Fillon",
+     "party": null,
+     "percentage": 18
+    },
+    {
+     "name": "Alain Juppé",
+     "party": null,
+     "percentage": 36
+    },
+    {
+     "name": "Nicolas Sarkozy",
+     "party": null,
+     "percentage": 30
+    },
+    {
+     "name": "Nathalie Kosciusko-Morizet",
+     "party": null,
+     "percentage": 4
+    },
+    {
+     "name": "Bruno Le Maire",
+     "party": null,
+     "percentage": 9
+    },
+    {
+     "name": "Jean-Frédéric Poisson",
+     "party": null,
+     "percentage": 2
+    },
+    {
+     "name": "Jean-François Copé",
+     "party": null,
+     "percentage": 1
+    }
+   ],
+   "certainToVote": 8.6,
+   "sampleSizeRaw": "[8019] / 714",
+   "notes": "Hypothèse \"moyenne\" 3,9M électeurs [16]",
+   "sources": [
+    "http://www.youscribe.com/catalogue/tous/enquete-kantar-sofres-onepoint-sur-les-intentions-de-vote-a-la-2774611"
+   ],
+   "isResult": false,
+   "section": [
+    "Premier tour",
+    "Campagne officielle"
+   ],
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "primary election"
+  },
+  {
+   "id": "fr-primary-2016-0052",
+   "election": 2017,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Odoxa",
+   "dates": {
+    "raw": "9 au 11 novembre 2016",
+    "start": "2016-11-09",
+    "end": "2016-11-11"
+   },
+   "sampleSize": 2838,
+   "candidates": [
+    {
+     "name": "François Fillon",
+     "party": null,
+     "percentage": 20
+    },
+    {
+     "name": "Alain Juppé",
+     "party": null,
+     "percentage": 36
+    },
+    {
+     "name": "Nicolas Sarkozy",
+     "party": null,
+     "percentage": 26
+    },
+    {
+     "name": "Nathalie Kosciusko-Morizet",
+     "party": null,
+     "percentage": 5
+    },
+    {
+     "name": "Bruno Le Maire",
+     "party": null,
+     "percentage": 8
+    },
+    {
+     "name": "Jean-Frédéric Poisson",
+     "party": null,
+     "percentage": 3
+    },
+    {
+     "name": "Jean-François Copé",
+     "party": null,
+     "percentage": 2
+    }
+   ],
+   "certainToVote": 20,
+   "sampleSizeRaw": "[2838] / 554",
+   "notes": "[17]",
+   "sources": [
+    "http://www.odoxa.fr/intention-de-vote-a-la-primaire-de-la-droite-et-du-centre/"
+   ],
+   "isResult": false,
+   "section": [
+    "Premier tour",
+    "Campagne officielle"
+   ],
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "primary election"
+  },
+  {
+   "id": "fr-primary-2016-0053",
+   "election": 2017,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "BVA",
+   "dates": {
+    "raw": "3 au 13 novembre 2016",
+    "start": "2016-11-03",
+    "end": "2016-11-13"
+   },
+   "sampleSize": 10002,
+   "candidates": [
+    {
+     "name": "François Fillon",
+     "party": null,
+     "percentage": 18
+    },
+    {
+     "name": "Alain Juppé",
+     "party": null,
+     "percentage": 37
+    },
+    {
+     "name": "Nicolas Sarkozy",
+     "party": null,
+     "percentage": 29
+    },
+    {
+     "name": "Nathalie Kosciusko-Morizet",
+     "party": null,
+     "percentage": 4
+    },
+    {
+     "name": "Bruno Le Maire",
+     "party": null,
+     "percentage": 9
+    },
+    {
+     "name": "Jean-Frédéric Poisson",
+     "party": null,
+     "percentage": 1.5
+    },
+    {
+     "name": "Jean-François Copé",
+     "party": null,
+     "percentage": 1.5
+    }
+   ],
+   "certainToVote": 9,
+   "sampleSizeRaw": "[10002] / 926",
+   "notes": "[18]",
+   "sources": [
+    "http://www.bva.fr/data/sondage/sondage_fiche/1922/fichier_vague_2_-_primaire_de_la_droite_et_du_centre_-_pop2017_-_novembre_20168fc02.pdf"
+   ],
+   "isResult": false,
+   "section": [
+    "Premier tour",
+    "Campagne officielle"
+   ],
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "primary election"
+  },
+  {
+   "id": "fr-primary-2016-0054",
+   "election": 2017,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Cevipof Ipsos-Sopra Steria",
+   "dates": {
+    "raw": "8 au 13 novembre 2016",
+    "start": "2016-11-08",
+    "end": "2016-11-13"
+   },
+   "sampleSize": 18200,
+   "candidates": [
+    {
+     "name": "François Fillon",
+     "party": null,
+     "percentage": 22
+    },
+    {
+     "name": "Alain Juppé",
+     "party": null,
+     "percentage": 36
+    },
+    {
+     "name": "Nicolas Sarkozy",
+     "party": null,
+     "percentage": 29
+    },
+    {
+     "name": "Nathalie Kosciusko-Morizet",
+     "party": null,
+     "percentage": 3
+    },
+    {
+     "name": "Bruno Le Maire",
+     "party": null,
+     "percentage": 7
+    },
+    {
+     "name": "Jean-Frédéric Poisson",
+     "party": null,
+     "percentage": 2
+    },
+    {
+     "name": "Jean-François Copé",
+     "party": null,
+     "percentage": 1
+    }
+   ],
+   "certainToVote": 7,
+   "sampleSizeRaw": "[18200] / 1337",
+   "notes": null,
+   "sources": [
+    "http://abonnes.lemonde.fr/election-presidentielle-2017/article/2016/11/17/la-percee-de-fillon-bouscule-le-duel-juppe-sarkozy_5032793_4854003.html"
+   ],
+   "isResult": false,
+   "section": [
+    "Premier tour",
+    "Campagne officielle"
+   ],
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "primary election"
+  },
+  {
+   "id": "fr-primary-2016-0055",
+   "election": 2017,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Ifop",
+   "dates": {
+    "raw": "31 octobre au 14 novembre 2016",
+    "start": "2016-10-31",
+    "end": "2016-11-14"
+   },
+   "sampleSize": 7229,
+   "candidates": [
+    {
+     "name": "François Fillon",
+     "party": null,
+     "percentage": 20
+    },
+    {
+     "name": "Alain Juppé",
+     "party": null,
+     "percentage": 33
+    },
+    {
+     "name": "Nicolas Sarkozy",
+     "party": null,
+     "percentage": 30
+    },
+    {
+     "name": "Nathalie Kosciusko-Morizet",
+     "party": null,
+     "percentage": 3
+    },
+    {
+     "name": "Bruno Le Maire",
+     "party": null,
+     "percentage": 8
+    },
+    {
+     "name": "Jean-Frédéric Poisson",
+     "party": null,
+     "percentage": 2
+    },
+    {
+     "name": "Jean-François Copé",
+     "party": null,
+     "percentage": 4
+    }
+   ],
+   "certainToVote": 9,
+   "sampleSizeRaw": "[7229] / 647",
+   "notes": "marge d'erreur estimée 3,5 % [19]",
+   "sources": [
+    "http://www.ifop.com/media/poll/3554-1-study_file.pdf"
+   ],
+   "isResult": false,
+   "section": [
+    "Premier tour",
+    "Campagne officielle"
+   ],
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "primary election"
+  },
+  {
+   "id": "fr-primary-2016-0056",
+   "election": 2017,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Elabe",
+   "dates": {
+    "raw": "9 au 15 novembre 2016",
+    "start": "2016-11-09",
+    "end": "2016-11-15"
+   },
+   "sampleSize": 7003,
+   "candidates": [
+    {
+     "name": "François Fillon",
+     "party": null,
+     "percentage": 21
+    },
+    {
+     "name": "Alain Juppé",
+     "party": null,
+     "percentage": 34
+    },
+    {
+     "name": "Nicolas Sarkozy",
+     "party": null,
+     "percentage": 30
+    },
+    {
+     "name": "Nathalie Kosciusko-Morizet",
+     "party": null,
+     "percentage": 5
+    },
+    {
+     "name": "Bruno Le Maire",
+     "party": null,
+     "percentage": 7
+    },
+    {
+     "name": "Jean-Frédéric Poisson",
+     "party": null,
+     "percentage": 1
+    },
+    {
+     "name": "Jean-François Copé",
+     "party": null,
+     "percentage": 2
+    }
+   ],
+   "certainToVote": 9,
+   "sampleSizeRaw": "[7003] / 680",
+   "notes": "[20]",
+   "sources": [
+    "http://elabe.fr/wp-content/uploads/2016/11/16112016_bfmtv_lopinion_les-intentions-de-vote-a-la-primaire-de-la-droite-et-du-centre.pdf"
+   ],
+   "isResult": false,
+   "section": [
+    "Premier tour",
+    "Campagne officielle"
+   ],
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "primary election"
+  },
+  {
+   "id": "fr-primary-2016-0057",
+   "election": 2017,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "OpinionWay",
+   "dates": {
+    "raw": "13 au 15 novembre 2016",
+    "start": "2016-11-13",
+    "end": "2016-11-15"
+   },
+   "sampleSize": 10760,
+   "candidates": [
+    {
+     "name": "François Fillon",
+     "party": null,
+     "percentage": 25
+    },
+    {
+     "name": "Alain Juppé",
+     "party": null,
+     "percentage": 33
+    },
+    {
+     "name": "Nicolas Sarkozy",
+     "party": null,
+     "percentage": 25
+    },
+    {
+     "name": "Nathalie Kosciusko-Morizet",
+     "party": null,
+     "percentage": 4
+    },
+    {
+     "name": "Bruno Le Maire",
+     "party": null,
+     "percentage": 9
+    },
+    {
+     "name": "Jean-Frédéric Poisson",
+     "party": null,
+     "percentage": 2
+    },
+    {
+     "name": "Jean-François Copé",
+     "party": null,
+     "percentage": 2
+    }
+   ],
+   "certainToVote": 5,
+   "sampleSizeRaw": "[10760] / 828",
+   "notes": "Base : 2,6 à 3M de participants [21][22]",
+   "sources": [
+    "https://www.slideshare.net/contactOpinionWay/opinionway-pour-atlantico-les-intentions-de-vote-la-primaire-de-la-droite-et-du-centre-14-novembre-2016"
+   ],
+   "isResult": false,
+   "section": [
+    "Premier tour",
+    "Campagne officielle"
+   ],
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "primary election"
+  },
+  {
+   "id": "fr-primary-2016-0058",
+   "election": 2017,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Ifop",
+   "dates": {
+    "raw": "10 au 17 novembre 2016",
+    "start": "2016-11-10",
+    "end": "2016-11-17"
+   },
+   "sampleSize": 8697,
+   "candidates": [
+    {
+     "name": "François Fillon",
+     "party": null,
+     "percentage": 27
+    },
+    {
+     "name": "Alain Juppé",
+     "party": null,
+     "percentage": 31
+    },
+    {
+     "name": "Nicolas Sarkozy",
+     "party": null,
+     "percentage": 30
+    },
+    {
+     "name": "Nathalie Kosciusko-Morizet",
+     "party": null,
+     "percentage": 2
+    },
+    {
+     "name": "Bruno Le Maire",
+     "party": null,
+     "percentage": 7
+    },
+    {
+     "name": "Jean-Frédéric Poisson",
+     "party": null,
+     "percentage": 1
+    },
+    {
+     "name": "Jean-François Copé",
+     "party": null,
+     "percentage": 2
+    }
+   ],
+   "certainToVote": 8,
+   "sampleSizeRaw": "[8697] / 744",
+   "notes": "marge d'erreur estimée 3,5 % [23]",
+   "sources": [
+    "http://www.ifop.com/media/poll/3560-1-study_file.pdf"
+   ],
+   "isResult": false,
+   "section": [
+    "Premier tour",
+    "Campagne officielle"
+   ],
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "primary election"
+  },
+  {
+   "id": "fr-primary-2016-0059",
+   "election": 2017,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Ipsos",
+   "dates": {
+    "raw": "18 novembre 2016",
+    "start": "2016-11-18",
+    "end": "2016-11-18"
+   },
+   "sampleSize": 9574,
+   "candidates": [
+    {
+     "name": "François Fillon",
+     "party": null,
+     "percentage": 30
+    },
+    {
+     "name": "Alain Juppé",
+     "party": null,
+     "percentage": 29
+    },
+    {
+     "name": "Nicolas Sarkozy",
+     "party": null,
+     "percentage": 29
+    },
+    {
+     "name": "Nathalie Kosciusko-Morizet",
+     "party": null,
+     "percentage": 3.5
+    },
+    {
+     "name": "Bruno Le Maire",
+     "party": null,
+     "percentage": 5
+    },
+    {
+     "name": "Jean-Frédéric Poisson",
+     "party": null,
+     "percentage": 2
+    },
+    {
+     "name": "Jean-François Copé",
+     "party": null,
+     "percentage": 1.5
+    }
+   ],
+   "certainToVote": 8,
+   "sampleSizeRaw": "[9574] / 807",
+   "notes": "marge d'erreur estimée 3,2% Ipsos[24]",
+   "sources": [
+    "http://www.ipsos.fr/sites/default/files/doc_associe/rapport_ipsoslemonde-la_primaire_a_droite_0.pdf"
+   ],
+   "isResult": false,
+   "section": [
+    "Premier tour",
+    "Campagne officielle"
+   ],
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "primary election"
+  },
+  {
+   "id": "fr-primary-2016-0060",
+   "election": 2017,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Résultats officiels",
+   "dates": {
+    "raw": "20 novembre 2016",
+    "start": "2016-11-20",
+    "end": "2016-11-20"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "François Fillon",
+     "party": null,
+     "percentage": 44.1
+    },
+    {
+     "name": "Alain Juppé",
+     "party": null,
+     "percentage": 28.6
+    },
+    {
+     "name": "Nicolas Sarkozy",
+     "party": null,
+     "percentage": 20.7
+    },
+    {
+     "name": "Nathalie Kosciusko-Morizet",
+     "party": null,
+     "percentage": 2.6
+    },
+    {
+     "name": "Bruno Le Maire",
+     "party": null,
+     "percentage": 2.4
+    },
+    {
+     "name": "Jean-Frédéric Poisson",
+     "party": null,
+     "percentage": 1.5
+    },
+    {
+     "name": "Jean-François Copé",
+     "party": null,
+     "percentage": 0.3
+    }
+   ],
+   "certainToVote": 9,
+   "notes": null,
+   "sources": [
+    "https://www.resultats.primaire2016.org/premiertour/index.html#/total"
+   ],
+   "isResult": true,
+   "section": [
+    "Premier tour",
+    "Campagne officielle"
+   ]
+  },
+  {
+   "id": "fr-primary-2016-0061",
+   "election": 2017,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Odoxa",
+   "dates": {
+    "raw": "17 mars au 29 avril 2016",
+    "start": "2016-03-17",
+    "end": "2016-04-29"
+   },
+   "sampleSize": 7088,
+   "candidates": [
+    {
+     "name": "François Fillon",
+     "party": null,
+     "percentage": 28
+    },
+    {
+     "name": "Alain Juppé",
+     "party": null,
+     "percentage": 72
+    }
+   ],
+   "sources": [
+    "http://www.odoxa.fr/primaire-de-droite-juppe-domine-toujours-largement-au-1er-tour-et-ecraserait-tous-ses-concurrents-au-2nd-tour//"
+   ],
+   "isResult": false,
+   "section": [
+    "Second tour",
+    "Fillon - Juppé"
+   ],
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "primary election"
+  },
+  {
+   "id": "fr-primary-2016-0062",
+   "election": 2017,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "OpinionWay",
+   "dates": {
+    "raw": "19 au 23 mai 2016",
+    "start": "2016-05-19",
+    "end": "2016-05-23"
+   },
+   "sampleSize": 808,
+   "candidates": [
+    {
+     "name": "François Fillon",
+     "party": null,
+     "percentage": 34
+    },
+    {
+     "name": "Alain Juppé",
+     "party": null,
+     "percentage": 66
+    }
+   ],
+   "sources": [
+    "http://www.opinion-way.com/pdf/opinionway_pour_marianne_-_les_intentions_de_vote_aux_primaires_les_republicains_-_mai_2016_2_.pdf"
+   ],
+   "isResult": false,
+   "section": [
+    "Second tour",
+    "Fillon - Juppé"
+   ],
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "primary election"
+  },
+  {
+   "id": "fr-primary-2016-0063",
+   "election": 2017,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Odoxa",
+   "dates": {
+    "raw": "3 au 24 juin 2016",
+    "start": "2016-06-03",
+    "end": "2016-06-24"
+   },
+   "sampleSize": 4068,
+   "candidates": [
+    {
+     "name": "François Fillon",
+     "party": null,
+     "percentage": 32
+    },
+    {
+     "name": "Alain Juppé",
+     "party": null,
+     "percentage": 68
+    }
+   ],
+   "sources": [
+    "http://www.odoxa.fr/juppe-toujours-favori-de-la-primaire-recule-au-profit-de-sarkozy-et-passe-derriere-lui-au-1er-tour-aupres-des-sympathisants-de-droite/"
+   ],
+   "isResult": false,
+   "section": [
+    "Second tour",
+    "Fillon - Juppé"
+   ],
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "primary election"
+  },
+  {
+   "id": "fr-primary-2016-0064",
+   "election": 2017,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "OpinionWay",
+   "dates": {
+    "raw": "13 au 15 novembre 2016",
+    "start": "2016-11-13",
+    "end": "2016-11-15"
+   },
+   "sampleSize": 10760,
+   "candidates": [
+    {
+     "name": "François Fillon",
+     "party": null,
+     "percentage": 54
+    },
+    {
+     "name": "Alain Juppé",
+     "party": null,
+     "percentage": 46
+    }
+   ],
+   "sampleSizeRaw": "[10760] / 828",
+   "certainToVote": 5.8,
+   "sources": [
+    "http://www.atlantico.fr/decryptage/sondage-exclusif-francois-fillon-rattrape-nicolas-sarkozy-pour-1er-tour-primaire-et-battrait-largement-alain-juppe-au-second-2880518.html"
+   ],
+   "isResult": false,
+   "section": [
+    "Second tour",
+    "Fillon - Juppé"
+   ],
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "primary election"
+  },
+  {
+   "id": "fr-primary-2016-0065",
+   "election": 2017,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Ifop",
+   "dates": {
+    "raw": "10 au 17 novembre 2016",
+    "start": "2016-11-10",
+    "end": "2016-11-17"
+   },
+   "sampleSize": 8697,
+   "candidates": [
+    {
+     "name": "François Fillon",
+     "party": null,
+     "percentage": 50
+    },
+    {
+     "name": "Alain Juppé",
+     "party": null,
+     "percentage": 50
+    }
+   ],
+   "sampleSizeRaw": "[8697] / 744",
+   "certainToVote": 8,
+   "sources": [
+    "http://www.ifop.com/media/poll/3560-1-study_file.pdf"
+   ],
+   "isResult": false,
+   "section": [
+    "Second tour",
+    "Fillon - Juppé"
+   ],
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "primary election"
+  },
+  {
+   "id": "fr-primary-2016-0066",
+   "election": 2017,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Odoxa",
+   "dates": {
+    "raw": "19 et 20 novembre 2016",
+    "start": "2016-11-19",
+    "end": "2016-11-20"
+   },
+   "sampleSize": 4763,
+   "candidates": [
+    {
+     "name": "François Fillon",
+     "party": null,
+     "percentage": 65
+    },
+    {
+     "name": "Alain Juppé",
+     "party": null,
+     "percentage": 35
+    }
+   ],
+   "sampleSizeRaw": "[4763] / 699",
+   "certainToVote": 14.5,
+   "sources": [
+    "http://www.odoxa.fr/primaire-intention-de-vote-de-second-tour-et-bilan-de-nos-mesures/"
+   ],
+   "isResult": false,
+   "section": [
+    "Second tour",
+    "Fillon - Juppé"
+   ],
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "primary election"
+  },
+  {
+   "id": "fr-primary-2016-0067",
+   "election": 2017,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "OpinionWay",
+   "dates": {
+    "raw": "20 novembre 2016",
+    "start": "2016-11-20",
+    "end": "2016-11-20"
+   },
+   "sampleSize": 17001,
+   "candidates": [
+    {
+     "name": "François Fillon",
+     "party": null,
+     "percentage": 56
+    },
+    {
+     "name": "Alain Juppé",
+     "party": null,
+     "percentage": 44
+    }
+   ],
+   "sampleSizeRaw": "[17001] / 3095",
+   "certainToVote": 18,
+   "sources": [
+    "http://www.opinion-way.com/pdf/opinionway_-_l_intention_de_vote_au_second_tour_de_la_primaire_de_la_droite_et_du_centre_-_novembre_2016.pdf"
+   ],
+   "isResult": false,
+   "section": [
+    "Second tour",
+    "Fillon - Juppé"
+   ],
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "primary election"
+  },
+  {
+   "id": "fr-primary-2016-0068",
+   "election": 2017,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Ifop",
+   "dates": {
+    "raw": "21 au 23 novembre 2016",
+    "start": "2016-11-21",
+    "end": "2016-11-23"
+   },
+   "sampleSize": 6901,
+   "candidates": [
+    {
+     "name": "François Fillon",
+     "party": null,
+     "percentage": 65
+    },
+    {
+     "name": "Alain Juppé",
+     "party": null,
+     "percentage": 35
+    }
+   ],
+   "sampleSizeRaw": "[6901] / 619",
+   "certainToVote": 9,
+   "sources": [
+    "http://www.parismatch.com/Actu/Politique/Sondage-L-offensive-de-Juppe-sans-effet-contre-Fillon-1125698"
+   ],
+   "isResult": false,
+   "section": [
+    "Second tour",
+    "Fillon - Juppé"
+   ],
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "primary election"
+  },
+  {
+   "id": "fr-primary-2016-0069",
+   "election": 2017,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "OpinionWay",
+   "dates": {
+    "raw": "24 au 25 novembre 2016",
+    "start": "2016-11-24",
+    "end": "2016-11-25"
+   },
+   "sampleSize": 4871,
+   "candidates": [
+    {
+     "name": "François Fillon",
+     "party": null,
+     "percentage": 61
+    },
+    {
+     "name": "Alain Juppé",
+     "party": null,
+     "percentage": 39
+    }
+   ],
+   "sampleSizeRaw": "[4871] / 550",
+   "certainToVote": 11.3,
+   "sources": [
+    "http://www.lefigaro.fr/flash-actu/2016/11/25/97001-20161125FILWWW00340-fillon-devant-juppe-avec-61-des-votes-opinionway.php"
+   ],
+   "isResult": false,
+   "section": [
+    "Second tour",
+    "Fillon - Juppé"
+   ],
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "primary election"
+  },
+  {
+   "id": "fr-primary-2016-0070",
+   "election": 2017,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Résultats officiels",
+   "dates": {
+    "raw": "27 novembre 2016",
+    "start": "2016-11-27",
+    "end": "2016-11-27"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "François Fillon",
+     "party": null,
+     "percentage": 66.5
+    },
+    {
+     "name": "Alain Juppé",
+     "party": null,
+     "percentage": 33.5
+    }
+   ],
+   "sources": [
+    "https://resultats.primaire2016.org/#/total"
+   ],
+   "isResult": true,
+   "section": [
+    "Second tour",
+    "Fillon - Juppé"
+   ]
+  },
+  {
+   "id": "fr-primary-2016-0071",
+   "election": 2017,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Odoxa",
+   "dates": {
+    "raw": "16 et 17 avril 2015",
+    "start": "2015-04-16",
+    "end": "2015-04-17"
+   },
+   "sampleSize": 1003,
+   "candidates": [
+    {
+     "name": "Nicolas Sarkozy",
+     "party": null,
+     "percentage": 51
+    },
+    {
+     "name": "Alain Juppé",
+     "party": null,
+     "percentage": 49
+    }
+   ],
+   "sources": [
+    "http://www.odoxa.fr/barometre-politique-avril-2015/"
+   ],
+   "isResult": false,
+   "section": [
+    "Second tour",
+    "Hypothèses abandonnées après résultats du premier tour",
+    "Sarkozy - Juppé"
+   ],
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "primary election"
+  },
+  {
+   "id": "fr-primary-2016-0072",
+   "election": 2017,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Odoxa",
+   "dates": {
+    "raw": "21 et 22 mai 2015",
+    "start": "2015-05-21",
+    "end": "2015-05-22"
+   },
+   "sampleSize": 911,
+   "candidates": [
+    {
+     "name": "Nicolas Sarkozy",
+     "party": null,
+     "percentage": 45
+    },
+    {
+     "name": "Alain Juppé",
+     "party": null,
+     "percentage": 55
+    }
+   ],
+   "sources": [
+    "http://www.odoxa.fr/wp-content/uploads/2015/05/Odoxa-pour-le-Parisien-Aujourdhui-en-France-2017-lhypoth%C3%A8se-Jupp%C3%A9.pdf"
+   ],
+   "isResult": false,
+   "section": [
+    "Second tour",
+    "Hypothèses abandonnées après résultats du premier tour",
+    "Sarkozy - Juppé"
+   ],
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "primary election"
+  },
+  {
+   "id": "fr-primary-2016-0073",
+   "election": 2017,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "BVA",
+   "dates": {
+    "raw": "6 au 15 octobre 2015",
+    "start": "2015-10-06",
+    "end": "2015-10-15"
+   },
+   "sampleSize": 11244,
+   "candidates": [
+    {
+     "name": "Nicolas Sarkozy",
+     "party": null,
+     "percentage": 52
+    },
+    {
+     "name": "Alain Juppé",
+     "party": null,
+     "percentage": 48
+    }
+   ],
+   "sources": [
+    "http://www.lamontagne.fr/france-monde/actualites/2015/11/02/sondage-bva-sarkozy-vire-en-tete-des-primaires-grace-aux-sympathisants-lr_11646319.html"
+   ],
+   "isResult": false,
+   "section": [
+    "Second tour",
+    "Hypothèses abandonnées après résultats du premier tour",
+    "Sarkozy - Juppé"
+   ],
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "primary election"
+  },
+  {
+   "id": "fr-primary-2016-0074",
+   "election": 2017,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Ifop",
+   "dates": {
+    "raw": "11 au 22 janvier 2016",
+    "start": "2016-01-11",
+    "end": "2016-01-22"
+   },
+   "sampleSize": 4974,
+   "candidates": [
+    {
+     "name": "Nicolas Sarkozy",
+     "party": null,
+     "percentage": 38
+    },
+    {
+     "name": "Alain Juppé",
+     "party": null,
+     "percentage": 62
+    }
+   ],
+   "sampleSizeRaw": "[4974] / (450)",
+   "certainToVote": 9,
+   "sources": [
+    "http://ifop.fr/media/poll/3283-1-study_file.pdf"
+   ],
+   "isResult": false,
+   "section": [
+    "Second tour",
+    "Hypothèses abandonnées après résultats du premier tour",
+    "Sarkozy - Juppé"
+   ],
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "primary election"
+  },
+  {
+   "id": "fr-primary-2016-0075",
+   "election": 2017,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Ifop",
+   "dates": {
+    "raw": "1er au 12 février 2016",
+    "start": "2016-02-01",
+    "end": "2016-02-12"
+   },
+   "sampleSize": 4967,
+   "candidates": [
+    {
+     "name": "Nicolas Sarkozy",
+     "party": null,
+     "percentage": 41
+    },
+    {
+     "name": "Alain Juppé",
+     "party": null,
+     "percentage": 59
+    }
+   ],
+   "sampleSizeRaw": "[4967] / (500)",
+   "certainToVote": 10,
+   "sources": [
+    "http://www.parismatch.com/Actu/Politique/Sarkozy-reduit-l-ecart-avec-Juppe-914703"
+   ],
+   "isResult": false,
+   "section": [
+    "Second tour",
+    "Hypothèses abandonnées après résultats du premier tour",
+    "Sarkozy - Juppé"
+   ],
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "primary election"
+  },
+  {
+   "id": "fr-primary-2016-0076",
+   "election": 2017,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Odoxa",
+   "dates": {
+    "raw": "18 février au 10 mars 2016",
+    "start": "2016-02-18",
+    "end": "2016-03-10"
+   },
+   "sampleSize": 4036,
+   "candidates": [
+    {
+     "name": "Nicolas Sarkozy",
+     "party": null,
+     "percentage": 34
+    },
+    {
+     "name": "Alain Juppé",
+     "party": null,
+     "percentage": 66
+    }
+   ],
+   "sources": [
+    "http://www.odoxa.fr/primaire-de-droite-a-juppe-plus-que-jamais-favori-n-sarkozy-en-baisse-voit-b-le-maire-se-rapprocher-dangereusement/"
+   ],
+   "isResult": false,
+   "section": [
+    "Second tour",
+    "Hypothèses abandonnées après résultats du premier tour",
+    "Sarkozy - Juppé"
+   ],
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "primary election"
+  },
+  {
+   "id": "fr-primary-2016-0077",
+   "election": 2017,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Elabe",
+   "dates": {
+    "raw": "16 février au 16 mars 2016",
+    "start": "2016-02-16",
+    "end": "2016-03-16"
+   },
+   "sampleSize": 5001,
+   "candidates": [
+    {
+     "name": "Nicolas Sarkozy",
+     "party": null,
+     "percentage": 36
+    },
+    {
+     "name": "Alain Juppé",
+     "party": null,
+     "percentage": 64
+    }
+   ],
+   "sources": [
+    "http://elabe.fr/les-intentions-de-vote-a-la-primaire-de-la-droite-et-du-centre-sondage-pour-bfmtv-et-lopinion/"
+   ],
+   "isResult": false,
+   "section": [
+    "Second tour",
+    "Hypothèses abandonnées après résultats du premier tour",
+    "Sarkozy - Juppé"
+   ],
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "primary election"
+  },
+  {
+   "id": "fr-primary-2016-0078",
+   "election": 2017,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Ifop",
+   "dates": {
+    "raw": "23 février au 18 mars 2016",
+    "start": "2016-02-23",
+    "end": "2016-03-18"
+   },
+   "sampleSize": 8090,
+   "candidates": [
+    {
+     "name": "Nicolas Sarkozy",
+     "party": null,
+     "percentage": 38
+    },
+    {
+     "name": "Alain Juppé",
+     "party": null,
+     "percentage": 62
+    }
+   ],
+   "sampleSizeRaw": "[8090] / 768",
+   "certainToVote": 9,
+   "sources": [
+    "http://www.ifop.com/media/poll/3336-1-study_file.pdf"
+   ],
+   "isResult": false,
+   "section": [
+    "Second tour",
+    "Hypothèses abandonnées après résultats du premier tour",
+    "Sarkozy - Juppé"
+   ],
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "primary election"
+  },
+  {
+   "id": "fr-primary-2016-0079",
+   "election": 2017,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Ifop",
+   "dates": {
+    "raw": "29 mars au 14 avril 2016",
+    "start": "2016-03-29",
+    "end": "2016-04-14"
+   },
+   "sampleSize": 5775,
+   "candidates": [
+    {
+     "name": "Nicolas Sarkozy",
+     "party": null,
+     "percentage": 39
+    },
+    {
+     "name": "Alain Juppé",
+     "party": null,
+     "percentage": 61
+    }
+   ],
+   "sampleSizeRaw": "[5775] / 548",
+   "certainToVote": 9,
+   "sources": [
+    "https://www.valeursactuelles.com/sites/default/files/2015/113862_-_rapport_primaire_lr.pdf"
+   ],
+   "isResult": false,
+   "section": [
+    "Second tour",
+    "Hypothèses abandonnées après résultats du premier tour",
+    "Sarkozy - Juppé"
+   ],
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "primary election"
+  },
+  {
+   "id": "fr-primary-2016-0080",
+   "election": 2017,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Odoxa",
+   "dates": {
+    "raw": "17 mars au 29 avril 2016",
+    "start": "2016-03-17",
+    "end": "2016-04-29"
+   },
+   "sampleSize": 7088,
+   "candidates": [
+    {
+     "name": "Nicolas Sarkozy",
+     "party": null,
+     "percentage": 37
+    },
+    {
+     "name": "Alain Juppé",
+     "party": null,
+     "percentage": 63
+    }
+   ],
+   "sources": [
+    "http://www.odoxa.fr/primaire-de-droite-juppe-domine-toujours-largement-au-1er-tour-et-ecraserait-tous-ses-concurrents-au-2nd-tour/"
+   ],
+   "isResult": false,
+   "section": [
+    "Second tour",
+    "Hypothèses abandonnées après résultats du premier tour",
+    "Sarkozy - Juppé"
+   ],
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "primary election"
+  },
+  {
+   "id": "fr-primary-2016-0081",
+   "election": 2017,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Ifop",
+   "dates": {
+    "raw": "28 avril au 20 mai 2016",
+    "start": "2016-04-28",
+    "end": "2016-05-20"
+   },
+   "sampleSize": 8604,
+   "candidates": [
+    {
+     "name": "Nicolas Sarkozy",
+     "party": null,
+     "percentage": 41
+    },
+    {
+     "name": "Alain Juppé",
+     "party": null,
+     "percentage": 59
+    }
+   ],
+   "sampleSizeRaw": "[8604] / 808",
+   "certainToVote": 9,
+   "sources": [
+    "http://www.ifop.com/media/poll/3399-1-study_file.pdf"
+   ],
+   "isResult": false,
+   "section": [
+    "Second tour",
+    "Hypothèses abandonnées après résultats du premier tour",
+    "Sarkozy - Juppé"
+   ],
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "primary election"
+  },
+  {
+   "id": "fr-primary-2016-0082",
+   "election": 2017,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "OpinionWay",
+   "dates": {
+    "raw": "19 au 23 mai 2016",
+    "start": "2016-05-19",
+    "end": "2016-05-23"
+   },
+   "sampleSize": 808,
+   "candidates": [
+    {
+     "name": "Nicolas Sarkozy",
+     "party": null,
+     "percentage": 37
+    },
+    {
+     "name": "Alain Juppé",
+     "party": null,
+     "percentage": 63
+    }
+   ],
+   "sources": [
+    "http://www.opinion-way.com/pdf/opinionway_pour_marianne_-_les_intentions_de_vote_aux_primaires_les_republicains_-_mai_2016_2_.pdf"
+   ],
+   "isResult": false,
+   "section": [
+    "Second tour",
+    "Hypothèses abandonnées après résultats du premier tour",
+    "Sarkozy - Juppé"
+   ],
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "primary election"
+  },
+  {
+   "id": "fr-primary-2016-0083",
+   "election": 2017,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Odoxa",
+   "dates": {
+    "raw": "3 au 24 juin 2016",
+    "start": "2016-06-03",
+    "end": "2016-06-24"
+   },
+   "sampleSize": 4068,
+   "candidates": [
+    {
+     "name": "Nicolas Sarkozy",
+     "party": null,
+     "percentage": 38
+    },
+    {
+     "name": "Alain Juppé",
+     "party": null,
+     "percentage": 62
+    }
+   ],
+   "sources": [
+    "http://www.odoxa.fr/juppe-toujours-favori-de-la-primaire-recule-au-profit-de-sarkozy-et-passe-derriere-lui-au-1er-tour-aupres-des-sympathisants-de-droite/"
+   ],
+   "isResult": false,
+   "section": [
+    "Second tour",
+    "Hypothèses abandonnées après résultats du premier tour",
+    "Sarkozy - Juppé"
+   ],
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "primary election"
+  },
+  {
+   "id": "fr-primary-2016-0084",
+   "election": 2017,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "TNS Sofres-OnePoint",
+   "dates": {
+    "raw": "24 au 29 juin 2016",
+    "start": "2016-06-24",
+    "end": "2016-06-29"
+   },
+   "sampleSize": 5011,
+   "candidates": [
+    {
+     "name": "Nicolas Sarkozy",
+     "party": null,
+     "percentage": 39
+    },
+    {
+     "name": "Alain Juppé",
+     "party": null,
+     "percentage": 61
+    }
+   ],
+   "sampleSizeRaw": "[5011] / 296",
+   "certainToVote": 6,
+   "sources": [
+    "http://www.tns-sofres.com/publications/barometre-primaire-de-la-droite-et-du-centre-juin-2016#"
+   ],
+   "isResult": false,
+   "section": [
+    "Second tour",
+    "Hypothèses abandonnées après résultats du premier tour",
+    "Sarkozy - Juppé"
+   ],
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "primary election"
+  },
+  {
+   "id": "fr-primary-2016-0085",
+   "election": 2017,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "TNS Sofres-OnePoint",
+   "dates": {
+    "raw": "22 au 25 août 2016",
+    "start": "2016-08-22",
+    "end": "2016-08-25"
+   },
+   "sampleSize": 5006,
+   "candidates": [
+    {
+     "name": "Nicolas Sarkozy",
+     "party": null,
+     "percentage": 45
+    },
+    {
+     "name": "Alain Juppé",
+     "party": null,
+     "percentage": 55
+    }
+   ],
+   "sampleSizeRaw": "[5006] / 332",
+   "certainToVote": 7,
+   "sources": [
+    "http://www.tns-sofres.com/publications/barometre-primaire-de-la-droite-et-du-centre-aout-2016#"
+   ],
+   "isResult": false,
+   "section": [
+    "Second tour",
+    "Hypothèses abandonnées après résultats du premier tour",
+    "Sarkozy - Juppé"
+   ],
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "primary election"
+  },
+  {
+   "id": "fr-primary-2016-0086",
+   "election": 2017,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Odoxa",
+   "dates": {
+    "raw": "1er au 22 juillet et 25-26 août 2016",
+    "start": "2016-07-01",
+    "end": "2016-08-26"
+   },
+   "sampleSize": 5053,
+   "candidates": [
+    {
+     "name": "Nicolas Sarkozy",
+     "party": null,
+     "percentage": 37
+    },
+    {
+     "name": "Alain Juppé",
+     "party": null,
+     "percentage": 63
+    }
+   ],
+   "sampleSizeRaw": "[5053] / 671",
+   "certainToVote": 13,
+   "sources": [
+    "http://www.odoxa.fr/le-blast-mediatique-de-nicolas-sarkozy-fait-pschitt-dans-lopinion/"
+   ],
+   "isResult": false,
+   "section": [
+    "Second tour",
+    "Hypothèses abandonnées après résultats du premier tour",
+    "Sarkozy - Juppé"
+   ],
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "primary election"
+  },
+  {
+   "id": "fr-primary-2016-0087",
+   "election": 2017,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Ifop",
+   "dates": {
+    "raw": "22 août au 5 septembre 2016",
+    "start": "2016-08-22",
+    "end": "2016-09-05"
+   },
+   "sampleSize": 7630,
+   "candidates": [
+    {
+     "name": "Nicolas Sarkozy",
+     "party": null,
+     "percentage": 46
+    },
+    {
+     "name": "Alain Juppé",
+     "party": null,
+     "percentage": 54
+    }
+   ],
+   "sampleSizeRaw": "[7630] / 620",
+   "certainToVote": 8,
+   "sources": [
+    "http://www.ifop.com/media/poll/3469-1-study_file.pdf"
+   ],
+   "isResult": false,
+   "section": [
+    "Second tour",
+    "Hypothèses abandonnées après résultats du premier tour",
+    "Sarkozy - Juppé"
+   ],
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "primary election"
+  },
+  {
+   "id": "fr-primary-2016-0088",
+   "election": 2017,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Harris Interactive",
+   "dates": {
+    "raw": "12 au 14 septembre 2016",
+    "start": "2016-09-12",
+    "end": "2016-09-14"
+   },
+   "sampleSize": 6266,
+   "candidates": [
+    {
+     "name": "Nicolas Sarkozy",
+     "party": null,
+     "percentage": 48
+    },
+    {
+     "name": "Alain Juppé",
+     "party": null,
+     "percentage": 52
+    }
+   ],
+   "sampleSizeRaw": "[6266] / 563",
+   "certainToVote": 9,
+   "sources": [
+    "http://harris-interactive.fr/wp-content/uploads/sites/6/2016/09/Rapport-Harris-Intentions-de-vote-%C3%A0-la-primaire-de-la-droite-et-du-centre-France-TV.pdf"
+   ],
+   "isResult": false,
+   "section": [
+    "Second tour",
+    "Hypothèses abandonnées après résultats du premier tour",
+    "Sarkozy - Juppé"
+   ],
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "primary election"
+  },
+  {
+   "id": "fr-primary-2016-0089",
+   "election": 2017,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Ipsos",
+   "dates": {
+    "raw": "9 au 18 septembre 2016",
+    "start": "2016-09-09",
+    "end": "2016-09-18"
+   },
+   "sampleSize": 18659,
+   "candidates": [
+    {
+     "name": "Nicolas Sarkozy",
+     "party": null,
+     "percentage": 44
+    },
+    {
+     "name": "Alain Juppé",
+     "party": null,
+     "percentage": 56
+    }
+   ],
+   "sampleSizeRaw": "[18659] / 1216",
+   "certainToVote": 6,
+   "sources": [
+    "http://www.ipsos.fr/sites/default/files/doc_associe/rapport_ipsos_cevipof_le_monde_-_eef2017_vague_6_septembre_2016.pdf"
+   ],
+   "isResult": false,
+   "section": [
+    "Second tour",
+    "Hypothèses abandonnées après résultats du premier tour",
+    "Sarkozy - Juppé"
+   ],
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "primary election"
+  },
+  {
+   "id": "fr-primary-2016-0090",
+   "election": 2017,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "BVA",
+   "dates": {
+    "raw": "13 au 20 septembre 2016",
+    "start": "2016-09-13",
+    "end": "2016-09-20"
+   },
+   "sampleSize": 9255,
+   "candidates": [
+    {
+     "name": "Nicolas Sarkozy",
+     "party": null,
+     "percentage": 44
+    },
+    {
+     "name": "Alain Juppé",
+     "party": null,
+     "percentage": 56
+    }
+   ],
+   "sampleSizeRaw": "[9255] / 798",
+   "certainToVote": 8,
+   "sources": [
+    "http://www.bva.fr/data/sondage/sondage_fiche/1904/fichier_vague_6_-_primaire_de_la_droite_et_du_centre_-_pop2017_-_septembre_20161fb25.pdf"
+   ],
+   "isResult": false,
+   "section": [
+    "Second tour",
+    "Hypothèses abandonnées après résultats du premier tour",
+    "Sarkozy - Juppé"
+   ],
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "primary election"
+  },
+  {
+   "id": "fr-primary-2016-0091",
+   "election": 2017,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Ifop",
+   "dates": {
+    "raw": "9 au 26 septembre 2016",
+    "start": "2016-09-09",
+    "end": "2016-09-26"
+   },
+   "sampleSize": 6595,
+   "candidates": [
+    {
+     "name": "Nicolas Sarkozy",
+     "party": null,
+     "percentage": 43
+    },
+    {
+     "name": "Alain Juppé",
+     "party": null,
+     "percentage": 57
+    }
+   ],
+   "sampleSizeRaw": "[6595] / 527",
+   "certainToVote": 8,
+   "sources": [
+    "http://www.ifop.com/media/poll/3503-1-study_file.pdf"
+   ],
+   "isResult": false,
+   "section": [
+    "Second tour",
+    "Hypothèses abandonnées après résultats du premier tour",
+    "Sarkozy - Juppé"
+   ],
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "primary election"
+  },
+  {
+   "id": "fr-primary-2016-0092",
+   "election": 2017,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Kantar TNS - Sofres",
+   "dates": {
+    "raw": "21 au 26 septembre 2016",
+    "start": "2016-09-21",
+    "end": "2016-09-26"
+   },
+   "sampleSize": 8031,
+   "candidates": [
+    {
+     "name": "Nicolas Sarkozy",
+     "party": null,
+     "percentage": 41
+    },
+    {
+     "name": "Alain Juppé",
+     "party": null,
+     "percentage": 59
+    }
+   ],
+   "sampleSizeRaw": "[8031] / 577",
+   "certainToVote": 7,
+   "sources": [
+    "http://www.lefigaro.fr/politique/2016/09/27/01002-20160927ARTFIG00284-primaire-a-droite-alain-juppe-creuse-l-ecart-avec-nicolas-sarkozy.php#"
+   ],
+   "isResult": false,
+   "section": [
+    "Second tour",
+    "Hypothèses abandonnées après résultats du premier tour",
+    "Sarkozy - Juppé"
+   ],
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "primary election"
+  },
+  {
+   "id": "fr-primary-2016-0093",
+   "election": 2017,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Harris Interactive",
+   "dates": {
+    "raw": "3 au 5 octobre 2016",
+    "start": "2016-10-03",
+    "end": "2016-10-05"
+   },
+   "sampleSize": 5863,
+   "candidates": [
+    {
+     "name": "Nicolas Sarkozy",
+     "party": null,
+     "percentage": 47
+    },
+    {
+     "name": "Alain Juppé",
+     "party": null,
+     "percentage": 53
+    }
+   ],
+   "sampleSizeRaw": "[5863] / 651",
+   "certainToVote": 12,
+   "sources": [
+    "http://harris-interactive.fr/wp-content/uploads/sites/6/2016/10/Rapport-Harris-Intentions-de-vote-%C3%A0-la-primaire-de-la-droite-et-du-centre-France-TV.pdf"
+   ],
+   "isResult": false,
+   "section": [
+    "Second tour",
+    "Hypothèses abandonnées après résultats du premier tour",
+    "Sarkozy - Juppé"
+   ],
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "primary election"
+  },
+  {
+   "id": "fr-primary-2016-0094",
+   "election": 2017,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Odoxa",
+   "dates": {
+    "raw": "1er septembre au 6 octobre 2016",
+    "start": "2016-09-01",
+    "end": "2016-10-06"
+   },
+   "sampleSize": 6089,
+   "candidates": [
+    {
+     "name": "Nicolas Sarkozy",
+     "party": null,
+     "percentage": 40.5
+    },
+    {
+     "name": "Alain Juppé",
+     "party": null,
+     "percentage": 59.5
+    }
+   ],
+   "sampleSizeRaw": "[6089] / 680",
+   "certainToVote": 13,
+   "sources": [
+    "http://www.odoxa.fr/primaire-sarkozy-est-le-plus-visible-mais-juppe-est-plus-que-jamais-le-favori/"
+   ],
+   "isResult": false,
+   "section": [
+    "Second tour",
+    "Hypothèses abandonnées après résultats du premier tour",
+    "Sarkozy - Juppé"
+   ],
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "primary election"
+  },
+  {
+   "id": "fr-primary-2016-0095",
+   "election": 2017,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Kantar TNS - Sofres",
+   "dates": {
+    "raw": "30 septembre au 7 octobre 2016",
+    "start": "2016-09-30",
+    "end": "2016-10-07"
+   },
+   "sampleSize": 8023,
+   "candidates": [
+    {
+     "name": "Nicolas Sarkozy",
+     "party": null,
+     "percentage": 38
+    },
+    {
+     "name": "Alain Juppé",
+     "party": null,
+     "percentage": 62
+    }
+   ],
+   "sampleSizeRaw": "[8023] / 611",
+   "certainToVote": 8,
+   "sources": [
+    "http://www.rtl.fr/actu/politique/primaire-les-republicains-sarkozy-degringole-juppe-large-vainqueur-selon-notre-sondage-7785182797"
+   ],
+   "isResult": false,
+   "section": [
+    "Second tour",
+    "Hypothèses abandonnées après résultats du premier tour",
+    "Sarkozy - Juppé"
+   ],
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "primary election"
+  },
+  {
+   "id": "fr-primary-2016-0096",
+   "election": 2017,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "OpinionWay",
+   "dates": {
+    "raw": "7 au 11 octobre 2016",
+    "start": "2016-10-07",
+    "end": "2016-10-11"
+   },
+   "sampleSize": 7154,
+   "candidates": [
+    {
+     "name": "Nicolas Sarkozy",
+     "party": null,
+     "percentage": 38
+    },
+    {
+     "name": "Alain Juppé",
+     "party": null,
+     "percentage": 62
+    }
+   ],
+   "sampleSizeRaw": "[7154] / 700",
+   "certainToVote": 10,
+   "sources": [
+    "http://www.opinion-way.com/pdf/opinionway_pour_atlantico_-_les_intentions_de_vote_a_la_primaire_les_republicains_-_octobre_2016.pdf"
+   ],
+   "isResult": false,
+   "section": [
+    "Second tour",
+    "Hypothèses abandonnées après résultats du premier tour",
+    "Sarkozy - Juppé"
+   ],
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "primary election"
+  },
+  {
+   "id": "fr-primary-2016-0097",
+   "election": 2017,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Ipsos",
+   "dates": {
+    "raw": "14 octobre 2016",
+    "start": "2016-10-14",
+    "end": "2016-10-14"
+   },
+   "sampleSize": 7450,
+   "candidates": [
+    {
+     "name": "Nicolas Sarkozy",
+     "party": null,
+     "percentage": 39
+    },
+    {
+     "name": "Alain Juppé",
+     "party": null,
+     "percentage": 61
+    }
+   ],
+   "sampleSizeRaw": "[7450] / 650",
+   "certainToVote": 8,
+   "sources": [
+    "http://www.ipsos.fr/sites/default/files/doc_associe/rapport_ipsos_cevipof_le_monde_-_eef2017_vague_6_septembre_2016.pdf"
+   ],
+   "isResult": false,
+   "section": [
+    "Second tour",
+    "Hypothèses abandonnées après résultats du premier tour",
+    "Sarkozy - Juppé"
+   ],
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "primary election"
+  },
+  {
+   "id": "fr-primary-2016-0098",
+   "election": 2017,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Ifop",
+   "dates": {
+    "raw": "30 septembre au 17 octobre 2016",
+    "start": "2016-09-30",
+    "end": "2016-10-17"
+   },
+   "sampleSize": 10802,
+   "candidates": [
+    {
+     "name": "Nicolas Sarkozy",
+     "party": null,
+     "percentage": 39
+    },
+    {
+     "name": "Alain Juppé",
+     "party": null,
+     "percentage": 61
+    }
+   ],
+   "sampleSizeRaw": "[10802] / 754",
+   "certainToVote": 7,
+   "sources": [
+    "http://www.ifop.com/media/poll/3526-1-study_file.pdf"
+   ],
+   "isResult": false,
+   "section": [
+    "Second tour",
+    "Hypothèses abandonnées après résultats du premier tour",
+    "Sarkozy - Juppé"
+   ],
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "primary election"
+  },
+  {
+   "id": "fr-primary-2016-0099",
+   "election": 2017,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Harris Interactive",
+   "dates": {
+    "raw": "17 au 19 octobre 2016",
+    "start": "2016-10-17",
+    "end": "2016-10-19"
+   },
+   "sampleSize": 6827,
+   "candidates": [
+    {
+     "name": "Nicolas Sarkozy",
+     "party": null,
+     "percentage": 46
+    },
+    {
+     "name": "Alain Juppé",
+     "party": null,
+     "percentage": 54
+    }
+   ],
+   "sampleSizeRaw": "[6827] / 746",
+   "certainToVote": 11,
+   "sources": [
+    "http://harris-interactive.fr/wp-content/uploads/sites/6/2016/10/Rapport-Harris-Intentions-et-motivations-de-vote-%c3%a0-la-primaire-de-la-droite-et-du-centre-France-TV.pdf"
+   ],
+   "isResult": false,
+   "section": [
+    "Second tour",
+    "Hypothèses abandonnées après résultats du premier tour",
+    "Sarkozy - Juppé"
+   ],
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "primary election"
+  },
+  {
+   "id": "fr-primary-2016-0100",
+   "election": 2017,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Ipsos",
+   "dates": {
+    "raw": "14 au 19 octobre 2016",
+    "start": "2016-10-14",
+    "end": "2016-10-19"
+   },
+   "sampleSize": 17047,
+   "candidates": [
+    {
+     "name": "Nicolas Sarkozy",
+     "party": null,
+     "percentage": 40
+    },
+    {
+     "name": "Alain Juppé",
+     "party": null,
+     "percentage": 60
+    }
+   ],
+   "sampleSizeRaw": "[17047] / 1217",
+   "certainToVote": 7,
+   "sources": [
+    "http://www.ipsos.fr/sites/default/files/doc_associe/rapport_cevipof_-_eef2017_vague_7_octobre_2016_ipsos_le_monde.pdf"
+   ],
+   "isResult": false,
+   "section": [
+    "Second tour",
+    "Hypothèses abandonnées après résultats du premier tour",
+    "Sarkozy - Juppé"
+   ],
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "primary election"
+  },
+  {
+   "id": "fr-primary-2016-0101",
+   "election": 2017,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Odoxa",
+   "dates": {
+    "raw": "10 au 20 octobre 2016",
+    "start": "2016-10-10",
+    "end": "2016-10-20"
+   },
+   "sampleSize": 4042,
+   "candidates": [
+    {
+     "name": "Nicolas Sarkozy",
+     "party": null,
+     "percentage": 35
+    },
+    {
+     "name": "Alain Juppé",
+     "party": null,
+     "percentage": 65
+    }
+   ],
+   "sampleSizeRaw": "[4042] / 621",
+   "certainToVote": 15.4,
+   "sources": [
+    "http://www.odoxa.fr/intention-de-vote-a-la-primaire-de-la-droite-et-du-centre/"
+   ],
+   "isResult": false,
+   "section": [
+    "Second tour",
+    "Hypothèses abandonnées après résultats du premier tour",
+    "Sarkozy - Juppé"
+   ],
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "primary election"
+  },
+  {
+   "id": "fr-primary-2016-0102",
+   "election": 2017,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Harris Interactive",
+   "dates": {
+    "raw": "24 au 26 octobre 2016",
+    "start": "2016-10-24",
+    "end": "2016-10-26"
+   },
+   "sampleSize": 7049,
+   "candidates": [
+    {
+     "name": "Nicolas Sarkozy",
+     "party": null,
+     "percentage": 42
+    },
+    {
+     "name": "Alain Juppé",
+     "party": null,
+     "percentage": 58
+    }
+   ],
+   "sampleSizeRaw": "[7049] / 874",
+   "certainToVote": 13,
+   "sources": [
+    "http://harris-interactive.fr/wp-content/uploads/sites/6/2016/10/Rapport-Harris-Intentions-de-vote-%C3%A0-la-primaire-de-la-droite-et-du-centre-France-TV1.pdf"
+   ],
+   "isResult": false,
+   "section": [
+    "Second tour",
+    "Hypothèses abandonnées après résultats du premier tour",
+    "Sarkozy - Juppé"
+   ],
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "primary election"
+  },
+  {
+   "id": "fr-primary-2016-0103",
+   "election": 2017,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Ifop",
+   "dates": {
+    "raw": "18 au 31 octobre 2016",
+    "start": "2016-10-18",
+    "end": "2016-10-31"
+   },
+   "sampleSize": 8860,
+   "candidates": [
+    {
+     "name": "Nicolas Sarkozy",
+     "party": null,
+     "percentage": 43
+    },
+    {
+     "name": "Alain Juppé",
+     "party": null,
+     "percentage": 57
+    }
+   ],
+   "sampleSizeRaw": "[8860] / 709",
+   "certainToVote": 8,
+   "sources": [
+    "http://www.ifop.com/media/poll/3541-1-study_file.pdf"
+   ],
+   "isResult": false,
+   "section": [
+    "Second tour",
+    "Hypothèses abandonnées après résultats du premier tour",
+    "Sarkozy - Juppé"
+   ],
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "primary election"
+  },
+  {
+   "id": "fr-primary-2016-0104",
+   "election": 2017,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Elabe",
+   "dates": {
+    "raw": "18 octobre au 2 novembre 2016",
+    "start": "2016-10-18",
+    "end": "2016-11-02"
+   },
+   "sampleSize": 7251,
+   "candidates": [
+    {
+     "name": "Nicolas Sarkozy",
+     "party": null,
+     "percentage": 39
+    },
+    {
+     "name": "Alain Juppé",
+     "party": null,
+     "percentage": 61
+    }
+   ],
+   "sampleSizeRaw": "[7251] / 645",
+   "certainToVote": 8,
+   "sources": [
+    "http://elabe.fr/wp-content/uploads/2016/11/02112016_bfmtv_lopinion_les-intentions-de-vote-a-la-primaire-de-la-droite-et-du-centre.pdf"
+   ],
+   "isResult": false,
+   "section": [
+    "Second tour",
+    "Hypothèses abandonnées après résultats du premier tour",
+    "Sarkozy - Juppé"
+   ],
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "primary election"
+  },
+  {
+   "id": "fr-primary-2016-0105",
+   "election": 2017,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Harris Interactive",
+   "dates": {
+    "raw": "7 au 9 novembre 2016",
+    "start": "2016-11-07",
+    "end": "2016-11-09"
+   },
+   "sampleSize": 8011,
+   "candidates": [
+    {
+     "name": "Nicolas Sarkozy",
+     "party": null,
+     "percentage": 42
+    },
+    {
+     "name": "Alain Juppé",
+     "party": null,
+     "percentage": 58
+    }
+   ],
+   "sampleSizeRaw": "[8011] / 975",
+   "certainToVote": 13,
+   "sources": [
+    "http://harris-interactive.fr/wp-content/uploads/sites/6/2016/11/Rapport-Harris-Intentions-de-vote-%c3%a0-la-primaire-de-la-droite-et-du-centre-France-TV.pdf"
+   ],
+   "isResult": false,
+   "section": [
+    "Second tour",
+    "Hypothèses abandonnées après résultats du premier tour",
+    "Sarkozy - Juppé"
+   ],
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "primary election"
+  },
+  {
+   "id": "fr-primary-2016-0106",
+   "election": 2017,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Kantar TNS - Sofres",
+   "dates": {
+    "raw": "7 au 10 novembre 2016",
+    "start": "2016-11-07",
+    "end": "2016-11-10"
+   },
+   "sampleSize": 8019,
+   "candidates": [
+    {
+     "name": "Nicolas Sarkozy",
+     "party": null,
+     "percentage": 41
+    },
+    {
+     "name": "Alain Juppé",
+     "party": null,
+     "percentage": 59
+    }
+   ],
+   "sampleSizeRaw": "[8019] / 714",
+   "certainToVote": 8.9,
+   "sources": [],
+   "isResult": false,
+   "section": [
+    "Second tour",
+    "Hypothèses abandonnées après résultats du premier tour",
+    "Sarkozy - Juppé"
+   ],
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "primary election"
+  },
+  {
+   "id": "fr-primary-2016-0107",
+   "election": 2017,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Odoxa",
+   "dates": {
+    "raw": "9 au 11 novembre 2016",
+    "start": "2016-11-09",
+    "end": "2016-11-11"
+   },
+   "sampleSize": 2838,
+   "candidates": [
+    {
+     "name": "Nicolas Sarkozy",
+     "party": null,
+     "percentage": 42
+    },
+    {
+     "name": "Alain Juppé",
+     "party": null,
+     "percentage": 58
+    }
+   ],
+   "sampleSizeRaw": "[2838] / 554",
+   "certainToVote": 19.5,
+   "sources": [
+    "http://www.odoxa.fr/intention-de-vote-a-la-primaire-de-la-droite-et-du-centre/"
+   ],
+   "isResult": false,
+   "section": [
+    "Second tour",
+    "Hypothèses abandonnées après résultats du premier tour",
+    "Sarkozy - Juppé"
+   ],
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "primary election"
+  },
+  {
+   "id": "fr-primary-2016-0108",
+   "election": 2017,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "BVA",
+   "dates": {
+    "raw": "3 au 13 novembre 2016",
+    "start": "2016-11-03",
+    "end": "2016-11-13"
+   },
+   "sampleSize": 10002,
+   "candidates": [
+    {
+     "name": "Nicolas Sarkozy",
+     "party": null,
+     "percentage": 41
+    },
+    {
+     "name": "Alain Juppé",
+     "party": null,
+     "percentage": 59
+    }
+   ],
+   "sampleSizeRaw": "[10002] / 878",
+   "certainToVote": 9,
+   "sources": [
+    "http://www.bva.fr/data/sondage/sondage_fiche/1922/fichier_vague_2_-_primaire_de_la_droite_et_du_centre_-_pop2017_-_novembre_20168fc02.pdf"
+   ],
+   "isResult": false,
+   "section": [
+    "Second tour",
+    "Hypothèses abandonnées après résultats du premier tour",
+    "Sarkozy - Juppé"
+   ],
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "primary election"
+  },
+  {
+   "id": "fr-primary-2016-0109",
+   "election": 2017,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Ifop",
+   "dates": {
+    "raw": "31 octobre au 14 novembre 2016",
+    "start": "2016-10-31",
+    "end": "2016-11-14"
+   },
+   "sampleSize": 7229,
+   "candidates": [
+    {
+     "name": "Nicolas Sarkozy",
+     "party": null,
+     "percentage": 41
+    },
+    {
+     "name": "Alain Juppé",
+     "party": null,
+     "percentage": 59
+    }
+   ],
+   "sampleSizeRaw": "[7229] / 647",
+   "certainToVote": 9,
+   "sources": [
+    "http://www.ifop.com/media/poll/3554-1-study_file.pdf"
+   ],
+   "isResult": false,
+   "section": [
+    "Second tour",
+    "Hypothèses abandonnées après résultats du premier tour",
+    "Sarkozy - Juppé"
+   ],
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "primary election"
+  },
+  {
+   "id": "fr-primary-2016-0110",
+   "election": 2017,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "OpinionWay",
+   "dates": {
+    "raw": "13 au 15 novembre 2016",
+    "start": "2016-11-13",
+    "end": "2016-11-15"
+   },
+   "sampleSize": 10760,
+   "candidates": [
+    {
+     "name": "Nicolas Sarkozy",
+     "party": null,
+     "percentage": 43
+    },
+    {
+     "name": "Alain Juppé",
+     "party": null,
+     "percentage": 57
+    }
+   ],
+   "sampleSizeRaw": "[10760] / 828",
+   "certainToVote": 5.8,
+   "sources": [
+    "http://www.atlantico.fr/decryptage/sondage-exclusif-francois-fillon-rattrape-nicolas-sarkozy-pour-1er-tour-primaire-et-battrait-largement-alain-juppe-au-second-2880518.html"
+   ],
+   "isResult": false,
+   "section": [
+    "Second tour",
+    "Hypothèses abandonnées après résultats du premier tour",
+    "Sarkozy - Juppé"
+   ],
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "primary election"
+  },
+  {
+   "id": "fr-primary-2016-0111",
+   "election": 2017,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Ifop",
+   "dates": {
+    "raw": "10 au 17 novembre 2016",
+    "start": "2016-11-10",
+    "end": "2016-11-17"
+   },
+   "sampleSize": 8697,
+   "candidates": [
+    {
+     "name": "Nicolas Sarkozy",
+     "party": null,
+     "percentage": 43
+    },
+    {
+     "name": "Alain Juppé",
+     "party": null,
+     "percentage": 57
+    }
+   ],
+   "sampleSizeRaw": "[8697] / 744",
+   "certainToVote": 8,
+   "sources": [
+    "http://www.ifop.com/media/poll/3560-1-study_file.pdf"
+   ],
+   "isResult": false,
+   "section": [
+    "Second tour",
+    "Hypothèses abandonnées après résultats du premier tour",
+    "Sarkozy - Juppé"
+   ],
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "primary election"
+  },
+  {
+   "id": "fr-primary-2016-0112",
+   "election": 2017,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Odoxa",
+   "dates": {
+    "raw": "17 mars au 29 avril 2016",
+    "start": "2016-03-17",
+    "end": "2016-04-29"
+   },
+   "sampleSize": 7088,
+   "candidates": [
+    {
+     "name": "Bruno Le Maire",
+     "party": null,
+     "percentage": 34
+    },
+    {
+     "name": "Alain Juppé",
+     "party": null,
+     "percentage": 66
+    }
+   ],
+   "sources": [
+    "http://www.odoxa.fr/primaire-de-droite-juppe-domine-toujours-largement-au-1er-tour-et-ecraserait-tous-ses-concurrents-au-2nd-tour//"
+   ],
+   "isResult": false,
+   "section": [
+    "Second tour",
+    "Hypothèses abandonnées après résultats du premier tour",
+    "Juppé - Le Maire"
+   ],
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "primary election"
+  },
+  {
+   "id": "fr-primary-2016-0113",
+   "election": 2017,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "OpinionWay",
+   "dates": {
+    "raw": "19 au 23 mai 2016",
+    "start": "2016-05-19",
+    "end": "2016-05-23"
+   },
+   "sampleSize": 808,
+   "candidates": [
+    {
+     "name": "Bruno Le Maire",
+     "party": null,
+     "percentage": 33
+    },
+    {
+     "name": "Alain Juppé",
+     "party": null,
+     "percentage": 67
+    }
+   ],
+   "sources": [
+    "http://www.opinion-way.com/pdf/opinionway_pour_marianne_-_les_intentions_de_vote_aux_primaires_les_republicains_-_mai_2016_2_.pdf"
+   ],
+   "isResult": false,
+   "section": [
+    "Second tour",
+    "Hypothèses abandonnées après résultats du premier tour",
+    "Juppé - Le Maire"
+   ],
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "primary election"
+  },
+  {
+   "id": "fr-primary-2016-0114",
+   "election": 2017,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Odoxa",
+   "dates": {
+    "raw": "3 au 24 juin 2016",
+    "start": "2016-06-03",
+    "end": "2016-06-24"
+   },
+   "sampleSize": 4068,
+   "candidates": [
+    {
+     "name": "Bruno Le Maire",
+     "party": null,
+     "percentage": 35
+    },
+    {
+     "name": "Alain Juppé",
+     "party": null,
+     "percentage": 65
+    }
+   ],
+   "sources": [
+    "http://www.odoxa.fr/juppe-toujours-favori-de-la-primaire-recule-au-profit-de-sarkozy-et-passe-derriere-lui-au-1er-tour-aupres-des-sympathisants-de-droite/"
+   ],
+   "isResult": false,
+   "section": [
+    "Second tour",
+    "Hypothèses abandonnées après résultats du premier tour",
+    "Juppé - Le Maire"
+   ],
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "primary election"
+  },
+  {
+   "id": "fr-primary-2016-0115",
+   "election": 2017,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "OpinionWay",
+   "dates": {
+    "raw": "19 au 23 mai 2016",
+    "start": "2016-05-19",
+    "end": "2016-05-23"
+   },
+   "sampleSize": 808,
+   "candidates": [
+    {
+     "name": "Nicolas Sarkozy",
+     "party": null,
+     "percentage": 46
+    },
+    {
+     "name": "Bruno Le Maire",
+     "party": null,
+     "percentage": 54
+    }
+   ],
+   "sources": [
+    "http://www.opinion-way.com/pdf/opinionway_pour_marianne_-_les_intentions_de_vote_aux_primaires_les_republicains_-_mai_2016_2_.pdf"
+   ],
+   "isResult": false,
+   "section": [
+    "Second tour",
+    "Hypothèses abandonnées après résultats du premier tour",
+    "Sarkozy - Le Maire"
+   ],
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "primary election"
+  },
+  {
+   "id": "fr-primary-2016-0116",
+   "election": 2017,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "OpinionWay",
+   "dates": {
+    "raw": "19 au 23 mai 2016",
+    "start": "2016-05-19",
+    "end": "2016-05-23"
+   },
+   "sampleSize": 808,
+   "candidates": [
+    {
+     "name": "Nicolas Sarkozy",
+     "party": null,
+     "percentage": 47
+    },
+    {
+     "name": "François Fillon",
+     "party": null,
+     "percentage": 53
+    }
+   ],
+   "sources": [
+    "http://www.opinion-way.com/pdf/opinionway_pour_marianne_-_les_intentions_de_vote_aux_primaires_les_republicains_-_mai_2016_2_.pdf"
+   ],
+   "isResult": false,
+   "section": [
+    "Second tour",
+    "Hypothèses abandonnées après résultats du premier tour",
+    "Sarkozy - Fillon"
+   ],
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "primary election"
+  },
+  {
+   "id": "fr-primary-2016-0117",
+   "election": 2017,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "OpinionWay",
+   "dates": {
+    "raw": "13 au 15 novembre 2016",
+    "start": "2016-11-13",
+    "end": "2016-11-15"
+   },
+   "sampleSize": 10760,
+   "candidates": [
+    {
+     "name": "Nicolas Sarkozy",
+     "party": null,
+     "percentage": 37
+    },
+    {
+     "name": "François Fillon",
+     "party": null,
+     "percentage": 63
+    }
+   ],
+   "sampleSizeRaw": "[10760] / 828",
+   "certainToVote": 5.8,
+   "sources": [
+    "http://www.atlantico.fr/decryptage/sondage-exclusif-francois-fillon-rattrape-nicolas-sarkozy-pour-1er-tour-primaire-et-battrait-largement-alain-juppe-au-second-2880518.html"
+   ],
+   "isResult": false,
+   "section": [
+    "Second tour",
+    "Hypothèses abandonnées après résultats du premier tour",
+    "Sarkozy - Fillon"
+   ],
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "primary election"
+  },
+  {
+   "id": "fr-primary-2016-0118",
+   "election": 2017,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Ifop",
+   "dates": {
+    "raw": "10 au 17 novembre 2016",
+    "start": "2016-11-10",
+    "end": "2016-11-17"
+   },
+   "sampleSize": 8697,
+   "candidates": [
+    {
+     "name": "Nicolas Sarkozy",
+     "party": null,
+     "percentage": 37
+    },
+    {
+     "name": "François Fillon",
+     "party": null,
+     "percentage": 63
+    }
+   ],
+   "sampleSizeRaw": "[8697] / 744",
+   "certainToVote": 8,
+   "sources": [
+    "http://www.ifop.com/media/poll/3560-1-study_file.pdf"
+   ],
+   "isResult": false,
+   "section": [
+    "Second tour",
+    "Hypothèses abandonnées après résultats du premier tour",
+    "Sarkozy - Fillon"
+   ],
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "primary election"
+  },
+  {
+   "id": "fr-primary-2016-0119",
+   "election": 2017,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "OpinionWay",
+   "dates": {
+    "raw": "19 au 23 mai 2016",
+    "start": "2016-05-19",
+    "end": "2016-05-23"
+   },
+   "sampleSize": 808,
+   "candidates": [
+    {
+     "name": "François Fillon",
+     "party": null,
+     "percentage": 50
+    },
+    {
+     "name": "Bruno Le Maire",
+     "party": null,
+     "percentage": 50
+    }
+   ],
+   "sources": [
+    "http://www.opinion-way.com/pdf/opinionway_pour_marianne_-_les_intentions_de_vote_aux_primaires_les_republicains_-_mai_2016_2_.pdf"
+   ],
+   "isResult": false,
+   "section": [
+    "Second tour",
+    "Hypothèses abandonnées après résultats du premier tour",
+    "Fillon - Le Maire"
+   ],
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "primary election"
+  }
+ ],
+ "events": [
+  {
+   "text": "Premier débat (13 octobre 2016)",
+   "section": [
+    "Premier tour",
+    "Campagne officielle"
+   ]
+  },
+  {
+   "text": "Deuxième débat (3 novembre 2016)",
+   "section": [
+    "Premier tour",
+    "Campagne officielle"
+   ]
+  },
+  {
+   "text": "Troisième débat (17 novembre 2016)",
+   "section": [
+    "Premier tour",
+    "Campagne officielle"
+   ]
+  },
+  {
+   "text": "Résultats du premier tour",
+   "section": [
+    "Premier tour",
+    "Campagne officielle"
+   ]
+  },
+  {
+   "text": "Début de la campagne officielle (21 septembre 2016)",
+   "section": [
+    "Second tour",
+    "Fillon - Juppé"
+   ]
+  },
+  {
+   "text": "Premier tour (20 novembre 2016)",
+   "section": [
+    "Second tour",
+    "Fillon - Juppé"
+   ]
+  },
+  {
+   "text": "Résultats (27 novembre 2016)",
+   "section": [
+    "Second tour",
+    "Fillon - Juppé"
+   ]
+  },
+  {
+   "text": "Début de la campagne officielle (21 septembre 2016)",
+   "section": [
+    "Second tour",
+    "Hypothèses abandonnées après résultats du premier tour",
+    "Sarkozy - Juppé"
+   ]
+  },
+  {
+   "text": "Hypothèse abandonnée (20 novembre 2016)",
+   "section": [
+    "Second tour",
+    "Hypothèses abandonnées après résultats du premier tour",
+    "Sarkozy - Juppé"
+   ]
+  },
+  {
+   "text": "Hypothèse abandonnée (20 novembre 2016)",
+   "section": [
+    "Second tour",
+    "Hypothèses abandonnées après résultats du premier tour",
+    "Juppé - Le Maire"
+   ]
+  },
+  {
+   "text": "Hypothèse abandonnée (20 novembre 2016)",
+   "section": [
+    "Second tour",
+    "Hypothèses abandonnées après résultats du premier tour",
+    "Sarkozy - Le Maire"
+   ]
+  },
+  {
+   "text": "Début de la campagne officielle (21 septembre 2016)",
+   "section": [
+    "Second tour",
+    "Hypothèses abandonnées après résultats du premier tour",
+    "Sarkozy - Fillon"
+   ]
+  },
+  {
+   "text": "Hypothèse abandonnée (20 novembre 2016)",
+   "section": [
+    "Second tour",
+    "Hypothèses abandonnées après résultats du premier tour",
+    "Sarkozy - Fillon"
+   ]
+  },
+  {
+   "text": "Hypothèse abandonnée (20 novembre 2016)",
+   "section": [
+    "Second tour",
+    "Hypothèses abandonnées après résultats du premier tour",
+    "Fillon - Le Maire"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,3403 @@
+{
+ "source": {
+  "name": "Ministère de l'Intérieur, data.gouv.fr",
+  "urls": [
+   "https://www.data.gouv.fr/datasets/5369937ba3a729239d2041dc"
+  ],
+  "license": "Licence Ouverte"
+ },
+ "rounds": [
+  {
+   "round": 1,
+   "date": "2002-04-21",
+   "territories": [
+    {
+     "code": "42",
+     "name": "ALSACE",
+     "registered": 1153375,
+     "abstentions": 301659,
+     "voters": 851716,
+     "blankAndNull": 30193,
+     "valid": 821523,
+     "candidates": [
+      {
+       "name": "Bruno Mégret",
+       "votes": 35661,
+       "percentageOfRegistered": 3.09,
+       "percentageOfValid": 4.34
+      },
+      {
+       "name": "Corinne Lepage",
+       "votes": 17815,
+       "percentageOfRegistered": 1.54,
+       "percentageOfValid": 2.17
+      },
+      {
+       "name": "Daniel Gluckstein",
+       "votes": 3738,
+       "percentageOfRegistered": 0.32,
+       "percentageOfValid": 0.46
+      },
+      {
+       "name": "François Bayrou",
+       "votes": 88529,
+       "percentageOfRegistered": 7.68,
+       "percentageOfValid": 10.78
+      },
+      {
+       "name": "Jacques Chirac",
+       "votes": 150818,
+       "percentageOfRegistered": 13.08,
+       "percentageOfValid": 18.36
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "votes": 192584,
+       "percentageOfRegistered": 16.7,
+       "percentageOfValid": 23.44
+      },
+      {
+       "name": "Christiane Taubira",
+       "votes": 14500,
+       "percentageOfRegistered": 1.26,
+       "percentageOfValid": 1.77
+      },
+      {
+       "name": "Jean Saint-Josse",
+       "votes": 8403,
+       "percentageOfRegistered": 0.73,
+       "percentageOfValid": 1.02
+      },
+      {
+       "name": "Noël Mamère",
+       "votes": 49411,
+       "percentageOfRegistered": 4.28,
+       "percentageOfValid": 6.01
+      },
+      {
+       "name": "Lionel Jospin",
+       "votes": 90494,
+       "percentageOfRegistered": 7.85,
+       "percentageOfValid": 11.02
+      },
+      {
+       "name": "Christine Boutin",
+       "votes": 13496,
+       "percentageOfRegistered": 1.17,
+       "percentageOfValid": 1.64
+      },
+      {
+       "name": "Robert Hue",
+       "votes": 8029,
+       "percentageOfRegistered": 0.7,
+       "percentageOfValid": 0.98
+      },
+      {
+       "name": "Jean-Pierre Chevènement",
+       "votes": 43169,
+       "percentageOfRegistered": 3.74,
+       "percentageOfValid": 5.25
+      },
+      {
+       "name": "Alain Madelin",
+       "votes": 36264,
+       "percentageOfRegistered": 3.14,
+       "percentageOfValid": 4.41
+      },
+      {
+       "name": "Arlette Laguiller",
+       "votes": 40169,
+       "percentageOfRegistered": 3.48,
+       "percentageOfValid": 4.89
+      },
+      {
+       "name": "Olivier Besancenot",
+       "votes": 28443,
+       "percentageOfRegistered": 2.47,
+       "percentageOfValid": 3.46
+      }
+     ]
+    },
+    {
+     "code": "72",
+     "name": "AQUITAINE",
+     "registered": 2109415,
+     "abstentions": 562669,
+     "voters": 1546746,
+     "blankAndNull": 55884,
+     "valid": 1490862,
+     "candidates": [
+      {
+       "name": "Bruno Mégret",
+       "votes": 23272,
+       "percentageOfRegistered": 1.1,
+       "percentageOfValid": 1.56
+      },
+      {
+       "name": "Corinne Lepage",
+       "votes": 23795,
+       "percentageOfRegistered": 1.13,
+       "percentageOfValid": 1.6
+      },
+      {
+       "name": "Daniel Gluckstein",
+       "votes": 6042,
+       "percentageOfRegistered": 0.29,
+       "percentageOfValid": 0.41
+      },
+      {
+       "name": "François Bayrou",
+       "votes": 117346,
+       "percentageOfRegistered": 5.56,
+       "percentageOfValid": 7.87
+      },
+      {
+       "name": "Jacques Chirac",
+       "votes": 285053,
+       "percentageOfRegistered": 13.51,
+       "percentageOfValid": 19.12
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "votes": 196129,
+       "percentageOfRegistered": 9.3,
+       "percentageOfValid": 13.16
+      },
+      {
+       "name": "Christiane Taubira",
+       "votes": 26525,
+       "percentageOfRegistered": 1.26,
+       "percentageOfValid": 1.78
+      },
+      {
+       "name": "Jean Saint-Josse",
+       "votes": 132151,
+       "percentageOfRegistered": 6.26,
+       "percentageOfValid": 8.86
+      },
+      {
+       "name": "Noël Mamère",
+       "votes": 81190,
+       "percentageOfRegistered": 3.85,
+       "percentageOfValid": 5.45
+      },
+      {
+       "name": "Lionel Jospin",
+       "votes": 270248,
+       "percentageOfRegistered": 12.81,
+       "percentageOfValid": 18.13
+      },
+      {
+       "name": "Christine Boutin",
+       "votes": 13506,
+       "percentageOfRegistered": 0.64,
+       "percentageOfValid": 0.91
+      },
+      {
+       "name": "Robert Hue",
+       "votes": 58342,
+       "percentageOfRegistered": 2.77,
+       "percentageOfValid": 3.91
+      },
+      {
+       "name": "Jean-Pierre Chevènement",
+       "votes": 64958,
+       "percentageOfRegistered": 3.08,
+       "percentageOfValid": 4.36
+      },
+      {
+       "name": "Alain Madelin",
+       "votes": 41747,
+       "percentageOfRegistered": 1.98,
+       "percentageOfValid": 2.8
+      },
+      {
+       "name": "Arlette Laguiller",
+       "votes": 81335,
+       "percentageOfRegistered": 3.86,
+       "percentageOfValid": 5.46
+      },
+      {
+       "name": "Olivier Besancenot",
+       "votes": 69223,
+       "percentageOfRegistered": 3.28,
+       "percentageOfValid": 4.64
+      }
+     ]
+    },
+    {
+     "code": "83",
+     "name": "AUVERGNE",
+     "registered": 971787,
+     "abstentions": 246148,
+     "voters": 725639,
+     "blankAndNull": 33314,
+     "valid": 692325,
+     "candidates": [
+      {
+       "name": "Bruno Mégret",
+       "votes": 13968,
+       "percentageOfRegistered": 1.44,
+       "percentageOfValid": 2.02
+      },
+      {
+       "name": "Corinne Lepage",
+       "votes": 11568,
+       "percentageOfRegistered": 1.19,
+       "percentageOfValid": 1.67
+      },
+      {
+       "name": "Daniel Gluckstein",
+       "votes": 3847,
+       "percentageOfRegistered": 0.4,
+       "percentageOfValid": 0.56
+      },
+      {
+       "name": "François Bayrou",
+       "votes": 48439,
+       "percentageOfRegistered": 4.98,
+       "percentageOfValid": 7
+      },
+      {
+       "name": "Jacques Chirac",
+       "votes": 147066,
+       "percentageOfRegistered": 15.13,
+       "percentageOfValid": 21.24
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "votes": 98713,
+       "percentageOfRegistered": 10.16,
+       "percentageOfValid": 14.26
+      },
+      {
+       "name": "Christiane Taubira",
+       "votes": 11882,
+       "percentageOfRegistered": 1.22,
+       "percentageOfValid": 1.72
+      },
+      {
+       "name": "Jean Saint-Josse",
+       "votes": 33559,
+       "percentageOfRegistered": 3.45,
+       "percentageOfValid": 4.85
+      },
+      {
+       "name": "Noël Mamère",
+       "votes": 30770,
+       "percentageOfRegistered": 3.17,
+       "percentageOfValid": 4.44
+      },
+      {
+       "name": "Lionel Jospin",
+       "votes": 108557,
+       "percentageOfRegistered": 11.17,
+       "percentageOfValid": 15.68
+      },
+      {
+       "name": "Christine Boutin",
+       "votes": 8465,
+       "percentageOfRegistered": 0.87,
+       "percentageOfValid": 1.22
+      },
+      {
+       "name": "Robert Hue",
+       "votes": 31097,
+       "percentageOfRegistered": 3.2,
+       "percentageOfValid": 4.49
+      },
+      {
+       "name": "Jean-Pierre Chevènement",
+       "votes": 38972,
+       "percentageOfRegistered": 4.01,
+       "percentageOfValid": 5.63
+      },
+      {
+       "name": "Alain Madelin",
+       "votes": 23120,
+       "percentageOfRegistered": 2.38,
+       "percentageOfValid": 3.34
+      },
+      {
+       "name": "Arlette Laguiller",
+       "votes": 46042,
+       "percentageOfRegistered": 4.74,
+       "percentageOfValid": 6.65
+      },
+      {
+       "name": "Olivier Besancenot",
+       "votes": 36260,
+       "percentageOfRegistered": 3.73,
+       "percentageOfValid": 5.24
+      }
+     ]
+    },
+    {
+     "code": "26",
+     "name": "BOURGOGNE",
+     "registered": 1135219,
+     "abstentions": 298314,
+     "voters": 836905,
+     "blankAndNull": 31547,
+     "valid": 805358,
+     "candidates": [
+      {
+       "name": "Bruno Mégret",
+       "votes": 22107,
+       "percentageOfRegistered": 1.95,
+       "percentageOfValid": 2.74
+      },
+      {
+       "name": "Corinne Lepage",
+       "votes": 14062,
+       "percentageOfRegistered": 1.24,
+       "percentageOfValid": 1.75
+      },
+      {
+       "name": "Daniel Gluckstein",
+       "votes": 4477,
+       "percentageOfRegistered": 0.39,
+       "percentageOfValid": 0.56
+      },
+      {
+       "name": "François Bayrou",
+       "votes": 52855,
+       "percentageOfRegistered": 4.66,
+       "percentageOfValid": 6.56
+      },
+      {
+       "name": "Jacques Chirac",
+       "votes": 153194,
+       "percentageOfRegistered": 13.49,
+       "percentageOfValid": 19.02
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "votes": 147046,
+       "percentageOfRegistered": 12.95,
+       "percentageOfValid": 18.26
+      },
+      {
+       "name": "Christiane Taubira",
+       "votes": 13837,
+       "percentageOfRegistered": 1.22,
+       "percentageOfValid": 1.72
+      },
+      {
+       "name": "Jean Saint-Josse",
+       "votes": 32476,
+       "percentageOfRegistered": 2.86,
+       "percentageOfValid": 4.03
+      },
+      {
+       "name": "Noël Mamère",
+       "votes": 35513,
+       "percentageOfRegistered": 3.13,
+       "percentageOfValid": 4.41
+      },
+      {
+       "name": "Lionel Jospin",
+       "votes": 130481,
+       "percentageOfRegistered": 11.49,
+       "percentageOfValid": 16.2
+      },
+      {
+       "name": "Christine Boutin",
+       "votes": 9392,
+       "percentageOfRegistered": 0.83,
+       "percentageOfValid": 1.17
+      },
+      {
+       "name": "Robert Hue",
+       "votes": 27094,
+       "percentageOfRegistered": 2.39,
+       "percentageOfValid": 3.36
+      },
+      {
+       "name": "Jean-Pierre Chevènement",
+       "votes": 46053,
+       "percentageOfRegistered": 4.06,
+       "percentageOfValid": 5.72
+      },
+      {
+       "name": "Alain Madelin",
+       "votes": 33138,
+       "percentageOfRegistered": 2.92,
+       "percentageOfValid": 4.11
+      },
+      {
+       "name": "Arlette Laguiller",
+       "votes": 47119,
+       "percentageOfRegistered": 4.15,
+       "percentageOfValid": 5.85
+      },
+      {
+       "name": "Olivier Besancenot",
+       "votes": 36514,
+       "percentageOfRegistered": 3.22,
+       "percentageOfValid": 4.53
+      }
+     ]
+    },
+    {
+     "code": "53",
+     "name": "BRETAGNE",
+     "registered": 2181719,
+     "abstentions": 543212,
+     "voters": 1638507,
+     "blankAndNull": 52762,
+     "valid": 1585745,
+     "candidates": [
+      {
+       "name": "Bruno Mégret",
+       "votes": 16913,
+       "percentageOfRegistered": 0.78,
+       "percentageOfValid": 1.07
+      },
+      {
+       "name": "Corinne Lepage",
+       "votes": 34702,
+       "percentageOfRegistered": 1.59,
+       "percentageOfValid": 2.19
+      },
+      {
+       "name": "Daniel Gluckstein",
+       "votes": 7500,
+       "percentageOfRegistered": 0.34,
+       "percentageOfValid": 0.47
+      },
+      {
+       "name": "François Bayrou",
+       "votes": 113920,
+       "percentageOfRegistered": 5.22,
+       "percentageOfValid": 7.18
+      },
+      {
+       "name": "Jacques Chirac",
+       "votes": 342538,
+       "percentageOfRegistered": 15.7,
+       "percentageOfValid": 21.6
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "votes": 187323,
+       "percentageOfRegistered": 8.59,
+       "percentageOfValid": 11.81
+      },
+      {
+       "name": "Christiane Taubira",
+       "votes": 35246,
+       "percentageOfRegistered": 1.62,
+       "percentageOfValid": 2.22
+      },
+      {
+       "name": "Jean Saint-Josse",
+       "votes": 58386,
+       "percentageOfRegistered": 2.68,
+       "percentageOfValid": 3.68
+      },
+      {
+       "name": "Noël Mamère",
+       "votes": 102128,
+       "percentageOfRegistered": 4.68,
+       "percentageOfValid": 6.44
+      },
+      {
+       "name": "Lionel Jospin",
+       "votes": 286515,
+       "percentageOfRegistered": 13.13,
+       "percentageOfValid": 18.07
+      },
+      {
+       "name": "Christine Boutin",
+       "votes": 21511,
+       "percentageOfRegistered": 0.99,
+       "percentageOfValid": 1.36
+      },
+      {
+       "name": "Robert Hue",
+       "votes": 47972,
+       "percentageOfRegistered": 2.2,
+       "percentageOfValid": 3.03
+      },
+      {
+       "name": "Jean-Pierre Chevènement",
+       "votes": 71378,
+       "percentageOfRegistered": 3.27,
+       "percentageOfValid": 4.5
+      },
+      {
+       "name": "Alain Madelin",
+       "votes": 70297,
+       "percentageOfRegistered": 3.22,
+       "percentageOfValid": 4.43
+      },
+      {
+       "name": "Arlette Laguiller",
+       "votes": 101500,
+       "percentageOfRegistered": 4.65,
+       "percentageOfValid": 6.4
+      },
+      {
+       "name": "Olivier Besancenot",
+       "votes": 87916,
+       "percentageOfRegistered": 4.03,
+       "percentageOfValid": 5.54
+      }
+     ]
+    },
+    {
+     "code": "21",
+     "name": "CHAMPAGNE-ARDENNE",
+     "registered": 901913,
+     "abstentions": 253697,
+     "voters": 648216,
+     "blankAndNull": 20726,
+     "valid": 627490,
+     "candidates": [
+      {
+       "name": "Bruno Mégret",
+       "votes": 18737,
+       "percentageOfRegistered": 2.08,
+       "percentageOfValid": 2.99
+      },
+      {
+       "name": "Corinne Lepage",
+       "votes": 10922,
+       "percentageOfRegistered": 1.21,
+       "percentageOfValid": 1.74
+      },
+      {
+       "name": "Daniel Gluckstein",
+       "votes": 3127,
+       "percentageOfRegistered": 0.35,
+       "percentageOfValid": 0.5
+      },
+      {
+       "name": "François Bayrou",
+       "votes": 41469,
+       "percentageOfRegistered": 4.6,
+       "percentageOfValid": 6.61
+      },
+      {
+       "name": "Jacques Chirac",
+       "votes": 125325,
+       "percentageOfRegistered": 13.9,
+       "percentageOfValid": 19.97
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "votes": 132539,
+       "percentageOfRegistered": 14.7,
+       "percentageOfValid": 21.12
+      },
+      {
+       "name": "Christiane Taubira",
+       "votes": 8826,
+       "percentageOfRegistered": 0.98,
+       "percentageOfValid": 1.41
+      },
+      {
+       "name": "Jean Saint-Josse",
+       "votes": 26155,
+       "percentageOfRegistered": 2.9,
+       "percentageOfValid": 4.17
+      },
+      {
+       "name": "Noël Mamère",
+       "votes": 26572,
+       "percentageOfRegistered": 2.95,
+       "percentageOfValid": 4.23
+      },
+      {
+       "name": "Lionel Jospin",
+       "votes": 88993,
+       "percentageOfRegistered": 9.87,
+       "percentageOfValid": 14.18
+      },
+      {
+       "name": "Christine Boutin",
+       "votes": 6492,
+       "percentageOfRegistered": 0.72,
+       "percentageOfValid": 1.03
+      },
+      {
+       "name": "Robert Hue",
+       "votes": 18302,
+       "percentageOfRegistered": 2.03,
+       "percentageOfValid": 2.92
+      },
+      {
+       "name": "Jean-Pierre Chevènement",
+       "votes": 28708,
+       "percentageOfRegistered": 3.18,
+       "percentageOfValid": 4.58
+      },
+      {
+       "name": "Alain Madelin",
+       "votes": 24240,
+       "percentageOfRegistered": 2.69,
+       "percentageOfValid": 3.86
+      },
+      {
+       "name": "Arlette Laguiller",
+       "votes": 41407,
+       "percentageOfRegistered": 4.59,
+       "percentageOfValid": 6.6
+      },
+      {
+       "name": "Olivier Besancenot",
+       "votes": 25676,
+       "percentageOfRegistered": 2.85,
+       "percentageOfValid": 4.09
+      }
+     ]
+    },
+    {
+     "code": "43",
+     "name": "FRANCHE-COMTE",
+     "registered": 780205,
+     "abstentions": 184627,
+     "voters": 595578,
+     "blankAndNull": 23229,
+     "valid": 572349,
+     "candidates": [
+      {
+       "name": "Bruno Mégret",
+       "votes": 18780,
+       "percentageOfRegistered": 2.41,
+       "percentageOfValid": 3.28
+      },
+      {
+       "name": "Corinne Lepage",
+       "votes": 10352,
+       "percentageOfRegistered": 1.33,
+       "percentageOfValid": 1.81
+      },
+      {
+       "name": "Daniel Gluckstein",
+       "votes": 2982,
+       "percentageOfRegistered": 0.38,
+       "percentageOfValid": 0.52
+      },
+      {
+       "name": "François Bayrou",
+       "votes": 34985,
+       "percentageOfRegistered": 4.48,
+       "percentageOfValid": 6.11
+      },
+      {
+       "name": "Jacques Chirac",
+       "votes": 101328,
+       "percentageOfRegistered": 12.99,
+       "percentageOfValid": 17.7
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "votes": 114376,
+       "percentageOfRegistered": 14.66,
+       "percentageOfValid": 19.98
+      },
+      {
+       "name": "Christiane Taubira",
+       "votes": 9290,
+       "percentageOfRegistered": 1.19,
+       "percentageOfValid": 1.62
+      },
+      {
+       "name": "Jean Saint-Josse",
+       "votes": 19849,
+       "percentageOfRegistered": 2.54,
+       "percentageOfValid": 3.47
+      },
+      {
+       "name": "Noël Mamère",
+       "votes": 27953,
+       "percentageOfRegistered": 3.58,
+       "percentageOfValid": 4.88
+      },
+      {
+       "name": "Lionel Jospin",
+       "votes": 77388,
+       "percentageOfRegistered": 9.92,
+       "percentageOfValid": 13.52
+      },
+      {
+       "name": "Christine Boutin",
+       "votes": 7630,
+       "percentageOfRegistered": 0.98,
+       "percentageOfValid": 1.33
+      },
+      {
+       "name": "Robert Hue",
+       "votes": 12082,
+       "percentageOfRegistered": 1.55,
+       "percentageOfValid": 2.11
+      },
+      {
+       "name": "Jean-Pierre Chevènement",
+       "votes": 55910,
+       "percentageOfRegistered": 7.17,
+       "percentageOfValid": 9.77
+      },
+      {
+       "name": "Alain Madelin",
+       "votes": 20654,
+       "percentageOfRegistered": 2.65,
+       "percentageOfValid": 3.61
+      },
+      {
+       "name": "Arlette Laguiller",
+       "votes": 31986,
+       "percentageOfRegistered": 4.1,
+       "percentageOfValid": 5.59
+      },
+      {
+       "name": "Olivier Besancenot",
+       "votes": 26804,
+       "percentageOfRegistered": 3.44,
+       "percentageOfValid": 4.68
+      }
+     ]
+    },
+    {
+     "code": "91",
+     "name": "LANGUEDOC-ROUSSILLON",
+     "registered": 1659681,
+     "abstentions": 424526,
+     "voters": 1235155,
+     "blankAndNull": 39267,
+     "valid": 1195888,
+     "candidates": [
+      {
+       "name": "Bruno Mégret",
+       "votes": 31007,
+       "percentageOfRegistered": 1.87,
+       "percentageOfValid": 2.59
+      },
+      {
+       "name": "Corinne Lepage",
+       "votes": 17156,
+       "percentageOfRegistered": 1.03,
+       "percentageOfValid": 1.43
+      },
+      {
+       "name": "Daniel Gluckstein",
+       "votes": 5125,
+       "percentageOfRegistered": 0.31,
+       "percentageOfValid": 0.43
+      },
+      {
+       "name": "François Bayrou",
+       "votes": 68182,
+       "percentageOfRegistered": 4.11,
+       "percentageOfValid": 5.7
+      },
+      {
+       "name": "Jacques Chirac",
+       "votes": 187902,
+       "percentageOfRegistered": 11.32,
+       "percentageOfValid": 15.71
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "votes": 267095,
+       "percentageOfRegistered": 16.09,
+       "percentageOfValid": 22.33
+      },
+      {
+       "name": "Christiane Taubira",
+       "votes": 21288,
+       "percentageOfRegistered": 1.28,
+       "percentageOfValid": 1.78
+      },
+      {
+       "name": "Jean Saint-Josse",
+       "votes": 70890,
+       "percentageOfRegistered": 4.27,
+       "percentageOfValid": 5.93
+      },
+      {
+       "name": "Noël Mamère",
+       "votes": 56914,
+       "percentageOfRegistered": 3.43,
+       "percentageOfValid": 4.76
+      },
+      {
+       "name": "Lionel Jospin",
+       "votes": 193769,
+       "percentageOfRegistered": 11.68,
+       "percentageOfValid": 16.2
+      },
+      {
+       "name": "Christine Boutin",
+       "votes": 10441,
+       "percentageOfRegistered": 0.63,
+       "percentageOfValid": 0.87
+      },
+      {
+       "name": "Robert Hue",
+       "votes": 55067,
+       "percentageOfRegistered": 3.32,
+       "percentageOfValid": 4.6
+      },
+      {
+       "name": "Jean-Pierre Chevènement",
+       "votes": 62129,
+       "percentageOfRegistered": 3.74,
+       "percentageOfValid": 5.2
+      },
+      {
+       "name": "Alain Madelin",
+       "votes": 38854,
+       "percentageOfRegistered": 2.34,
+       "percentageOfValid": 3.25
+      },
+      {
+       "name": "Arlette Laguiller",
+       "votes": 60830,
+       "percentageOfRegistered": 3.67,
+       "percentageOfValid": 5.09
+      },
+      {
+       "name": "Olivier Besancenot",
+       "votes": 49239,
+       "percentageOfRegistered": 2.97,
+       "percentageOfValid": 4.12
+      }
+     ]
+    },
+    {
+     "code": "74",
+     "name": "LIMOUSIN",
+     "registered": 547041,
+     "abstentions": 125173,
+     "voters": 421868,
+     "blankAndNull": 20022,
+     "valid": 401846,
+     "candidates": [
+      {
+       "name": "Bruno Mégret",
+       "votes": 6162,
+       "percentageOfRegistered": 1.13,
+       "percentageOfValid": 1.53
+      },
+      {
+       "name": "Corinne Lepage",
+       "votes": 5967,
+       "percentageOfRegistered": 1.09,
+       "percentageOfValid": 1.48
+      },
+      {
+       "name": "Daniel Gluckstein",
+       "votes": 1887,
+       "percentageOfRegistered": 0.34,
+       "percentageOfValid": 0.47
+      },
+      {
+       "name": "François Bayrou",
+       "votes": 16544,
+       "percentageOfRegistered": 3.02,
+       "percentageOfValid": 4.12
+      },
+      {
+       "name": "Jacques Chirac",
+       "votes": 108223,
+       "percentageOfRegistered": 19.78,
+       "percentageOfValid": 26.93
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "votes": 41687,
+       "percentageOfRegistered": 7.62,
+       "percentageOfValid": 10.37
+      },
+      {
+       "name": "Christiane Taubira",
+       "votes": 6332,
+       "percentageOfRegistered": 1.16,
+       "percentageOfValid": 1.58
+      },
+      {
+       "name": "Jean Saint-Josse",
+       "votes": 23698,
+       "percentageOfRegistered": 4.33,
+       "percentageOfValid": 5.9
+      },
+      {
+       "name": "Noël Mamère",
+       "votes": 15414,
+       "percentageOfRegistered": 2.82,
+       "percentageOfValid": 3.84
+      },
+      {
+       "name": "Lionel Jospin",
+       "votes": 73516,
+       "percentageOfRegistered": 13.44,
+       "percentageOfValid": 18.29
+      },
+      {
+       "name": "Christine Boutin",
+       "votes": 3241,
+       "percentageOfRegistered": 0.59,
+       "percentageOfValid": 0.81
+      },
+      {
+       "name": "Robert Hue",
+       "votes": 24276,
+       "percentageOfRegistered": 4.44,
+       "percentageOfValid": 6.04
+      },
+      {
+       "name": "Jean-Pierre Chevènement",
+       "votes": 18835,
+       "percentageOfRegistered": 3.44,
+       "percentageOfValid": 4.69
+      },
+      {
+       "name": "Alain Madelin",
+       "votes": 9657,
+       "percentageOfRegistered": 1.77,
+       "percentageOfValid": 2.4
+      },
+      {
+       "name": "Arlette Laguiller",
+       "votes": 26276,
+       "percentageOfRegistered": 4.8,
+       "percentageOfValid": 6.54
+      },
+      {
+       "name": "Olivier Besancenot",
+       "votes": 20131,
+       "percentageOfRegistered": 3.68,
+       "percentageOfValid": 5.01
+      }
+     ]
+    },
+    {
+     "code": "41",
+     "name": "LORRAINE",
+     "registered": 1603827,
+     "abstentions": 470574,
+     "voters": 1133253,
+     "blankAndNull": 41014,
+     "valid": 1092239,
+     "candidates": [
+      {
+       "name": "Bruno Mégret",
+       "votes": 33211,
+       "percentageOfRegistered": 2.07,
+       "percentageOfValid": 3.04
+      },
+      {
+       "name": "Corinne Lepage",
+       "votes": 19628,
+       "percentageOfRegistered": 1.22,
+       "percentageOfValid": 1.8
+      },
+      {
+       "name": "Daniel Gluckstein",
+       "votes": 6153,
+       "percentageOfRegistered": 0.38,
+       "percentageOfValid": 0.56
+      },
+      {
+       "name": "François Bayrou",
+       "votes": 71143,
+       "percentageOfRegistered": 4.44,
+       "percentageOfValid": 6.51
+      },
+      {
+       "name": "Jacques Chirac",
+       "votes": 206659,
+       "percentageOfRegistered": 12.89,
+       "percentageOfValid": 18.92
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "votes": 231897,
+       "percentageOfRegistered": 14.46,
+       "percentageOfValid": 21.23
+      },
+      {
+       "name": "Christiane Taubira",
+       "votes": 18197,
+       "percentageOfRegistered": 1.13,
+       "percentageOfValid": 1.67
+      },
+      {
+       "name": "Jean Saint-Josse",
+       "votes": 23766,
+       "percentageOfRegistered": 1.48,
+       "percentageOfValid": 2.18
+      },
+      {
+       "name": "Noël Mamère",
+       "votes": 55479,
+       "percentageOfRegistered": 3.46,
+       "percentageOfValid": 5.08
+      },
+      {
+       "name": "Lionel Jospin",
+       "votes": 162932,
+       "percentageOfRegistered": 10.16,
+       "percentageOfValid": 14.92
+      },
+      {
+       "name": "Christine Boutin",
+       "votes": 13076,
+       "percentageOfRegistered": 0.82,
+       "percentageOfValid": 1.2
+      },
+      {
+       "name": "Robert Hue",
+       "votes": 28427,
+       "percentageOfRegistered": 1.77,
+       "percentageOfValid": 2.6
+      },
+      {
+       "name": "Jean-Pierre Chevènement",
+       "votes": 55412,
+       "percentageOfRegistered": 3.45,
+       "percentageOfValid": 5.07
+      },
+      {
+       "name": "Alain Madelin",
+       "votes": 38098,
+       "percentageOfRegistered": 2.38,
+       "percentageOfValid": 3.49
+      },
+      {
+       "name": "Arlette Laguiller",
+       "votes": 77686,
+       "percentageOfRegistered": 4.84,
+       "percentageOfValid": 7.11
+      },
+      {
+       "name": "Olivier Besancenot",
+       "votes": 50475,
+       "percentageOfRegistered": 3.15,
+       "percentageOfValid": 4.62
+      }
+     ]
+    },
+    {
+     "code": "73",
+     "name": "MIDI-PYRENEES",
+     "registered": 1881985,
+     "abstentions": 437128,
+     "voters": 1444857,
+     "blankAndNull": 58379,
+     "valid": 1386478,
+     "candidates": [
+      {
+       "name": "Bruno Mégret",
+       "votes": 25490,
+       "percentageOfRegistered": 1.35,
+       "percentageOfValid": 1.84
+      },
+      {
+       "name": "Corinne Lepage",
+       "votes": 24869,
+       "percentageOfRegistered": 1.32,
+       "percentageOfValid": 1.79
+      },
+      {
+       "name": "Daniel Gluckstein",
+       "votes": 5754,
+       "percentageOfRegistered": 0.31,
+       "percentageOfValid": 0.42
+      },
+      {
+       "name": "François Bayrou",
+       "votes": 86974,
+       "percentageOfRegistered": 4.62,
+       "percentageOfValid": 6.27
+      },
+      {
+       "name": "Jacques Chirac",
+       "votes": 237397,
+       "percentageOfRegistered": 12.61,
+       "percentageOfValid": 17.12
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "votes": 212102,
+       "percentageOfRegistered": 11.27,
+       "percentageOfValid": 15.3
+      },
+      {
+       "name": "Christiane Taubira",
+       "votes": 30882,
+       "percentageOfRegistered": 1.64,
+       "percentageOfValid": 2.23
+      },
+      {
+       "name": "Jean Saint-Josse",
+       "votes": 93897,
+       "percentageOfRegistered": 4.99,
+       "percentageOfValid": 6.77
+      },
+      {
+       "name": "Noël Mamère",
+       "votes": 77993,
+       "percentageOfRegistered": 4.14,
+       "percentageOfValid": 5.63
+      },
+      {
+       "name": "Lionel Jospin",
+       "votes": 270827,
+       "percentageOfRegistered": 14.39,
+       "percentageOfValid": 19.53
+      },
+      {
+       "name": "Christine Boutin",
+       "votes": 15079,
+       "percentageOfRegistered": 0.8,
+       "percentageOfValid": 1.09
+      },
+      {
+       "name": "Robert Hue",
+       "votes": 49442,
+       "percentageOfRegistered": 2.63,
+       "percentageOfValid": 3.57
+      },
+      {
+       "name": "Jean-Pierre Chevènement",
+       "votes": 71668,
+       "percentageOfRegistered": 3.81,
+       "percentageOfValid": 5.17
+      },
+      {
+       "name": "Alain Madelin",
+       "votes": 42080,
+       "percentageOfRegistered": 2.24,
+       "percentageOfValid": 3.04
+      },
+      {
+       "name": "Arlette Laguiller",
+       "votes": 75445,
+       "percentageOfRegistered": 4.01,
+       "percentageOfValid": 5.44
+      },
+      {
+       "name": "Olivier Besancenot",
+       "votes": 66579,
+       "percentageOfRegistered": 3.54,
+       "percentageOfValid": 4.8
+      }
+     ]
+    },
+    {
+     "code": "31",
+     "name": "NORD-PAS DE CALAIS",
+     "registered": 2769380,
+     "abstentions": 778594,
+     "voters": 1990786,
+     "blankAndNull": 71456,
+     "valid": 1919330,
+     "candidates": [
+      {
+       "name": "Bruno Mégret",
+       "votes": 46634,
+       "percentageOfRegistered": 1.68,
+       "percentageOfValid": 2.43
+      },
+      {
+       "name": "Corinne Lepage",
+       "votes": 24551,
+       "percentageOfRegistered": 0.89,
+       "percentageOfValid": 1.28
+      },
+      {
+       "name": "Daniel Gluckstein",
+       "votes": 9605,
+       "percentageOfRegistered": 0.35,
+       "percentageOfValid": 0.5
+      },
+      {
+       "name": "François Bayrou",
+       "votes": 114217,
+       "percentageOfRegistered": 4.12,
+       "percentageOfValid": 5.95
+      },
+      {
+       "name": "Jacques Chirac",
+       "votes": 331920,
+       "percentageOfRegistered": 11.99,
+       "percentageOfValid": 17.29
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "votes": 365345,
+       "percentageOfRegistered": 13.19,
+       "percentageOfValid": 19.04
+      },
+      {
+       "name": "Christiane Taubira",
+       "votes": 22956,
+       "percentageOfRegistered": 0.83,
+       "percentageOfValid": 1.2
+      },
+      {
+       "name": "Jean Saint-Josse",
+       "votes": 88994,
+       "percentageOfRegistered": 3.21,
+       "percentageOfValid": 4.64
+      },
+      {
+       "name": "Noël Mamère",
+       "votes": 84406,
+       "percentageOfRegistered": 3.05,
+       "percentageOfValid": 4.4
+      },
+      {
+       "name": "Lionel Jospin",
+       "votes": 327471,
+       "percentageOfRegistered": 11.82,
+       "percentageOfValid": 17.06
+      },
+      {
+       "name": "Christine Boutin",
+       "votes": 18812,
+       "percentageOfRegistered": 0.68,
+       "percentageOfValid": 0.98
+      },
+      {
+       "name": "Robert Hue",
+       "votes": 97192,
+       "percentageOfRegistered": 3.51,
+       "percentageOfValid": 5.06
+      },
+      {
+       "name": "Jean-Pierre Chevènement",
+       "votes": 93799,
+       "percentageOfRegistered": 3.39,
+       "percentageOfValid": 4.89
+      },
+      {
+       "name": "Alain Madelin",
+       "votes": 61931,
+       "percentageOfRegistered": 2.24,
+       "percentageOfValid": 3.23
+      },
+      {
+       "name": "Arlette Laguiller",
+       "votes": 147075,
+       "percentageOfRegistered": 5.31,
+       "percentageOfValid": 7.66
+      },
+      {
+       "name": "Olivier Besancenot",
+       "votes": 84422,
+       "percentageOfRegistered": 3.05,
+       "percentageOfValid": 4.4
+      }
+     ]
+    },
+    {
+     "code": "25",
+     "name": "BASSE NORMANDIE",
+     "registered": 1031399,
+     "abstentions": 270134,
+     "voters": 761265,
+     "blankAndNull": 25853,
+     "valid": 735412,
+     "candidates": [
+      {
+       "name": "Bruno Mégret",
+       "votes": 14293,
+       "percentageOfRegistered": 1.39,
+       "percentageOfValid": 1.94
+      },
+      {
+       "name": "Corinne Lepage",
+       "votes": 15252,
+       "percentageOfRegistered": 1.48,
+       "percentageOfValid": 2.07
+      },
+      {
+       "name": "Daniel Gluckstein",
+       "votes": 3933,
+       "percentageOfRegistered": 0.38,
+       "percentageOfValid": 0.53
+      },
+      {
+       "name": "François Bayrou",
+       "votes": 50445,
+       "percentageOfRegistered": 4.89,
+       "percentageOfValid": 6.86
+      },
+      {
+       "name": "Jacques Chirac",
+       "votes": 164490,
+       "percentageOfRegistered": 15.95,
+       "percentageOfValid": 22.37
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "votes": 108403,
+       "percentageOfRegistered": 10.51,
+       "percentageOfValid": 14.74
+      },
+      {
+       "name": "Christiane Taubira",
+       "votes": 13781,
+       "percentageOfRegistered": 1.34,
+       "percentageOfValid": 1.87
+      },
+      {
+       "name": "Jean Saint-Josse",
+       "votes": 51385,
+       "percentageOfRegistered": 4.98,
+       "percentageOfValid": 6.99
+      },
+      {
+       "name": "Noël Mamère",
+       "votes": 34159,
+       "percentageOfRegistered": 3.31,
+       "percentageOfValid": 4.64
+      },
+      {
+       "name": "Lionel Jospin",
+       "votes": 106853,
+       "percentageOfRegistered": 10.36,
+       "percentageOfValid": 14.53
+      },
+      {
+       "name": "Christine Boutin",
+       "votes": 9102,
+       "percentageOfRegistered": 0.88,
+       "percentageOfValid": 1.24
+      },
+      {
+       "name": "Robert Hue",
+       "votes": 15565,
+       "percentageOfRegistered": 1.51,
+       "percentageOfValid": 2.12
+      },
+      {
+       "name": "Jean-Pierre Chevènement",
+       "votes": 33474,
+       "percentageOfRegistered": 3.25,
+       "percentageOfValid": 4.55
+      },
+      {
+       "name": "Alain Madelin",
+       "votes": 28526,
+       "percentageOfRegistered": 2.77,
+       "percentageOfValid": 3.88
+      },
+      {
+       "name": "Arlette Laguiller",
+       "votes": 51022,
+       "percentageOfRegistered": 4.95,
+       "percentageOfValid": 6.94
+      },
+      {
+       "name": "Olivier Besancenot",
+       "votes": 34729,
+       "percentageOfRegistered": 3.37,
+       "percentageOfValid": 4.72
+      }
+     ]
+    },
+    {
+     "code": "23",
+     "name": "HAUTE NORMANDIE",
+     "registered": 1215987,
+     "abstentions": 319056,
+     "voters": 896931,
+     "blankAndNull": 29736,
+     "valid": 867195,
+     "candidates": [
+      {
+       "name": "Bruno Mégret",
+       "votes": 23851,
+       "percentageOfRegistered": 1.96,
+       "percentageOfValid": 2.75
+      },
+      {
+       "name": "Corinne Lepage",
+       "votes": 15397,
+       "percentageOfRegistered": 1.27,
+       "percentageOfValid": 1.78
+      },
+      {
+       "name": "Daniel Gluckstein",
+       "votes": 4839,
+       "percentageOfRegistered": 0.4,
+       "percentageOfValid": 0.56
+      },
+      {
+       "name": "François Bayrou",
+       "votes": 53537,
+       "percentageOfRegistered": 4.4,
+       "percentageOfValid": 6.17
+      },
+      {
+       "name": "Jacques Chirac",
+       "votes": 166087,
+       "percentageOfRegistered": 13.66,
+       "percentageOfValid": 19.15
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "votes": 149791,
+       "percentageOfRegistered": 12.32,
+       "percentageOfValid": 17.27
+      },
+      {
+       "name": "Christiane Taubira",
+       "votes": 16473,
+       "percentageOfRegistered": 1.35,
+       "percentageOfValid": 1.9
+      },
+      {
+       "name": "Jean Saint-Josse",
+       "votes": 36424,
+       "percentageOfRegistered": 3,
+       "percentageOfValid": 4.2
+      },
+      {
+       "name": "Noël Mamère",
+       "votes": 41199,
+       "percentageOfRegistered": 3.39,
+       "percentageOfValid": 4.75
+      },
+      {
+       "name": "Lionel Jospin",
+       "votes": 137747,
+       "percentageOfRegistered": 11.33,
+       "percentageOfValid": 15.88
+      },
+      {
+       "name": "Christine Boutin",
+       "votes": 8033,
+       "percentageOfRegistered": 0.66,
+       "percentageOfValid": 0.93
+      },
+      {
+       "name": "Robert Hue",
+       "votes": 35177,
+       "percentageOfRegistered": 2.89,
+       "percentageOfValid": 4.06
+      },
+      {
+       "name": "Jean-Pierre Chevènement",
+       "votes": 40544,
+       "percentageOfRegistered": 3.33,
+       "percentageOfValid": 4.68
+      },
+      {
+       "name": "Alain Madelin",
+       "votes": 29441,
+       "percentageOfRegistered": 2.42,
+       "percentageOfValid": 3.39
+      },
+      {
+       "name": "Arlette Laguiller",
+       "votes": 65606,
+       "percentageOfRegistered": 5.4,
+       "percentageOfValid": 7.57
+      },
+      {
+       "name": "Olivier Besancenot",
+       "votes": 43049,
+       "percentageOfRegistered": 3.54,
+       "percentageOfValid": 4.96
+      }
+     ]
+    },
+    {
+     "code": "52",
+     "name": "PAYS DE LOIRE",
+     "registered": 2351843,
+     "abstentions": 601829,
+     "voters": 1750014,
+     "blankAndNull": 76953,
+     "valid": 1673061,
+     "candidates": [
+      {
+       "name": "Bruno Mégret",
+       "votes": 28266,
+       "percentageOfRegistered": 1.2,
+       "percentageOfValid": 1.69
+      },
+      {
+       "name": "Corinne Lepage",
+       "votes": 38685,
+       "percentageOfRegistered": 1.64,
+       "percentageOfValid": 2.31
+      },
+      {
+       "name": "Daniel Gluckstein",
+       "votes": 9278,
+       "percentageOfRegistered": 0.39,
+       "percentageOfValid": 0.55
+      },
+      {
+       "name": "François Bayrou",
+       "votes": 137473,
+       "percentageOfRegistered": 5.85,
+       "percentageOfValid": 8.22
+      },
+      {
+       "name": "Jacques Chirac",
+       "votes": 362643,
+       "percentageOfRegistered": 15.42,
+       "percentageOfValid": 21.68
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "votes": 203944,
+       "percentageOfRegistered": 8.67,
+       "percentageOfValid": 12.19
+      },
+      {
+       "name": "Christiane Taubira",
+       "votes": 33760,
+       "percentageOfRegistered": 1.44,
+       "percentageOfValid": 2.02
+      },
+      {
+       "name": "Jean Saint-Josse",
+       "votes": 78235,
+       "percentageOfRegistered": 3.33,
+       "percentageOfValid": 4.68
+      },
+      {
+       "name": "Noël Mamère",
+       "votes": 102449,
+       "percentageOfRegistered": 4.36,
+       "percentageOfValid": 6.12
+      },
+      {
+       "name": "Lionel Jospin",
+       "votes": 270948,
+       "percentageOfRegistered": 11.52,
+       "percentageOfValid": 16.19
+      },
+      {
+       "name": "Christine Boutin",
+       "votes": 32670,
+       "percentageOfRegistered": 1.39,
+       "percentageOfValid": 1.95
+      },
+      {
+       "name": "Robert Hue",
+       "votes": 38182,
+       "percentageOfRegistered": 1.62,
+       "percentageOfValid": 2.28
+      },
+      {
+       "name": "Jean-Pierre Chevènement",
+       "votes": 75757,
+       "percentageOfRegistered": 3.22,
+       "percentageOfValid": 4.53
+      },
+      {
+       "name": "Alain Madelin",
+       "votes": 72320,
+       "percentageOfRegistered": 3.08,
+       "percentageOfValid": 4.32
+      },
+      {
+       "name": "Arlette Laguiller",
+       "votes": 103968,
+       "percentageOfRegistered": 4.42,
+       "percentageOfValid": 6.21
+      },
+      {
+       "name": "Olivier Besancenot",
+       "votes": 84483,
+       "percentageOfRegistered": 3.59,
+       "percentageOfValid": 5.05
+      }
+     ]
+    },
+    {
+     "code": "22",
+     "name": "PICARDIE",
+     "registered": 1273314,
+     "abstentions": 325885,
+     "voters": 947429,
+     "blankAndNull": 30145,
+     "valid": 917284,
+     "candidates": [
+      {
+       "name": "Bruno Mégret",
+       "votes": 24836,
+       "percentageOfRegistered": 1.95,
+       "percentageOfValid": 2.71
+      },
+      {
+       "name": "Corinne Lepage",
+       "votes": 14883,
+       "percentageOfRegistered": 1.17,
+       "percentageOfValid": 1.62
+      },
+      {
+       "name": "Daniel Gluckstein",
+       "votes": 5479,
+       "percentageOfRegistered": 0.43,
+       "percentageOfValid": 0.6
+      },
+      {
+       "name": "François Bayrou",
+       "votes": 54298,
+       "percentageOfRegistered": 4.26,
+       "percentageOfValid": 5.92
+      },
+      {
+       "name": "Jacques Chirac",
+       "votes": 167130,
+       "percentageOfRegistered": 13.13,
+       "percentageOfValid": 18.22
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "votes": 185880,
+       "percentageOfRegistered": 14.6,
+       "percentageOfValid": 20.26
+      },
+      {
+       "name": "Christiane Taubira",
+       "votes": 13865,
+       "percentageOfRegistered": 1.09,
+       "percentageOfValid": 1.51
+      },
+      {
+       "name": "Jean Saint-Josse",
+       "votes": 57835,
+       "percentageOfRegistered": 4.54,
+       "percentageOfValid": 6.31
+      },
+      {
+       "name": "Noël Mamère",
+       "votes": 36225,
+       "percentageOfRegistered": 2.84,
+       "percentageOfValid": 3.95
+      },
+      {
+       "name": "Lionel Jospin",
+       "votes": 130520,
+       "percentageOfRegistered": 10.25,
+       "percentageOfValid": 14.23
+      },
+      {
+       "name": "Christine Boutin",
+       "votes": 8848,
+       "percentageOfRegistered": 0.69,
+       "percentageOfValid": 0.96
+      },
+      {
+       "name": "Robert Hue",
+       "votes": 35424,
+       "percentageOfRegistered": 2.78,
+       "percentageOfValid": 3.86
+      },
+      {
+       "name": "Jean-Pierre Chevènement",
+       "votes": 43206,
+       "percentageOfRegistered": 3.39,
+       "percentageOfValid": 4.71
+      },
+      {
+       "name": "Alain Madelin",
+       "votes": 28952,
+       "percentageOfRegistered": 2.27,
+       "percentageOfValid": 3.16
+      },
+      {
+       "name": "Arlette Laguiller",
+       "votes": 69908,
+       "percentageOfRegistered": 5.49,
+       "percentageOfValid": 7.62
+      },
+      {
+       "name": "Olivier Besancenot",
+       "votes": 39995,
+       "percentageOfRegistered": 3.14,
+       "percentageOfValid": 4.36
+      }
+     ]
+    },
+    {
+     "code": "54",
+     "name": "POITOU-CHARENTES",
+     "registered": 1220770,
+     "abstentions": 314593,
+     "voters": 906177,
+     "blankAndNull": 37703,
+     "valid": 868474,
+     "candidates": [
+      {
+       "name": "Bruno Mégret",
+       "votes": 14411,
+       "percentageOfRegistered": 1.18,
+       "percentageOfValid": 1.66
+      },
+      {
+       "name": "Corinne Lepage",
+       "votes": 16100,
+       "percentageOfRegistered": 1.32,
+       "percentageOfValid": 1.85
+      },
+      {
+       "name": "Daniel Gluckstein",
+       "votes": 4801,
+       "percentageOfRegistered": 0.39,
+       "percentageOfValid": 0.55
+      },
+      {
+       "name": "François Bayrou",
+       "votes": 57360,
+       "percentageOfRegistered": 4.7,
+       "percentageOfValid": 6.6
+      },
+      {
+       "name": "Jacques Chirac",
+       "votes": 181494,
+       "percentageOfRegistered": 14.87,
+       "percentageOfValid": 20.9
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "votes": 104497,
+       "percentageOfRegistered": 8.56,
+       "percentageOfValid": 12.03
+      },
+      {
+       "name": "Christiane Taubira",
+       "votes": 17825,
+       "percentageOfRegistered": 1.46,
+       "percentageOfValid": 2.05
+      },
+      {
+       "name": "Jean Saint-Josse",
+       "votes": 67969,
+       "percentageOfRegistered": 5.57,
+       "percentageOfValid": 7.83
+      },
+      {
+       "name": "Noël Mamère",
+       "votes": 47167,
+       "percentageOfRegistered": 3.86,
+       "percentageOfValid": 5.43
+      },
+      {
+       "name": "Lionel Jospin",
+       "votes": 149127,
+       "percentageOfRegistered": 12.22,
+       "percentageOfValid": 17.17
+      },
+      {
+       "name": "Christine Boutin",
+       "votes": 10292,
+       "percentageOfRegistered": 0.84,
+       "percentageOfValid": 1.19
+      },
+      {
+       "name": "Robert Hue",
+       "votes": 26418,
+       "percentageOfRegistered": 2.16,
+       "percentageOfValid": 3.04
+      },
+      {
+       "name": "Jean-Pierre Chevènement",
+       "votes": 38411,
+       "percentageOfRegistered": 3.15,
+       "percentageOfValid": 4.42
+      },
+      {
+       "name": "Alain Madelin",
+       "votes": 31010,
+       "percentageOfRegistered": 2.54,
+       "percentageOfValid": 3.57
+      },
+      {
+       "name": "Arlette Laguiller",
+       "votes": 57713,
+       "percentageOfRegistered": 4.73,
+       "percentageOfValid": 6.65
+      },
+      {
+       "name": "Olivier Besancenot",
+       "votes": 43879,
+       "percentageOfRegistered": 3.59,
+       "percentageOfValid": 5.05
+      }
+     ]
+    },
+    {
+     "code": "93",
+     "name": "PROVENCE-ALPES-COTE D'AZUR",
+     "registered": 3027557,
+     "abstentions": 833063,
+     "voters": 2194494,
+     "blankAndNull": 60048,
+     "valid": 2134446,
+     "candidates": [
+      {
+       "name": "Bruno Mégret",
+       "votes": 80834,
+       "percentageOfRegistered": 2.67,
+       "percentageOfValid": 3.79
+      },
+      {
+       "name": "Corinne Lepage",
+       "votes": 36291,
+       "percentageOfRegistered": 1.2,
+       "percentageOfValid": 1.7
+      },
+      {
+       "name": "Daniel Gluckstein",
+       "votes": 7765,
+       "percentageOfRegistered": 0.26,
+       "percentageOfValid": 0.36
+      },
+      {
+       "name": "François Bayrou",
+       "votes": 130530,
+       "percentageOfRegistered": 4.31,
+       "percentageOfValid": 6.12
+      },
+      {
+       "name": "Jacques Chirac",
+       "votes": 403768,
+       "percentageOfRegistered": 13.34,
+       "percentageOfValid": 18.92
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "votes": 498421,
+       "percentageOfRegistered": 16.46,
+       "percentageOfValid": 23.35
+      },
+      {
+       "name": "Christiane Taubira",
+       "votes": 35684,
+       "percentageOfRegistered": 1.18,
+       "percentageOfValid": 1.67
+      },
+      {
+       "name": "Jean Saint-Josse",
+       "votes": 92692,
+       "percentageOfRegistered": 3.06,
+       "percentageOfValid": 4.34
+      },
+      {
+       "name": "Noël Mamère",
+       "votes": 104647,
+       "percentageOfRegistered": 3.46,
+       "percentageOfValid": 4.9
+      },
+      {
+       "name": "Lionel Jospin",
+       "votes": 277333,
+       "percentageOfRegistered": 9.16,
+       "percentageOfValid": 12.99
+      },
+      {
+       "name": "Christine Boutin",
+       "votes": 18643,
+       "percentageOfRegistered": 0.62,
+       "percentageOfValid": 0.87
+      },
+      {
+       "name": "Robert Hue",
+       "votes": 80364,
+       "percentageOfRegistered": 2.65,
+       "percentageOfValid": 3.77
+      },
+      {
+       "name": "Jean-Pierre Chevènement",
+       "votes": 112380,
+       "percentageOfRegistered": 3.71,
+       "percentageOfValid": 5.27
+      },
+      {
+       "name": "Alain Madelin",
+       "votes": 88411,
+       "percentageOfRegistered": 2.92,
+       "percentageOfValid": 4.14
+      },
+      {
+       "name": "Arlette Laguiller",
+       "votes": 97107,
+       "percentageOfRegistered": 3.21,
+       "percentageOfValid": 4.55
+      },
+      {
+       "name": "Olivier Besancenot",
+       "votes": 69576,
+       "percentageOfRegistered": 2.3,
+       "percentageOfValid": 3.26
+      }
+     ]
+    },
+    {
+     "code": "82",
+     "name": "RHONE-ALPES",
+     "registered": 3678815,
+     "abstentions": 962559,
+     "voters": 2716256,
+     "blankAndNull": 86605,
+     "valid": 2629651,
+     "candidates": [
+      {
+       "name": "Bruno Mégret",
+       "votes": 71834,
+       "percentageOfRegistered": 1.95,
+       "percentageOfValid": 2.73
+      },
+      {
+       "name": "Corinne Lepage",
+       "votes": 61151,
+       "percentageOfRegistered": 1.66,
+       "percentageOfValid": 2.33
+      },
+      {
+       "name": "Daniel Gluckstein",
+       "votes": 12090,
+       "percentageOfRegistered": 0.33,
+       "percentageOfValid": 0.46
+      },
+      {
+       "name": "François Bayrou",
+       "votes": 204612,
+       "percentageOfRegistered": 5.56,
+       "percentageOfValid": 7.78
+      },
+      {
+       "name": "Jacques Chirac",
+       "votes": 450192,
+       "percentageOfRegistered": 12.24,
+       "percentageOfValid": 17.12
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "votes": 521584,
+       "percentageOfRegistered": 14.18,
+       "percentageOfValid": 19.83
+      },
+      {
+       "name": "Christiane Taubira",
+       "votes": 54784,
+       "percentageOfRegistered": 1.49,
+       "percentageOfValid": 2.08
+      },
+      {
+       "name": "Jean Saint-Josse",
+       "votes": 81322,
+       "percentageOfRegistered": 2.21,
+       "percentageOfValid": 3.09
+      },
+      {
+       "name": "Noël Mamère",
+       "votes": 160271,
+       "percentageOfRegistered": 4.36,
+       "percentageOfValid": 6.09
+      },
+      {
+       "name": "Lionel Jospin",
+       "votes": 363472,
+       "percentageOfRegistered": 9.88,
+       "percentageOfValid": 13.82
+      },
+      {
+       "name": "Christine Boutin",
+       "votes": 37427,
+       "percentageOfRegistered": 1.02,
+       "percentageOfValid": 1.42
+      },
+      {
+       "name": "Robert Hue",
+       "votes": 76209,
+       "percentageOfRegistered": 2.07,
+       "percentageOfValid": 2.9
+      },
+      {
+       "name": "Jean-Pierre Chevènement",
+       "votes": 165393,
+       "percentageOfRegistered": 4.5,
+       "percentageOfValid": 6.29
+      },
+      {
+       "name": "Alain Madelin",
+       "votes": 127758,
+       "percentageOfRegistered": 3.47,
+       "percentageOfValid": 4.86
+      },
+      {
+       "name": "Arlette Laguiller",
+       "votes": 132310,
+       "percentageOfRegistered": 3.6,
+       "percentageOfValid": 5.03
+      },
+      {
+       "name": "Olivier Besancenot",
+       "votes": 109242,
+       "percentageOfRegistered": 2.97,
+       "percentageOfValid": 4.15
+      }
+     ]
+    },
+    {
+     "code": "11",
+     "name": "ILE DE FRANCE",
+     "registered": 6038067,
+     "abstentions": 1937774,
+     "voters": 4100293,
+     "blankAndNull": 95484,
+     "valid": 4004809,
+     "candidates": [
+      {
+       "name": "Bruno Mégret",
+       "votes": 79336,
+       "percentageOfRegistered": 1.31,
+       "percentageOfValid": 1.98
+      },
+      {
+       "name": "Corinne Lepage",
+       "votes": 90237,
+       "percentageOfRegistered": 1.49,
+       "percentageOfValid": 2.25
+      },
+      {
+       "name": "Daniel Gluckstein",
+       "votes": 16170,
+       "percentageOfRegistered": 0.27,
+       "percentageOfValid": 0.4
+      },
+      {
+       "name": "François Bayrou",
+       "votes": 298996,
+       "percentageOfRegistered": 4.95,
+       "percentageOfValid": 7.47
+      },
+      {
+       "name": "Jacques Chirac",
+       "votes": 838289,
+       "percentageOfRegistered": 13.88,
+       "percentageOfValid": 20.93
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "votes": 583643,
+       "percentageOfRegistered": 9.67,
+       "percentageOfValid": 14.57
+      },
+      {
+       "name": "Christiane Taubira",
+       "votes": 144345,
+       "percentageOfRegistered": 2.39,
+       "percentageOfValid": 3.6
+      },
+      {
+       "name": "Jean Saint-Josse",
+       "votes": 46974,
+       "percentageOfRegistered": 0.78,
+       "percentageOfValid": 1.17
+      },
+      {
+       "name": "Noël Mamère",
+       "votes": 246605,
+       "percentageOfRegistered": 4.08,
+       "percentageOfValid": 6.16
+      },
+      {
+       "name": "Lionel Jospin",
+       "votes": 680008,
+       "percentageOfRegistered": 11.26,
+       "percentageOfValid": 16.98
+      },
+      {
+       "name": "Christine Boutin",
+       "votes": 50225,
+       "percentageOfRegistered": 0.83,
+       "percentageOfValid": 1.25
+      },
+      {
+       "name": "Robert Hue",
+       "votes": 141989,
+       "percentageOfRegistered": 2.35,
+       "percentageOfValid": 3.55
+      },
+      {
+       "name": "Jean-Pierre Chevènement",
+       "votes": 265658,
+       "percentageOfRegistered": 4.4,
+       "percentageOfValid": 6.63
+      },
+      {
+       "name": "Alain Madelin",
+       "votes": 200262,
+       "percentageOfRegistered": 3.32,
+       "percentageOfValid": 5
+      },
+      {
+       "name": "Arlette Laguiller",
+       "votes": 183088,
+       "percentageOfRegistered": 3.03,
+       "percentageOfValid": 4.57
+      },
+      {
+       "name": "Olivier Besancenot",
+       "votes": 138984,
+       "percentageOfRegistered": 2.3,
+       "percentageOfValid": 3.47
+      }
+     ]
+    },
+    {
+     "code": "24",
+     "name": "CENTRE",
+     "registered": 1706006,
+     "abstentions": 437659,
+     "voters": 1268347,
+     "blankAndNull": 46620,
+     "valid": 1221727,
+     "candidates": [
+      {
+       "name": "Bruno Mégret",
+       "votes": 30124,
+       "percentageOfRegistered": 1.77,
+       "percentageOfValid": 2.47
+      },
+      {
+       "name": "Corinne Lepage",
+       "votes": 23355,
+       "percentageOfRegistered": 1.37,
+       "percentageOfValid": 1.91
+      },
+      {
+       "name": "Daniel Gluckstein",
+       "votes": 6512,
+       "percentageOfRegistered": 0.38,
+       "percentageOfValid": 0.53
+      },
+      {
+       "name": "François Bayrou",
+       "votes": 82415,
+       "percentageOfRegistered": 4.83,
+       "percentageOfValid": 6.75
+      },
+      {
+       "name": "Jacques Chirac",
+       "votes": 244240,
+       "percentageOfRegistered": 14.32,
+       "percentageOfValid": 19.99
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "votes": 210385,
+       "percentageOfRegistered": 12.33,
+       "percentageOfValid": 17.22
+      },
+      {
+       "name": "Christiane Taubira",
+       "votes": 23542,
+       "percentageOfRegistered": 1.38,
+       "percentageOfValid": 1.93
+      },
+      {
+       "name": "Jean Saint-Josse",
+       "votes": 67135,
+       "percentageOfRegistered": 3.94,
+       "percentageOfValid": 5.5
+      },
+      {
+       "name": "Noël Mamère",
+       "votes": 55098,
+       "percentageOfRegistered": 3.23,
+       "percentageOfValid": 4.51
+      },
+      {
+       "name": "Lionel Jospin",
+       "votes": 184174,
+       "percentageOfRegistered": 10.8,
+       "percentageOfValid": 15.07
+      },
+      {
+       "name": "Christine Boutin",
+       "votes": 15201,
+       "percentageOfRegistered": 0.89,
+       "percentageOfValid": 1.24
+      },
+      {
+       "name": "Robert Hue",
+       "votes": 42797,
+       "percentageOfRegistered": 2.51,
+       "percentageOfValid": 3.5
+      },
+      {
+       "name": "Jean-Pierre Chevènement",
+       "votes": 62483,
+       "percentageOfRegistered": 3.66,
+       "percentageOfValid": 5.11
+      },
+      {
+       "name": "Alain Madelin",
+       "votes": 49237,
+       "percentageOfRegistered": 2.89,
+       "percentageOfValid": 4.03
+      },
+      {
+       "name": "Arlette Laguiller",
+       "votes": 74434,
+       "percentageOfRegistered": 4.36,
+       "percentageOfValid": 6.09
+      },
+      {
+       "name": "Olivier Besancenot",
+       "votes": 50595,
+       "percentageOfRegistered": 2.97,
+       "percentageOfValid": 4.14
+      }
+     ]
+    },
+    {
+     "code": "94",
+     "name": "CORSE",
+     "registered": 191393,
+     "abstentions": 79255,
+     "voters": 112138,
+     "blankAndNull": 2676,
+     "valid": 109462,
+     "candidates": [
+      {
+       "name": "Bruno Mégret",
+       "votes": 1679,
+       "percentageOfRegistered": 0.88,
+       "percentageOfValid": 1.53
+      },
+      {
+       "name": "Corinne Lepage",
+       "votes": 920,
+       "percentageOfRegistered": 0.48,
+       "percentageOfValid": 0.84
+      },
+      {
+       "name": "Daniel Gluckstein",
+       "votes": 284,
+       "percentageOfRegistered": 0.15,
+       "percentageOfValid": 0.26
+      },
+      {
+       "name": "François Bayrou",
+       "votes": 3660,
+       "percentageOfRegistered": 1.91,
+       "percentageOfValid": 3.34
+      },
+      {
+       "name": "Jacques Chirac",
+       "votes": 30180,
+       "percentageOfRegistered": 15.77,
+       "percentageOfValid": 27.57
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "votes": 17166,
+       "percentageOfRegistered": 8.97,
+       "percentageOfValid": 15.68
+      },
+      {
+       "name": "Christiane Taubira",
+       "votes": 3962,
+       "percentageOfRegistered": 2.07,
+       "percentageOfValid": 3.62
+      },
+      {
+       "name": "Jean Saint-Josse",
+       "votes": 9008,
+       "percentageOfRegistered": 4.71,
+       "percentageOfValid": 8.23
+      },
+      {
+       "name": "Noël Mamère",
+       "votes": 3265,
+       "percentageOfRegistered": 1.71,
+       "percentageOfValid": 2.98
+      },
+      {
+       "name": "Lionel Jospin",
+       "votes": 16836,
+       "percentageOfRegistered": 8.8,
+       "percentageOfValid": 15.38
+      },
+      {
+       "name": "Christine Boutin",
+       "votes": 469,
+       "percentageOfRegistered": 0.25,
+       "percentageOfValid": 0.43
+      },
+      {
+       "name": "Robert Hue",
+       "votes": 5501,
+       "percentageOfRegistered": 2.87,
+       "percentageOfValid": 5.03
+      },
+      {
+       "name": "Jean-Pierre Chevènement",
+       "votes": 7700,
+       "percentageOfRegistered": 4.02,
+       "percentageOfValid": 7.03
+      },
+      {
+       "name": "Alain Madelin",
+       "votes": 2203,
+       "percentageOfRegistered": 1.15,
+       "percentageOfValid": 2.01
+      },
+      {
+       "name": "Arlette Laguiller",
+       "votes": 3629,
+       "percentageOfRegistered": 1.9,
+       "percentageOfValid": 3.32
+      },
+      {
+       "name": "Olivier Besancenot",
+       "votes": 3000,
+       "percentageOfRegistered": 1.57,
+       "percentageOfValid": 2.74
+      }
+     ]
+    },
+    {
+     "code": "01",
+     "name": "GUADELOUPE",
+     "registered": 281550,
+     "abstentions": 185464,
+     "voters": 96086,
+     "blankAndNull": 4179,
+     "valid": 91907,
+     "candidates": [
+      {
+       "name": "Bruno Mégret",
+       "votes": 302,
+       "percentageOfRegistered": 0.11,
+       "percentageOfValid": 0.33
+      },
+      {
+       "name": "Corinne Lepage",
+       "votes": 328,
+       "percentageOfRegistered": 0.12,
+       "percentageOfValid": 0.36
+      },
+      {
+       "name": "Daniel Gluckstein",
+       "votes": 77,
+       "percentageOfRegistered": 0.03,
+       "percentageOfValid": 0.08
+      },
+      {
+       "name": "François Bayrou",
+       "votes": 808,
+       "percentageOfRegistered": 0.29,
+       "percentageOfValid": 0.88
+      },
+      {
+       "name": "Jacques Chirac",
+       "votes": 26557,
+       "percentageOfRegistered": 9.43,
+       "percentageOfValid": 28.9
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "votes": 2702,
+       "percentageOfRegistered": 0.96,
+       "percentageOfValid": 2.94
+      },
+      {
+       "name": "Christiane Taubira",
+       "votes": 34210,
+       "percentageOfRegistered": 12.15,
+       "percentageOfValid": 37.22
+      },
+      {
+       "name": "Jean Saint-Josse",
+       "votes": 282,
+       "percentageOfRegistered": 0.1,
+       "percentageOfValid": 0.31
+      },
+      {
+       "name": "Noël Mamère",
+       "votes": 976,
+       "percentageOfRegistered": 0.35,
+       "percentageOfValid": 1.06
+      },
+      {
+       "name": "Lionel Jospin",
+       "votes": 21253,
+       "percentageOfRegistered": 7.55,
+       "percentageOfValid": 23.12
+      },
+      {
+       "name": "Christine Boutin",
+       "votes": 485,
+       "percentageOfRegistered": 0.17,
+       "percentageOfValid": 0.53
+      },
+      {
+       "name": "Robert Hue",
+       "votes": 605,
+       "percentageOfRegistered": 0.21,
+       "percentageOfValid": 0.66
+      },
+      {
+       "name": "Jean-Pierre Chevènement",
+       "votes": 1302,
+       "percentageOfRegistered": 0.46,
+       "percentageOfValid": 1.42
+      },
+      {
+       "name": "Alain Madelin",
+       "votes": 695,
+       "percentageOfRegistered": 0.25,
+       "percentageOfValid": 0.76
+      },
+      {
+       "name": "Arlette Laguiller",
+       "votes": 816,
+       "percentageOfRegistered": 0.29,
+       "percentageOfValid": 0.89
+      },
+      {
+       "name": "Olivier Besancenot",
+       "votes": 509,
+       "percentageOfRegistered": 0.18,
+       "percentageOfValid": 0.55
+      }
+     ]
+    },
+    {
+     "code": "02",
+     "name": "MARTINIQUE",
+     "registered": 266629,
+     "abstentions": 172379,
+     "voters": 94250,
+     "blankAndNull": 4822,
+     "valid": 89428,
+     "candidates": [
+      {
+       "name": "Bruno Mégret",
+       "votes": 177,
+       "percentageOfRegistered": 0.07,
+       "percentageOfValid": 0.2
+      },
+      {
+       "name": "Corinne Lepage",
+       "votes": 232,
+       "percentageOfRegistered": 0.09,
+       "percentageOfValid": 0.26
+      },
+      {
+       "name": "Daniel Gluckstein",
+       "votes": 84,
+       "percentageOfRegistered": 0.03,
+       "percentageOfValid": 0.09
+      },
+      {
+       "name": "François Bayrou",
+       "votes": 769,
+       "percentageOfRegistered": 0.29,
+       "percentageOfValid": 0.86
+      },
+      {
+       "name": "Jacques Chirac",
+       "votes": 29424,
+       "percentageOfRegistered": 11.04,
+       "percentageOfValid": 32.9
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "votes": 1563,
+       "percentageOfRegistered": 0.59,
+       "percentageOfValid": 1.75
+      },
+      {
+       "name": "Christiane Taubira",
+       "votes": 24864,
+       "percentageOfRegistered": 9.33,
+       "percentageOfValid": 27.8
+      },
+      {
+       "name": "Jean Saint-Josse",
+       "votes": 221,
+       "percentageOfRegistered": 0.08,
+       "percentageOfValid": 0.25
+      },
+      {
+       "name": "Noël Mamère",
+       "votes": 882,
+       "percentageOfRegistered": 0.33,
+       "percentageOfValid": 0.99
+      },
+      {
+       "name": "Lionel Jospin",
+       "votes": 26059,
+       "percentageOfRegistered": 9.77,
+       "percentageOfValid": 29.14
+      },
+      {
+       "name": "Christine Boutin",
+       "votes": 742,
+       "percentageOfRegistered": 0.28,
+       "percentageOfValid": 0.83
+      },
+      {
+       "name": "Robert Hue",
+       "votes": 429,
+       "percentageOfRegistered": 0.16,
+       "percentageOfValid": 0.48
+      },
+      {
+       "name": "Jean-Pierre Chevènement",
+       "votes": 2022,
+       "percentageOfRegistered": 0.76,
+       "percentageOfValid": 2.26
+      },
+      {
+       "name": "Alain Madelin",
+       "votes": 484,
+       "percentageOfRegistered": 0.18,
+       "percentageOfValid": 0.54
+      },
+      {
+       "name": "Arlette Laguiller",
+       "votes": 1055,
+       "percentageOfRegistered": 0.4,
+       "percentageOfValid": 1.18
+      },
+      {
+       "name": "Olivier Besancenot",
+       "votes": 421,
+       "percentageOfRegistered": 0.16,
+       "percentageOfValid": 0.47
+      }
+     ]
+    },
+    {
+     "code": "03",
+     "name": "GUYANE",
+     "registered": 51787,
+     "abstentions": 27571,
+     "voters": 24216,
+     "blankAndNull": 552,
+     "valid": 23664,
+     "candidates": [
+      {
+       "name": "Bruno Mégret",
+       "votes": 150,
+       "percentageOfRegistered": 0.29,
+       "percentageOfValid": 0.63
+      },
+      {
+       "name": "Corinne Lepage",
+       "votes": 143,
+       "percentageOfRegistered": 0.28,
+       "percentageOfValid": 0.6
+      },
+      {
+       "name": "Daniel Gluckstein",
+       "votes": 37,
+       "percentageOfRegistered": 0.07,
+       "percentageOfValid": 0.16
+      },
+      {
+       "name": "François Bayrou",
+       "votes": 401,
+       "percentageOfRegistered": 0.77,
+       "percentageOfValid": 1.69
+      },
+      {
+       "name": "Jacques Chirac",
+       "votes": 4496,
+       "percentageOfRegistered": 8.68,
+       "percentageOfValid": 19
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "votes": 1180,
+       "percentageOfRegistered": 2.28,
+       "percentageOfValid": 4.99
+      },
+      {
+       "name": "Christiane Taubira",
+       "votes": 12479,
+       "percentageOfRegistered": 24.1,
+       "percentageOfValid": 52.73
+      },
+      {
+       "name": "Jean Saint-Josse",
+       "votes": 143,
+       "percentageOfRegistered": 0.28,
+       "percentageOfValid": 0.6
+      },
+      {
+       "name": "Noël Mamère",
+       "votes": 455,
+       "percentageOfRegistered": 0.88,
+       "percentageOfValid": 1.92
+      },
+      {
+       "name": "Lionel Jospin",
+       "votes": 2506,
+       "percentageOfRegistered": 4.84,
+       "percentageOfValid": 10.59
+      },
+      {
+       "name": "Christine Boutin",
+       "votes": 159,
+       "percentageOfRegistered": 0.31,
+       "percentageOfValid": 0.67
+      },
+      {
+       "name": "Robert Hue",
+       "votes": 88,
+       "percentageOfRegistered": 0.17,
+       "percentageOfValid": 0.37
+      },
+      {
+       "name": "Jean-Pierre Chevènement",
+       "votes": 586,
+       "percentageOfRegistered": 1.13,
+       "percentageOfValid": 2.48
+      },
+      {
+       "name": "Alain Madelin",
+       "votes": 241,
+       "percentageOfRegistered": 0.47,
+       "percentageOfValid": 1.02
+      },
+      {
+       "name": "Arlette Laguiller",
+       "votes": 310,
+       "percentageOfRegistered": 0.6,
+       "percentageOfValid": 1.31
+      },
+      {
+       "name": "Olivier Besancenot",
+       "votes": 290,
+       "percentageOfRegistered": 0.56,
+       "percentageOfValid": 1.23
+      }
+     ]
+    },
+    {
+     "code": "04",
+     "name": "LA REUNION",
+     "registered": 436889,
+     "abstentions": 190835,
+     "voters": 246054,
+     "blankAndNull": 12333,
+     "valid": 233721,
+     "candidates": [
+      {
+       "name": "Bruno Mégret",
+       "votes": 2027,
+       "percentageOfRegistered": 0.46,
+       "percentageOfValid": 0.87
+      },
+      {
+       "name": "Corinne Lepage",
+       "votes": 2232,
+       "percentageOfRegistered": 0.51,
+       "percentageOfValid": 0.95
+      },
+      {
+       "name": "Daniel Gluckstein",
+       "votes": 512,
+       "percentageOfRegistered": 0.12,
+       "percentageOfValid": 0.22
+      },
+      {
+       "name": "François Bayrou",
+       "votes": 5838,
+       "percentageOfRegistered": 1.34,
+       "percentageOfValid": 2.5
+      },
+      {
+       "name": "Jacques Chirac",
+       "votes": 86830,
+       "percentageOfRegistered": 19.87,
+       "percentageOfValid": 37.15
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "votes": 8915,
+       "percentageOfRegistered": 2.04,
+       "percentageOfValid": 3.81
+      },
+      {
+       "name": "Christiane Taubira",
+       "votes": 4914,
+       "percentageOfRegistered": 1.12,
+       "percentageOfValid": 2.1
+      },
+      {
+       "name": "Jean Saint-Josse",
+       "votes": 1149,
+       "percentageOfRegistered": 0.26,
+       "percentageOfValid": 0.49
+      },
+      {
+       "name": "Noël Mamère",
+       "votes": 5001,
+       "percentageOfRegistered": 1.14,
+       "percentageOfValid": 2.14
+      },
+      {
+       "name": "Lionel Jospin",
+       "votes": 91176,
+       "percentageOfRegistered": 20.87,
+       "percentageOfValid": 39.01
+      },
+      {
+       "name": "Christine Boutin",
+       "votes": 2129,
+       "percentageOfRegistered": 0.49,
+       "percentageOfValid": 0.91
+      },
+      {
+       "name": "Robert Hue",
+       "votes": 2755,
+       "percentageOfRegistered": 0.63,
+       "percentageOfValid": 1.18
+      },
+      {
+       "name": "Jean-Pierre Chevènement",
+       "votes": 7305,
+       "percentageOfRegistered": 1.67,
+       "percentageOfValid": 3.13
+      },
+      {
+       "name": "Alain Madelin",
+       "votes": 2460,
+       "percentageOfRegistered": 0.56,
+       "percentageOfValid": 1.05
+      },
+      {
+       "name": "Arlette Laguiller",
+       "votes": 5966,
+       "percentageOfRegistered": 1.37,
+       "percentageOfValid": 2.55
+      },
+      {
+       "name": "Olivier Besancenot",
+       "votes": 4512,
+       "percentageOfRegistered": 1.03,
+       "percentageOfValid": 1.93
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "date": "2002-05-05",
+   "territories": [
+    {
+     "code": "42",
+     "name": "ALSACE",
+     "registered": 1153479,
+     "abstentions": 231489,
+     "voters": 921990,
+     "blankAndNull": 50028,
+     "valid": 871962,
+     "candidates": [
+      {
+       "name": "Jacques Chirac",
+       "votes": 685607,
+       "percentageOfRegistered": 59.44,
+       "percentageOfValid": 78.63
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "votes": 186355,
+       "percentageOfRegistered": 16.16,
+       "percentageOfValid": 21.37
+      }
+     ]
+    },
+    {
+     "code": "72",
+     "name": "AQUITAINE",
+     "registered": 2109643,
+     "abstentions": 362538,
+     "voters": 1747105,
+     "blankAndNull": 111910,
+     "valid": 1635195,
+     "candidates": [
+      {
+       "name": "Jacques Chirac",
+       "votes": 1383727,
+       "percentageOfRegistered": 65.59,
+       "percentageOfValid": 84.62
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "votes": 251468,
+       "percentageOfRegistered": 11.92,
+       "percentageOfValid": 15.38
+      }
+     ]
+    },
+    {
+     "code": "83",
+     "name": "AUVERGNE",
+     "registered": 971570,
+     "abstentions": 173328,
+     "voters": 798242,
+     "blankAndNull": 49703,
+     "valid": 748539,
+     "candidates": [
+      {
+       "name": "Jacques Chirac",
+       "votes": 642732,
+       "percentageOfRegistered": 66.15,
+       "percentageOfValid": 85.86
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "votes": 105807,
+       "percentageOfRegistered": 10.89,
+       "percentageOfValid": 14.14
+      }
+     ]
+    },
+    {
+     "code": "26",
+     "name": "BOURGOGNE",
+     "registered": 1134585,
+     "abstentions": 222640,
+     "voters": 911945,
+     "blankAndNull": 57991,
+     "valid": 853954,
+     "candidates": [
+      {
+       "name": "Jacques Chirac",
+       "votes": 690453,
+       "percentageOfRegistered": 60.86,
+       "percentageOfValid": 80.85
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "votes": 163501,
+       "percentageOfRegistered": 14.41,
+       "percentageOfValid": 19.15
+      }
+     ]
+    },
+    {
+     "code": "53",
+     "name": "BRETAGNE",
+     "registered": 2181473,
+     "abstentions": 370186,
+     "voters": 1811287,
+     "blankAndNull": 91187,
+     "valid": 1720100,
+     "candidates": [
+      {
+       "name": "Jacques Chirac",
+       "votes": 1523388,
+       "percentageOfRegistered": 69.83,
+       "percentageOfValid": 88.56
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "votes": 196712,
+       "percentageOfRegistered": 9.02,
+       "percentageOfValid": 11.44
+      }
+     ]
+    },
+    {
+     "code": "21",
+     "name": "CHAMPAGNE-ARDENNE",
+     "registered": 901801,
+     "abstentions": 192795,
+     "voters": 709006,
+     "blankAndNull": 42305,
+     "valid": 666701,
+     "candidates": [
+      {
+       "name": "Jacques Chirac",
+       "votes": 518539,
+       "percentageOfRegistered": 57.5,
+       "percentageOfValid": 77.78
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "votes": 148162,
+       "percentageOfRegistered": 16.43,
+       "percentageOfValid": 22.22
+      }
+     ]
+    },
+    {
+     "code": "43",
+     "name": "FRANCHE-COMTE",
+     "registered": 779862,
+     "abstentions": 137210,
+     "voters": 642652,
+     "blankAndNull": 44922,
+     "valid": 597730,
+     "candidates": [
+      {
+       "name": "Jacques Chirac",
+       "votes": 477536,
+       "percentageOfRegistered": 61.23,
+       "percentageOfValid": 79.89
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "votes": 120194,
+       "percentageOfRegistered": 15.41,
+       "percentageOfValid": 20.11
+      }
+     ]
+    },
+    {
+     "code": "91",
+     "name": "LANGUEDOC-ROUSSILLON",
+     "registered": 1659372,
+     "abstentions": 305934,
+     "voters": 1353438,
+     "blankAndNull": 93249,
+     "valid": 1260189,
+     "candidates": [
+      {
+       "name": "Jacques Chirac",
+       "votes": 951932,
+       "percentageOfRegistered": 57.37,
+       "percentageOfValid": 75.54
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "votes": 308257,
+       "percentageOfRegistered": 18.58,
+       "percentageOfValid": 24.46
+      }
+     ]
+    },
+    {
+     "code": "74",
+     "name": "LIMOUSIN",
+     "registered": 546883,
+     "abstentions": 87091,
+     "voters": 459792,
+     "blankAndNull": 28817,
+     "valid": 430975,
+     "candidates": [
+      {
+       "name": "Jacques Chirac",
+       "votes": 385736,
+       "percentageOfRegistered": 70.53,
+       "percentageOfValid": 89.5
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "votes": 45239,
+       "percentageOfRegistered": 8.27,
+       "percentageOfValid": 10.5
+      }
+     ]
+    },
+    {
+     "code": "41",
+     "name": "LORRAINE",
+     "registered": 1603692,
+     "abstentions": 338532,
+     "voters": 1265160,
+     "blankAndNull": 71746,
+     "valid": 1193414,
+     "candidates": [
+      {
+       "name": "Jacques Chirac",
+       "votes": 946451,
+       "percentageOfRegistered": 59.02,
+       "percentageOfValid": 79.31
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "votes": 246963,
+       "percentageOfRegistered": 15.4,
+       "percentageOfValid": 20.69
+      }
+     ]
+    },
+    {
+     "code": "73",
+     "name": "MIDI-PYRENEES",
+     "registered": 1881487,
+     "abstentions": 307706,
+     "voters": 1573781,
+     "blankAndNull": 103764,
+     "valid": 1470017,
+     "candidates": [
+      {
+       "name": "Jacques Chirac",
+       "votes": 1240921,
+       "percentageOfRegistered": 65.95,
+       "percentageOfValid": 84.42
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "votes": 229096,
+       "percentageOfRegistered": 12.18,
+       "percentageOfValid": 15.58
+      }
+     ]
+    },
+    {
+     "code": "31",
+     "name": "NORD-PAS DE CALAIS",
+     "registered": 2769189,
+     "abstentions": 605076,
+     "voters": 2164113,
+     "blankAndNull": 129666,
+     "valid": 2034447,
+     "candidates": [
+      {
+       "name": "Jacques Chirac",
+       "votes": 1589090,
+       "percentageOfRegistered": 57.38,
+       "percentageOfValid": 78.11
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "votes": 445357,
+       "percentageOfRegistered": 16.08,
+       "percentageOfValid": 21.89
+      }
+     ]
+    },
+    {
+     "code": "25",
+     "name": "BASSE NORMANDIE",
+     "registered": 1031147,
+     "abstentions": 192147,
+     "voters": 839000,
+     "blankAndNull": 41462,
+     "valid": 797538,
+     "candidates": [
+      {
+       "name": "Jacques Chirac",
+       "votes": 668878,
+       "percentageOfRegistered": 64.87,
+       "percentageOfValid": 83.87
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "votes": 128660,
+       "percentageOfRegistered": 12.48,
+       "percentageOfValid": 16.13
+      }
+     ]
+    },
+    {
+     "code": "23",
+     "name": "HAUTE NORMANDIE",
+     "registered": 1215795,
+     "abstentions": 237406,
+     "voters": 978389,
+     "blankAndNull": 51614,
+     "valid": 926775,
+     "candidates": [
+      {
+       "name": "Jacques Chirac",
+       "votes": 752729,
+       "percentageOfRegistered": 61.91,
+       "percentageOfValid": 81.22
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "votes": 174046,
+       "percentageOfRegistered": 14.32,
+       "percentageOfValid": 18.78
+      }
+     ]
+    },
+    {
+     "code": "52",
+     "name": "PAYS DE LOIRE",
+     "registered": 2351753,
+     "abstentions": 422375,
+     "voters": 1929378,
+     "blankAndNull": 96377,
+     "valid": 1833001,
+     "candidates": [
+      {
+       "name": "Jacques Chirac",
+       "votes": 1607900,
+       "percentageOfRegistered": 68.37,
+       "percentageOfValid": 87.72
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "votes": 225101,
+       "percentageOfRegistered": 9.57,
+       "percentageOfValid": 12.28
+      }
+     ]
+    },
+    {
+     "code": "22",
+     "name": "PICARDIE",
+     "registered": 1273295,
+     "abstentions": 246243,
+     "voters": 1027052,
+     "blankAndNull": 64996,
+     "valid": 962056,
+     "candidates": [
+      {
+       "name": "Jacques Chirac",
+       "votes": 732317,
+       "percentageOfRegistered": 57.51,
+       "percentageOfValid": 76.12
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "votes": 229739,
+       "percentageOfRegistered": 18.04,
+       "percentageOfValid": 23.88
+      }
+     ]
+    },
+    {
+     "code": "54",
+     "name": "POITOU-CHARENTES",
+     "registered": 1220774,
+     "abstentions": 217764,
+     "voters": 1003010,
+     "blankAndNull": 54866,
+     "valid": 948144,
+     "candidates": [
+      {
+       "name": "Jacques Chirac",
+       "votes": 817768,
+       "percentageOfRegistered": 66.99,
+       "percentageOfValid": 86.25
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "votes": 130376,
+       "percentageOfRegistered": 10.68,
+       "percentageOfValid": 13.75
+      }
+     ]
+    },
+    {
+     "code": "93",
+     "name": "PROVENCE-ALPES-COTE D'AZUR",
+     "registered": 3027261,
+     "abstentions": 613506,
+     "voters": 2413755,
+     "blankAndNull": 123745,
+     "valid": 2290010,
+     "candidates": [
+      {
+       "name": "Jacques Chirac",
+       "votes": 1655830,
+       "percentageOfRegistered": 54.7,
+       "percentageOfValid": 72.31
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "votes": 634180,
+       "percentageOfRegistered": 20.95,
+       "percentageOfValid": 27.69
+      }
+     ]
+    },
+    {
+     "code": "82",
+     "name": "RHONE-ALPES",
+     "registered": 3678553,
+     "abstentions": 699116,
+     "voters": 2979437,
+     "blankAndNull": 150317,
+     "valid": 2829120,
+     "candidates": [
+      {
+       "name": "Jacques Chirac",
+       "votes": 2286853,
+       "percentageOfRegistered": 62.17,
+       "percentageOfValid": 80.83
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "votes": 542267,
+       "percentageOfRegistered": 14.74,
+       "percentageOfValid": 19.17
+      }
+     ]
+    },
+    {
+     "code": "11",
+     "name": "ILE DE FRANCE",
+     "registered": 6038396,
+     "abstentions": 1168029,
+     "voters": 4870367,
+     "blankAndNull": 183327,
+     "valid": 4687040,
+     "candidates": [
+      {
+       "name": "Jacques Chirac",
+       "votes": 4010588,
+       "percentageOfRegistered": 66.42,
+       "percentageOfValid": 85.57
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "votes": 676452,
+       "percentageOfRegistered": 11.2,
+       "percentageOfValid": 14.43
+      }
+     ]
+    },
+    {
+     "code": "24",
+     "name": "CENTRE",
+     "registered": 1705695,
+     "abstentions": 319817,
+     "voters": 1385878,
+     "blankAndNull": 77650,
+     "valid": 1308228,
+     "candidates": [
+      {
+       "name": "Jacques Chirac",
+       "votes": 1074401,
+       "percentageOfRegistered": 62.99,
+       "percentageOfValid": 82.13
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "votes": 233827,
+       "percentageOfRegistered": 13.71,
+       "percentageOfValid": 17.87
+      }
+     ]
+    },
+    {
+     "code": "94",
+     "name": "CORSE",
+     "registered": 191272,
+     "abstentions": 61635,
+     "voters": 129637,
+     "blankAndNull": 9651,
+     "valid": 119986,
+     "candidates": [
+      {
+       "name": "Jacques Chirac",
+       "votes": 95705,
+       "percentageOfRegistered": 50.04,
+       "percentageOfValid": 79.76
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "votes": 24281,
+       "percentageOfRegistered": 12.69,
+       "percentageOfValid": 20.24
+      }
+     ]
+    },
+    {
+     "code": "01",
+     "name": "GUADELOUPE",
+     "registered": 281556,
+     "abstentions": 172120,
+     "voters": 109436,
+     "blankAndNull": 7509,
+     "valid": 101927,
+     "candidates": [
+      {
+       "name": "Jacques Chirac",
+       "votes": 93038,
+       "percentageOfRegistered": 33.04,
+       "percentageOfValid": 91.28
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "votes": 8889,
+       "percentageOfRegistered": 3.16,
+       "percentageOfValid": 8.72
+      }
+     ]
+    },
+    {
+     "code": "02",
+     "name": "MARTINIQUE",
+     "registered": 266527,
+     "abstentions": 146292,
+     "voters": 120235,
+     "blankAndNull": 7447,
+     "valid": 112788,
+     "candidates": [
+      {
+       "name": "Jacques Chirac",
+       "votes": 108449,
+       "percentageOfRegistered": 40.69,
+       "percentageOfValid": 96.15
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "votes": 4339,
+       "percentageOfRegistered": 1.63,
+       "percentageOfValid": 3.85
+      }
+     ]
+    },
+    {
+     "code": "03",
+     "name": "GUYANE",
+     "registered": 51790,
+     "abstentions": 28451,
+     "voters": 23339,
+     "blankAndNull": 1197,
+     "valid": 22142,
+     "candidates": [
+      {
+       "name": "Jacques Chirac",
+       "votes": 19726,
+       "percentageOfRegistered": 38.09,
+       "percentageOfValid": 89.09
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "votes": 2416,
+       "percentageOfRegistered": 4.66,
+       "percentageOfValid": 10.91
+      }
+     ]
+    },
+    {
+     "code": "04",
+     "name": "LA REUNION",
+     "registered": 436706,
+     "abstentions": 120175,
+     "voters": 316531,
+     "blankAndNull": 14027,
+     "valid": 302504,
+     "candidates": [
+      {
+       "name": "Jacques Chirac",
+       "votes": 277997,
+       "percentageOfRegistered": 63.66,
+       "percentageOfValid": 91.9
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "votes": 24507,
+       "percentageOfRegistered": 5.61,
+       "percentageOfValid": 8.1
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

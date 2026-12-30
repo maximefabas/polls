@@ -1,0 +1,381 @@
+{
+ "description": "Tables kept as printed on Wikipedia: vote transfers, exit polls, campaign accounts, endorsements. Merged cells are repeated.",
+ "license": "CC BY-SA 4.0",
+ "tables": [
+  {
+   "section": [
+    "Résultats",
+    "Analyse et sociologie"
+   ],
+   "caption": "Sociologie de l'électorat au second tour (enquête Sofres)",
+   "sourceUrl": "https://fr.wikipedia.org/w/index.php?oldid=242401755",
+   "rows": [
+    [
+     "Catégorie",
+     "Mitterrand",
+     "Giscard d'Estaing"
+    ],
+    [
+     "",
+     "",
+     ""
+    ],
+    [
+     "Ensemble",
+     "52 %",
+     "48 %"
+    ],
+    [
+     "Sexe",
+     "Sexe",
+     "Sexe"
+    ],
+    [
+     "Hommes",
+     "56 %",
+     "44 %"
+    ],
+    [
+     "Femmes",
+     "49 %",
+     "51 %"
+    ],
+    [
+     "Âge",
+     "Âge",
+     "Âge"
+    ],
+    [
+     "18-24 ans",
+     "63 %",
+     "37 %"
+    ],
+    [
+     "25-34 ans",
+     "63 %",
+     "37 %"
+    ],
+    [
+     "35-49 ans",
+     "51 %",
+     "49 %"
+    ],
+    [
+     "50-64 ans",
+     "47 %",
+     "53 %"
+    ],
+    [
+     "Plus de 64 ans",
+     "40 %",
+     "60 %"
+    ],
+    [
+     "Professions et catégories socioprofessionnelles",
+     "Professions et catégories socioprofessionnelles",
+     "Professions et catégories socioprofessionnelles"
+    ],
+    [
+     "Agriculteurs",
+     "35 %",
+     "65 %"
+    ],
+    [
+     "Petits commerçants, artisans",
+     "33 %",
+     "67 %"
+    ],
+    [
+     "Cadres supérieurs, professions libérales, industriels",
+     "38 %",
+     "62 %"
+    ],
+    [
+     "Cadres moyens, employés",
+     "58 %",
+     "42 %"
+    ],
+    [
+     "Ouvriers",
+     "67 %",
+     "33 %"
+    ],
+    [
+     "Inactifs, retraités",
+     "45 %",
+     "55 %"
+    ],
+    [
+     "Niveau d'instruction",
+     "Niveau d'instruction",
+     "Niveau d'instruction"
+    ],
+    [
+     "Primaire",
+     "51 %",
+     "49 %"
+    ],
+    [
+     "Secondaire",
+     "50 %",
+     "50 %"
+    ],
+    [
+     "Technique",
+     "58 %",
+     "42 %"
+    ],
+    [
+     "Supérieur",
+     "50 %",
+     "50 %"
+    ],
+    [
+     "Proximité partisane",
+     "Proximité partisane",
+     "Proximité partisane"
+    ],
+    [
+     "Extrême gauche",
+     "98 %",
+     "2 %"
+    ],
+    [
+     "Gauche",
+     "95 %",
+     "5 %"
+    ],
+    [
+     "Centre",
+     "29 %",
+     "71 %"
+    ],
+    [
+     "Droite",
+     "6 %",
+     "94 %"
+    ],
+    [
+     "Extrême droite",
+     "5 %",
+     "95 %"
+    ],
+    [
+     "Sans affiliation",
+     "42 %",
+     "58 %"
+    ],
+    [
+     "Revenu",
+     "Revenu",
+     "Revenu"
+    ],
+    [
+     "Moins de 2000F",
+     "50 %",
+     "50 %"
+    ],
+    [
+     "De 2001 à 3000F",
+     "52 %",
+     "48 %"
+    ],
+    [
+     "De 3001 à 5000F",
+     "58 %",
+     "42 %"
+    ],
+    [
+     "De 5001 à 7500F",
+     "54 %",
+     "46 %"
+    ],
+    [
+     "Plus de 7500F",
+     "47 %",
+     "53 %"
+    ]
+   ]
+  },
+  {
+   "section": [
+    "Results"
+   ],
+   "caption": "",
+   "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1391901157",
+   "rows": [
+    [
+     "Candidate",
+     "Candidate",
+     "Party",
+     "First round",
+     "First round",
+     "Second round",
+     "Second round"
+    ],
+    [
+     "Candidate",
+     "Candidate",
+     "Party",
+     "Votes",
+     "%",
+     "Votes",
+     "%"
+    ],
+    [
+     "",
+     "Valéry Giscard d'Estaing (incumbent)",
+     "Union for French Democracy",
+     "8,222,432",
+     "28.32",
+     "14,642,306",
+     "48.24"
+    ],
+    [
+     "",
+     "François Mitterrand",
+     "Socialist Party",
+     "7,505,960",
+     "25.85",
+     "15,708,262",
+     "51.76"
+    ],
+    [
+     "",
+     "Jacques Chirac",
+     "Rally for the Republic",
+     "5,225,848",
+     "18.00",
+     "",
+     ""
+    ],
+    [
+     "",
+     "Georges Marchais",
+     "French Communist Party",
+     "4,456,922",
+     "15.35",
+     "",
+     ""
+    ],
+    [
+     "",
+     "Brice Lalonde",
+     "Political Ecology Movement",
+     "1,126,254",
+     "3.88",
+     "",
+     ""
+    ],
+    [
+     "",
+     "Arlette Laguiller",
+     "Workers' Struggle",
+     "668,057",
+     "2.30",
+     "",
+     ""
+    ],
+    [
+     "",
+     "Michel Crépeau",
+     "Movement of Radicals of the Left",
+     "642,847",
+     "2.21",
+     "",
+     ""
+    ],
+    [
+     "",
+     "Michel Debré",
+     "Rally for the Republic (splinter)",
+     "481,821",
+     "1.66",
+     "",
+     ""
+    ],
+    [
+     "",
+     "Marie-France Garaud",
+     "Rally for the Republic (splinter)",
+     "386,623",
+     "1.33",
+     "",
+     ""
+    ],
+    [
+     "",
+     "Huguette Bouchardeau",
+     "Unified Socialist Party",
+     "321,353",
+     "1.11",
+     "",
+     ""
+    ],
+    [
+     "Total",
+     "Total",
+     "Total",
+     "29,038,117",
+     "100.00",
+     "30,350,568",
+     "100.00"
+    ],
+    [
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Valid votes",
+     "Valid votes",
+     "Valid votes",
+     "29,038,117",
+     "98.38",
+     "30,350,568",
+     "97.12"
+    ],
+    [
+     "Invalid/blank votes",
+     "Invalid/blank votes",
+     "Invalid/blank votes",
+     "477,965",
+     "1.62",
+     "898,984",
+     "2.88"
+    ],
+    [
+     "Total votes",
+     "Total votes",
+     "Total votes",
+     "29,516,082",
+     "100.00",
+     "31,249,552",
+     "100.00"
+    ],
+    [
+     "Registered voters/turnout",
+     "Registered voters/turnout",
+     "Registered voters/turnout",
+     "36,398,859",
+     "81.09",
+     "36,398,762",
+     "85.85"
+    ],
+    [
+     "Source: Constitutional Court, Constitutional Court",
+     "Source: Constitutional Court, Constitutional Court",
+     "Source: Constitutional Court, Constitutional Court",
+     "Source: Constitutional Court, Constitutional Court",
+     "Source: Constitutional Court, Constitutional Court",
+     "Source: Constitutional Court, Constitutional Court",
+     "Source: Constitutional Court, Constitutional Court"
+    ]
+   ]
+  }
+ ]
+}

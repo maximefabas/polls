@@ -1,0 +1,1555 @@
+{
+ "source": {
+  "name": "Wikipedia",
+  "language": "en",
+  "title": "1995 French presidential election",
+  "revisionId": 1391483739,
+  "url": "https://en.wikipedia.org/w/index.php?oldid=1391483739",
+  "license": "CC BY-SA 4.0"
+ },
+ "polls": [
+  {
+   "id": "en-main-1995-0001",
+   "election": 1995,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Sofres",
+   "dates": {
+    "raw": "20-21 Apr 1995",
+    "start": "1995-04-20",
+    "end": "1995-04-21"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Arlette Laguiller",
+     "party": "LO",
+     "percentage": 5
+    },
+    {
+     "name": "Robert Hue",
+     "party": "PCF",
+     "percentage": 9.5
+    },
+    {
+     "name": "Dominique Voynet",
+     "party": "LV",
+     "percentage": 4
+    },
+    {
+     "name": "Lionel Jospin",
+     "party": "PS",
+     "percentage": 20.5
+    },
+    {
+     "name": "Édouard Balladur",
+     "party": "RPR",
+     "percentage": 16.5
+    },
+    {
+     "name": "Jacques Chirac",
+     "party": "RPR",
+     "percentage": 24
+    },
+    {
+     "name": "Philippe de Villiers",
+     "party": "MPF",
+     "percentage": 6
+    },
+    {
+     "name": "Jean-Marie Le Pen",
+     "party": "FN",
+     "percentage": 14
+    },
+    {
+     "name": "Jacques Cheminade",
+     "party": "FNS",
+     "percentage": 0.5
+    }
+   ],
+   "sources": [],
+   "isResult": false,
+   "section": [
+    "Opinion polls",
+    "First round"
+   ],
+   "daysBeforeVote": 2,
+   "reliabilityScore": 2.02
+  },
+  {
+   "id": "en-main-1995-0002",
+   "election": 1995,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Sofres",
+   "dates": {
+    "raw": "13-14 Apr 1995",
+    "start": "1995-04-13",
+    "end": "1995-04-14"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Arlette Laguiller",
+     "party": "LO",
+     "percentage": 5
+    },
+    {
+     "name": "Robert Hue",
+     "party": "PCF",
+     "percentage": 8.5
+    },
+    {
+     "name": "Dominique Voynet",
+     "party": "LV",
+     "percentage": 3.5
+    },
+    {
+     "name": "Lionel Jospin",
+     "party": "PS",
+     "percentage": 21
+    },
+    {
+     "name": "Édouard Balladur",
+     "party": "RPR",
+     "percentage": 16
+    },
+    {
+     "name": "Jacques Chirac",
+     "party": "RPR",
+     "percentage": 26
+    },
+    {
+     "name": "Philippe de Villiers",
+     "party": "MPF",
+     "percentage": 6.5
+    },
+    {
+     "name": "Jean-Marie Le Pen",
+     "party": "FN",
+     "percentage": 13
+    },
+    {
+     "name": "Jacques Cheminade",
+     "party": "FNS",
+     "percentage": 0.5
+    }
+   ],
+   "sources": [],
+   "isResult": false,
+   "section": [
+    "Opinion polls",
+    "First round"
+   ],
+   "daysBeforeVote": 9,
+   "reliabilityScore": 2.58
+  },
+  {
+   "id": "en-main-1995-0003",
+   "election": 1995,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "BVA",
+   "dates": {
+    "raw": "12-14 Apr 1995",
+    "start": "1995-04-12",
+    "end": "1995-04-14"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Arlette Laguiller",
+     "party": "LO",
+     "percentage": 5
+    },
+    {
+     "name": "Robert Hue",
+     "party": "PCF",
+     "percentage": 10
+    },
+    {
+     "name": "Dominique Voynet",
+     "party": "LV",
+     "percentage": 4
+    },
+    {
+     "name": "Lionel Jospin",
+     "party": "PS",
+     "percentage": 19
+    },
+    {
+     "name": "Édouard Balladur",
+     "party": "RPR",
+     "percentage": 16
+    },
+    {
+     "name": "Jacques Chirac",
+     "party": "RPR",
+     "percentage": 26
+    },
+    {
+     "name": "Philippe de Villiers",
+     "party": "MPF",
+     "percentage": 6
+    },
+    {
+     "name": "Jean-Marie Le Pen",
+     "party": "FN",
+     "percentage": 14
+    },
+    {
+     "name": "Jacques Cheminade",
+     "party": "FNS",
+     "percentage": 0
+    }
+   ],
+   "sources": [],
+   "isResult": false,
+   "section": [
+    "Opinion polls",
+    "First round"
+   ],
+   "daysBeforeVote": 9,
+   "reliabilityScore": 2.94
+  },
+  {
+   "id": "en-main-1995-0004",
+   "election": 1995,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Sofres",
+   "dates": {
+    "raw": "8-10 Apr 1995",
+    "start": "1995-04-08",
+    "end": "1995-04-10"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Arlette Laguiller",
+     "party": "LO",
+     "percentage": 4.5
+    },
+    {
+     "name": "Robert Hue",
+     "party": "PCF",
+     "percentage": 8.5
+    },
+    {
+     "name": "Dominique Voynet",
+     "party": "LV",
+     "percentage": 3
+    },
+    {
+     "name": "Lionel Jospin",
+     "party": "PS",
+     "percentage": 21
+    },
+    {
+     "name": "Édouard Balladur",
+     "party": "RPR",
+     "percentage": 19
+    },
+    {
+     "name": "Jacques Chirac",
+     "party": "RPR",
+     "percentage": 26
+    },
+    {
+     "name": "Philippe de Villiers",
+     "party": "MPF",
+     "percentage": 5
+    },
+    {
+     "name": "Jean-Marie Le Pen",
+     "party": "FN",
+     "percentage": 13
+    },
+    {
+     "name": "Jacques Cheminade",
+     "party": "FNS",
+     "percentage": 0
+    }
+   ],
+   "sources": [],
+   "isResult": false,
+   "section": [
+    "Opinion polls",
+    "First round"
+   ],
+   "daysBeforeVote": 13,
+   "reliabilityScore": 2.15
+  },
+  {
+   "id": "en-main-1995-0005",
+   "election": 1995,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Sofres",
+   "dates": {
+    "raw": "4-5 Apr 1995",
+    "start": "1995-04-04",
+    "end": "1995-04-05"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Arlette Laguiller",
+     "party": "LO",
+     "percentage": 4.5
+    },
+    {
+     "name": "Robert Hue",
+     "party": "PCF",
+     "percentage": 8
+    },
+    {
+     "name": "Dominique Voynet",
+     "party": "LV",
+     "percentage": 3.5
+    },
+    {
+     "name": "Lionel Jospin",
+     "party": "PS",
+     "percentage": 22
+    },
+    {
+     "name": "Édouard Balladur",
+     "party": "RPR",
+     "percentage": 20
+    },
+    {
+     "name": "Jacques Chirac",
+     "party": "RPR",
+     "percentage": 24
+    },
+    {
+     "name": "Philippe de Villiers",
+     "party": "MPF",
+     "percentage": 5.5
+    },
+    {
+     "name": "Jean-Marie Le Pen",
+     "party": "FN",
+     "percentage": 12
+    },
+    {
+     "name": "Jacques Cheminade",
+     "party": "FNS",
+     "percentage": 0.5
+    }
+   ],
+   "sources": [],
+   "isResult": false,
+   "section": [
+    "Opinion polls",
+    "First round"
+   ],
+   "daysBeforeVote": 18,
+   "reliabilityScore": 1.82
+  },
+  {
+   "id": "en-main-1995-0006",
+   "election": 1995,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Sofres",
+   "dates": {
+    "raw": "25-27 Mar 1995",
+    "start": "1995-03-25",
+    "end": "1995-03-27"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Arlette Laguiller",
+     "party": "LO",
+     "percentage": 3.5
+    },
+    {
+     "name": "Robert Hue",
+     "party": "PCF",
+     "percentage": 8
+    },
+    {
+     "name": "Dominique Voynet",
+     "party": "LV",
+     "percentage": 3.5
+    },
+    {
+     "name": "Lionel Jospin",
+     "party": "PS",
+     "percentage": 21
+    },
+    {
+     "name": "Édouard Balladur",
+     "party": "RPR",
+     "percentage": 18
+    },
+    {
+     "name": "Jacques Chirac",
+     "party": "RPR",
+     "percentage": 26
+    },
+    {
+     "name": "Philippe de Villiers",
+     "party": "MPF",
+     "percentage": 6.5
+    },
+    {
+     "name": "Jean-Marie Le Pen",
+     "party": "FN",
+     "percentage": 13
+    },
+    {
+     "name": "Jacques Cheminade",
+     "party": "FNS",
+     "percentage": 0
+    }
+   ],
+   "sources": [],
+   "isResult": false,
+   "section": [
+    "Opinion polls",
+    "First round"
+   ],
+   "daysBeforeVote": 27,
+   "reliabilityScore": 2.35
+  },
+  {
+   "id": "en-main-1995-0007",
+   "election": 1995,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Sofres",
+   "dates": {
+    "raw": "21-22 Mar 1995",
+    "start": "1995-03-21",
+    "end": "1995-03-22"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Arlette Laguiller",
+     "party": "LO",
+     "percentage": 3
+    },
+    {
+     "name": "Robert Hue",
+     "party": "PCF",
+     "percentage": 8.5
+    },
+    {
+     "name": "Dominique Voynet",
+     "party": "LV",
+     "percentage": 2.5
+    },
+    {
+     "name": "Lionel Jospin",
+     "party": "PS",
+     "percentage": 22
+    },
+    {
+     "name": "Édouard Balladur",
+     "party": "RPR",
+     "percentage": 17
+    },
+    {
+     "name": "Jacques Chirac",
+     "party": "RPR",
+     "percentage": 26
+    },
+    {
+     "name": "Philippe de Villiers",
+     "party": "MPF",
+     "percentage": 7
+    },
+    {
+     "name": "Jean-Marie Le Pen",
+     "party": "FN",
+     "percentage": 13
+    }
+   ],
+   "sources": [],
+   "isResult": false,
+   "section": [
+    "Opinion polls",
+    "First round"
+   ],
+   "daysBeforeVote": 32,
+   "reliabilityScore": 2.34
+  },
+  {
+   "id": "en-main-1995-0008",
+   "election": 1995,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Sofres",
+   "dates": {
+    "raw": "11-13 Mar 1995",
+    "start": "1995-03-11",
+    "end": "1995-03-13"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Arlette Laguiller",
+     "party": "LO",
+     "percentage": 3.5
+    },
+    {
+     "name": "Robert Hue",
+     "party": "PCF",
+     "percentage": 8
+    },
+    {
+     "name": "Dominique Voynet",
+     "party": "LV",
+     "percentage": 2.5
+    },
+    {
+     "name": "Lionel Jospin",
+     "party": "PS",
+     "percentage": 20
+    },
+    {
+     "name": "Édouard Balladur",
+     "party": "RPR",
+     "percentage": 20
+    },
+    {
+     "name": "Jacques Chirac",
+     "party": "RPR",
+     "percentage": 27
+    },
+    {
+     "name": "Philippe de Villiers",
+     "party": "MPF",
+     "percentage": 6.5
+    },
+    {
+     "name": "Jean-Marie Le Pen",
+     "party": "FN",
+     "percentage": 12
+    }
+   ],
+   "sources": [],
+   "isResult": false,
+   "section": [
+    "Opinion polls",
+    "First round"
+   ],
+   "daysBeforeVote": 41,
+   "reliabilityScore": 3.13
+  },
+  {
+   "id": "en-main-1995-0009",
+   "election": 1995,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Sofres",
+   "dates": {
+    "raw": "8-9 Mar 1995",
+    "start": "1995-03-08",
+    "end": "1995-03-09"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Arlette Laguiller",
+     "party": "LO",
+     "percentage": 4
+    },
+    {
+     "name": "Robert Hue",
+     "party": "PCF",
+     "percentage": 9
+    },
+    {
+     "name": "Dominique Voynet",
+     "party": "LV",
+     "percentage": 3.5
+    },
+    {
+     "name": "Lionel Jospin",
+     "party": "PS",
+     "percentage": 21
+    },
+    {
+     "name": "Édouard Balladur",
+     "party": "RPR",
+     "percentage": 20
+    },
+    {
+     "name": "Jacques Chirac",
+     "party": "RPR",
+     "percentage": 24
+    },
+    {
+     "name": "Philippe de Villiers",
+     "party": "MPF",
+     "percentage": 7.5
+    },
+    {
+     "name": "Jean-Marie Le Pen",
+     "party": "FN",
+     "percentage": 10.5
+    }
+   ],
+   "sources": [],
+   "isResult": false,
+   "section": [
+    "Opinion polls",
+    "First round"
+   ],
+   "daysBeforeVote": 45,
+   "reliabilityScore": 2.34
+  },
+  {
+   "id": "en-main-1995-0010",
+   "election": 1995,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Sofres",
+   "dates": {
+    "raw": "21-23 Feb 1995",
+    "start": "1995-02-21",
+    "end": "1995-02-23"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Arlette Laguiller",
+     "party": "LO",
+     "percentage": 3
+    },
+    {
+     "name": "Robert Hue",
+     "party": "PCF",
+     "percentage": 7
+    },
+    {
+     "name": "Dominique Voynet",
+     "party": "LV",
+     "percentage": 5
+    },
+    {
+     "name": "Lionel Jospin",
+     "party": "PS",
+     "percentage": 24
+    },
+    {
+     "name": "Édouard Balladur",
+     "party": "RPR",
+     "percentage": 23.5
+    },
+    {
+     "name": "Jacques Chirac",
+     "party": "RPR",
+     "percentage": 19
+    },
+    {
+     "name": "Philippe de Villiers",
+     "party": "MPF",
+     "percentage": 7.5
+    },
+    {
+     "name": "Jean-Marie Le Pen",
+     "party": "FN",
+     "percentage": 11
+    }
+   ],
+   "sources": [],
+   "isResult": false,
+   "section": [
+    "Opinion polls",
+    "First round"
+   ],
+   "daysBeforeVote": 59,
+   "reliabilityScore": 2.55
+  },
+  {
+   "id": "en-main-1995-0011",
+   "election": 1995,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Sofres",
+   "dates": {
+    "raw": "7-9 Feb 1995",
+    "start": "1995-02-07",
+    "end": "1995-02-09"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Arlette Laguiller",
+     "party": "LO",
+     "percentage": 3
+    },
+    {
+     "name": "Robert Hue",
+     "party": "PCF",
+     "percentage": 7
+    },
+    {
+     "name": "Dominique Voynet",
+     "party": "LV",
+     "percentage": 4
+    },
+    {
+     "name": "Lionel Jospin",
+     "party": "PS",
+     "percentage": 22.5
+    },
+    {
+     "name": "Édouard Balladur",
+     "party": "RPR",
+     "percentage": 28
+    },
+    {
+     "name": "Jacques Chirac",
+     "party": "RPR",
+     "percentage": 17.5
+    },
+    {
+     "name": "Philippe de Villiers",
+     "party": "MPF",
+     "percentage": 6.5
+    },
+    {
+     "name": "Jean-Marie Le Pen",
+     "party": "FN",
+     "percentage": 10.5
+    }
+   ],
+   "sources": [],
+   "isResult": false,
+   "section": [
+    "Opinion polls",
+    "First round"
+   ],
+   "daysBeforeVote": 73,
+   "reliabilityScore": 3.96
+  },
+  {
+   "id": "en-main-1995-0012",
+   "election": 1995,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Sofres",
+   "dates": {
+    "raw": "24-26 Jan 1995",
+    "start": "1995-01-24",
+    "end": "1995-01-26"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Arlette Laguiller",
+     "party": "LO",
+     "percentage": 3
+    },
+    {
+     "name": "Robert Hue",
+     "party": "PCF",
+     "percentage": 7
+    },
+    {
+     "name": "Dominique Voynet",
+     "party": "LV",
+     "percentage": 3
+    },
+    {
+     "name": "Lionel Jospin",
+     "party": "PS",
+     "percentage": 17
+    },
+    {
+     "name": "Édouard Balladur",
+     "party": "RPR",
+     "percentage": 32
+    },
+    {
+     "name": "Jacques Chirac",
+     "party": "RPR",
+     "percentage": 18
+    },
+    {
+     "name": "Philippe de Villiers",
+     "party": "MPF",
+     "percentage": 7
+    },
+    {
+     "name": "Jean-Marie Le Pen",
+     "party": "FN",
+     "percentage": 12
+    }
+   ],
+   "sources": [],
+   "isResult": false,
+   "section": [
+    "Opinion polls",
+    "First round"
+   ],
+   "daysBeforeVote": 87,
+   "reliabilityScore": 6.02
+  },
+  {
+   "id": "en-main-1995-0013",
+   "election": 1995,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Sofres",
+   "dates": {
+    "raw": "10-12 Jan 1995",
+    "start": "1995-01-10",
+    "end": "1995-01-12"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Arlette Laguiller",
+     "party": "LO",
+     "percentage": 2.5
+    },
+    {
+     "name": "Robert Hue",
+     "party": "PCF",
+     "percentage": 6
+    },
+    {
+     "name": "Dominique Voynet",
+     "party": "LV",
+     "percentage": 4
+    },
+    {
+     "name": "Lionel Jospin",
+     "party": "PS",
+     "percentage": 20
+    },
+    {
+     "name": "Édouard Balladur",
+     "party": "RPR",
+     "percentage": 29
+    },
+    {
+     "name": "Jacques Chirac",
+     "party": "RPR",
+     "percentage": 17
+    },
+    {
+     "name": "Philippe de Villiers",
+     "party": "MPF",
+     "percentage": 9
+    },
+    {
+     "name": "Jean-Marie Le Pen",
+     "party": "FN",
+     "percentage": 11.5
+    }
+   ],
+   "sources": [],
+   "isResult": false,
+   "section": [
+    "Opinion polls",
+    "First round"
+   ],
+   "daysBeforeVote": 101,
+   "reliabilityScore": 5.03
+  },
+  {
+   "id": "en-main-1995-0014",
+   "election": 1995,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Sofres",
+   "dates": {
+    "raw": "26-28 Dec 1994",
+    "start": "1994-12-26",
+    "end": "1994-12-28"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Arlette Laguiller",
+     "party": "LO",
+     "percentage": 3.5
+    },
+    {
+     "name": "Robert Hue",
+     "party": "PCF",
+     "percentage": 6
+    },
+    {
+     "name": "Dominique Voynet",
+     "party": "LV",
+     "percentage": 3.5
+    },
+    {
+     "name": "Jacques Delors",
+     "party": "PS",
+     "percentage": 22
+    },
+    {
+     "name": "Valéry Giscard d'Estaing",
+     "party": "UDF",
+     "percentage": 10
+    },
+    {
+     "name": "Édouard Balladur",
+     "party": "RPR",
+     "percentage": 25
+    },
+    {
+     "name": "Jacques Chirac",
+     "party": "RPR",
+     "percentage": 14
+    },
+    {
+     "name": "Philippe de Villiers",
+     "party": "MPF",
+     "percentage": 4
+    },
+    {
+     "name": "Jean-Marie Le Pen",
+     "party": "FN",
+     "percentage": 12
+    }
+   ],
+   "sources": [],
+   "isResult": false,
+   "section": [
+    "Opinion polls",
+    "First round"
+   ],
+   "daysBeforeVote": 116,
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "hypothetical line-up"
+  },
+  {
+   "id": "en-main-1995-0015",
+   "election": 1995,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Sofres",
+   "dates": {
+    "raw": "5-7 Dec 1994",
+    "start": "1994-12-05",
+    "end": "1994-12-07"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Arlette Laguiller",
+     "party": "LO",
+     "percentage": 3
+    },
+    {
+     "name": "Robert Hue",
+     "party": "PCF",
+     "percentage": 5
+    },
+    {
+     "name": "Dominique Voynet",
+     "party": "LV",
+     "percentage": 3
+    },
+    {
+     "name": "Jacques Delors",
+     "party": "PS",
+     "percentage": 32
+    },
+    {
+     "name": "Valéry Giscard d'Estaing",
+     "party": "UDF",
+     "percentage": 5
+    },
+    {
+     "name": "Édouard Balladur",
+     "party": "RPR",
+     "percentage": 25
+    },
+    {
+     "name": "Jacques Chirac",
+     "party": "RPR",
+     "percentage": 12
+    },
+    {
+     "name": "Philippe de Villiers",
+     "party": "MPF",
+     "percentage": 5
+    },
+    {
+     "name": "Jean-Marie Le Pen",
+     "party": "FN",
+     "percentage": 10
+    }
+   ],
+   "sources": [],
+   "isResult": false,
+   "section": [
+    "Opinion polls",
+    "First round"
+   ],
+   "daysBeforeVote": 137,
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "hypothetical line-up"
+  },
+  {
+   "id": "en-main-1995-0016",
+   "election": 1995,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Sofres",
+   "dates": {
+    "raw": "22-24 Nov 1994",
+    "start": "1994-11-22",
+    "end": "1994-11-24"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Arlette Laguiller",
+     "party": "LO",
+     "percentage": 3.5
+    },
+    {
+     "name": "Robert Hue",
+     "party": "PCF",
+     "percentage": 5
+    },
+    {
+     "name": "Dominique Voynet",
+     "party": "LV",
+     "percentage": 3
+    },
+    {
+     "name": "Jacques Delors",
+     "party": "PS",
+     "percentage": 31
+    },
+    {
+     "name": "Valéry Giscard d'Estaing",
+     "party": "UDF",
+     "percentage": 5
+    },
+    {
+     "name": "Édouard Balladur",
+     "party": "RPR",
+     "percentage": 25
+    },
+    {
+     "name": "Jacques Chirac",
+     "party": "RPR",
+     "percentage": 15
+    },
+    {
+     "name": "Philippe de Villiers",
+     "party": "MPF",
+     "percentage": 5
+    },
+    {
+     "name": "Jean-Marie Le Pen",
+     "party": "FN",
+     "percentage": 8
+    }
+   ],
+   "sources": [],
+   "isResult": false,
+   "section": [
+    "Opinion polls",
+    "First round"
+   ],
+   "daysBeforeVote": 150,
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "hypothetical line-up"
+  },
+  {
+   "id": "en-main-1995-0017",
+   "election": 1995,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Sofres",
+   "dates": {
+    "raw": "5-9 Nov 1994",
+    "start": "1994-11-05",
+    "end": "1994-11-09"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Arlette Laguiller",
+     "party": "LO",
+     "percentage": 3.5
+    },
+    {
+     "name": "Robert Hue",
+     "party": "PCF",
+     "percentage": 5
+    },
+    {
+     "name": "Dominique Voynet",
+     "party": "LV",
+     "percentage": 3
+    },
+    {
+     "name": "Jacques Delors",
+     "party": "PS",
+     "percentage": 26
+    },
+    {
+     "name": "Valéry Giscard d'Estaing",
+     "party": "UDF",
+     "percentage": 4.5
+    },
+    {
+     "name": "Édouard Balladur",
+     "party": "RPR",
+     "percentage": 28
+    },
+    {
+     "name": "Jacques Chirac",
+     "party": "RPR",
+     "percentage": 18
+    },
+    {
+     "name": "Philippe de Villiers",
+     "party": "MPF",
+     "percentage": 4
+    },
+    {
+     "name": "Jean-Marie Le Pen",
+     "party": "FN",
+     "percentage": 9
+    }
+   ],
+   "sources": [],
+   "isResult": false,
+   "section": [
+    "Opinion polls",
+    "First round"
+   ],
+   "daysBeforeVote": 165,
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "hypothetical line-up"
+  },
+  {
+   "id": "en-main-1995-0018",
+   "election": 1995,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Sofres",
+   "dates": {
+    "raw": "4-6 Oct 1994",
+    "start": "1994-10-04",
+    "end": "1994-10-06"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Arlette Laguiller",
+     "party": "LO",
+     "percentage": 4
+    },
+    {
+     "name": "Robert Hue",
+     "party": "PCF",
+     "percentage": 5
+    },
+    {
+     "name": "Dominique Voynet",
+     "party": "LV",
+     "percentage": 1.5
+    },
+    {
+     "name": "Jacques Delors",
+     "party": "PS",
+     "percentage": 29.5
+    },
+    {
+     "name": "Valéry Giscard d'Estaing",
+     "party": "UDF",
+     "percentage": 6
+    },
+    {
+     "name": "Édouard Balladur",
+     "party": "RPR",
+     "percentage": 28
+    },
+    {
+     "name": "Jacques Chirac",
+     "party": "RPR",
+     "percentage": 14
+    },
+    {
+     "name": "Philippe de Villiers",
+     "party": "MPF",
+     "percentage": 3
+    },
+    {
+     "name": "Jean-Marie Le Pen",
+     "party": "FN",
+     "percentage": 9
+    }
+   ],
+   "sources": [],
+   "isResult": false,
+   "section": [
+    "Opinion polls",
+    "First round"
+   ],
+   "daysBeforeVote": 199,
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "hypothetical line-up"
+  },
+  {
+   "id": "en-main-1995-0019",
+   "election": 1995,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Sofres",
+   "dates": {
+    "raw": "6-8 Sep 1994",
+    "start": "1994-09-06",
+    "end": "1994-09-08"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Arlette Laguiller",
+     "party": "LO",
+     "percentage": 2.5
+    },
+    {
+     "name": "Robert Hue",
+     "party": "PCF",
+     "percentage": 3.5
+    },
+    {
+     "name": "Dominique Voynet",
+     "party": "LV",
+     "percentage": 2
+    },
+    {
+     "name": "Jacques Delors",
+     "party": "PS",
+     "percentage": 27
+    },
+    {
+     "name": "Valéry Giscard d'Estaing",
+     "party": "UDF",
+     "percentage": 5
+    },
+    {
+     "name": "Édouard Balladur",
+     "party": "RPR",
+     "percentage": 30
+    },
+    {
+     "name": "Jacques Chirac",
+     "party": "RPR",
+     "percentage": 16
+    },
+    {
+     "name": "Philippe de Villiers",
+     "party": "MPF",
+     "percentage": 4
+    },
+    {
+     "name": "Jean-Marie Le Pen",
+     "party": "FN",
+     "percentage": 10
+    }
+   ],
+   "sources": [],
+   "isResult": false,
+   "section": [
+    "Opinion polls",
+    "First round"
+   ],
+   "daysBeforeVote": 227,
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "hypothetical line-up"
+  },
+  {
+   "id": "en-main-1995-0020",
+   "election": 1995,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Sofres",
+   "dates": {
+    "raw": "2-5 Jul 1994",
+    "start": "1994-07-02",
+    "end": "1994-07-05"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Arlette Laguiller",
+     "party": "LO",
+     "percentage": 3
+    },
+    {
+     "name": "Robert Hue",
+     "party": "PCF",
+     "percentage": 4
+    },
+    {
+     "name": "Dominique Voynet",
+     "party": "LV",
+     "percentage": 4
+    },
+    {
+     "name": "Jacques Delors",
+     "party": "PS",
+     "percentage": 26
+    },
+    {
+     "name": "Valéry Giscard d'Estaing",
+     "party": "UDF",
+     "percentage": 8
+    },
+    {
+     "name": "Édouard Balladur",
+     "party": "RPR",
+     "percentage": 28
+    },
+    {
+     "name": "Jacques Chirac",
+     "party": "RPR",
+     "percentage": 16
+    },
+    {
+     "name": "Jean-Marie Le Pen",
+     "party": "FN",
+     "percentage": 11
+    }
+   ],
+   "sources": [],
+   "isResult": false,
+   "section": [
+    "Opinion polls",
+    "First round"
+   ],
+   "daysBeforeVote": 292,
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "hypothetical line-up"
+  },
+  {
+   "id": "en-main-1995-0021",
+   "election": 1995,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Sofres",
+   "dates": {
+    "raw": "7–9 May 1994",
+    "start": "1994-05-07",
+    "end": "1994-05-09"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Arlette Laguiller",
+     "party": "LO",
+     "percentage": 2.5
+    },
+    {
+     "name": "Robert Hue",
+     "party": "PCF",
+     "percentage": 6
+    },
+    {
+     "name": "Dominique Voynet",
+     "party": "LV",
+     "percentage": 4.5
+    },
+    {
+     "name": "Michel Rocard",
+     "party": "PS",
+     "percentage": 26
+    },
+    {
+     "name": "Valéry Giscard d'Estaing",
+     "party": "UDF",
+     "percentage": 6
+    },
+    {
+     "name": "Édouard Balladur",
+     "party": "RPR",
+     "percentage": 28
+    },
+    {
+     "name": "Jacques Chirac",
+     "party": "RPR",
+     "percentage": 17
+    },
+    {
+     "name": "Jean-Marie Le Pen",
+     "party": "FN",
+     "percentage": 10
+    }
+   ],
+   "sources": [],
+   "isResult": false,
+   "section": [
+    "Opinion polls",
+    "First round"
+   ],
+   "daysBeforeVote": 349,
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "hypothetical line-up"
+  },
+  {
+   "id": "en-main-1995-0022",
+   "election": 1995,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Sofres",
+   "dates": {
+    "raw": "24-25 Mar 1994",
+    "start": "1994-03-24",
+    "end": "1994-03-25"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Arlette Laguiller",
+     "party": "LO",
+     "percentage": 2
+    },
+    {
+     "name": "Robert Hue",
+     "party": "PCF",
+     "percentage": 5
+    },
+    {
+     "name": "Dominique Voynet",
+     "party": "LV",
+     "percentage": 4
+    },
+    {
+     "name": "Michel Rocard",
+     "party": "PS",
+     "percentage": 25
+    },
+    {
+     "name": "Valéry Giscard d'Estaing",
+     "party": "UDF",
+     "percentage": 7
+    },
+    {
+     "name": "Édouard Balladur",
+     "party": "RPR",
+     "percentage": 29
+    },
+    {
+     "name": "Jacques Chirac",
+     "party": "RPR",
+     "percentage": 17
+    },
+    {
+     "name": "Jean-Marie Le Pen",
+     "party": "FN",
+     "percentage": 11
+    }
+   ],
+   "sources": [],
+   "isResult": false,
+   "section": [
+    "Opinion polls",
+    "First round"
+   ],
+   "daysBeforeVote": 394,
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "hypothetical line-up"
+  },
+  {
+   "id": "en-main-1995-0023",
+   "election": 1995,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Sofres",
+   "dates": {
+    "raw": "3-5 Mar 1994",
+    "start": "1994-03-03",
+    "end": "1994-03-05"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Arlette Laguiller",
+     "party": "LO",
+     "percentage": 2.5
+    },
+    {
+     "name": "Robert Hue",
+     "party": "PCF",
+     "percentage": 4.5
+    },
+    {
+     "name": "Dominique Voynet",
+     "party": "LV",
+     "percentage": 4
+    },
+    {
+     "name": "Jacques Delors",
+     "party": "PS",
+     "percentage": 24
+    },
+    {
+     "name": "Valéry Giscard d'Estaing",
+     "party": "UDF",
+     "percentage": 7
+    },
+    {
+     "name": "Édouard Balladur",
+     "party": "RPR",
+     "percentage": 33
+    },
+    {
+     "name": "Jacques Chirac",
+     "party": "RPR",
+     "percentage": 14
+    },
+    {
+     "name": "Jean-Marie Le Pen",
+     "party": "FN",
+     "percentage": 11
+    }
+   ],
+   "sources": [],
+   "isResult": false,
+   "section": [
+    "Opinion polls",
+    "First round"
+   ],
+   "daysBeforeVote": 414,
+   "reliabilityScore": null,
+   "reliabilityScoreMissingReason": "hypothetical line-up"
+  }
+ ],
+ "events": []
+}

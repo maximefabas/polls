@@ -1,0 +1,2779 @@
+{
+ "source": {
+  "name": "Ministère de l'Intérieur, data.gouv.fr",
+  "urls": [
+   "https://www.data.gouv.fr/datasets/5369937ca3a729239d2041df"
+  ],
+  "license": "Licence Ouverte"
+ },
+ "rounds": [
+  {
+   "round": 1,
+   "date": "2007-04-22",
+   "territories": [
+    {
+     "code": "42",
+     "name": "ALSACE",
+     "registered": 1224214,
+     "abstentions": 208283,
+     "voters": 1015931,
+     "blankAndNull": 14666,
+     "valid": 1001265,
+     "candidates": [
+      {
+       "name": "Olivier Besancenot",
+       "votes": 33310,
+       "percentageOfRegistered": 2.72,
+       "percentageOfValid": 3.33
+      },
+      {
+       "name": "Marie-George Buffet",
+       "votes": 6100,
+       "percentageOfRegistered": 0.5,
+       "percentageOfValid": 0.61
+      },
+      {
+       "name": "Gérard Schivardi",
+       "votes": 2522,
+       "percentageOfRegistered": 0.21,
+       "percentageOfValid": 0.25
+      },
+      {
+       "name": "François Bayrou",
+       "votes": 214339,
+       "percentageOfRegistered": 17.51,
+       "percentageOfValid": 21.41
+      },
+      {
+       "name": "José Bové",
+       "votes": 13758,
+       "percentageOfRegistered": 1.12,
+       "percentageOfValid": 1.37
+      },
+      {
+       "name": "Dominique Voynet",
+       "votes": 20382,
+       "percentageOfRegistered": 1.66,
+       "percentageOfValid": 2.04
+      },
+      {
+       "name": "Philippe de Villiers",
+       "votes": 22492,
+       "percentageOfRegistered": 1.84,
+       "percentageOfValid": 2.25
+      },
+      {
+       "name": "Ségolène Royal",
+       "votes": 171283,
+       "percentageOfRegistered": 13.99,
+       "percentageOfValid": 17.11
+      },
+      {
+       "name": "Frédéric Nihous",
+       "votes": 5142,
+       "percentageOfRegistered": 0.42,
+       "percentageOfValid": 0.51
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "votes": 135732,
+       "percentageOfRegistered": 11.09,
+       "percentageOfValid": 13.56
+      },
+      {
+       "name": "Arlette Laguiller",
+       "votes": 13821,
+       "percentageOfRegistered": 1.13,
+       "percentageOfValid": 1.38
+      },
+      {
+       "name": "Nicolas Sarkozy",
+       "votes": 362384,
+       "percentageOfRegistered": 29.6,
+       "percentageOfValid": 36.19
+      }
+     ]
+    },
+    {
+     "code": "72",
+     "name": "AQUITAINE",
+     "registered": 2259374,
+     "abstentions": 282374,
+     "voters": 1977000,
+     "blankAndNull": 26168,
+     "valid": 1950832,
+     "candidates": [
+      {
+       "name": "Olivier Besancenot",
+       "votes": 78230,
+       "percentageOfRegistered": 3.46,
+       "percentageOfValid": 4.01
+      },
+      {
+       "name": "Marie-George Buffet",
+       "votes": 41791,
+       "percentageOfRegistered": 1.85,
+       "percentageOfValid": 2.14
+      },
+      {
+       "name": "Gérard Schivardi",
+       "votes": 7572,
+       "percentageOfRegistered": 0.34,
+       "percentageOfValid": 0.39
+      },
+      {
+       "name": "François Bayrou",
+       "votes": 417546,
+       "percentageOfRegistered": 18.48,
+       "percentageOfValid": 21.4
+      },
+      {
+       "name": "José Bové",
+       "votes": 27941,
+       "percentageOfRegistered": 1.24,
+       "percentageOfValid": 1.43
+      },
+      {
+       "name": "Dominique Voynet",
+       "votes": 28285,
+       "percentageOfRegistered": 1.25,
+       "percentageOfValid": 1.45
+      },
+      {
+       "name": "Philippe de Villiers",
+       "votes": 34028,
+       "percentageOfRegistered": 1.51,
+       "percentageOfValid": 1.74
+      },
+      {
+       "name": "Ségolène Royal",
+       "votes": 557300,
+       "percentageOfRegistered": 24.67,
+       "percentageOfValid": 28.57
+      },
+      {
+       "name": "Frédéric Nihous",
+       "votes": 35300,
+       "percentageOfRegistered": 1.56,
+       "percentageOfValid": 1.81
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "votes": 168665,
+       "percentageOfRegistered": 7.47,
+       "percentageOfValid": 8.65
+      },
+      {
+       "name": "Arlette Laguiller",
+       "votes": 22016,
+       "percentageOfRegistered": 0.97,
+       "percentageOfValid": 1.13
+      },
+      {
+       "name": "Nicolas Sarkozy",
+       "votes": 532158,
+       "percentageOfRegistered": 23.55,
+       "percentageOfValid": 27.28
+      }
+     ]
+    },
+    {
+     "code": "83",
+     "name": "AUVERGNE",
+     "registered": 999418,
+     "abstentions": 135379,
+     "voters": 864039,
+     "blankAndNull": 14801,
+     "valid": 849238,
+     "candidates": [
+      {
+       "name": "Olivier Besancenot",
+       "votes": 41522,
+       "percentageOfRegistered": 4.15,
+       "percentageOfValid": 4.89
+      },
+      {
+       "name": "Marie-George Buffet",
+       "votes": 21920,
+       "percentageOfRegistered": 2.19,
+       "percentageOfValid": 2.58
+      },
+      {
+       "name": "Gérard Schivardi",
+       "votes": 4206,
+       "percentageOfRegistered": 0.42,
+       "percentageOfValid": 0.5
+      },
+      {
+       "name": "François Bayrou",
+       "votes": 169395,
+       "percentageOfRegistered": 16.95,
+       "percentageOfValid": 19.95
+      },
+      {
+       "name": "José Bové",
+       "votes": 13532,
+       "percentageOfRegistered": 1.35,
+       "percentageOfValid": 1.59
+      },
+      {
+       "name": "Dominique Voynet",
+       "votes": 12090,
+       "percentageOfRegistered": 1.21,
+       "percentageOfValid": 1.42
+      },
+      {
+       "name": "Philippe de Villiers",
+       "votes": 18730,
+       "percentageOfRegistered": 1.87,
+       "percentageOfValid": 2.21
+      },
+      {
+       "name": "Ségolène Royal",
+       "votes": 225476,
+       "percentageOfRegistered": 22.56,
+       "percentageOfValid": 26.55
+      },
+      {
+       "name": "Frédéric Nihous",
+       "votes": 12474,
+       "percentageOfRegistered": 1.25,
+       "percentageOfValid": 1.47
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "votes": 78804,
+       "percentageOfRegistered": 7.88,
+       "percentageOfValid": 9.28
+      },
+      {
+       "name": "Arlette Laguiller",
+       "votes": 12936,
+       "percentageOfRegistered": 1.29,
+       "percentageOfValid": 1.52
+      },
+      {
+       "name": "Nicolas Sarkozy",
+       "votes": 238153,
+       "percentageOfRegistered": 23.83,
+       "percentageOfValid": 28.04
+      }
+     ]
+    },
+    {
+     "code": "26",
+     "name": "BOURGOGNE",
+     "registered": 1173337,
+     "abstentions": 184357,
+     "voters": 988980,
+     "blankAndNull": 14603,
+     "valid": 974377,
+     "candidates": [
+      {
+       "name": "Olivier Besancenot",
+       "votes": 42246,
+       "percentageOfRegistered": 3.6,
+       "percentageOfValid": 4.34
+      },
+      {
+       "name": "Marie-George Buffet",
+       "votes": 18154,
+       "percentageOfRegistered": 1.55,
+       "percentageOfValid": 1.86
+      },
+      {
+       "name": "Gérard Schivardi",
+       "votes": 3608,
+       "percentageOfRegistered": 0.31,
+       "percentageOfValid": 0.37
+      },
+      {
+       "name": "François Bayrou",
+       "votes": 175213,
+       "percentageOfRegistered": 14.93,
+       "percentageOfValid": 17.98
+      },
+      {
+       "name": "José Bové",
+       "votes": 12296,
+       "percentageOfRegistered": 1.05,
+       "percentageOfValid": 1.26
+      },
+      {
+       "name": "Dominique Voynet",
+       "votes": 13690,
+       "percentageOfRegistered": 1.17,
+       "percentageOfValid": 1.41
+      },
+      {
+       "name": "Philippe de Villiers",
+       "votes": 24971,
+       "percentageOfRegistered": 2.13,
+       "percentageOfValid": 2.56
+      },
+      {
+       "name": "Ségolène Royal",
+       "votes": 241094,
+       "percentageOfRegistered": 20.55,
+       "percentageOfValid": 24.74
+      },
+      {
+       "name": "Frédéric Nihous",
+       "votes": 12080,
+       "percentageOfRegistered": 1.03,
+       "percentageOfValid": 1.24
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "votes": 119041,
+       "percentageOfRegistered": 10.15,
+       "percentageOfValid": 12.22
+      },
+      {
+       "name": "Arlette Laguiller",
+       "votes": 14440,
+       "percentageOfRegistered": 1.23,
+       "percentageOfValid": 1.48
+      },
+      {
+       "name": "Nicolas Sarkozy",
+       "votes": 297544,
+       "percentageOfRegistered": 25.36,
+       "percentageOfValid": 30.54
+      }
+     ]
+    },
+    {
+     "code": "53",
+     "name": "BRETAGNE",
+     "registered": 2314115,
+     "abstentions": 284828,
+     "voters": 2029287,
+     "blankAndNull": 24953,
+     "valid": 2004334,
+     "candidates": [
+      {
+       "name": "Olivier Besancenot",
+       "votes": 94205,
+       "percentageOfRegistered": 4.07,
+       "percentageOfValid": 4.7
+      },
+      {
+       "name": "Marie-George Buffet",
+       "votes": 31860,
+       "percentageOfRegistered": 1.38,
+       "percentageOfValid": 1.59
+      },
+      {
+       "name": "Gérard Schivardi",
+       "votes": 5169,
+       "percentageOfRegistered": 0.22,
+       "percentageOfValid": 0.26
+      },
+      {
+       "name": "François Bayrou",
+       "votes": 451986,
+       "percentageOfRegistered": 19.53,
+       "percentageOfValid": 22.55
+      },
+      {
+       "name": "José Bové",
+       "votes": 28485,
+       "percentageOfRegistered": 1.23,
+       "percentageOfValid": 1.42
+      },
+      {
+       "name": "Dominique Voynet",
+       "votes": 39026,
+       "percentageOfRegistered": 1.69,
+       "percentageOfValid": 1.95
+      },
+      {
+       "name": "Philippe de Villiers",
+       "votes": 41212,
+       "percentageOfRegistered": 1.78,
+       "percentageOfValid": 2.06
+      },
+      {
+       "name": "Ségolène Royal",
+       "votes": 564090,
+       "percentageOfRegistered": 24.38,
+       "percentageOfValid": 28.14
+      },
+      {
+       "name": "Frédéric Nihous",
+       "votes": 21207,
+       "percentageOfRegistered": 0.92,
+       "percentageOfValid": 1.06
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "votes": 143926,
+       "percentageOfRegistered": 6.22,
+       "percentageOfValid": 7.18
+      },
+      {
+       "name": "Arlette Laguiller",
+       "votes": 25663,
+       "percentageOfRegistered": 1.11,
+       "percentageOfValid": 1.28
+      },
+      {
+       "name": "Nicolas Sarkozy",
+       "votes": 557505,
+       "percentageOfRegistered": 24.09,
+       "percentageOfValid": 27.81
+      }
+     ]
+    },
+    {
+     "code": "21",
+     "name": "CHAMPAGNE-ARDENNE",
+     "registered": 928447,
+     "abstentions": 164429,
+     "voters": 764018,
+     "blankAndNull": 10573,
+     "valid": 753445,
+     "candidates": [
+      {
+       "name": "Olivier Besancenot",
+       "votes": 33422,
+       "percentageOfRegistered": 3.6,
+       "percentageOfValid": 4.44
+      },
+      {
+       "name": "Marie-George Buffet",
+       "votes": 12465,
+       "percentageOfRegistered": 1.34,
+       "percentageOfValid": 1.65
+      },
+      {
+       "name": "Gérard Schivardi",
+       "votes": 2271,
+       "percentageOfRegistered": 0.24,
+       "percentageOfValid": 0.3
+      },
+      {
+       "name": "François Bayrou",
+       "votes": 122642,
+       "percentageOfRegistered": 13.21,
+       "percentageOfValid": 16.28
+      },
+      {
+       "name": "José Bové",
+       "votes": 7414,
+       "percentageOfRegistered": 0.8,
+       "percentageOfValid": 0.98
+      },
+      {
+       "name": "Dominique Voynet",
+       "votes": 10726,
+       "percentageOfRegistered": 1.16,
+       "percentageOfValid": 1.42
+      },
+      {
+       "name": "Philippe de Villiers",
+       "votes": 20450,
+       "percentageOfRegistered": 2.2,
+       "percentageOfValid": 2.71
+      },
+      {
+       "name": "Ségolène Royal",
+       "votes": 160274,
+       "percentageOfRegistered": 17.26,
+       "percentageOfValid": 21.27
+      },
+      {
+       "name": "Frédéric Nihous",
+       "votes": 9016,
+       "percentageOfRegistered": 0.97,
+       "percentageOfValid": 1.2
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "votes": 114522,
+       "percentageOfRegistered": 12.33,
+       "percentageOfValid": 15.2
+      },
+      {
+       "name": "Arlette Laguiller",
+       "votes": 13560,
+       "percentageOfRegistered": 1.46,
+       "percentageOfValid": 1.8
+      },
+      {
+       "name": "Nicolas Sarkozy",
+       "votes": 246683,
+       "percentageOfRegistered": 26.57,
+       "percentageOfValid": 32.74
+      }
+     ]
+    },
+    {
+     "code": "43",
+     "name": "FRANCHE-COMTE",
+     "registered": 813500,
+     "abstentions": 116221,
+     "voters": 697279,
+     "blankAndNull": 10984,
+     "valid": 686295,
+     "candidates": [
+      {
+       "name": "Olivier Besancenot",
+       "votes": 30665,
+       "percentageOfRegistered": 3.77,
+       "percentageOfValid": 4.47
+      },
+      {
+       "name": "Marie-George Buffet",
+       "votes": 9201,
+       "percentageOfRegistered": 1.13,
+       "percentageOfValid": 1.34
+      },
+      {
+       "name": "Gérard Schivardi",
+       "votes": 2443,
+       "percentageOfRegistered": 0.3,
+       "percentageOfValid": 0.36
+      },
+      {
+       "name": "François Bayrou",
+       "votes": 114085,
+       "percentageOfRegistered": 14.02,
+       "percentageOfValid": 16.62
+      },
+      {
+       "name": "José Bové",
+       "votes": 10360,
+       "percentageOfRegistered": 1.27,
+       "percentageOfValid": 1.51
+      },
+      {
+       "name": "Dominique Voynet",
+       "votes": 12877,
+       "percentageOfRegistered": 1.58,
+       "percentageOfValid": 1.88
+      },
+      {
+       "name": "Philippe de Villiers",
+       "votes": 16351,
+       "percentageOfRegistered": 2.01,
+       "percentageOfValid": 2.38
+      },
+      {
+       "name": "Ségolène Royal",
+       "votes": 165201,
+       "percentageOfRegistered": 20.31,
+       "percentageOfValid": 24.07
+      },
+      {
+       "name": "Frédéric Nihous",
+       "votes": 7811,
+       "percentageOfRegistered": 0.96,
+       "percentageOfValid": 1.14
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "votes": 94172,
+       "percentageOfRegistered": 11.58,
+       "percentageOfValid": 13.72
+      },
+      {
+       "name": "Arlette Laguiller",
+       "votes": 10879,
+       "percentageOfRegistered": 1.34,
+       "percentageOfValid": 1.59
+      },
+      {
+       "name": "Nicolas Sarkozy",
+       "votes": 212250,
+       "percentageOfRegistered": 26.09,
+       "percentageOfValid": 30.93
+      }
+     ]
+    },
+    {
+     "code": "91",
+     "name": "LANGUEDOC-ROUSSILLON",
+     "registered": 1817772,
+     "abstentions": 255204,
+     "voters": 1562568,
+     "blankAndNull": 20318,
+     "valid": 1542250,
+     "candidates": [
+      {
+       "name": "Olivier Besancenot",
+       "votes": 62598,
+       "percentageOfRegistered": 3.44,
+       "percentageOfValid": 4.06
+      },
+      {
+       "name": "Marie-George Buffet",
+       "votes": 38590,
+       "percentageOfRegistered": 2.12,
+       "percentageOfValid": 2.5
+      },
+      {
+       "name": "Gérard Schivardi",
+       "votes": 11436,
+       "percentageOfRegistered": 0.63,
+       "percentageOfValid": 0.74
+      },
+      {
+       "name": "François Bayrou",
+       "votes": 234743,
+       "percentageOfRegistered": 12.91,
+       "percentageOfValid": 15.22
+      },
+      {
+       "name": "José Bové",
+       "votes": 27402,
+       "percentageOfRegistered": 1.51,
+       "percentageOfValid": 1.78
+      },
+      {
+       "name": "Dominique Voynet",
+       "votes": 20787,
+       "percentageOfRegistered": 1.14,
+       "percentageOfValid": 1.35
+      },
+      {
+       "name": "Philippe de Villiers",
+       "votes": 28166,
+       "percentageOfRegistered": 1.55,
+       "percentageOfValid": 1.83
+      },
+      {
+       "name": "Ségolène Royal",
+       "votes": 395510,
+       "percentageOfRegistered": 21.76,
+       "percentageOfValid": 25.64
+      },
+      {
+       "name": "Frédéric Nihous",
+       "votes": 21356,
+       "percentageOfRegistered": 1.17,
+       "percentageOfValid": 1.38
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "votes": 214468,
+       "percentageOfRegistered": 11.8,
+       "percentageOfValid": 13.91
+      },
+      {
+       "name": "Arlette Laguiller",
+       "votes": 17175,
+       "percentageOfRegistered": 0.94,
+       "percentageOfValid": 1.11
+      },
+      {
+       "name": "Nicolas Sarkozy",
+       "votes": 470019,
+       "percentageOfRegistered": 25.86,
+       "percentageOfValid": 30.48
+      }
+     ]
+    },
+    {
+     "code": "74",
+     "name": "LIMOUSIN",
+     "registered": 552897,
+     "abstentions": 76026,
+     "voters": 476871,
+     "blankAndNull": 9612,
+     "valid": 467259,
+     "candidates": [
+      {
+       "name": "Olivier Besancenot",
+       "votes": 24041,
+       "percentageOfRegistered": 4.35,
+       "percentageOfValid": 5.15
+      },
+      {
+       "name": "Marie-George Buffet",
+       "votes": 15695,
+       "percentageOfRegistered": 2.84,
+       "percentageOfValid": 3.36
+      },
+      {
+       "name": "Gérard Schivardi",
+       "votes": 2282,
+       "percentageOfRegistered": 0.41,
+       "percentageOfValid": 0.49
+      },
+      {
+       "name": "François Bayrou",
+       "votes": 82448,
+       "percentageOfRegistered": 14.91,
+       "percentageOfValid": 17.65
+      },
+      {
+       "name": "José Bové",
+       "votes": 6629,
+       "percentageOfRegistered": 1.2,
+       "percentageOfValid": 1.42
+      },
+      {
+       "name": "Dominique Voynet",
+       "votes": 6144,
+       "percentageOfRegistered": 1.11,
+       "percentageOfValid": 1.31
+      },
+      {
+       "name": "Philippe de Villiers",
+       "votes": 10789,
+       "percentageOfRegistered": 1.95,
+       "percentageOfValid": 2.31
+      },
+      {
+       "name": "Ségolène Royal",
+       "votes": 142237,
+       "percentageOfRegistered": 25.73,
+       "percentageOfValid": 30.44
+      },
+      {
+       "name": "Frédéric Nihous",
+       "votes": 8031,
+       "percentageOfRegistered": 1.45,
+       "percentageOfValid": 1.72
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "votes": 38525,
+       "percentageOfRegistered": 6.97,
+       "percentageOfValid": 8.24
+      },
+      {
+       "name": "Arlette Laguiller",
+       "votes": 6566,
+       "percentageOfRegistered": 1.19,
+       "percentageOfValid": 1.41
+      },
+      {
+       "name": "Nicolas Sarkozy",
+       "votes": 123872,
+       "percentageOfRegistered": 22.4,
+       "percentageOfValid": 26.51
+      }
+     ]
+    },
+    {
+     "code": "41",
+     "name": "LORRAINE",
+     "registered": 1659124,
+     "abstentions": 275480,
+     "voters": 1383644,
+     "blankAndNull": 20073,
+     "valid": 1363571,
+     "candidates": [
+      {
+       "name": "Olivier Besancenot",
+       "votes": 70931,
+       "percentageOfRegistered": 4.28,
+       "percentageOfValid": 5.2
+      },
+      {
+       "name": "Marie-George Buffet",
+       "votes": 19241,
+       "percentageOfRegistered": 1.16,
+       "percentageOfValid": 1.41
+      },
+      {
+       "name": "Gérard Schivardi",
+       "votes": 4200,
+       "percentageOfRegistered": 0.25,
+       "percentageOfValid": 0.31
+      },
+      {
+       "name": "François Bayrou",
+       "votes": 250198,
+       "percentageOfRegistered": 15.08,
+       "percentageOfValid": 18.35
+      },
+      {
+       "name": "José Bové",
+       "votes": 16093,
+       "percentageOfRegistered": 0.97,
+       "percentageOfValid": 1.18
+      },
+      {
+       "name": "Dominique Voynet",
+       "votes": 21562,
+       "percentageOfRegistered": 1.3,
+       "percentageOfValid": 1.58
+      },
+      {
+       "name": "Philippe de Villiers",
+       "votes": 29183,
+       "percentageOfRegistered": 1.76,
+       "percentageOfValid": 2.14
+      },
+      {
+       "name": "Ségolène Royal",
+       "votes": 315596,
+       "percentageOfRegistered": 19.02,
+       "percentageOfValid": 23.14
+      },
+      {
+       "name": "Frédéric Nihous",
+       "votes": 10379,
+       "percentageOfRegistered": 0.63,
+       "percentageOfValid": 0.76
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "votes": 196698,
+       "percentageOfRegistered": 11.86,
+       "percentageOfValid": 14.43
+      },
+      {
+       "name": "Arlette Laguiller",
+       "votes": 25574,
+       "percentageOfRegistered": 1.54,
+       "percentageOfValid": 1.88
+      },
+      {
+       "name": "Nicolas Sarkozy",
+       "votes": 403916,
+       "percentageOfRegistered": 24.35,
+       "percentageOfValid": 29.62
+      }
+     ]
+    },
+    {
+     "code": "73",
+     "name": "MIDI-PYRENEES",
+     "registered": 2012692,
+     "abstentions": 245146,
+     "voters": 1767546,
+     "blankAndNull": 25279,
+     "valid": 1742267,
+     "candidates": [
+      {
+       "name": "Olivier Besancenot",
+       "votes": 69177,
+       "percentageOfRegistered": 3.44,
+       "percentageOfValid": 3.97
+      },
+      {
+       "name": "Marie-George Buffet",
+       "votes": 34076,
+       "percentageOfRegistered": 1.69,
+       "percentageOfValid": 1.96
+      },
+      {
+       "name": "Gérard Schivardi",
+       "votes": 8778,
+       "percentageOfRegistered": 0.44,
+       "percentageOfValid": 0.5
+      },
+      {
+       "name": "François Bayrou",
+       "votes": 341641,
+       "percentageOfRegistered": 16.97,
+       "percentageOfValid": 19.61
+      },
+      {
+       "name": "José Bové",
+       "votes": 33687,
+       "percentageOfRegistered": 1.67,
+       "percentageOfValid": 1.93
+      },
+      {
+       "name": "Dominique Voynet",
+       "votes": 25267,
+       "percentageOfRegistered": 1.26,
+       "percentageOfValid": 1.45
+      },
+      {
+       "name": "Philippe de Villiers",
+       "votes": 30850,
+       "percentageOfRegistered": 1.53,
+       "percentageOfValid": 1.77
+      },
+      {
+       "name": "Ségolène Royal",
+       "votes": 542039,
+       "percentageOfRegistered": 26.93,
+       "percentageOfValid": 31.11
+      },
+      {
+       "name": "Frédéric Nihous",
+       "votes": 25280,
+       "percentageOfRegistered": 1.26,
+       "percentageOfValid": 1.45
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "votes": 154767,
+       "percentageOfRegistered": 7.69,
+       "percentageOfValid": 8.88
+      },
+      {
+       "name": "Arlette Laguiller",
+       "votes": 18613,
+       "percentageOfRegistered": 0.92,
+       "percentageOfValid": 1.07
+      },
+      {
+       "name": "Nicolas Sarkozy",
+       "votes": 458092,
+       "percentageOfRegistered": 22.76,
+       "percentageOfValid": 26.29
+      }
+     ]
+    },
+    {
+     "code": "31",
+     "name": "NORD-PAS DE CALAIS",
+     "registered": 2854532,
+     "abstentions": 528512,
+     "voters": 2326020,
+     "blankAndNull": 35995,
+     "valid": 2290025,
+     "candidates": [
+      {
+       "name": "Olivier Besancenot",
+       "votes": 127893,
+       "percentageOfRegistered": 4.48,
+       "percentageOfValid": 5.58
+      },
+      {
+       "name": "Marie-George Buffet",
+       "votes": 74021,
+       "percentageOfRegistered": 2.59,
+       "percentageOfValid": 3.23
+      },
+      {
+       "name": "Gérard Schivardi",
+       "votes": 6324,
+       "percentageOfRegistered": 0.22,
+       "percentageOfValid": 0.28
+      },
+      {
+       "name": "François Bayrou",
+       "votes": 340694,
+       "percentageOfRegistered": 11.94,
+       "percentageOfValid": 14.88
+      },
+      {
+       "name": "José Bové",
+       "votes": 24593,
+       "percentageOfRegistered": 0.86,
+       "percentageOfValid": 1.07
+      },
+      {
+       "name": "Dominique Voynet",
+       "votes": 31382,
+       "percentageOfRegistered": 1.1,
+       "percentageOfValid": 1.37
+      },
+      {
+       "name": "Philippe de Villiers",
+       "votes": 40682,
+       "percentageOfRegistered": 1.43,
+       "percentageOfValid": 1.78
+      },
+      {
+       "name": "Ségolène Royal",
+       "votes": 573021,
+       "percentageOfRegistered": 20.07,
+       "percentageOfValid": 25.02
+      },
+      {
+       "name": "Frédéric Nihous",
+       "votes": 43598,
+       "percentageOfRegistered": 1.53,
+       "percentageOfValid": 1.9
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "votes": 335856,
+       "percentageOfRegistered": 11.77,
+       "percentageOfValid": 14.67
+      },
+      {
+       "name": "Arlette Laguiller",
+       "votes": 52668,
+       "percentageOfRegistered": 1.85,
+       "percentageOfValid": 2.3
+      },
+      {
+       "name": "Nicolas Sarkozy",
+       "votes": 639293,
+       "percentageOfRegistered": 22.4,
+       "percentageOfValid": 27.92
+      }
+     ]
+    },
+    {
+     "code": "25",
+     "name": "BASSE NORMANDIE",
+     "registered": 1070864,
+     "abstentions": 147607,
+     "voters": 923257,
+     "blankAndNull": 14203,
+     "valid": 909054,
+     "candidates": [
+      {
+       "name": "Olivier Besancenot",
+       "votes": 43896,
+       "percentageOfRegistered": 4.1,
+       "percentageOfValid": 4.83
+      },
+      {
+       "name": "Marie-George Buffet",
+       "votes": 11197,
+       "percentageOfRegistered": 1.05,
+       "percentageOfValid": 1.23
+      },
+      {
+       "name": "Gérard Schivardi",
+       "votes": 3081,
+       "percentageOfRegistered": 0.29,
+       "percentageOfValid": 0.34
+      },
+      {
+       "name": "François Bayrou",
+       "votes": 183917,
+       "percentageOfRegistered": 17.17,
+       "percentageOfValid": 20.23
+      },
+      {
+       "name": "José Bové",
+       "votes": 13153,
+       "percentageOfRegistered": 1.23,
+       "percentageOfValid": 1.45
+      },
+      {
+       "name": "Dominique Voynet",
+       "votes": 14361,
+       "percentageOfRegistered": 1.34,
+       "percentageOfValid": 1.58
+      },
+      {
+       "name": "Philippe de Villiers",
+       "votes": 25640,
+       "percentageOfRegistered": 2.39,
+       "percentageOfValid": 2.82
+      },
+      {
+       "name": "Ségolène Royal",
+       "votes": 209000,
+       "percentageOfRegistered": 19.52,
+       "percentageOfValid": 22.99
+      },
+      {
+       "name": "Frédéric Nihous",
+       "votes": 21407,
+       "percentageOfRegistered": 2,
+       "percentageOfValid": 2.35
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "votes": 88386,
+       "percentageOfRegistered": 8.25,
+       "percentageOfValid": 9.72
+      },
+      {
+       "name": "Arlette Laguiller",
+       "votes": 14620,
+       "percentageOfRegistered": 1.37,
+       "percentageOfValid": 1.61
+      },
+      {
+       "name": "Nicolas Sarkozy",
+       "votes": 280396,
+       "percentageOfRegistered": 26.18,
+       "percentageOfValid": 30.84
+      }
+     ]
+    },
+    {
+     "code": "23",
+     "name": "HAUTE NORMANDIE",
+     "registered": 1277849,
+     "abstentions": 207579,
+     "voters": 1070270,
+     "blankAndNull": 15243,
+     "valid": 1055027,
+     "candidates": [
+      {
+       "name": "Olivier Besancenot",
+       "votes": 58312,
+       "percentageOfRegistered": 4.56,
+       "percentageOfValid": 5.53
+      },
+      {
+       "name": "Marie-George Buffet",
+       "votes": 26376,
+       "percentageOfRegistered": 2.06,
+       "percentageOfValid": 2.5
+      },
+      {
+       "name": "Gérard Schivardi",
+       "votes": 3604,
+       "percentageOfRegistered": 0.28,
+       "percentageOfValid": 0.34
+      },
+      {
+       "name": "François Bayrou",
+       "votes": 184625,
+       "percentageOfRegistered": 14.45,
+       "percentageOfValid": 17.5
+      },
+      {
+       "name": "José Bové",
+       "votes": 12563,
+       "percentageOfRegistered": 0.98,
+       "percentageOfValid": 1.19
+      },
+      {
+       "name": "Dominique Voynet",
+       "votes": 15706,
+       "percentageOfRegistered": 1.23,
+       "percentageOfValid": 1.49
+      },
+      {
+       "name": "Philippe de Villiers",
+       "votes": 25692,
+       "percentageOfRegistered": 2.01,
+       "percentageOfValid": 2.44
+      },
+      {
+       "name": "Ségolène Royal",
+       "votes": 257664,
+       "percentageOfRegistered": 20.16,
+       "percentageOfValid": 24.42
+      },
+      {
+       "name": "Frédéric Nihous",
+       "votes": 13717,
+       "percentageOfRegistered": 1.07,
+       "percentageOfValid": 1.3
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "votes": 126795,
+       "percentageOfRegistered": 9.92,
+       "percentageOfValid": 12.02
+      },
+      {
+       "name": "Arlette Laguiller",
+       "votes": 20048,
+       "percentageOfRegistered": 1.57,
+       "percentageOfValid": 1.9
+      },
+      {
+       "name": "Nicolas Sarkozy",
+       "votes": 309925,
+       "percentageOfRegistered": 24.25,
+       "percentageOfValid": 29.38
+      }
+     ]
+    },
+    {
+     "code": "52",
+     "name": "PAYS DE LOIRE",
+     "registered": 2517517,
+     "abstentions": 322784,
+     "voters": 2194733,
+     "blankAndNull": 34393,
+     "valid": 2160340,
+     "candidates": [
+      {
+       "name": "Olivier Besancenot",
+       "votes": 93687,
+       "percentageOfRegistered": 3.72,
+       "percentageOfValid": 4.34
+      },
+      {
+       "name": "Marie-George Buffet",
+       "votes": 26737,
+       "percentageOfRegistered": 1.06,
+       "percentageOfValid": 1.24
+      },
+      {
+       "name": "Gérard Schivardi",
+       "votes": 6481,
+       "percentageOfRegistered": 0.26,
+       "percentageOfValid": 0.3
+      },
+      {
+       "name": "François Bayrou",
+       "votes": 457569,
+       "percentageOfRegistered": 18.18,
+       "percentageOfValid": 21.18
+      },
+      {
+       "name": "José Bové",
+       "votes": 25811,
+       "percentageOfRegistered": 1.03,
+       "percentageOfValid": 1.19
+      },
+      {
+       "name": "Dominique Voynet",
+       "votes": 38951,
+       "percentageOfRegistered": 1.55,
+       "percentageOfValid": 1.8
+      },
+      {
+       "name": "Philippe de Villiers",
+       "votes": 107895,
+       "percentageOfRegistered": 4.29,
+       "percentageOfValid": 4.99
+      },
+      {
+       "name": "Ségolène Royal",
+       "votes": 552274,
+       "percentageOfRegistered": 21.94,
+       "percentageOfValid": 25.56
+      },
+      {
+       "name": "Frédéric Nihous",
+       "votes": 26674,
+       "percentageOfRegistered": 1.06,
+       "percentageOfValid": 1.23
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "votes": 158843,
+       "percentageOfRegistered": 6.31,
+       "percentageOfValid": 7.35
+      },
+      {
+       "name": "Arlette Laguiller",
+       "votes": 28481,
+       "percentageOfRegistered": 1.13,
+       "percentageOfValid": 1.32
+      },
+      {
+       "name": "Nicolas Sarkozy",
+       "votes": 636937,
+       "percentageOfRegistered": 25.3,
+       "percentageOfValid": 29.48
+      }
+     ]
+    },
+    {
+     "code": "22",
+     "name": "PICARDIE",
+     "registered": 1324496,
+     "abstentions": 214850,
+     "voters": 1109646,
+     "blankAndNull": 15509,
+     "valid": 1094137,
+     "candidates": [
+      {
+       "name": "Olivier Besancenot",
+       "votes": 57720,
+       "percentageOfRegistered": 4.36,
+       "percentageOfValid": 5.28
+      },
+      {
+       "name": "Marie-George Buffet",
+       "votes": 22303,
+       "percentageOfRegistered": 1.68,
+       "percentageOfValid": 2.04
+      },
+      {
+       "name": "Gérard Schivardi",
+       "votes": 4123,
+       "percentageOfRegistered": 0.31,
+       "percentageOfValid": 0.38
+      },
+      {
+       "name": "François Bayrou",
+       "votes": 161253,
+       "percentageOfRegistered": 12.17,
+       "percentageOfValid": 14.74
+      },
+      {
+       "name": "José Bové",
+       "votes": 11619,
+       "percentageOfRegistered": 0.88,
+       "percentageOfValid": 1.06
+      },
+      {
+       "name": "Dominique Voynet",
+       "votes": 14225,
+       "percentageOfRegistered": 1.07,
+       "percentageOfValid": 1.3
+      },
+      {
+       "name": "Philippe de Villiers",
+       "votes": 26729,
+       "percentageOfRegistered": 2.02,
+       "percentageOfValid": 2.44
+      },
+      {
+       "name": "Ségolène Royal",
+       "votes": 251918,
+       "percentageOfRegistered": 19.02,
+       "percentageOfValid": 23.02
+      },
+      {
+       "name": "Frédéric Nihous",
+       "votes": 20417,
+       "percentageOfRegistered": 1.54,
+       "percentageOfValid": 1.87
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "votes": 168742,
+       "percentageOfRegistered": 12.74,
+       "percentageOfValid": 15.42
+      },
+      {
+       "name": "Arlette Laguiller",
+       "votes": 23938,
+       "percentageOfRegistered": 1.81,
+       "percentageOfValid": 2.19
+      },
+      {
+       "name": "Nicolas Sarkozy",
+       "votes": 331150,
+       "percentageOfRegistered": 25,
+       "percentageOfValid": 30.27
+      }
+     ]
+    },
+    {
+     "code": "54",
+     "name": "POITOU-CHARENTES",
+     "registered": 1281612,
+     "abstentions": 185936,
+     "voters": 1095676,
+     "blankAndNull": 17999,
+     "valid": 1077677,
+     "candidates": [
+      {
+       "name": "Olivier Besancenot",
+       "votes": 45598,
+       "percentageOfRegistered": 3.56,
+       "percentageOfValid": 4.23
+      },
+      {
+       "name": "Marie-George Buffet",
+       "votes": 15897,
+       "percentageOfRegistered": 1.24,
+       "percentageOfValid": 1.48
+      },
+      {
+       "name": "Gérard Schivardi",
+       "votes": 3836,
+       "percentageOfRegistered": 0.3,
+       "percentageOfValid": 0.36
+      },
+      {
+       "name": "François Bayrou",
+       "votes": 193882,
+       "percentageOfRegistered": 15.13,
+       "percentageOfValid": 17.99
+      },
+      {
+       "name": "José Bové",
+       "votes": 13936,
+       "percentageOfRegistered": 1.09,
+       "percentageOfValid": 1.29
+      },
+      {
+       "name": "Dominique Voynet",
+       "votes": 16310,
+       "percentageOfRegistered": 1.27,
+       "percentageOfValid": 1.51
+      },
+      {
+       "name": "Philippe de Villiers",
+       "votes": 38633,
+       "percentageOfRegistered": 3.01,
+       "percentageOfValid": 3.58
+      },
+      {
+       "name": "Ségolène Royal",
+       "votes": 321934,
+       "percentageOfRegistered": 25.12,
+       "percentageOfValid": 29.87
+      },
+      {
+       "name": "Frédéric Nihous",
+       "votes": 21549,
+       "percentageOfRegistered": 1.68,
+       "percentageOfValid": 2
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "votes": 88074,
+       "percentageOfRegistered": 6.87,
+       "percentageOfValid": 8.17
+      },
+      {
+       "name": "Arlette Laguiller",
+       "votes": 13943,
+       "percentageOfRegistered": 1.09,
+       "percentageOfValid": 1.29
+      },
+      {
+       "name": "Nicolas Sarkozy",
+       "votes": 304085,
+       "percentageOfRegistered": 23.73,
+       "percentageOfValid": 28.22
+      }
+     ]
+    },
+    {
+     "code": "93",
+     "name": "PROVENCE-ALPES-COTE D'AZUR",
+     "registered": 3291943,
+     "abstentions": 529871,
+     "voters": 2762072,
+     "blankAndNull": 32481,
+     "valid": 2729591,
+     "candidates": [
+      {
+       "name": "Olivier Besancenot",
+       "votes": 88331,
+       "percentageOfRegistered": 2.68,
+       "percentageOfValid": 3.24
+      },
+      {
+       "name": "Marie-George Buffet",
+       "votes": 61968,
+       "percentageOfRegistered": 1.88,
+       "percentageOfValid": 2.27
+      },
+      {
+       "name": "Gérard Schivardi",
+       "votes": 9935,
+       "percentageOfRegistered": 0.3,
+       "percentageOfValid": 0.36
+      },
+      {
+       "name": "François Bayrou",
+       "votes": 419162,
+       "percentageOfRegistered": 12.73,
+       "percentageOfValid": 15.36
+      },
+      {
+       "name": "José Bové",
+       "votes": 36963,
+       "percentageOfRegistered": 1.12,
+       "percentageOfValid": 1.35
+      },
+      {
+       "name": "Dominique Voynet",
+       "votes": 38339,
+       "percentageOfRegistered": 1.16,
+       "percentageOfValid": 1.4
+      },
+      {
+       "name": "Philippe de Villiers",
+       "votes": 54851,
+       "percentageOfRegistered": 1.67,
+       "percentageOfValid": 2.01
+      },
+      {
+       "name": "Ségolène Royal",
+       "votes": 579036,
+       "percentageOfRegistered": 17.59,
+       "percentageOfValid": 21.21
+      },
+      {
+       "name": "Frédéric Nihous",
+       "votes": 26534,
+       "percentageOfRegistered": 0.81,
+       "percentageOfValid": 0.97
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "votes": 377830,
+       "percentageOfRegistered": 11.48,
+       "percentageOfValid": 13.84
+      },
+      {
+       "name": "Arlette Laguiller",
+       "votes": 26407,
+       "percentageOfRegistered": 0.8,
+       "percentageOfValid": 0.97
+      },
+      {
+       "name": "Nicolas Sarkozy",
+       "votes": 1010235,
+       "percentageOfRegistered": 30.69,
+       "percentageOfValid": 37.01
+      }
+     ]
+    },
+    {
+     "code": "82",
+     "name": "RHONE-ALPES",
+     "registered": 4035035,
+     "abstentions": 560374,
+     "voters": 3474661,
+     "blankAndNull": 43752,
+     "valid": 3430909,
+     "candidates": [
+      {
+       "name": "Olivier Besancenot",
+       "votes": 123711,
+       "percentageOfRegistered": 3.07,
+       "percentageOfValid": 3.61
+      },
+      {
+       "name": "Marie-George Buffet",
+       "votes": 57624,
+       "percentageOfRegistered": 1.43,
+       "percentageOfValid": 1.68
+      },
+      {
+       "name": "Gérard Schivardi",
+       "votes": 10963,
+       "percentageOfRegistered": 0.27,
+       "percentageOfValid": 0.32
+      },
+      {
+       "name": "François Bayrou",
+       "votes": 689671,
+       "percentageOfRegistered": 17.09,
+       "percentageOfValid": 20.1
+      },
+      {
+       "name": "José Bové",
+       "votes": 51420,
+       "percentageOfRegistered": 1.27,
+       "percentageOfValid": 1.5
+      },
+      {
+       "name": "Dominique Voynet",
+       "votes": 62997,
+       "percentageOfRegistered": 1.56,
+       "percentageOfValid": 1.84
+      },
+      {
+       "name": "Philippe de Villiers",
+       "votes": 75904,
+       "percentageOfRegistered": 1.88,
+       "percentageOfValid": 2.21
+      },
+      {
+       "name": "Ségolène Royal",
+       "votes": 806682,
+       "percentageOfRegistered": 19.99,
+       "percentageOfValid": 23.51
+      },
+      {
+       "name": "Frédéric Nihous",
+       "votes": 32615,
+       "percentageOfRegistered": 0.81,
+       "percentageOfValid": 0.95
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "votes": 360297,
+       "percentageOfRegistered": 8.93,
+       "percentageOfValid": 10.5
+      },
+      {
+       "name": "Arlette Laguiller",
+       "votes": 38095,
+       "percentageOfRegistered": 0.94,
+       "percentageOfValid": 1.11
+      },
+      {
+       "name": "Nicolas Sarkozy",
+       "votes": 1120930,
+       "percentageOfRegistered": 27.78,
+       "percentageOfValid": 32.67
+      }
+     ]
+    },
+    {
+     "code": "11",
+     "name": "ILE DE FRANCE",
+     "registered": 6695344,
+     "abstentions": 921687,
+     "voters": 5773657,
+     "blankAndNull": 61370,
+     "valid": 5712287,
+     "candidates": [
+      {
+       "name": "Olivier Besancenot",
+       "votes": 181247,
+       "percentageOfRegistered": 2.71,
+       "percentageOfValid": 3.17
+      },
+      {
+       "name": "Marie-George Buffet",
+       "votes": 110970,
+       "percentageOfRegistered": 1.66,
+       "percentageOfValid": 1.94
+      },
+      {
+       "name": "Gérard Schivardi",
+       "votes": 12388,
+       "percentageOfRegistered": 0.19,
+       "percentageOfValid": 0.22
+      },
+      {
+       "name": "François Bayrou",
+       "votes": 1143075,
+       "percentageOfRegistered": 17.07,
+       "percentageOfValid": 20.01
+      },
+      {
+       "name": "José Bové",
+       "votes": 57443,
+       "percentageOfRegistered": 0.86,
+       "percentageOfValid": 1.01
+      },
+      {
+       "name": "Dominique Voynet",
+       "votes": 89887,
+       "percentageOfRegistered": 1.34,
+       "percentageOfValid": 1.57
+      },
+      {
+       "name": "Philippe de Villiers",
+       "votes": 89478,
+       "percentageOfRegistered": 1.34,
+       "percentageOfValid": 1.57
+      },
+      {
+       "name": "Ségolène Royal",
+       "votes": 1593001,
+       "percentageOfRegistered": 23.79,
+       "percentageOfValid": 27.89
+      },
+      {
+       "name": "Frédéric Nihous",
+       "votes": 19849,
+       "percentageOfRegistered": 0.3,
+       "percentageOfValid": 0.35
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "votes": 430562,
+       "percentageOfRegistered": 6.43,
+       "percentageOfValid": 7.54
+      },
+      {
+       "name": "Arlette Laguiller",
+       "votes": 52962,
+       "percentageOfRegistered": 0.79,
+       "percentageOfValid": 0.93
+      },
+      {
+       "name": "Nicolas Sarkozy",
+       "votes": 1931425,
+       "percentageOfRegistered": 28.85,
+       "percentageOfValid": 33.81
+      }
+     ]
+    },
+    {
+     "code": "24",
+     "name": "CENTRE",
+     "registered": 1781364,
+     "abstentions": 275767,
+     "voters": 1505597,
+     "blankAndNull": 23063,
+     "valid": 1482534,
+     "candidates": [
+      {
+       "name": "Olivier Besancenot",
+       "votes": 65347,
+       "percentageOfRegistered": 3.67,
+       "percentageOfValid": 4.41
+      },
+      {
+       "name": "Marie-George Buffet",
+       "votes": 30003,
+       "percentageOfRegistered": 1.68,
+       "percentageOfValid": 2.02
+      },
+      {
+       "name": "Gérard Schivardi",
+       "votes": 5696,
+       "percentageOfRegistered": 0.32,
+       "percentageOfValid": 0.38
+      },
+      {
+       "name": "François Bayrou",
+       "votes": 278177,
+       "percentageOfRegistered": 15.62,
+       "percentageOfValid": 18.76
+      },
+      {
+       "name": "José Bové",
+       "votes": 17395,
+       "percentageOfRegistered": 0.98,
+       "percentageOfValid": 1.17
+      },
+      {
+       "name": "Dominique Voynet",
+       "votes": 22655,
+       "percentageOfRegistered": 1.27,
+       "percentageOfValid": 1.53
+      },
+      {
+       "name": "Philippe de Villiers",
+       "votes": 45720,
+       "percentageOfRegistered": 2.57,
+       "percentageOfValid": 3.08
+      },
+      {
+       "name": "Ségolène Royal",
+       "votes": 345354,
+       "percentageOfRegistered": 19.39,
+       "percentageOfValid": 23.29
+      },
+      {
+       "name": "Frédéric Nihous",
+       "votes": 20567,
+       "percentageOfRegistered": 1.15,
+       "percentageOfValid": 1.39
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "votes": 168912,
+       "percentageOfRegistered": 9.48,
+       "percentageOfValid": 11.39
+      },
+      {
+       "name": "Arlette Laguiller",
+       "votes": 22279,
+       "percentageOfRegistered": 1.25,
+       "percentageOfValid": 1.5
+      },
+      {
+       "name": "Nicolas Sarkozy",
+       "votes": 460429,
+       "percentageOfRegistered": 25.85,
+       "percentageOfValid": 31.06
+      }
+     ]
+    },
+    {
+     "code": "94",
+     "name": "CORSE",
+     "registered": 206394,
+     "abstentions": 50561,
+     "voters": 155833,
+     "blankAndNull": 2262,
+     "valid": 153571,
+     "candidates": [
+      {
+       "name": "Olivier Besancenot",
+       "votes": 5941,
+       "percentageOfRegistered": 2.88,
+       "percentageOfValid": 3.87
+      },
+      {
+       "name": "Marie-George Buffet",
+       "votes": 5164,
+       "percentageOfRegistered": 2.5,
+       "percentageOfValid": 3.36
+      },
+      {
+       "name": "Gérard Schivardi",
+       "votes": 450,
+       "percentageOfRegistered": 0.22,
+       "percentageOfValid": 0.29
+      },
+      {
+       "name": "François Bayrou",
+       "votes": 18979,
+       "percentageOfRegistered": 9.2,
+       "percentageOfValid": 12.36
+      },
+      {
+       "name": "José Bové",
+       "votes": 1659,
+       "percentageOfRegistered": 0.8,
+       "percentageOfValid": 1.08
+      },
+      {
+       "name": "Dominique Voynet",
+       "votes": 2120,
+       "percentageOfRegistered": 1.03,
+       "percentageOfValid": 1.38
+      },
+      {
+       "name": "Philippe de Villiers",
+       "votes": 1908,
+       "percentageOfRegistered": 0.92,
+       "percentageOfValid": 1.24
+      },
+      {
+       "name": "Ségolène Royal",
+       "votes": 33493,
+       "percentageOfRegistered": 16.23,
+       "percentageOfValid": 21.81
+      },
+      {
+       "name": "Frédéric Nihous",
+       "votes": 2259,
+       "percentageOfRegistered": 1.09,
+       "percentageOfValid": 1.47
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "votes": 23433,
+       "percentageOfRegistered": 11.35,
+       "percentageOfValid": 15.26
+      },
+      {
+       "name": "Arlette Laguiller",
+       "votes": 1346,
+       "percentageOfRegistered": 0.65,
+       "percentageOfValid": 0.88
+      },
+      {
+       "name": "Nicolas Sarkozy",
+       "votes": 56819,
+       "percentageOfRegistered": 27.53,
+       "percentageOfValid": 37
+      }
+     ]
+    },
+    {
+     "code": "01",
+     "name": "GUADELOUPE",
+     "registered": 303311,
+     "abstentions": 123946,
+     "voters": 179365,
+     "blankAndNull": 11477,
+     "valid": 167888,
+     "candidates": [
+      {
+       "name": "Olivier Besancenot",
+       "votes": 4276,
+       "percentageOfRegistered": 1.41,
+       "percentageOfValid": 2.55
+      },
+      {
+       "name": "Marie-George Buffet",
+       "votes": 1252,
+       "percentageOfRegistered": 0.41,
+       "percentageOfValid": 0.75
+      },
+      {
+       "name": "Gérard Schivardi",
+       "votes": 301,
+       "percentageOfRegistered": 0.1,
+       "percentageOfValid": 0.18
+      },
+      {
+       "name": "François Bayrou",
+       "votes": 14292,
+       "percentageOfRegistered": 4.71,
+       "percentageOfValid": 8.51
+      },
+      {
+       "name": "José Bové",
+       "votes": 1560,
+       "percentageOfRegistered": 0.51,
+       "percentageOfValid": 0.93
+      },
+      {
+       "name": "Dominique Voynet",
+       "votes": 2036,
+       "percentageOfRegistered": 0.67,
+       "percentageOfValid": 1.21
+      },
+      {
+       "name": "Philippe de Villiers",
+       "votes": 790,
+       "percentageOfRegistered": 0.26,
+       "percentageOfValid": 0.47
+      },
+      {
+       "name": "Ségolène Royal",
+       "votes": 64261,
+       "percentageOfRegistered": 21.19,
+       "percentageOfValid": 38.28
+      },
+      {
+       "name": "Frédéric Nihous",
+       "votes": 383,
+       "percentageOfRegistered": 0.13,
+       "percentageOfValid": 0.23
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "votes": 5335,
+       "percentageOfRegistered": 1.76,
+       "percentageOfValid": 3.18
+      },
+      {
+       "name": "Arlette Laguiller",
+       "votes": 1834,
+       "percentageOfRegistered": 0.6,
+       "percentageOfValid": 1.09
+      },
+      {
+       "name": "Nicolas Sarkozy",
+       "votes": 71568,
+       "percentageOfRegistered": 23.6,
+       "percentageOfValid": 42.63
+      }
+     ]
+    },
+    {
+     "code": "02",
+     "name": "MARTINIQUE",
+     "registered": 287465,
+     "abstentions": 117881,
+     "voters": 169584,
+     "blankAndNull": 10206,
+     "valid": 159378,
+     "candidates": [
+      {
+       "name": "Olivier Besancenot",
+       "votes": 4057,
+       "percentageOfRegistered": 1.41,
+       "percentageOfValid": 2.55
+      },
+      {
+       "name": "Marie-George Buffet",
+       "votes": 901,
+       "percentageOfRegistered": 0.31,
+       "percentageOfValid": 0.57
+      },
+      {
+       "name": "Gérard Schivardi",
+       "votes": 216,
+       "percentageOfRegistered": 0.08,
+       "percentageOfValid": 0.14
+      },
+      {
+       "name": "François Bayrou",
+       "votes": 13715,
+       "percentageOfRegistered": 4.77,
+       "percentageOfValid": 8.61
+      },
+      {
+       "name": "José Bové",
+       "votes": 1388,
+       "percentageOfRegistered": 0.48,
+       "percentageOfValid": 0.87
+      },
+      {
+       "name": "Dominique Voynet",
+       "votes": 1479,
+       "percentageOfRegistered": 0.51,
+       "percentageOfValid": 0.93
+      },
+      {
+       "name": "Philippe de Villiers",
+       "votes": 777,
+       "percentageOfRegistered": 0.27,
+       "percentageOfValid": 0.49
+      },
+      {
+       "name": "Ségolène Royal",
+       "votes": 77266,
+       "percentageOfRegistered": 26.88,
+       "percentageOfValid": 48.48
+      },
+      {
+       "name": "Frédéric Nihous",
+       "votes": 338,
+       "percentageOfRegistered": 0.12,
+       "percentageOfValid": 0.21
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "votes": 3367,
+       "percentageOfRegistered": 1.17,
+       "percentageOfValid": 2.11
+      },
+      {
+       "name": "Arlette Laguiller",
+       "votes": 2049,
+       "percentageOfRegistered": 0.71,
+       "percentageOfValid": 1.29
+      },
+      {
+       "name": "Nicolas Sarkozy",
+       "votes": 53825,
+       "percentageOfRegistered": 18.72,
+       "percentageOfValid": 33.77
+      }
+     ]
+    },
+    {
+     "code": "03",
+     "name": "GUYANE",
+     "registered": 62526,
+     "abstentions": 25783,
+     "voters": 36743,
+     "blankAndNull": 1315,
+     "valid": 35428,
+     "candidates": [
+      {
+       "name": "Olivier Besancenot",
+       "votes": 911,
+       "percentageOfRegistered": 1.46,
+       "percentageOfValid": 2.57
+      },
+      {
+       "name": "Marie-George Buffet",
+       "votes": 220,
+       "percentageOfRegistered": 0.35,
+       "percentageOfValid": 0.62
+      },
+      {
+       "name": "Gérard Schivardi",
+       "votes": 59,
+       "percentageOfRegistered": 0.09,
+       "percentageOfValid": 0.17
+      },
+      {
+       "name": "François Bayrou",
+       "votes": 4431,
+       "percentageOfRegistered": 7.09,
+       "percentageOfValid": 12.51
+      },
+      {
+       "name": "José Bové",
+       "votes": 505,
+       "percentageOfRegistered": 0.81,
+       "percentageOfValid": 1.43
+      },
+      {
+       "name": "Dominique Voynet",
+       "votes": 533,
+       "percentageOfRegistered": 0.85,
+       "percentageOfValid": 1.5
+      },
+      {
+       "name": "Philippe de Villiers",
+       "votes": 191,
+       "percentageOfRegistered": 0.31,
+       "percentageOfValid": 0.54
+      },
+      {
+       "name": "Ségolène Royal",
+       "votes": 11526,
+       "percentageOfRegistered": 18.43,
+       "percentageOfValid": 32.53
+      },
+      {
+       "name": "Frédéric Nihous",
+       "votes": 103,
+       "percentageOfRegistered": 0.16,
+       "percentageOfValid": 0.29
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "votes": 1953,
+       "percentageOfRegistered": 3.12,
+       "percentageOfValid": 5.51
+      },
+      {
+       "name": "Arlette Laguiller",
+       "votes": 346,
+       "percentageOfRegistered": 0.55,
+       "percentageOfValid": 0.98
+      },
+      {
+       "name": "Nicolas Sarkozy",
+       "votes": 14650,
+       "percentageOfRegistered": 23.43,
+       "percentageOfValid": 41.35
+      }
+     ]
+    },
+    {
+     "code": "04",
+     "name": "LA REUNION",
+     "registered": 510558,
+     "abstentions": 139839,
+     "voters": 370719,
+     "blankAndNull": 12754,
+     "valid": 357965,
+     "candidates": [
+      {
+       "name": "Olivier Besancenot",
+       "votes": 9419,
+       "percentageOfRegistered": 1.84,
+       "percentageOfValid": 2.63
+      },
+      {
+       "name": "Marie-George Buffet",
+       "votes": 10645,
+       "percentageOfRegistered": 2.08,
+       "percentageOfValid": 2.97
+      },
+      {
+       "name": "Gérard Schivardi",
+       "votes": 695,
+       "percentageOfRegistered": 0.14,
+       "percentageOfValid": 0.19
+      },
+      {
+       "name": "François Bayrou",
+       "votes": 47574,
+       "percentageOfRegistered": 9.32,
+       "percentageOfValid": 13.29
+      },
+      {
+       "name": "José Bové",
+       "votes": 4847,
+       "percentageOfRegistered": 0.95,
+       "percentageOfValid": 1.35
+      },
+      {
+       "name": "Dominique Voynet",
+       "votes": 4608,
+       "percentageOfRegistered": 0.9,
+       "percentageOfValid": 1.29
+      },
+      {
+       "name": "Philippe de Villiers",
+       "votes": 2095,
+       "percentageOfRegistered": 0.41,
+       "percentageOfValid": 0.59
+      },
+      {
+       "name": "Ségolène Royal",
+       "votes": 165464,
+       "percentageOfRegistered": 32.41,
+       "percentageOfValid": 46.22
+      },
+      {
+       "name": "Frédéric Nihous",
+       "votes": 1061,
+       "percentageOfRegistered": 0.21,
+       "percentageOfValid": 0.3
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "votes": 17469,
+       "percentageOfRegistered": 3.42,
+       "percentageOfValid": 4.88
+      },
+      {
+       "name": "Arlette Laguiller",
+       "votes": 4288,
+       "percentageOfRegistered": 0.84,
+       "percentageOfValid": 1.2
+      },
+      {
+       "name": "Nicolas Sarkozy",
+       "votes": 89800,
+       "percentageOfRegistered": 17.59,
+       "percentageOfValid": 25.09
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "date": "2007-05-06",
+   "territories": [
+    {
+     "code": "42",
+     "name": "ALSACE",
+     "registered": 1224424,
+     "abstentions": 200701,
+     "voters": 1023723,
+     "blankAndNull": 44618,
+     "valid": 979105,
+     "candidates": [
+      {
+       "name": "Nicolas Sarkozy",
+       "votes": 641324,
+       "percentageOfRegistered": 52.38,
+       "percentageOfValid": 65.5
+      },
+      {
+       "name": "Ségolène Royal",
+       "votes": 337781,
+       "percentageOfRegistered": 27.59,
+       "percentageOfValid": 34.5
+      }
+     ]
+    },
+    {
+     "code": "72",
+     "name": "AQUITAINE",
+     "registered": 2259612,
+     "abstentions": 290589,
+     "voters": 1969023,
+     "blankAndNull": 87418,
+     "valid": 1881605,
+     "candidates": [
+      {
+       "name": "Nicolas Sarkozy",
+       "votes": 909798,
+       "percentageOfRegistered": 40.26,
+       "percentageOfValid": 48.35
+      },
+      {
+       "name": "Ségolène Royal",
+       "votes": 971807,
+       "percentageOfRegistered": 43.01,
+       "percentageOfValid": 51.65
+      }
+     ]
+    },
+    {
+     "code": "83",
+     "name": "AUVERGNE",
+     "registered": 999397,
+     "abstentions": 137743,
+     "voters": 861654,
+     "blankAndNull": 40652,
+     "valid": 821002,
+     "candidates": [
+      {
+       "name": "Nicolas Sarkozy",
+       "votes": 405352,
+       "percentageOfRegistered": 40.56,
+       "percentageOfValid": 49.37
+      },
+      {
+       "name": "Ségolène Royal",
+       "votes": 415650,
+       "percentageOfRegistered": 41.59,
+       "percentageOfValid": 50.63
+      }
+     ]
+    },
+    {
+     "code": "26",
+     "name": "BOURGOGNE",
+     "registered": 1173232,
+     "abstentions": 176486,
+     "voters": 996746,
+     "blankAndNull": 46441,
+     "valid": 950305,
+     "candidates": [
+      {
+       "name": "Nicolas Sarkozy",
+       "votes": 515827,
+       "percentageOfRegistered": 43.97,
+       "percentageOfValid": 54.28
+      },
+      {
+       "name": "Ségolène Royal",
+       "votes": 434478,
+       "percentageOfRegistered": 37.03,
+       "percentageOfValid": 45.72
+      }
+     ]
+    },
+    {
+     "code": "53",
+     "name": "BRETAGNE",
+     "registered": 2313685,
+     "abstentions": 288486,
+     "voters": 2025199,
+     "blankAndNull": 80887,
+     "valid": 1944312,
+     "candidates": [
+      {
+       "name": "Nicolas Sarkozy",
+       "votes": 921218,
+       "percentageOfRegistered": 39.82,
+       "percentageOfValid": 47.38
+      },
+      {
+       "name": "Ségolène Royal",
+       "votes": 1023094,
+       "percentageOfRegistered": 44.22,
+       "percentageOfValid": 52.62
+      }
+     ]
+    },
+    {
+     "code": "21",
+     "name": "CHAMPAGNE-ARDENNE",
+     "registered": 928477,
+     "abstentions": 158628,
+     "voters": 769849,
+     "blankAndNull": 35692,
+     "valid": 734157,
+     "candidates": [
+      {
+       "name": "Nicolas Sarkozy",
+       "votes": 429708,
+       "percentageOfRegistered": 46.28,
+       "percentageOfValid": 58.53
+      },
+      {
+       "name": "Ségolène Royal",
+       "votes": 304449,
+       "percentageOfRegistered": 32.79,
+       "percentageOfValid": 41.47
+      }
+     ]
+    },
+    {
+     "code": "43",
+     "name": "FRANCHE-COMTE",
+     "registered": 813494,
+     "abstentions": 109977,
+     "voters": 703517,
+     "blankAndNull": 34869,
+     "valid": 668648,
+     "candidates": [
+      {
+       "name": "Nicolas Sarkozy",
+       "votes": 371156,
+       "percentageOfRegistered": 45.62,
+       "percentageOfValid": 55.51
+      },
+      {
+       "name": "Ségolène Royal",
+       "votes": 297492,
+       "percentageOfRegistered": 36.57,
+       "percentageOfValid": 44.49
+      }
+     ]
+    },
+    {
+     "code": "91",
+     "name": "LANGUEDOC-ROUSSILLON",
+     "registered": 1817652,
+     "abstentions": 255115,
+     "voters": 1562537,
+     "blankAndNull": 65511,
+     "valid": 1497026,
+     "candidates": [
+      {
+       "name": "Nicolas Sarkozy",
+       "votes": 809868,
+       "percentageOfRegistered": 44.56,
+       "percentageOfValid": 54.1
+      },
+      {
+       "name": "Ségolène Royal",
+       "votes": 687158,
+       "percentageOfRegistered": 37.8,
+       "percentageOfValid": 45.9
+      }
+     ]
+    },
+    {
+     "code": "74",
+     "name": "LIMOUSIN",
+     "registered": 552851,
+     "abstentions": 71494,
+     "voters": 481357,
+     "blankAndNull": 24269,
+     "valid": 457088,
+     "candidates": [
+      {
+       "name": "Nicolas Sarkozy",
+       "votes": 207618,
+       "percentageOfRegistered": 37.55,
+       "percentageOfValid": 45.42
+      },
+      {
+       "name": "Ségolène Royal",
+       "votes": 249470,
+       "percentageOfRegistered": 45.12,
+       "percentageOfValid": 54.58
+      }
+     ]
+    },
+    {
+     "code": "41",
+     "name": "LORRAINE",
+     "registered": 1658980,
+     "abstentions": 285789,
+     "voters": 1373191,
+     "blankAndNull": 64383,
+     "valid": 1308808,
+     "candidates": [
+      {
+       "name": "Nicolas Sarkozy",
+       "votes": 715247,
+       "percentageOfRegistered": 43.11,
+       "percentageOfValid": 54.65
+      },
+      {
+       "name": "Ségolène Royal",
+       "votes": 593561,
+       "percentageOfRegistered": 35.78,
+       "percentageOfValid": 45.35
+      }
+     ]
+    },
+    {
+     "code": "73",
+     "name": "MIDI-PYRENEES",
+     "registered": 2012591,
+     "abstentions": 250747,
+     "voters": 1761844,
+     "blankAndNull": 76299,
+     "valid": 1685545,
+     "candidates": [
+      {
+       "name": "Nicolas Sarkozy",
+       "votes": 787351,
+       "percentageOfRegistered": 39.12,
+       "percentageOfValid": 46.71
+      },
+      {
+       "name": "Ségolène Royal",
+       "votes": 898194,
+       "percentageOfRegistered": 44.63,
+       "percentageOfValid": 53.29
+      }
+     ]
+    },
+    {
+     "code": "31",
+     "name": "NORD-PAS DE CALAIS",
+     "registered": 2855007,
+     "abstentions": 501469,
+     "voters": 2353538,
+     "blankAndNull": 103682,
+     "valid": 2249856,
+     "candidates": [
+      {
+       "name": "Nicolas Sarkozy",
+       "votes": 1131904,
+       "percentageOfRegistered": 39.65,
+       "percentageOfValid": 50.31
+      },
+      {
+       "name": "Ségolène Royal",
+       "votes": 1117952,
+       "percentageOfRegistered": 39.16,
+       "percentageOfValid": 49.69
+      }
+     ]
+    },
+    {
+     "code": "25",
+     "name": "BASSE NORMANDIE",
+     "registered": 1070804,
+     "abstentions": 153333,
+     "voters": 917471,
+     "blankAndNull": 39067,
+     "valid": 878404,
+     "candidates": [
+      {
+       "name": "Nicolas Sarkozy",
+       "votes": 476255,
+       "percentageOfRegistered": 44.48,
+       "percentageOfValid": 54.22
+      },
+      {
+       "name": "Ségolène Royal",
+       "votes": 402149,
+       "percentageOfRegistered": 37.56,
+       "percentageOfValid": 45.78
+      }
+     ]
+    },
+    {
+     "code": "23",
+     "name": "HAUTE NORMANDIE",
+     "registered": 1277314,
+     "abstentions": 195627,
+     "voters": 1081687,
+     "blankAndNull": 46129,
+     "valid": 1035558,
+     "candidates": [
+      {
+       "name": "Nicolas Sarkozy",
+       "votes": 543404,
+       "percentageOfRegistered": 42.54,
+       "percentageOfValid": 52.47
+      },
+      {
+       "name": "Ségolène Royal",
+       "votes": 492154,
+       "percentageOfRegistered": 38.53,
+       "percentageOfValid": 47.53
+      }
+     ]
+    },
+    {
+     "code": "52",
+     "name": "PAYS DE LOIRE",
+     "registered": 2517783,
+     "abstentions": 342293,
+     "voters": 2175490,
+     "blankAndNull": 96121,
+     "valid": 2079369,
+     "candidates": [
+      {
+       "name": "Nicolas Sarkozy",
+       "votes": 1075685,
+       "percentageOfRegistered": 42.72,
+       "percentageOfValid": 51.73
+      },
+      {
+       "name": "Ségolène Royal",
+       "votes": 1003684,
+       "percentageOfRegistered": 39.86,
+       "percentageOfValid": 48.27
+      }
+     ]
+    },
+    {
+     "code": "22",
+     "name": "PICARDIE",
+     "registered": 1324299,
+     "abstentions": 204530,
+     "voters": 1119769,
+     "blankAndNull": 49546,
+     "valid": 1070223,
+     "candidates": [
+      {
+       "name": "Nicolas Sarkozy",
+       "votes": 582715,
+       "percentageOfRegistered": 44,
+       "percentageOfValid": 54.45
+      },
+      {
+       "name": "Ségolène Royal",
+       "votes": 487508,
+       "percentageOfRegistered": 36.81,
+       "percentageOfValid": 45.55
+      }
+     ]
+    },
+    {
+     "code": "54",
+     "name": "POITOU-CHARENTES",
+     "registered": 1281518,
+     "abstentions": 176150,
+     "voters": 1105368,
+     "blankAndNull": 46204,
+     "valid": 1059164,
+     "candidates": [
+      {
+       "name": "Nicolas Sarkozy",
+       "votes": 516282,
+       "percentageOfRegistered": 40.29,
+       "percentageOfValid": 48.74
+      },
+      {
+       "name": "Ségolène Royal",
+       "votes": 542882,
+       "percentageOfRegistered": 42.36,
+       "percentageOfValid": 51.26
+      }
+     ]
+    },
+    {
+     "code": "93",
+     "name": "PROVENCE-ALPES-COTE D'AZUR",
+     "registered": 3292205,
+     "abstentions": 498310,
+     "voters": 2793895,
+     "blankAndNull": 105990,
+     "valid": 2687905,
+     "candidates": [
+      {
+       "name": "Nicolas Sarkozy",
+       "votes": 1662131,
+       "percentageOfRegistered": 50.49,
+       "percentageOfValid": 61.84
+      },
+      {
+       "name": "Ségolène Royal",
+       "votes": 1025774,
+       "percentageOfRegistered": 31.16,
+       "percentageOfValid": 38.16
+      }
+     ]
+    },
+    {
+     "code": "82",
+     "name": "RHONE-ALPES",
+     "registered": 4035550,
+     "abstentions": 592979,
+     "voters": 3442571,
+     "blankAndNull": 145917,
+     "valid": 3296654,
+     "candidates": [
+      {
+       "name": "Nicolas Sarkozy",
+       "votes": 1856430,
+       "percentageOfRegistered": 46,
+       "percentageOfValid": 56.31
+      },
+      {
+       "name": "Ségolène Royal",
+       "votes": 1440224,
+       "percentageOfRegistered": 35.69,
+       "percentageOfValid": 43.69
+      }
+     ]
+    },
+    {
+     "code": "11",
+     "name": "ILE DE FRANCE",
+     "registered": 6695542,
+     "abstentions": 986688,
+     "voters": 5708854,
+     "blankAndNull": 210985,
+     "valid": 5497869,
+     "candidates": [
+      {
+       "name": "Nicolas Sarkozy",
+       "votes": 2885762,
+       "percentageOfRegistered": 43.1,
+       "percentageOfValid": 52.49
+      },
+      {
+       "name": "Ségolène Royal",
+       "votes": 2612107,
+       "percentageOfRegistered": 39.01,
+       "percentageOfValid": 47.51
+      }
+     ]
+    },
+    {
+     "code": "24",
+     "name": "CENTRE",
+     "registered": 1781322,
+     "abstentions": 263811,
+     "voters": 1517511,
+     "blankAndNull": 70775,
+     "valid": 1446736,
+     "candidates": [
+      {
+       "name": "Nicolas Sarkozy",
+       "votes": 795959,
+       "percentageOfRegistered": 44.68,
+       "percentageOfValid": 55.02
+      },
+      {
+       "name": "Ségolène Royal",
+       "votes": 650777,
+       "percentageOfRegistered": 36.53,
+       "percentageOfValid": 44.98
+      }
+     ]
+    },
+    {
+     "code": "94",
+     "name": "CORSE",
+     "registered": 206429,
+     "abstentions": 44208,
+     "voters": 162221,
+     "blankAndNull": 6241,
+     "valid": 155980,
+     "candidates": [
+      {
+       "name": "Nicolas Sarkozy",
+       "votes": 93771,
+       "percentageOfRegistered": 45.43,
+       "percentageOfValid": 60.12
+      },
+      {
+       "name": "Ségolène Royal",
+       "votes": 62209,
+       "percentageOfRegistered": 30.14,
+       "percentageOfValid": 39.88
+      }
+     ]
+    },
+    {
+     "code": "01",
+     "name": "GUADELOUPE",
+     "registered": 303222,
+     "abstentions": 104685,
+     "voters": 198537,
+     "blankAndNull": 10640,
+     "valid": 187897,
+     "candidates": [
+      {
+       "name": "Nicolas Sarkozy",
+       "votes": 92387,
+       "percentageOfRegistered": 30.47,
+       "percentageOfValid": 49.17
+      },
+      {
+       "name": "Ségolène Royal",
+       "votes": 95510,
+       "percentageOfRegistered": 31.5,
+       "percentageOfValid": 50.83
+      }
+     ]
+    },
+    {
+     "code": "02",
+     "name": "MARTINIQUE",
+     "registered": 287518,
+     "abstentions": 98393,
+     "voters": 189125,
+     "blankAndNull": 9807,
+     "valid": 179318,
+     "candidates": [
+      {
+       "name": "Nicolas Sarkozy",
+       "votes": 70796,
+       "percentageOfRegistered": 24.62,
+       "percentageOfValid": 39.48
+      },
+      {
+       "name": "Ségolène Royal",
+       "votes": 108522,
+       "percentageOfRegistered": 37.74,
+       "percentageOfValid": 60.52
+      }
+     ]
+    },
+    {
+     "code": "03",
+     "name": "GUYANE",
+     "registered": 62727,
+     "abstentions": 22917,
+     "voters": 39810,
+     "blankAndNull": 1545,
+     "valid": 38265,
+     "candidates": [
+      {
+       "name": "Nicolas Sarkozy",
+       "votes": 20311,
+       "percentageOfRegistered": 32.38,
+       "percentageOfValid": 53.08
+      },
+      {
+       "name": "Ségolène Royal",
+       "votes": 17954,
+       "percentageOfRegistered": 28.62,
+       "percentageOfValid": 46.92
+      }
+     ]
+    },
+    {
+     "code": "04",
+     "name": "LA REUNION",
+     "registered": 511033,
+     "abstentions": 116551,
+     "voters": 394482,
+     "blankAndNull": 13444,
+     "valid": 381038,
+     "candidates": [
+      {
+       "name": "Nicolas Sarkozy",
+       "votes": 138807,
+       "percentageOfRegistered": 27.16,
+       "percentageOfValid": 36.43
+      },
+      {
+       "name": "Ségolène Royal",
+       "votes": 242231,
+       "percentageOfRegistered": 47.4,
+       "percentageOfValid": 63.57
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

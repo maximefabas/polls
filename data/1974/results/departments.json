@@ -1,0 +1,5792 @@
+{
+ "source": {
+  "name": "Laurent de Boissieu, France-politique.fr, data.gouv.fr",
+  "urls": [
+   "https://www.data.gouv.fr/datasets/57ba000188ee382395b627a9"
+  ],
+  "license": "CC BY"
+ },
+ "rounds": [
+  {
+   "round": 1,
+   "date": "1974-05-05",
+   "territories": [
+    {
+     "code": null,
+     "name": "AIN",
+     "turnoutPercentage": 82.5,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 39.6
+      },
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 38.9
+      },
+      {
+       "name": "Jacques Chaban-Delmas",
+       "percentageOfValid": 13
+      },
+      {
+       "name": "Jean Royer",
+       "percentageOfValid": 2.6
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.6
+      },
+      {
+       "name": "René Dumont",
+       "percentageOfValid": 1.4
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 0.7
+      },
+      {
+       "name": "Émile Muller",
+       "percentageOfValid": 0.6
+      },
+      {
+       "name": "Alain Krivine",
+       "percentageOfValid": 0.3
+      },
+      {
+       "name": "Bertrand Renouvin",
+       "percentageOfValid": 0.2
+      },
+      {
+       "name": "Jean-Claude Sebag",
+       "percentageOfValid": 0.1
+      },
+      {
+       "name": "Guy Héraud",
+       "percentageOfValid": 0
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "AISNE",
+     "turnoutPercentage": 87.1,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 48.5
+      },
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 27.2
+      },
+      {
+       "name": "Jacques Chaban-Delmas",
+       "percentageOfValid": 15.2
+      },
+      {
+       "name": "Jean Royer",
+       "percentageOfValid": 2.5
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 3.2
+      },
+      {
+       "name": "René Dumont",
+       "percentageOfValid": 1.1
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 0.6
+      },
+      {
+       "name": "Émile Muller",
+       "percentageOfValid": 0.7
+      },
+      {
+       "name": "Alain Krivine",
+       "percentageOfValid": 0.6
+      },
+      {
+       "name": "Bertrand Renouvin",
+       "percentageOfValid": 0.2
+      },
+      {
+       "name": "Jean-Claude Sebag",
+       "percentageOfValid": 0.2
+      },
+      {
+       "name": "Guy Héraud",
+       "percentageOfValid": 0.1
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "ALLIER",
+     "turnoutPercentage": 85.1,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 49
+      },
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 33.2
+      },
+      {
+       "name": "Jacques Chaban-Delmas",
+       "percentageOfValid": 9.7
+      },
+      {
+       "name": "Jean Royer",
+       "percentageOfValid": 2.4
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.9
+      },
+      {
+       "name": "René Dumont",
+       "percentageOfValid": 0.8
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 0.6
+      },
+      {
+       "name": "Émile Muller",
+       "percentageOfValid": 0.6
+      },
+      {
+       "name": "Alain Krivine",
+       "percentageOfValid": 0.4
+      },
+      {
+       "name": "Bertrand Renouvin",
+       "percentageOfValid": 0.2
+      },
+      {
+       "name": "Jean-Claude Sebag",
+       "percentageOfValid": 0.1
+      },
+      {
+       "name": "Guy Héraud",
+       "percentageOfValid": 0
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "ALPES DE HAUTE PROVENCE",
+     "turnoutPercentage": 84.7,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 48.1
+      },
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 29.9
+      },
+      {
+       "name": "Jacques Chaban-Delmas",
+       "percentageOfValid": 13.2
+      },
+      {
+       "name": "Jean Royer",
+       "percentageOfValid": 1.9
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.7
+      },
+      {
+       "name": "René Dumont",
+       "percentageOfValid": 1.8
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 0.9
+      },
+      {
+       "name": "Émile Muller",
+       "percentageOfValid": 0.6
+      },
+      {
+       "name": "Alain Krivine",
+       "percentageOfValid": 0.5
+      },
+      {
+       "name": "Bertrand Renouvin",
+       "percentageOfValid": 0.2
+      },
+      {
+       "name": "Jean-Claude Sebag",
+       "percentageOfValid": 0.2
+      },
+      {
+       "name": "Guy Héraud",
+       "percentageOfValid": 0.1
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "HAUTES ALPES",
+     "turnoutPercentage": 83.5,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 42.5
+      },
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 32
+      },
+      {
+       "name": "Jacques Chaban-Delmas",
+       "percentageOfValid": 16.5
+      },
+      {
+       "name": "Jean Royer",
+       "percentageOfValid": 2.5
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.7
+      },
+      {
+       "name": "René Dumont",
+       "percentageOfValid": 1.7
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 0.8
+      },
+      {
+       "name": "Émile Muller",
+       "percentageOfValid": 0.5
+      },
+      {
+       "name": "Alain Krivine",
+       "percentageOfValid": 0.4
+      },
+      {
+       "name": "Bertrand Renouvin",
+       "percentageOfValid": 0.2
+      },
+      {
+       "name": "Jean-Claude Sebag",
+       "percentageOfValid": 0.2
+      },
+      {
+       "name": "Guy Héraud",
+       "percentageOfValid": 0.1
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "ALPES MARITIMES",
+     "turnoutPercentage": 84.8,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 43.5
+      },
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 39
+      },
+      {
+       "name": "Jacques Chaban-Delmas",
+       "percentageOfValid": 10.8
+      },
+      {
+       "name": "Jean Royer",
+       "percentageOfValid": 2.1
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 1.1
+      },
+      {
+       "name": "René Dumont",
+       "percentageOfValid": 1.3
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 1.2
+      },
+      {
+       "name": "Émile Muller",
+       "percentageOfValid": 0.4
+      },
+      {
+       "name": "Alain Krivine",
+       "percentageOfValid": 0.2
+      },
+      {
+       "name": "Bertrand Renouvin",
+       "percentageOfValid": 0.2
+      },
+      {
+       "name": "Jean-Claude Sebag",
+       "percentageOfValid": 0.2
+      },
+      {
+       "name": "Guy Héraud",
+       "percentageOfValid": 0.1
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "ARDECHE",
+     "turnoutPercentage": 85.2,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 42.1
+      },
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 32.7
+      },
+      {
+       "name": "Jacques Chaban-Delmas",
+       "percentageOfValid": 16.9
+      },
+      {
+       "name": "Jean Royer",
+       "percentageOfValid": 2.7
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.6
+      },
+      {
+       "name": "René Dumont",
+       "percentageOfValid": 1.1
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 0.6
+      },
+      {
+       "name": "Émile Muller",
+       "percentageOfValid": 0.5
+      },
+      {
+       "name": "Alain Krivine",
+       "percentageOfValid": 0.3
+      },
+      {
+       "name": "Bertrand Renouvin",
+       "percentageOfValid": 0.2
+      },
+      {
+       "name": "Jean-Claude Sebag",
+       "percentageOfValid": 0.2
+      },
+      {
+       "name": "Guy Héraud",
+       "percentageOfValid": 0
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "ARDENNES",
+     "turnoutPercentage": 85.7,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 48
+      },
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 31.4
+      },
+      {
+       "name": "Jacques Chaban-Delmas",
+       "percentageOfValid": 12
+      },
+      {
+       "name": "Jean Royer",
+       "percentageOfValid": 2.7
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.6
+      },
+      {
+       "name": "René Dumont",
+       "percentageOfValid": 1
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 0.6
+      },
+      {
+       "name": "Émile Muller",
+       "percentageOfValid": 0.7
+      },
+      {
+       "name": "Alain Krivine",
+       "percentageOfValid": 0.6
+      },
+      {
+       "name": "Bertrand Renouvin",
+       "percentageOfValid": 0.2
+      },
+      {
+       "name": "Jean-Claude Sebag",
+       "percentageOfValid": 0.1
+      },
+      {
+       "name": "Guy Héraud",
+       "percentageOfValid": 0
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "ARIEGE",
+     "turnoutPercentage": 83.4,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 56.7
+      },
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 18.4
+      },
+      {
+       "name": "Jacques Chaban-Delmas",
+       "percentageOfValid": 17.2
+      },
+      {
+       "name": "Jean Royer",
+       "percentageOfValid": 1.6
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 3.1
+      },
+      {
+       "name": "René Dumont",
+       "percentageOfValid": 1
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 0.8
+      },
+      {
+       "name": "Émile Muller",
+       "percentageOfValid": 0.4
+      },
+      {
+       "name": "Alain Krivine",
+       "percentageOfValid": 0.5
+      },
+      {
+       "name": "Bertrand Renouvin",
+       "percentageOfValid": 0.1
+      },
+      {
+       "name": "Jean-Claude Sebag",
+       "percentageOfValid": 0.1
+      },
+      {
+       "name": "Guy Héraud",
+       "percentageOfValid": 0
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "AUBE",
+     "turnoutPercentage": 85.4,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 43
+      },
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 34.1
+      },
+      {
+       "name": "Jacques Chaban-Delmas",
+       "percentageOfValid": 14
+      },
+      {
+       "name": "Jean Royer",
+       "percentageOfValid": 3.3
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.5
+      },
+      {
+       "name": "René Dumont",
+       "percentageOfValid": 1
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 0.6
+      },
+      {
+       "name": "Émile Muller",
+       "percentageOfValid": 0.6
+      },
+      {
+       "name": "Alain Krivine",
+       "percentageOfValid": 0.4
+      },
+      {
+       "name": "Bertrand Renouvin",
+       "percentageOfValid": 0.2
+      },
+      {
+       "name": "Jean-Claude Sebag",
+       "percentageOfValid": 0.1
+      },
+      {
+       "name": "Guy Héraud",
+       "percentageOfValid": 0
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "AUDE",
+     "turnoutPercentage": 86.2,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 56.3
+      },
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 21.1
+      },
+      {
+       "name": "Jacques Chaban-Delmas",
+       "percentageOfValid": 15.6
+      },
+      {
+       "name": "Jean Royer",
+       "percentageOfValid": 1.6
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.3
+      },
+      {
+       "name": "René Dumont",
+       "percentageOfValid": 0.9
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 0.9
+      },
+      {
+       "name": "Émile Muller",
+       "percentageOfValid": 0.4
+      },
+      {
+       "name": "Alain Krivine",
+       "percentageOfValid": 0.6
+      },
+      {
+       "name": "Bertrand Renouvin",
+       "percentageOfValid": 0.2
+      },
+      {
+       "name": "Jean-Claude Sebag",
+       "percentageOfValid": 0.1
+      },
+      {
+       "name": "Guy Héraud",
+       "percentageOfValid": 0
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "AVEYRON",
+     "turnoutPercentage": 85.5,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 38
+      },
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 40.7
+      },
+      {
+       "name": "Jacques Chaban-Delmas",
+       "percentageOfValid": 12
+      },
+      {
+       "name": "Jean Royer",
+       "percentageOfValid": 3.9
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 3
+      },
+      {
+       "name": "René Dumont",
+       "percentageOfValid": 0.8
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 0.5
+      },
+      {
+       "name": "Émile Muller",
+       "percentageOfValid": 0.4
+      },
+      {
+       "name": "Alain Krivine",
+       "percentageOfValid": 0.3
+      },
+      {
+       "name": "Bertrand Renouvin",
+       "percentageOfValid": 0.2
+      },
+      {
+       "name": "Jean-Claude Sebag",
+       "percentageOfValid": 0.1
+      },
+      {
+       "name": "Guy Héraud",
+       "percentageOfValid": 0.1
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "BOUCHES DU RHONE",
+     "turnoutPercentage": 80.8,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 52.1
+      },
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 29.9
+      },
+      {
+       "name": "Jacques Chaban-Delmas",
+       "percentageOfValid": 10.9
+      },
+      {
+       "name": "Jean Royer",
+       "percentageOfValid": 1.6
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 1.7
+      },
+      {
+       "name": "René Dumont",
+       "percentageOfValid": 1.4
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 1.1
+      },
+      {
+       "name": "Émile Muller",
+       "percentageOfValid": 0.4
+      },
+      {
+       "name": "Alain Krivine",
+       "percentageOfValid": 0.5
+      },
+      {
+       "name": "Bertrand Renouvin",
+       "percentageOfValid": 0.2
+      },
+      {
+       "name": "Jean-Claude Sebag",
+       "percentageOfValid": 0.2
+      },
+      {
+       "name": "Guy Héraud",
+       "percentageOfValid": 0.1
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "CALVADOS",
+     "turnoutPercentage": 85.8,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 38.4
+      },
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 37.3
+      },
+      {
+       "name": "Jacques Chaban-Delmas",
+       "percentageOfValid": 14.6
+      },
+      {
+       "name": "Jean Royer",
+       "percentageOfValid": 3.7
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.4
+      },
+      {
+       "name": "René Dumont",
+       "percentageOfValid": 1.4
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 0.9
+      },
+      {
+       "name": "Émile Muller",
+       "percentageOfValid": 0.6
+      },
+      {
+       "name": "Alain Krivine",
+       "percentageOfValid": 0.4
+      },
+      {
+       "name": "Bertrand Renouvin",
+       "percentageOfValid": 0.2
+      },
+      {
+       "name": "Jean-Claude Sebag",
+       "percentageOfValid": 0.2
+      },
+      {
+       "name": "Guy Héraud",
+       "percentageOfValid": 0.1
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "CANTAL",
+     "turnoutPercentage": 81.8,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 32.9
+      },
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 46.5
+      },
+      {
+       "name": "Jacques Chaban-Delmas",
+       "percentageOfValid": 12.1
+      },
+      {
+       "name": "Jean Royer",
+       "percentageOfValid": 2.3
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 4
+      },
+      {
+       "name": "René Dumont",
+       "percentageOfValid": 0.6
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 0.6
+      },
+      {
+       "name": "Émile Muller",
+       "percentageOfValid": 0.4
+      },
+      {
+       "name": "Alain Krivine",
+       "percentageOfValid": 0.3
+      },
+      {
+       "name": "Bertrand Renouvin",
+       "percentageOfValid": 0.2
+      },
+      {
+       "name": "Jean-Claude Sebag",
+       "percentageOfValid": 0.1
+      },
+      {
+       "name": "Guy Héraud",
+       "percentageOfValid": 0
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "CHARENTE",
+     "turnoutPercentage": 85.1,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 44.4
+      },
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 22.5
+      },
+      {
+       "name": "Jacques Chaban-Delmas",
+       "percentageOfValid": 24.3
+      },
+      {
+       "name": "Jean Royer",
+       "percentageOfValid": 3
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 3.1
+      },
+      {
+       "name": "René Dumont",
+       "percentageOfValid": 0.8
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 0.8
+      },
+      {
+       "name": "Émile Muller",
+       "percentageOfValid": 0.4
+      },
+      {
+       "name": "Alain Krivine",
+       "percentageOfValid": 0.3
+      },
+      {
+       "name": "Bertrand Renouvin",
+       "percentageOfValid": 0.2
+      },
+      {
+       "name": "Jean-Claude Sebag",
+       "percentageOfValid": 0.2
+      },
+      {
+       "name": "Guy Héraud",
+       "percentageOfValid": 0
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "CHARENTE MARITIME",
+     "turnoutPercentage": 82.2,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 41.8
+      },
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 25.5
+      },
+      {
+       "name": "Jacques Chaban-Delmas",
+       "percentageOfValid": 23.4
+      },
+      {
+       "name": "Jean Royer",
+       "percentageOfValid": 3.4
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.7
+      },
+      {
+       "name": "René Dumont",
+       "percentageOfValid": 1
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 0.9
+      },
+      {
+       "name": "Émile Muller",
+       "percentageOfValid": 0.5
+      },
+      {
+       "name": "Alain Krivine",
+       "percentageOfValid": 0.3
+      },
+      {
+       "name": "Bertrand Renouvin",
+       "percentageOfValid": 0.3
+      },
+      {
+       "name": "Jean-Claude Sebag",
+       "percentageOfValid": 0.2
+      },
+      {
+       "name": "Guy Héraud",
+       "percentageOfValid": 0.1
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "CHER",
+     "turnoutPercentage": 85.4,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 45
+      },
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 31.2
+      },
+      {
+       "name": "Jacques Chaban-Delmas",
+       "percentageOfValid": 13.2
+      },
+      {
+       "name": "Jean Royer",
+       "percentageOfValid": 4.5
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 3.3
+      },
+      {
+       "name": "René Dumont",
+       "percentageOfValid": 0.9
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 0.7
+      },
+      {
+       "name": "Émile Muller",
+       "percentageOfValid": 0.6
+      },
+      {
+       "name": "Alain Krivine",
+       "percentageOfValid": 0.4
+      },
+      {
+       "name": "Bertrand Renouvin",
+       "percentageOfValid": 0.2
+      },
+      {
+       "name": "Jean-Claude Sebag",
+       "percentageOfValid": 0.1
+      },
+      {
+       "name": "Guy Héraud",
+       "percentageOfValid": 0
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "CORREZE",
+     "turnoutPercentage": 86.6,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 49.7
+      },
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 27.9
+      },
+      {
+       "name": "Jacques Chaban-Delmas",
+       "percentageOfValid": 15.6
+      },
+      {
+       "name": "Jean Royer",
+       "percentageOfValid": 1.7
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 3
+      },
+      {
+       "name": "René Dumont",
+       "percentageOfValid": 0.7
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 0.5
+      },
+      {
+       "name": "Émile Muller",
+       "percentageOfValid": 0.4
+      },
+      {
+       "name": "Alain Krivine",
+       "percentageOfValid": 0.3
+      },
+      {
+       "name": "Bertrand Renouvin",
+       "percentageOfValid": 0.1
+      },
+      {
+       "name": "Jean-Claude Sebag",
+       "percentageOfValid": 0.1
+      },
+      {
+       "name": "Guy Héraud",
+       "percentageOfValid": 0.1
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "CORSE",
+     "turnoutPercentage": 67.9,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 44.7
+      },
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 24.4
+      },
+      {
+       "name": "Jacques Chaban-Delmas",
+       "percentageOfValid": 27.7
+      },
+      {
+       "name": "Jean Royer",
+       "percentageOfValid": 0.7
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 0.5
+      },
+      {
+       "name": "René Dumont",
+       "percentageOfValid": 0.5
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 0.9
+      },
+      {
+       "name": "Émile Muller",
+       "percentageOfValid": 0.1
+      },
+      {
+       "name": "Alain Krivine",
+       "percentageOfValid": 0.2
+      },
+      {
+       "name": "Bertrand Renouvin",
+       "percentageOfValid": 0.1
+      },
+      {
+       "name": "Jean-Claude Sebag",
+       "percentageOfValid": 0.1
+      },
+      {
+       "name": "Guy Héraud",
+       "percentageOfValid": 0.1
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "COTE D'OR",
+     "turnoutPercentage": 83.8,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 43.1
+      },
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 36
+      },
+      {
+       "name": "Jacques Chaban-Delmas",
+       "percentageOfValid": 12.6
+      },
+      {
+       "name": "Jean Royer",
+       "percentageOfValid": 2.7
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.2
+      },
+      {
+       "name": "René Dumont",
+       "percentageOfValid": 1.3
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 0.7
+      },
+      {
+       "name": "Émile Muller",
+       "percentageOfValid": 0.7
+      },
+      {
+       "name": "Alain Krivine",
+       "percentageOfValid": 0.3
+      },
+      {
+       "name": "Bertrand Renouvin",
+       "percentageOfValid": 0.2
+      },
+      {
+       "name": "Jean-Claude Sebag",
+       "percentageOfValid": 0.1
+      },
+      {
+       "name": "Guy Héraud",
+       "percentageOfValid": 0
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "COTES D'ARMOR",
+     "turnoutPercentage": 87.2,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 45.2
+      },
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 35.6
+      },
+      {
+       "name": "Jacques Chaban-Delmas",
+       "percentageOfValid": 11.9
+      },
+      {
+       "name": "Jean Royer",
+       "percentageOfValid": 2.4
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.4
+      },
+      {
+       "name": "René Dumont",
+       "percentageOfValid": 1
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 0.6
+      },
+      {
+       "name": "Émile Muller",
+       "percentageOfValid": 0.3
+      },
+      {
+       "name": "Alain Krivine",
+       "percentageOfValid": 0.2
+      },
+      {
+       "name": "Bertrand Renouvin",
+       "percentageOfValid": 0.1
+      },
+      {
+       "name": "Jean-Claude Sebag",
+       "percentageOfValid": 0.1
+      },
+      {
+       "name": "Guy Héraud",
+       "percentageOfValid": 0.1
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "CREUSE",
+     "turnoutPercentage": 79.9,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 49.8
+      },
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 29.4
+      },
+      {
+       "name": "Jacques Chaban-Delmas",
+       "percentageOfValid": 11.8
+      },
+      {
+       "name": "Jean Royer",
+       "percentageOfValid": 2.4
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 4.2
+      },
+      {
+       "name": "René Dumont",
+       "percentageOfValid": 0.6
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 0.5
+      },
+      {
+       "name": "Émile Muller",
+       "percentageOfValid": 0.4
+      },
+      {
+       "name": "Alain Krivine",
+       "percentageOfValid": 0.4
+      },
+      {
+       "name": "Bertrand Renouvin",
+       "percentageOfValid": 0.2
+      },
+      {
+       "name": "Jean-Claude Sebag",
+       "percentageOfValid": 0.1
+      },
+      {
+       "name": "Guy Héraud",
+       "percentageOfValid": 0
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "DORDOGNE",
+     "turnoutPercentage": 87.4,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 47.7
+      },
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 19.7
+      },
+      {
+       "name": "Jacques Chaban-Delmas",
+       "percentageOfValid": 25.2
+      },
+      {
+       "name": "Jean Royer",
+       "percentageOfValid": 2.1
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.8
+      },
+      {
+       "name": "René Dumont",
+       "percentageOfValid": 0.8
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 0.7
+      },
+      {
+       "name": "Émile Muller",
+       "percentageOfValid": 0.4
+      },
+      {
+       "name": "Alain Krivine",
+       "percentageOfValid": 0.3
+      },
+      {
+       "name": "Bertrand Renouvin",
+       "percentageOfValid": 0.2
+      },
+      {
+       "name": "Jean-Claude Sebag",
+       "percentageOfValid": 0.1
+      },
+      {
+       "name": "Guy Héraud",
+       "percentageOfValid": 0
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "DOUBS",
+     "turnoutPercentage": 85.4,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 41.8
+      },
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 37.8
+      },
+      {
+       "name": "Jacques Chaban-Delmas",
+       "percentageOfValid": 10.9
+      },
+      {
+       "name": "Jean Royer",
+       "percentageOfValid": 2.9
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.9
+      },
+      {
+       "name": "René Dumont",
+       "percentageOfValid": 1.4
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 0.7
+      },
+      {
+       "name": "Émile Muller",
+       "percentageOfValid": 0.8
+      },
+      {
+       "name": "Alain Krivine",
+       "percentageOfValid": 0.5
+      },
+      {
+       "name": "Bertrand Renouvin",
+       "percentageOfValid": 0.2
+      },
+      {
+       "name": "Jean-Claude Sebag",
+       "percentageOfValid": 0.1
+      },
+      {
+       "name": "Guy Héraud",
+       "percentageOfValid": 0
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "DROME",
+     "turnoutPercentage": 84.4,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 45.8
+      },
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 30.1
+      },
+      {
+       "name": "Jacques Chaban-Delmas",
+       "percentageOfValid": 14.9
+      },
+      {
+       "name": "Jean Royer",
+       "percentageOfValid": 2.7
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.7
+      },
+      {
+       "name": "René Dumont",
+       "percentageOfValid": 1.5
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 0.8
+      },
+      {
+       "name": "Émile Muller",
+       "percentageOfValid": 0.6
+      },
+      {
+       "name": "Alain Krivine",
+       "percentageOfValid": 0.4
+      },
+      {
+       "name": "Bertrand Renouvin",
+       "percentageOfValid": 0.2
+      },
+      {
+       "name": "Jean-Claude Sebag",
+       "percentageOfValid": 0.1
+      },
+      {
+       "name": "Guy Héraud",
+       "percentageOfValid": 0.1
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "EURE",
+     "turnoutPercentage": 87.1,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 42.6
+      },
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 33.7
+      },
+      {
+       "name": "Jacques Chaban-Delmas",
+       "percentageOfValid": 14.8
+      },
+      {
+       "name": "Jean Royer",
+       "percentageOfValid": 2.7
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.7
+      },
+      {
+       "name": "René Dumont",
+       "percentageOfValid": 1.3
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 0.8
+      },
+      {
+       "name": "Émile Muller",
+       "percentageOfValid": 0.7
+      },
+      {
+       "name": "Alain Krivine",
+       "percentageOfValid": 0.4
+      },
+      {
+       "name": "Bertrand Renouvin",
+       "percentageOfValid": 0.2
+      },
+      {
+       "name": "Jean-Claude Sebag",
+       "percentageOfValid": 0.2
+      },
+      {
+       "name": "Guy Héraud",
+       "percentageOfValid": 0.1
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "EURE ET LOIR",
+     "turnoutPercentage": 87,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 41
+      },
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 35.1
+      },
+      {
+       "name": "Jacques Chaban-Delmas",
+       "percentageOfValid": 13.4
+      },
+      {
+       "name": "Jean Royer",
+       "percentageOfValid": 4
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.8
+      },
+      {
+       "name": "René Dumont",
+       "percentageOfValid": 1.3
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 0.7
+      },
+      {
+       "name": "Émile Muller",
+       "percentageOfValid": 0.7
+      },
+      {
+       "name": "Alain Krivine",
+       "percentageOfValid": 0.4
+      },
+      {
+       "name": "Bertrand Renouvin",
+       "percentageOfValid": 0.2
+      },
+      {
+       "name": "Jean-Claude Sebag",
+       "percentageOfValid": 0.2
+      },
+      {
+       "name": "Guy Héraud",
+       "percentageOfValid": 0.1
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "FINISTERE",
+     "turnoutPercentage": 85.2,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 37.1
+      },
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 41.5
+      },
+      {
+       "name": "Jacques Chaban-Delmas",
+       "percentageOfValid": 13.7
+      },
+      {
+       "name": "Jean Royer",
+       "percentageOfValid": 2.6
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.2
+      },
+      {
+       "name": "René Dumont",
+       "percentageOfValid": 1.1
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 0.8
+      },
+      {
+       "name": "Émile Muller",
+       "percentageOfValid": 0.3
+      },
+      {
+       "name": "Alain Krivine",
+       "percentageOfValid": 0.3
+      },
+      {
+       "name": "Bertrand Renouvin",
+       "percentageOfValid": 0.1
+      },
+      {
+       "name": "Jean-Claude Sebag",
+       "percentageOfValid": 0.2
+      },
+      {
+       "name": "Guy Héraud",
+       "percentageOfValid": 0.1
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "GARD",
+     "turnoutPercentage": 84.3,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 50.7
+      },
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 29
+      },
+      {
+       "name": "Jacques Chaban-Delmas",
+       "percentageOfValid": 12.5
+      },
+      {
+       "name": "Jean Royer",
+       "percentageOfValid": 2.1
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.1
+      },
+      {
+       "name": "René Dumont",
+       "percentageOfValid": 1.3
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 0.9
+      },
+      {
+       "name": "Émile Muller",
+       "percentageOfValid": 0.5
+      },
+      {
+       "name": "Alain Krivine",
+       "percentageOfValid": 0.5
+      },
+      {
+       "name": "Bertrand Renouvin",
+       "percentageOfValid": 0.2
+      },
+      {
+       "name": "Jean-Claude Sebag",
+       "percentageOfValid": 0.2
+      },
+      {
+       "name": "Guy Héraud",
+       "percentageOfValid": 0.1
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "HAUTE GARONNE",
+     "turnoutPercentage": 84.8,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 49.9
+      },
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 28.7
+      },
+      {
+       "name": "Jacques Chaban-Delmas",
+       "percentageOfValid": 13.8
+      },
+      {
+       "name": "Jean Royer",
+       "percentageOfValid": 1.6
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.5
+      },
+      {
+       "name": "René Dumont",
+       "percentageOfValid": 1.3
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 1
+      },
+      {
+       "name": "Émile Muller",
+       "percentageOfValid": 0.4
+      },
+      {
+       "name": "Alain Krivine",
+       "percentageOfValid": 0.5
+      },
+      {
+       "name": "Bertrand Renouvin",
+       "percentageOfValid": 0.2
+      },
+      {
+       "name": "Jean-Claude Sebag",
+       "percentageOfValid": 0.2
+      },
+      {
+       "name": "Guy Héraud",
+       "percentageOfValid": 0.1
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "GERS",
+     "turnoutPercentage": 83.9,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 50.8
+      },
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 23.1
+      },
+      {
+       "name": "Jacques Chaban-Delmas",
+       "percentageOfValid": 18
+      },
+      {
+       "name": "Jean Royer",
+       "percentageOfValid": 2.1
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 3
+      },
+      {
+       "name": "René Dumont",
+       "percentageOfValid": 0.8
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 0.9
+      },
+      {
+       "name": "Émile Muller",
+       "percentageOfValid": 0.4
+      },
+      {
+       "name": "Alain Krivine",
+       "percentageOfValid": 0.5
+      },
+      {
+       "name": "Bertrand Renouvin",
+       "percentageOfValid": 0.2
+      },
+      {
+       "name": "Jean-Claude Sebag",
+       "percentageOfValid": 0.2
+      },
+      {
+       "name": "Guy Héraud",
+       "percentageOfValid": 0.1
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "GIRONDE",
+     "turnoutPercentage": 84,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 42.4
+      },
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 14.5
+      },
+      {
+       "name": "Jacques Chaban-Delmas",
+       "percentageOfValid": 36
+      },
+      {
+       "name": "Jean Royer",
+       "percentageOfValid": 2
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2
+      },
+      {
+       "name": "René Dumont",
+       "percentageOfValid": 1.1
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 0.9
+      },
+      {
+       "name": "Émile Muller",
+       "percentageOfValid": 0.4
+      },
+      {
+       "name": "Alain Krivine",
+       "percentageOfValid": 0.3
+      },
+      {
+       "name": "Bertrand Renouvin",
+       "percentageOfValid": 0.1
+      },
+      {
+       "name": "Jean-Claude Sebag",
+       "percentageOfValid": 0.2
+      },
+      {
+       "name": "Guy Héraud",
+       "percentageOfValid": 0
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "HERAULT",
+     "turnoutPercentage": 83.6,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 49.7
+      },
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 29.2
+      },
+      {
+       "name": "Jacques Chaban-Delmas",
+       "percentageOfValid": 12.9
+      },
+      {
+       "name": "Jean Royer",
+       "percentageOfValid": 2.7
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 1.6
+      },
+      {
+       "name": "René Dumont",
+       "percentageOfValid": 1.3
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 1.3
+      },
+      {
+       "name": "Émile Muller",
+       "percentageOfValid": 0.4
+      },
+      {
+       "name": "Alain Krivine",
+       "percentageOfValid": 0.5
+      },
+      {
+       "name": "Bertrand Renouvin",
+       "percentageOfValid": 0.2
+      },
+      {
+       "name": "Jean-Claude Sebag",
+       "percentageOfValid": 0.1
+      },
+      {
+       "name": "Guy Héraud",
+       "percentageOfValid": 0.1
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "ILLE ET VILAINE",
+     "turnoutPercentage": 85.5,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 33.3
+      },
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 43.5
+      },
+      {
+       "name": "Jacques Chaban-Delmas",
+       "percentageOfValid": 14.5
+      },
+      {
+       "name": "Jean Royer",
+       "percentageOfValid": 3.5
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.4
+      },
+      {
+       "name": "René Dumont",
+       "percentageOfValid": 1.2
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 0.6
+      },
+      {
+       "name": "Émile Muller",
+       "percentageOfValid": 0.4
+      },
+      {
+       "name": "Alain Krivine",
+       "percentageOfValid": 0.2
+      },
+      {
+       "name": "Bertrand Renouvin",
+       "percentageOfValid": 0.1
+      },
+      {
+       "name": "Jean-Claude Sebag",
+       "percentageOfValid": 0.1
+      },
+      {
+       "name": "Guy Héraud",
+       "percentageOfValid": 0.1
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "INDRE",
+     "turnoutPercentage": 83.9,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 43.5
+      },
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 27.6
+      },
+      {
+       "name": "Jacques Chaban-Delmas",
+       "percentageOfValid": 13.7
+      },
+      {
+       "name": "Jean Royer",
+       "percentageOfValid": 9
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 3.5
+      },
+      {
+       "name": "René Dumont",
+       "percentageOfValid": 0.8
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 0.6
+      },
+      {
+       "name": "Émile Muller",
+       "percentageOfValid": 0.5
+      },
+      {
+       "name": "Alain Krivine",
+       "percentageOfValid": 0.4
+      },
+      {
+       "name": "Bertrand Renouvin",
+       "percentageOfValid": 0.2
+      },
+      {
+       "name": "Jean-Claude Sebag",
+       "percentageOfValid": 0.1
+      },
+      {
+       "name": "Guy Héraud",
+       "percentageOfValid": 0.1
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "INDRE ET LOIRE ",
+     "turnoutPercentage": 84.9,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 35.1
+      },
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 19.9
+      },
+      {
+       "name": "Jacques Chaban-Delmas",
+       "percentageOfValid": 7.5
+      },
+      {
+       "name": "Jean Royer",
+       "percentageOfValid": 33.8
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 1.6
+      },
+      {
+       "name": "René Dumont",
+       "percentageOfValid": 0.9
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 0.4
+      },
+      {
+       "name": "Émile Muller",
+       "percentageOfValid": 0.3
+      },
+      {
+       "name": "Alain Krivine",
+       "percentageOfValid": 0.3
+      },
+      {
+       "name": "Bertrand Renouvin",
+       "percentageOfValid": 0.1
+      },
+      {
+       "name": "Jean-Claude Sebag",
+       "percentageOfValid": 0.1
+      },
+      {
+       "name": "Guy Héraud",
+       "percentageOfValid": 0
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "ISERE",
+     "turnoutPercentage": 83.7,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 47.1
+      },
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 30.8
+      },
+      {
+       "name": "Jacques Chaban-Delmas",
+       "percentageOfValid": 12.9
+      },
+      {
+       "name": "Jean Royer",
+       "percentageOfValid": 2.4
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.7
+      },
+      {
+       "name": "René Dumont",
+       "percentageOfValid": 2
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 0.8
+      },
+      {
+       "name": "Émile Muller",
+       "percentageOfValid": 0.5
+      },
+      {
+       "name": "Alain Krivine",
+       "percentageOfValid": 0.3
+      },
+      {
+       "name": "Bertrand Renouvin",
+       "percentageOfValid": 0.2
+      },
+      {
+       "name": "Jean-Claude Sebag",
+       "percentageOfValid": 0.1
+      },
+      {
+       "name": "Guy Héraud",
+       "percentageOfValid": 0
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "JURA",
+     "turnoutPercentage": 84.5,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 42.7
+      },
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 35.4
+      },
+      {
+       "name": "Jacques Chaban-Delmas",
+       "percentageOfValid": 11.1
+      },
+      {
+       "name": "Jean Royer",
+       "percentageOfValid": 3.6
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 3.4
+      },
+      {
+       "name": "René Dumont",
+       "percentageOfValid": 1.4
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 0.8
+      },
+      {
+       "name": "Émile Muller",
+       "percentageOfValid": 0.8
+      },
+      {
+       "name": "Alain Krivine",
+       "percentageOfValid": 0.4
+      },
+      {
+       "name": "Bertrand Renouvin",
+       "percentageOfValid": 0.2
+      },
+      {
+       "name": "Jean-Claude Sebag",
+       "percentageOfValid": 0.1
+      },
+      {
+       "name": "Guy Héraud",
+       "percentageOfValid": 0
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "LANDES",
+     "turnoutPercentage": 86.7,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 44.7
+      },
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 18.7
+      },
+      {
+       "name": "Jacques Chaban-Delmas",
+       "percentageOfValid": 29.8
+      },
+      {
+       "name": "Jean Royer",
+       "percentageOfValid": 2.2
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.2
+      },
+      {
+       "name": "René Dumont",
+       "percentageOfValid": 0.7
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 0.7
+      },
+      {
+       "name": "Émile Muller",
+       "percentageOfValid": 0.4
+      },
+      {
+       "name": "Alain Krivine",
+       "percentageOfValid": 0.3
+      },
+      {
+       "name": "Bertrand Renouvin",
+       "percentageOfValid": 0.1
+      },
+      {
+       "name": "Jean-Claude Sebag",
+       "percentageOfValid": 0.2
+      },
+      {
+       "name": "Guy Héraud",
+       "percentageOfValid": 0.1
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "LOIR ET CHER",
+     "turnoutPercentage": 86,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 40.5
+      },
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 31.2
+      },
+      {
+       "name": "Jacques Chaban-Delmas",
+       "percentageOfValid": 12.6
+      },
+      {
+       "name": "Jean Royer",
+       "percentageOfValid": 10
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.9
+      },
+      {
+       "name": "René Dumont",
+       "percentageOfValid": 0.9
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 0.6
+      },
+      {
+       "name": "Émile Muller",
+       "percentageOfValid": 0.6
+      },
+      {
+       "name": "Alain Krivine",
+       "percentageOfValid": 0.3
+      },
+      {
+       "name": "Bertrand Renouvin",
+       "percentageOfValid": 0.1
+      },
+      {
+       "name": "Jean-Claude Sebag",
+       "percentageOfValid": 0.1
+      },
+      {
+       "name": "Guy Héraud",
+       "percentageOfValid": 0.1
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "LOIRE",
+     "turnoutPercentage": 81.9,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 41.5
+      },
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 36.3
+      },
+      {
+       "name": "Jacques Chaban-Delmas",
+       "percentageOfValid": 12.8
+      },
+      {
+       "name": "Jean Royer",
+       "percentageOfValid": 3.5
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.6
+      },
+      {
+       "name": "René Dumont",
+       "percentageOfValid": 1.3
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 0.7
+      },
+      {
+       "name": "Émile Muller",
+       "percentageOfValid": 0.6
+      },
+      {
+       "name": "Alain Krivine",
+       "percentageOfValid": 0.3
+      },
+      {
+       "name": "Bertrand Renouvin",
+       "percentageOfValid": 0.2
+      },
+      {
+       "name": "Jean-Claude Sebag",
+       "percentageOfValid": 0.1
+      },
+      {
+       "name": "Guy Héraud",
+       "percentageOfValid": 0.1
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "HAUTE LOIRE",
+     "turnoutPercentage": 82.8,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 34.5
+      },
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 43.7
+      },
+      {
+       "name": "Jacques Chaban-Delmas",
+       "percentageOfValid": 12.3
+      },
+      {
+       "name": "Jean Royer",
+       "percentageOfValid": 3.8
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 3.1
+      },
+      {
+       "name": "René Dumont",
+       "percentageOfValid": 0.8
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 0.7
+      },
+      {
+       "name": "Émile Muller",
+       "percentageOfValid": 0.4
+      },
+      {
+       "name": "Alain Krivine",
+       "percentageOfValid": 0.3
+      },
+      {
+       "name": "Bertrand Renouvin",
+       "percentageOfValid": 0.2
+      },
+      {
+       "name": "Jean-Claude Sebag",
+       "percentageOfValid": 0.1
+      },
+      {
+       "name": "Guy Héraud",
+       "percentageOfValid": 0.1
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "LOIRE ATLANTIQUE",
+     "turnoutPercentage": 84.6,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 37
+      },
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 38.3
+      },
+      {
+       "name": "Jacques Chaban-Delmas",
+       "percentageOfValid": 15.3
+      },
+      {
+       "name": "Jean Royer",
+       "percentageOfValid": 4.4
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.1
+      },
+      {
+       "name": "René Dumont",
+       "percentageOfValid": 1.4
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 0.6
+      },
+      {
+       "name": "Émile Muller",
+       "percentageOfValid": 0.5
+      },
+      {
+       "name": "Alain Krivine",
+       "percentageOfValid": 0.3
+      },
+      {
+       "name": "Bertrand Renouvin",
+       "percentageOfValid": 0.1
+      },
+      {
+       "name": "Jean-Claude Sebag",
+       "percentageOfValid": 0.1
+      },
+      {
+       "name": "Guy Héraud",
+       "percentageOfValid": 0.1
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "LOIRET",
+     "turnoutPercentage": 87,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 38.1
+      },
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 35.9
+      },
+      {
+       "name": "Jacques Chaban-Delmas",
+       "percentageOfValid": 14.1
+      },
+      {
+       "name": "Jean Royer",
+       "percentageOfValid": 5.4
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.8
+      },
+      {
+       "name": "René Dumont",
+       "percentageOfValid": 1.4
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 0.7
+      },
+      {
+       "name": "Émile Muller",
+       "percentageOfValid": 0.6
+      },
+      {
+       "name": "Alain Krivine",
+       "percentageOfValid": 0.4
+      },
+      {
+       "name": "Bertrand Renouvin",
+       "percentageOfValid": 0.2
+      },
+      {
+       "name": "Jean-Claude Sebag",
+       "percentageOfValid": 0.1
+      },
+      {
+       "name": "Guy Héraud",
+       "percentageOfValid": 0.1
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "LOT",
+     "turnoutPercentage": 86.8,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 47.1
+      },
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 27.5
+      },
+      {
+       "name": "Jacques Chaban-Delmas",
+       "percentageOfValid": 17.3
+      },
+      {
+       "name": "Jean Royer",
+       "percentageOfValid": 2.2
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 3.3
+      },
+      {
+       "name": "René Dumont",
+       "percentageOfValid": 0.8
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 0.6
+      },
+      {
+       "name": "Émile Muller",
+       "percentageOfValid": 0.5
+      },
+      {
+       "name": "Alain Krivine",
+       "percentageOfValid": 0.3
+      },
+      {
+       "name": "Bertrand Renouvin",
+       "percentageOfValid": 0.2
+      },
+      {
+       "name": "Jean-Claude Sebag",
+       "percentageOfValid": 0.2
+      },
+      {
+       "name": "Guy Héraud",
+       "percentageOfValid": 0.1
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "LOT ET GARONNE ",
+     "turnoutPercentage": 85.7,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 47.1
+      },
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 22.4
+      },
+      {
+       "name": "Jacques Chaban-Delmas",
+       "percentageOfValid": 22.1
+      },
+      {
+       "name": "Jean Royer",
+       "percentageOfValid": 2.1
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.9
+      },
+      {
+       "name": "René Dumont",
+       "percentageOfValid": 1.1
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 1
+      },
+      {
+       "name": "Émile Muller",
+       "percentageOfValid": 0.5
+      },
+      {
+       "name": "Alain Krivine",
+       "percentageOfValid": 0.4
+      },
+      {
+       "name": "Bertrand Renouvin",
+       "percentageOfValid": 0.2
+      },
+      {
+       "name": "Jean-Claude Sebag",
+       "percentageOfValid": 0.2
+      },
+      {
+       "name": "Guy Héraud",
+       "percentageOfValid": 0.1
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "LOZERE",
+     "turnoutPercentage": 81.7,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 31.6
+      },
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 46.9
+      },
+      {
+       "name": "Jacques Chaban-Delmas",
+       "percentageOfValid": 13.1
+      },
+      {
+       "name": "Jean Royer",
+       "percentageOfValid": 3.2
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.8
+      },
+      {
+       "name": "René Dumont",
+       "percentageOfValid": 0.8
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 0.6
+      },
+      {
+       "name": "Émile Muller",
+       "percentageOfValid": 0.4
+      },
+      {
+       "name": "Alain Krivine",
+       "percentageOfValid": 0.3
+      },
+      {
+       "name": "Bertrand Renouvin",
+       "percentageOfValid": 0.2
+      },
+      {
+       "name": "Jean-Claude Sebag",
+       "percentageOfValid": 0.1
+      },
+      {
+       "name": "Guy Héraud",
+       "percentageOfValid": 0.1
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "MAINE ET LOIRE ",
+     "turnoutPercentage": 85.5,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 30.8
+      },
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 40.2
+      },
+      {
+       "name": "Jacques Chaban-Delmas",
+       "percentageOfValid": 14
+      },
+      {
+       "name": "Jean Royer",
+       "percentageOfValid": 9.9
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.4
+      },
+      {
+       "name": "René Dumont",
+       "percentageOfValid": 1.1
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 0.6
+      },
+      {
+       "name": "Émile Muller",
+       "percentageOfValid": 0.5
+      },
+      {
+       "name": "Alain Krivine",
+       "percentageOfValid": 0.2
+      },
+      {
+       "name": "Bertrand Renouvin",
+       "percentageOfValid": 0.2
+      },
+      {
+       "name": "Jean-Claude Sebag",
+       "percentageOfValid": 0.1
+      },
+      {
+       "name": "Guy Héraud",
+       "percentageOfValid": 0
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "MANCHE",
+     "turnoutPercentage": 85.4,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 29.9
+      },
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 43.7
+      },
+      {
+       "name": "Jacques Chaban-Delmas",
+       "percentageOfValid": 16.1
+      },
+      {
+       "name": "Jean Royer",
+       "percentageOfValid": 5.2
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.3
+      },
+      {
+       "name": "René Dumont",
+       "percentageOfValid": 1
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 0.7
+      },
+      {
+       "name": "Émile Muller",
+       "percentageOfValid": 0.6
+      },
+      {
+       "name": "Alain Krivine",
+       "percentageOfValid": 0.3
+      },
+      {
+       "name": "Bertrand Renouvin",
+       "percentageOfValid": 0.2
+      },
+      {
+       "name": "Jean-Claude Sebag",
+       "percentageOfValid": 0.2
+      },
+      {
+       "name": "Guy Héraud",
+       "percentageOfValid": 0
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "MARNE",
+     "turnoutPercentage": 84.9,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 43.2
+      },
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 34.5
+      },
+      {
+       "name": "Jacques Chaban-Delmas",
+       "percentageOfValid": 13.5
+      },
+      {
+       "name": "Jean Royer",
+       "percentageOfValid": 2.4
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.4
+      },
+      {
+       "name": "René Dumont",
+       "percentageOfValid": 1.6
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 0.7
+      },
+      {
+       "name": "Émile Muller",
+       "percentageOfValid": 0.8
+      },
+      {
+       "name": "Alain Krivine",
+       "percentageOfValid": 0.5
+      },
+      {
+       "name": "Bertrand Renouvin",
+       "percentageOfValid": 0.2
+      },
+      {
+       "name": "Jean-Claude Sebag",
+       "percentageOfValid": 0.2
+      },
+      {
+       "name": "Guy Héraud",
+       "percentageOfValid": 0.1
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "HAUTE MARNE",
+     "turnoutPercentage": 84.5,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 41.9
+      },
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 34
+      },
+      {
+       "name": "Jacques Chaban-Delmas",
+       "percentageOfValid": 14.9
+      },
+      {
+       "name": "Jean Royer",
+       "percentageOfValid": 3
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.9
+      },
+      {
+       "name": "René Dumont",
+       "percentageOfValid": 1.1
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 0.7
+      },
+      {
+       "name": "Émile Muller",
+       "percentageOfValid": 0.8
+      },
+      {
+       "name": "Alain Krivine",
+       "percentageOfValid": 0.4
+      },
+      {
+       "name": "Bertrand Renouvin",
+       "percentageOfValid": 0.2
+      },
+      {
+       "name": "Jean-Claude Sebag",
+       "percentageOfValid": 0.1
+      },
+      {
+       "name": "Guy Héraud",
+       "percentageOfValid": 0
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "MAYENNE",
+     "turnoutPercentage": 87.4,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 28.6
+      },
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 44.8
+      },
+      {
+       "name": "Jacques Chaban-Delmas",
+       "percentageOfValid": 15.5
+      },
+      {
+       "name": "Jean Royer",
+       "percentageOfValid": 6.1
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.4
+      },
+      {
+       "name": "René Dumont",
+       "percentageOfValid": 0.9
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 0.6
+      },
+      {
+       "name": "Émile Muller",
+       "percentageOfValid": 0.5
+      },
+      {
+       "name": "Alain Krivine",
+       "percentageOfValid": 0.2
+      },
+      {
+       "name": "Bertrand Renouvin",
+       "percentageOfValid": 0.2
+      },
+      {
+       "name": "Jean-Claude Sebag",
+       "percentageOfValid": 0.2
+      },
+      {
+       "name": "Guy Héraud",
+       "percentageOfValid": 0.1
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "MEURTHE ET MOSELLE",
+     "turnoutPercentage": 84.6,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 46.5
+      },
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 36.6
+      },
+      {
+       "name": "Jacques Chaban-Delmas",
+       "percentageOfValid": 9.8
+      },
+      {
+       "name": "Jean Royer",
+       "percentageOfValid": 2.3
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 1.6
+      },
+      {
+       "name": "René Dumont",
+       "percentageOfValid": 1.3
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 0.5
+      },
+      {
+       "name": "Émile Muller",
+       "percentageOfValid": 0.7
+      },
+      {
+       "name": "Alain Krivine",
+       "percentageOfValid": 0.3
+      },
+      {
+       "name": "Bertrand Renouvin",
+       "percentageOfValid": 0.2
+      },
+      {
+       "name": "Jean-Claude Sebag",
+       "percentageOfValid": 0.1
+      },
+      {
+       "name": "Guy Héraud",
+       "percentageOfValid": 0.1
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "MEUSE",
+     "turnoutPercentage": 85.6,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 41.8
+      },
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 37.5
+      },
+      {
+       "name": "Jacques Chaban-Delmas",
+       "percentageOfValid": 11.7
+      },
+      {
+       "name": "Jean Royer",
+       "percentageOfValid": 3.4
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.4
+      },
+      {
+       "name": "René Dumont",
+       "percentageOfValid": 1
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 0.7
+      },
+      {
+       "name": "Émile Muller",
+       "percentageOfValid": 0.7
+      },
+      {
+       "name": "Alain Krivine",
+       "percentageOfValid": 0.4
+      },
+      {
+       "name": "Bertrand Renouvin",
+       "percentageOfValid": 0.2
+      },
+      {
+       "name": "Jean-Claude Sebag",
+       "percentageOfValid": 0.1
+      },
+      {
+       "name": "Guy Héraud",
+       "percentageOfValid": 0.1
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "MORBIHAN",
+     "turnoutPercentage": 84.8,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 33.7
+      },
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 46
+      },
+      {
+       "name": "Jacques Chaban-Delmas",
+       "percentageOfValid": 12.5
+      },
+      {
+       "name": "Jean Royer",
+       "percentageOfValid": 2.7
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.3
+      },
+      {
+       "name": "René Dumont",
+       "percentageOfValid": 1
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 1
+      },
+      {
+       "name": "Émile Muller",
+       "percentageOfValid": 0.2
+      },
+      {
+       "name": "Alain Krivine",
+       "percentageOfValid": 0.2
+      },
+      {
+       "name": "Bertrand Renouvin",
+       "percentageOfValid": 0.1
+      },
+      {
+       "name": "Jean-Claude Sebag",
+       "percentageOfValid": 0.1
+      },
+      {
+       "name": "Guy Héraud",
+       "percentageOfValid": 0.1
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "MOSELLE",
+     "turnoutPercentage": 84.8,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 42.4
+      },
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 38.6
+      },
+      {
+       "name": "Jacques Chaban-Delmas",
+       "percentageOfValid": 11.8
+      },
+      {
+       "name": "Jean Royer",
+       "percentageOfValid": 2.1
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 1.8
+      },
+      {
+       "name": "René Dumont",
+       "percentageOfValid": 1.2
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 0.4
+      },
+      {
+       "name": "Émile Muller",
+       "percentageOfValid": 0.9
+      },
+      {
+       "name": "Alain Krivine",
+       "percentageOfValid": 0.3
+      },
+      {
+       "name": "Bertrand Renouvin",
+       "percentageOfValid": 0.2
+      },
+      {
+       "name": "Jean-Claude Sebag",
+       "percentageOfValid": 0.1
+      },
+      {
+       "name": "Guy Héraud",
+       "percentageOfValid": 0.1
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "NIEVRE",
+     "turnoutPercentage": 85.1,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 57
+      },
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 26.4
+      },
+      {
+       "name": "Jacques Chaban-Delmas",
+       "percentageOfValid": 9.6
+      },
+      {
+       "name": "Jean Royer",
+       "percentageOfValid": 2.6
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2
+      },
+      {
+       "name": "René Dumont",
+       "percentageOfValid": 0.6
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 0.6
+      },
+      {
+       "name": "Émile Muller",
+       "percentageOfValid": 0.5
+      },
+      {
+       "name": "Alain Krivine",
+       "percentageOfValid": 0.3
+      },
+      {
+       "name": "Bertrand Renouvin",
+       "percentageOfValid": 0.2
+      },
+      {
+       "name": "Jean-Claude Sebag",
+       "percentageOfValid": 0.1
+      },
+      {
+       "name": "Guy Héraud",
+       "percentageOfValid": 0
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "NORD",
+     "turnoutPercentage": 87.5,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 48.1
+      },
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 28.8
+      },
+      {
+       "name": "Jacques Chaban-Delmas",
+       "percentageOfValid": 15.3
+      },
+      {
+       "name": "Jean Royer",
+       "percentageOfValid": 2.1
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.5
+      },
+      {
+       "name": "René Dumont",
+       "percentageOfValid": 1.2
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 0.5
+      },
+      {
+       "name": "Émile Muller",
+       "percentageOfValid": 0.6
+      },
+      {
+       "name": "Alain Krivine",
+       "percentageOfValid": 0.5
+      },
+      {
+       "name": "Bertrand Renouvin",
+       "percentageOfValid": 0.2
+      },
+      {
+       "name": "Jean-Claude Sebag",
+       "percentageOfValid": 0.2
+      },
+      {
+       "name": "Guy Héraud",
+       "percentageOfValid": 0.1
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "OISE",
+     "turnoutPercentage": 87.4,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 45.4
+      },
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 29.4
+      },
+      {
+       "name": "Jacques Chaban-Delmas",
+       "percentageOfValid": 15.2
+      },
+      {
+       "name": "Jean Royer",
+       "percentageOfValid": 3.2
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.9
+      },
+      {
+       "name": "René Dumont",
+       "percentageOfValid": 1.4
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 0.8
+      },
+      {
+       "name": "Émile Muller",
+       "percentageOfValid": 0.7
+      },
+      {
+       "name": "Alain Krivine",
+       "percentageOfValid": 0.5
+      },
+      {
+       "name": "Bertrand Renouvin",
+       "percentageOfValid": 0.2
+      },
+      {
+       "name": "Jean-Claude Sebag",
+       "percentageOfValid": 0.2
+      },
+      {
+       "name": "Guy Héraud",
+       "percentageOfValid": 0.1
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "ORNE",
+     "turnoutPercentage": 85.7,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 33.1
+      },
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 38.5
+      },
+      {
+       "name": "Jacques Chaban-Delmas",
+       "percentageOfValid": 17
+      },
+      {
+       "name": "Jean Royer",
+       "percentageOfValid": 5.3
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.9
+      },
+      {
+       "name": "René Dumont",
+       "percentageOfValid": 1.1
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 0.8
+      },
+      {
+       "name": "Émile Muller",
+       "percentageOfValid": 0.6
+      },
+      {
+       "name": "Alain Krivine",
+       "percentageOfValid": 0.3
+      },
+      {
+       "name": "Bertrand Renouvin",
+       "percentageOfValid": 0.2
+      },
+      {
+       "name": "Jean-Claude Sebag",
+       "percentageOfValid": 0.2
+      },
+      {
+       "name": "Guy Héraud",
+       "percentageOfValid": 0.1
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "PAS DE CALAIS",
+     "turnoutPercentage": 88.3,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 51.6
+      },
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 25.4
+      },
+      {
+       "name": "Jacques Chaban-Delmas",
+       "percentageOfValid": 15.2
+      },
+      {
+       "name": "Jean Royer",
+       "percentageOfValid": 2.1
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.9
+      },
+      {
+       "name": "René Dumont",
+       "percentageOfValid": 0.9
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 0.5
+      },
+      {
+       "name": "Émile Muller",
+       "percentageOfValid": 0.6
+      },
+      {
+       "name": "Alain Krivine",
+       "percentageOfValid": 0.5
+      },
+      {
+       "name": "Bertrand Renouvin",
+       "percentageOfValid": 0.2
+      },
+      {
+       "name": "Jean-Claude Sebag",
+       "percentageOfValid": 0.1
+      },
+      {
+       "name": "Guy Héraud",
+       "percentageOfValid": 0.1
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "PUY DE DOME",
+     "turnoutPercentage": 85.2,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 42.5
+      },
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 45.1
+      },
+      {
+       "name": "Jacques Chaban-Delmas",
+       "percentageOfValid": 4.4
+      },
+      {
+       "name": "Jean Royer",
+       "percentageOfValid": 1.8
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 3.5
+      },
+      {
+       "name": "René Dumont",
+       "percentageOfValid": 1
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 0.5
+      },
+      {
+       "name": "Émile Muller",
+       "percentageOfValid": 0.4
+      },
+      {
+       "name": "Alain Krivine",
+       "percentageOfValid": 0.3
+      },
+      {
+       "name": "Bertrand Renouvin",
+       "percentageOfValid": 0.2
+      },
+      {
+       "name": "Jean-Claude Sebag",
+       "percentageOfValid": 0.1
+      },
+      {
+       "name": "Guy Héraud",
+       "percentageOfValid": 0
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "PYRENEES ATLANTIQUES",
+     "turnoutPercentage": 83.7,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 37.1
+      },
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 28
+      },
+      {
+       "name": "Jacques Chaban-Delmas",
+       "percentageOfValid": 27
+      },
+      {
+       "name": "Jean Royer",
+       "percentageOfValid": 2.6
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.2
+      },
+      {
+       "name": "René Dumont",
+       "percentageOfValid": 0.9
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 0.8
+      },
+      {
+       "name": "Émile Muller",
+       "percentageOfValid": 0.4
+      },
+      {
+       "name": "Alain Krivine",
+       "percentageOfValid": 0.3
+      },
+      {
+       "name": "Bertrand Renouvin",
+       "percentageOfValid": 0.2
+      },
+      {
+       "name": "Jean-Claude Sebag",
+       "percentageOfValid": 0.2
+      },
+      {
+       "name": "Guy Héraud",
+       "percentageOfValid": 0.4
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "HAUTES PYRENEES",
+     "turnoutPercentage": 82.9,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 50.7
+      },
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 24
+      },
+      {
+       "name": "Jacques Chaban-Delmas",
+       "percentageOfValid": 17.9
+      },
+      {
+       "name": "Jean Royer",
+       "percentageOfValid": 1.9
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.6
+      },
+      {
+       "name": "René Dumont",
+       "percentageOfValid": 1
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 0.7
+      },
+      {
+       "name": "Émile Muller",
+       "percentageOfValid": 0.4
+      },
+      {
+       "name": "Alain Krivine",
+       "percentageOfValid": 0.4
+      },
+      {
+       "name": "Bertrand Renouvin",
+       "percentageOfValid": 0.2
+      },
+      {
+       "name": "Jean-Claude Sebag",
+       "percentageOfValid": 0.2
+      },
+      {
+       "name": "Guy Héraud",
+       "percentageOfValid": 0.1
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "PYRENEES ORIENTALES",
+     "turnoutPercentage": 81.3,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 51.3
+      },
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 28.7
+      },
+      {
+       "name": "Jacques Chaban-Delmas",
+       "percentageOfValid": 12.7
+      },
+      {
+       "name": "Jean Royer",
+       "percentageOfValid": 1.8
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 1.7
+      },
+      {
+       "name": "René Dumont",
+       "percentageOfValid": 1.1
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 1.3
+      },
+      {
+       "name": "Émile Muller",
+       "percentageOfValid": 0.4
+      },
+      {
+       "name": "Alain Krivine",
+       "percentageOfValid": 0.5
+      },
+      {
+       "name": "Bertrand Renouvin",
+       "percentageOfValid": 0.2
+      },
+      {
+       "name": "Jean-Claude Sebag",
+       "percentageOfValid": 0.1
+      },
+      {
+       "name": "Guy Héraud",
+       "percentageOfValid": 0.2
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "BAS RHIN",
+     "turnoutPercentage": 82.7,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 31
+      },
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 43.7
+      },
+      {
+       "name": "Jacques Chaban-Delmas",
+       "percentageOfValid": 15
+      },
+      {
+       "name": "Jean Royer",
+       "percentageOfValid": 2
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 1.5
+      },
+      {
+       "name": "René Dumont",
+       "percentageOfValid": 1.6
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 0.4
+      },
+      {
+       "name": "Émile Muller",
+       "percentageOfValid": 3.7
+      },
+      {
+       "name": "Alain Krivine",
+       "percentageOfValid": 0.2
+      },
+      {
+       "name": "Bertrand Renouvin",
+       "percentageOfValid": 0.2
+      },
+      {
+       "name": "Jean-Claude Sebag",
+       "percentageOfValid": 0.2
+      },
+      {
+       "name": "Guy Héraud",
+       "percentageOfValid": 0.4
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "HAUT RHIN",
+     "turnoutPercentage": 83.6,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 29.1
+      },
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 40.4
+      },
+      {
+       "name": "Jacques Chaban-Delmas",
+       "percentageOfValid": 16.4
+      },
+      {
+       "name": "Jean Royer",
+       "percentageOfValid": 1.7
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 1.7
+      },
+      {
+       "name": "René Dumont",
+       "percentageOfValid": 1.7
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 0.5
+      },
+      {
+       "name": "Émile Muller",
+       "percentageOfValid": 7.6
+      },
+      {
+       "name": "Alain Krivine",
+       "percentageOfValid": 0.3
+      },
+      {
+       "name": "Bertrand Renouvin",
+       "percentageOfValid": 0.2
+      },
+      {
+       "name": "Jean-Claude Sebag",
+       "percentageOfValid": 0.2
+      },
+      {
+       "name": "Guy Héraud",
+       "percentageOfValid": 0.4
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "RHONE",
+     "turnoutPercentage": 84.1,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 42
+      },
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 39.4
+      },
+      {
+       "name": "Jacques Chaban-Delmas",
+       "percentageOfValid": 10.1
+      },
+      {
+       "name": "Jean Royer",
+       "percentageOfValid": 2.7
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2
+      },
+      {
+       "name": "René Dumont",
+       "percentageOfValid": 1.7
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 0.8
+      },
+      {
+       "name": "Émile Muller",
+       "percentageOfValid": 0.6
+      },
+      {
+       "name": "Alain Krivine",
+       "percentageOfValid": 0.3
+      },
+      {
+       "name": "Bertrand Renouvin",
+       "percentageOfValid": 0.2
+      },
+      {
+       "name": "Jean-Claude Sebag",
+       "percentageOfValid": 0.2
+      },
+      {
+       "name": "Guy Héraud",
+       "percentageOfValid": 0
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "HAUTE SAONE",
+     "turnoutPercentage": 84.7,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 45
+      },
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 35.4
+      },
+      {
+       "name": "Jacques Chaban-Delmas",
+       "percentageOfValid": 11.5
+      },
+      {
+       "name": "Jean Royer",
+       "percentageOfValid": 2.5
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.6
+      },
+      {
+       "name": "René Dumont",
+       "percentageOfValid": 0.8
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 0.6
+      },
+      {
+       "name": "Émile Muller",
+       "percentageOfValid": 0.7
+      },
+      {
+       "name": "Alain Krivine",
+       "percentageOfValid": 0.4
+      },
+      {
+       "name": "Bertrand Renouvin",
+       "percentageOfValid": 0.2
+      },
+      {
+       "name": "Jean-Claude Sebag",
+       "percentageOfValid": 0.1
+      },
+      {
+       "name": "Guy Héraud",
+       "percentageOfValid": 0
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "SAONE ET LOIRE ",
+     "turnoutPercentage": 82.5,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 45.6
+      },
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 33.4
+      },
+      {
+       "name": "Jacques Chaban-Delmas",
+       "percentageOfValid": 13.3
+      },
+      {
+       "name": "Jean Royer",
+       "percentageOfValid": 2.6
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.4
+      },
+      {
+       "name": "René Dumont",
+       "percentageOfValid": 0.8
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 0.6
+      },
+      {
+       "name": "Émile Muller",
+       "percentageOfValid": 0.6
+      },
+      {
+       "name": "Alain Krivine",
+       "percentageOfValid": 0.3
+      },
+      {
+       "name": "Bertrand Renouvin",
+       "percentageOfValid": 0.2
+      },
+      {
+       "name": "Jean-Claude Sebag",
+       "percentageOfValid": 0.1
+      },
+      {
+       "name": "Guy Héraud",
+       "percentageOfValid": 0.1
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "SARTHE",
+     "turnoutPercentage": 85.7,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 41.4
+      },
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 31.1
+      },
+      {
+       "name": "Jacques Chaban-Delmas",
+       "percentageOfValid": 15.4
+      },
+      {
+       "name": "Jean Royer",
+       "percentageOfValid": 6.5
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.6
+      },
+      {
+       "name": "René Dumont",
+       "percentageOfValid": 1
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 0.6
+      },
+      {
+       "name": "Émile Muller",
+       "percentageOfValid": 0.6
+      },
+      {
+       "name": "Alain Krivine",
+       "percentageOfValid": 0.3
+      },
+      {
+       "name": "Bertrand Renouvin",
+       "percentageOfValid": 0.2
+      },
+      {
+       "name": "Jean-Claude Sebag",
+       "percentageOfValid": 0.2
+      },
+      {
+       "name": "Guy Héraud",
+       "percentageOfValid": 0.1
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "SAVOIE",
+     "turnoutPercentage": 83.3,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 43.6
+      },
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 30.9
+      },
+      {
+       "name": "Jacques Chaban-Delmas",
+       "percentageOfValid": 16.1
+      },
+      {
+       "name": "Jean Royer",
+       "percentageOfValid": 2.9
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.8
+      },
+      {
+       "name": "René Dumont",
+       "percentageOfValid": 1.7
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 0.8
+      },
+      {
+       "name": "Émile Muller",
+       "percentageOfValid": 0.5
+      },
+      {
+       "name": "Alain Krivine",
+       "percentageOfValid": 0.3
+      },
+      {
+       "name": "Bertrand Renouvin",
+       "percentageOfValid": 0.2
+      },
+      {
+       "name": "Jean-Claude Sebag",
+       "percentageOfValid": 0.2
+      },
+      {
+       "name": "Guy Héraud",
+       "percentageOfValid": 0.1
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "HAUTE SAVOIE",
+     "turnoutPercentage": 82.7,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 35.9
+      },
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 41
+      },
+      {
+       "name": "Jacques Chaban-Delmas",
+       "percentageOfValid": 13.3
+      },
+      {
+       "name": "Jean Royer",
+       "percentageOfValid": 3.4
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.3
+      },
+      {
+       "name": "René Dumont",
+       "percentageOfValid": 1.9
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 0.8
+      },
+      {
+       "name": "Émile Muller",
+       "percentageOfValid": 0.7
+      },
+      {
+       "name": "Alain Krivine",
+       "percentageOfValid": 0.3
+      },
+      {
+       "name": "Bertrand Renouvin",
+       "percentageOfValid": 0.2
+      },
+      {
+       "name": "Jean-Claude Sebag",
+       "percentageOfValid": 0.2
+      },
+      {
+       "name": "Guy Héraud",
+       "percentageOfValid": 0.1
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "PARIS",
+     "turnoutPercentage": 82.8,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 37.3
+      },
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 39.5
+      },
+      {
+       "name": "Jacques Chaban-Delmas",
+       "percentageOfValid": 13.8
+      },
+      {
+       "name": "Jean Royer",
+       "percentageOfValid": 3.2
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 1.6
+      },
+      {
+       "name": "René Dumont",
+       "percentageOfValid": 2.3
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 0.9
+      },
+      {
+       "name": "Émile Muller",
+       "percentageOfValid": 0.5
+      },
+      {
+       "name": "Alain Krivine",
+       "percentageOfValid": 0.4
+      },
+      {
+       "name": "Bertrand Renouvin",
+       "percentageOfValid": 0.1
+      },
+      {
+       "name": "Jean-Claude Sebag",
+       "percentageOfValid": 0.2
+      },
+      {
+       "name": "Guy Héraud",
+       "percentageOfValid": 0
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "SEINE MARITIME ",
+     "turnoutPercentage": 85.6,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 47.2
+      },
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 32.5
+      },
+      {
+       "name": "Jacques Chaban-Delmas",
+       "percentageOfValid": 12.2
+      },
+      {
+       "name": "Jean Royer",
+       "percentageOfValid": 2.1
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.5
+      },
+      {
+       "name": "René Dumont",
+       "percentageOfValid": 1.4
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 0.7
+      },
+      {
+       "name": "Émile Muller",
+       "percentageOfValid": 0.7
+      },
+      {
+       "name": "Alain Krivine",
+       "percentageOfValid": 0.4
+      },
+      {
+       "name": "Bertrand Renouvin",
+       "percentageOfValid": 0.2
+      },
+      {
+       "name": "Jean-Claude Sebag",
+       "percentageOfValid": 0.2
+      },
+      {
+       "name": "Guy Héraud",
+       "percentageOfValid": 0.1
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "SEINE ET MARNE ",
+     "turnoutPercentage": 85.1,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 42.8
+      },
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 32.2
+      },
+      {
+       "name": "Jacques Chaban-Delmas",
+       "percentageOfValid": 14.8
+      },
+      {
+       "name": "Jean Royer",
+       "percentageOfValid": 3.3
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.6
+      },
+      {
+       "name": "René Dumont",
+       "percentageOfValid": 1.9
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 0.9
+      },
+      {
+       "name": "Émile Muller",
+       "percentageOfValid": 0.7
+      },
+      {
+       "name": "Alain Krivine",
+       "percentageOfValid": 0.4
+      },
+      {
+       "name": "Bertrand Renouvin",
+       "percentageOfValid": 0.2
+      },
+      {
+       "name": "Jean-Claude Sebag",
+       "percentageOfValid": 0.2
+      },
+      {
+       "name": "Guy Héraud",
+       "percentageOfValid": 0.1
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "YVELINES",
+     "turnoutPercentage": 86.2,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 40.6
+      },
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 36.8
+      },
+      {
+       "name": "Jacques Chaban-Delmas",
+       "percentageOfValid": 13
+      },
+      {
+       "name": "Jean Royer",
+       "percentageOfValid": 3
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2
+      },
+      {
+       "name": "René Dumont",
+       "percentageOfValid": 2.3
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 0.9
+      },
+      {
+       "name": "Émile Muller",
+       "percentageOfValid": 0.6
+      },
+      {
+       "name": "Alain Krivine",
+       "percentageOfValid": 0.4
+      },
+      {
+       "name": "Bertrand Renouvin",
+       "percentageOfValid": 0.2
+      },
+      {
+       "name": "Jean-Claude Sebag",
+       "percentageOfValid": 0.2
+      },
+      {
+       "name": "Guy Héraud",
+       "percentageOfValid": 0.1
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "DEUX SEVRES",
+     "turnoutPercentage": 85.4,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 35
+      },
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 34.8
+      },
+      {
+       "name": "Jacques Chaban-Delmas",
+       "percentageOfValid": 17
+      },
+      {
+       "name": "Jean Royer",
+       "percentageOfValid": 7.4
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 3.1
+      },
+      {
+       "name": "René Dumont",
+       "percentageOfValid": 0.8
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 0.7
+      },
+      {
+       "name": "Émile Muller",
+       "percentageOfValid": 0.5
+      },
+      {
+       "name": "Alain Krivine",
+       "percentageOfValid": 0.3
+      },
+      {
+       "name": "Bertrand Renouvin",
+       "percentageOfValid": 0.2
+      },
+      {
+       "name": "Jean-Claude Sebag",
+       "percentageOfValid": 0.2
+      },
+      {
+       "name": "Guy Héraud",
+       "percentageOfValid": 0
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "SOMME",
+     "turnoutPercentage": 89.5,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 47.3
+      },
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 27
+      },
+      {
+       "name": "Jacques Chaban-Delmas",
+       "percentageOfValid": 15.7
+      },
+      {
+       "name": "Jean Royer",
+       "percentageOfValid": 2.3
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 3
+      },
+      {
+       "name": "René Dumont",
+       "percentageOfValid": 1.1
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 0.6
+      },
+      {
+       "name": "Émile Muller",
+       "percentageOfValid": 2
+      },
+      {
+       "name": "Alain Krivine",
+       "percentageOfValid": 0.5
+      },
+      {
+       "name": "Bertrand Renouvin",
+       "percentageOfValid": 0.2
+      },
+      {
+       "name": "Jean-Claude Sebag",
+       "percentageOfValid": 0.2
+      },
+      {
+       "name": "Guy Héraud",
+       "percentageOfValid": 0.1
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "TARN",
+     "turnoutPercentage": 87.7,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 44.3
+      },
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 29.3
+      },
+      {
+       "name": "Jacques Chaban-Delmas",
+       "percentageOfValid": 17.9
+      },
+      {
+       "name": "Jean Royer",
+       "percentageOfValid": 2.3
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 3
+      },
+      {
+       "name": "René Dumont",
+       "percentageOfValid": 1
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 0.8
+      },
+      {
+       "name": "Émile Muller",
+       "percentageOfValid": 0.4
+      },
+      {
+       "name": "Alain Krivine",
+       "percentageOfValid": 0.4
+      },
+      {
+       "name": "Bertrand Renouvin",
+       "percentageOfValid": 0.2
+      },
+      {
+       "name": "Jean-Claude Sebag",
+       "percentageOfValid": 0.1
+      },
+      {
+       "name": "Guy Héraud",
+       "percentageOfValid": 0.1
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "TARN ET GARONNE",
+     "turnoutPercentage": 86.3,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 44.8
+      },
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 26
+      },
+      {
+       "name": "Jacques Chaban-Delmas",
+       "percentageOfValid": 20.3
+      },
+      {
+       "name": "Jean Royer",
+       "percentageOfValid": 2.2
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 3.1
+      },
+      {
+       "name": "René Dumont",
+       "percentageOfValid": 1
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 1.2
+      },
+      {
+       "name": "Émile Muller",
+       "percentageOfValid": 0.5
+      },
+      {
+       "name": "Alain Krivine",
+       "percentageOfValid": 0.4
+      },
+      {
+       "name": "Bertrand Renouvin",
+       "percentageOfValid": 0.2
+      },
+      {
+       "name": "Jean-Claude Sebag",
+       "percentageOfValid": 0.2
+      },
+      {
+       "name": "Guy Héraud",
+       "percentageOfValid": 0.1
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "VAR",
+     "turnoutPercentage": 83.2,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 46.1
+      },
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 34.6
+      },
+      {
+       "name": "Jacques Chaban-Delmas",
+       "percentageOfValid": 12.3
+      },
+      {
+       "name": "Jean Royer",
+       "percentageOfValid": 1.9
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 1.3
+      },
+      {
+       "name": "René Dumont",
+       "percentageOfValid": 1.3
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 1.3
+      },
+      {
+       "name": "Émile Muller",
+       "percentageOfValid": 0.4
+      },
+      {
+       "name": "Alain Krivine",
+       "percentageOfValid": 0.3
+      },
+      {
+       "name": "Bertrand Renouvin",
+       "percentageOfValid": 0.2
+      },
+      {
+       "name": "Jean-Claude Sebag",
+       "percentageOfValid": 0.1
+      },
+      {
+       "name": "Guy Héraud",
+       "percentageOfValid": 0.1
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "VAUCLUSE",
+     "turnoutPercentage": 86.4,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 48.1
+      },
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 29.6
+      },
+      {
+       "name": "Jacques Chaban-Delmas",
+       "percentageOfValid": 13.4
+      },
+      {
+       "name": "Jean Royer",
+       "percentageOfValid": 2.1
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.5
+      },
+      {
+       "name": "René Dumont",
+       "percentageOfValid": 1.5
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 1.2
+      },
+      {
+       "name": "Émile Muller",
+       "percentageOfValid": 0.5
+      },
+      {
+       "name": "Alain Krivine",
+       "percentageOfValid": 0.5
+      },
+      {
+       "name": "Bertrand Renouvin",
+       "percentageOfValid": 0.3
+      },
+      {
+       "name": "Jean-Claude Sebag",
+       "percentageOfValid": 0.2
+      },
+      {
+       "name": "Guy Héraud",
+       "percentageOfValid": 0.1
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "VENDEE",
+     "turnoutPercentage": 87.8,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 27.8
+      },
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 42
+      },
+      {
+       "name": "Jacques Chaban-Delmas",
+       "percentageOfValid": 18.8
+      },
+      {
+       "name": "Jean Royer",
+       "percentageOfValid": 6.1
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.6
+      },
+      {
+       "name": "René Dumont",
+       "percentageOfValid": 0.9
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 0.7
+      },
+      {
+       "name": "Émile Muller",
+       "percentageOfValid": 0.4
+      },
+      {
+       "name": "Alain Krivine",
+       "percentageOfValid": 0.2
+      },
+      {
+       "name": "Bertrand Renouvin",
+       "percentageOfValid": 0.2
+      },
+      {
+       "name": "Jean-Claude Sebag",
+       "percentageOfValid": 0.2
+      },
+      {
+       "name": "Guy Héraud",
+       "percentageOfValid": 0.1
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "VIENNE",
+     "turnoutPercentage": 85.5,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 40
+      },
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 28.7
+      },
+      {
+       "name": "Jacques Chaban-Delmas",
+       "percentageOfValid": 18
+      },
+      {
+       "name": "Jean Royer",
+       "percentageOfValid": 7.6
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 3
+      },
+      {
+       "name": "René Dumont",
+       "percentageOfValid": 0.9
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 0.6
+      },
+      {
+       "name": "Émile Muller",
+       "percentageOfValid": 0.4
+      },
+      {
+       "name": "Alain Krivine",
+       "percentageOfValid": 0.3
+      },
+      {
+       "name": "Bertrand Renouvin",
+       "percentageOfValid": 0.2
+      },
+      {
+       "name": "Jean-Claude Sebag",
+       "percentageOfValid": 0.2
+      },
+      {
+       "name": "Guy Héraud",
+       "percentageOfValid": 0
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "HAUTE VIENNE",
+     "turnoutPercentage": 85.9,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 53.5
+      },
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 24.1
+      },
+      {
+       "name": "Jacques Chaban-Delmas",
+       "percentageOfValid": 14.6
+      },
+      {
+       "name": "Jean Royer",
+       "percentageOfValid": 2.1
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 3.1
+      },
+      {
+       "name": "René Dumont",
+       "percentageOfValid": 0.9
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 0.5
+      },
+      {
+       "name": "Émile Muller",
+       "percentageOfValid": 0.4
+      },
+      {
+       "name": "Alain Krivine",
+       "percentageOfValid": 0.5
+      },
+      {
+       "name": "Bertrand Renouvin",
+       "percentageOfValid": 0.2
+      },
+      {
+       "name": "Jean-Claude Sebag",
+       "percentageOfValid": 0.1
+      },
+      {
+       "name": "Guy Héraud",
+       "percentageOfValid": 0.1
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "VOSGES",
+     "turnoutPercentage": 85.2,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 40.1
+      },
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 37.6
+      },
+      {
+       "name": "Jacques Chaban-Delmas",
+       "percentageOfValid": 12.6
+      },
+      {
+       "name": "Jean Royer",
+       "percentageOfValid": 2.9
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 3.1
+      },
+      {
+       "name": "René Dumont",
+       "percentageOfValid": 1.1
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 0.6
+      },
+      {
+       "name": "Émile Muller",
+       "percentageOfValid": 1.1
+      },
+      {
+       "name": "Alain Krivine",
+       "percentageOfValid": 0.4
+      },
+      {
+       "name": "Bertrand Renouvin",
+       "percentageOfValid": 0.2
+      },
+      {
+       "name": "Jean-Claude Sebag",
+       "percentageOfValid": 0.2
+      },
+      {
+       "name": "Guy Héraud",
+       "percentageOfValid": 0.1
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "YONNE",
+     "turnoutPercentage": 85.2,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 41.7
+      },
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 35.7
+      },
+      {
+       "name": "Jacques Chaban-Delmas",
+       "percentageOfValid": 13.2
+      },
+      {
+       "name": "Jean Royer",
+       "percentageOfValid": 3.4
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.3
+      },
+      {
+       "name": "René Dumont",
+       "percentageOfValid": 1.3
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 0.8
+      },
+      {
+       "name": "Émile Muller",
+       "percentageOfValid": 0.7
+      },
+      {
+       "name": "Alain Krivine",
+       "percentageOfValid": 0.4
+      },
+      {
+       "name": "Bertrand Renouvin",
+       "percentageOfValid": 0.2
+      },
+      {
+       "name": "Jean-Claude Sebag",
+       "percentageOfValid": 0.2
+      },
+      {
+       "name": "Guy Héraud",
+       "percentageOfValid": 0.1
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "TERRITOIRE DE BELFORT",
+     "turnoutPercentage": 85.9,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 47.5
+      },
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 30.4
+      },
+      {
+       "name": "Jacques Chaban-Delmas",
+       "percentageOfValid": 13.9
+      },
+      {
+       "name": "Jean Royer",
+       "percentageOfValid": 1.9
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.6
+      },
+      {
+       "name": "René Dumont",
+       "percentageOfValid": 1.3
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 0.6
+      },
+      {
+       "name": "Émile Muller",
+       "percentageOfValid": 1.1
+      },
+      {
+       "name": "Alain Krivine",
+       "percentageOfValid": 0.4
+      },
+      {
+       "name": "Bertrand Renouvin",
+       "percentageOfValid": 0.1
+      },
+      {
+       "name": "Jean-Claude Sebag",
+       "percentageOfValid": 0.1
+      },
+      {
+       "name": "Guy Héraud",
+       "percentageOfValid": 0
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "ESSONNE",
+     "turnoutPercentage": 87.2,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 46.9
+      },
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 30.7
+      },
+      {
+       "name": "Jacques Chaban-Delmas",
+       "percentageOfValid": 12.8
+      },
+      {
+       "name": "Jean Royer",
+       "percentageOfValid": 2.8
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.2
+      },
+      {
+       "name": "René Dumont",
+       "percentageOfValid": 2.3
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 0.9
+      },
+      {
+       "name": "Émile Muller",
+       "percentageOfValid": 0.7
+      },
+      {
+       "name": "Alain Krivine",
+       "percentageOfValid": 0.4
+      },
+      {
+       "name": "Bertrand Renouvin",
+       "percentageOfValid": 0.2
+      },
+      {
+       "name": "Jean-Claude Sebag",
+       "percentageOfValid": 0.2
+      },
+      {
+       "name": "Guy Héraud",
+       "percentageOfValid": 0.1
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "HAUTS DE SEINE ",
+     "turnoutPercentage": 85,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 43.4
+      },
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 34.7
+      },
+      {
+       "name": "Jacques Chaban-Delmas",
+       "percentageOfValid": 13
+      },
+      {
+       "name": "Jean Royer",
+       "percentageOfValid": 2.6
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 1.8
+      },
+      {
+       "name": "René Dumont",
+       "percentageOfValid": 2.3
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 0.8
+      },
+      {
+       "name": "Émile Muller",
+       "percentageOfValid": 0.6
+      },
+      {
+       "name": "Alain Krivine",
+       "percentageOfValid": 0.4
+      },
+      {
+       "name": "Bertrand Renouvin",
+       "percentageOfValid": 0.1
+      },
+      {
+       "name": "Jean-Claude Sebag",
+       "percentageOfValid": 0.2
+      },
+      {
+       "name": "Guy Héraud",
+       "percentageOfValid": 0.1
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "SEINE SAINT-DENIS",
+     "turnoutPercentage": 84.6,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 55
+      },
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 24.8
+      },
+      {
+       "name": "Jacques Chaban-Delmas",
+       "percentageOfValid": 11.7
+      },
+      {
+       "name": "Jean Royer",
+       "percentageOfValid": 2.3
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.3
+      },
+      {
+       "name": "René Dumont",
+       "percentageOfValid": 1.7
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 0.8
+      },
+      {
+       "name": "Émile Muller",
+       "percentageOfValid": 0.6
+      },
+      {
+       "name": "Alain Krivine",
+       "percentageOfValid": 0.4
+      },
+      {
+       "name": "Bertrand Renouvin",
+       "percentageOfValid": 0.2
+      },
+      {
+       "name": "Jean-Claude Sebag",
+       "percentageOfValid": 0.2
+      },
+      {
+       "name": "Guy Héraud",
+       "percentageOfValid": 0
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "VAL DE MARNE",
+     "turnoutPercentage": 86.1,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 49
+      },
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 30.1
+      },
+      {
+       "name": "Jacques Chaban-Delmas",
+       "percentageOfValid": 12.1
+      },
+      {
+       "name": "Jean Royer",
+       "percentageOfValid": 2.6
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 1.9
+      },
+      {
+       "name": "René Dumont",
+       "percentageOfValid": 2.1
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 0.8
+      },
+      {
+       "name": "Émile Muller",
+       "percentageOfValid": 0.6
+      },
+      {
+       "name": "Alain Krivine",
+       "percentageOfValid": 0.4
+      },
+      {
+       "name": "Bertrand Renouvin",
+       "percentageOfValid": 0.2
+      },
+      {
+       "name": "Jean-Claude Sebag",
+       "percentageOfValid": 0.2
+      },
+      {
+       "name": "Guy Héraud",
+       "percentageOfValid": 0.1
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "VAL D'OISE",
+     "turnoutPercentage": 85.8,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 47.7
+      },
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 31.2
+      },
+      {
+       "name": "Jacques Chaban-Delmas",
+       "percentageOfValid": 12.1
+      },
+      {
+       "name": "Jean Royer",
+       "percentageOfValid": 2.4
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.2
+      },
+      {
+       "name": "René Dumont",
+       "percentageOfValid": 1.9
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 0.9
+      },
+      {
+       "name": "Émile Muller",
+       "percentageOfValid": 0.7
+      },
+      {
+       "name": "Alain Krivine",
+       "percentageOfValid": 0.4
+      },
+      {
+       "name": "Bertrand Renouvin",
+       "percentageOfValid": 0.2
+      },
+      {
+       "name": "Jean-Claude Sebag",
+       "percentageOfValid": 0.2
+      },
+      {
+       "name": "Guy Héraud",
+       "percentageOfValid": 0
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "GUADELOUPE",
+     "turnoutPercentage": 35.3,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 51.2
+      },
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 15.8
+      },
+      {
+       "name": "Jacques Chaban-Delmas",
+       "percentageOfValid": 29.9
+      },
+      {
+       "name": "Jean Royer",
+       "percentageOfValid": 0.3
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 1.3
+      },
+      {
+       "name": "René Dumont",
+       "percentageOfValid": 0.2
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 0.2
+      },
+      {
+       "name": "Émile Muller",
+       "percentageOfValid": 0.3
+      },
+      {
+       "name": "Alain Krivine",
+       "percentageOfValid": 0.3
+      },
+      {
+       "name": "Bertrand Renouvin",
+       "percentageOfValid": 0.2
+      },
+      {
+       "name": "Jean-Claude Sebag",
+       "percentageOfValid": 0.2
+      },
+      {
+       "name": "Guy Héraud",
+       "percentageOfValid": 0.1
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "MARTINIQUE",
+     "turnoutPercentage": 53.9,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 34.9
+      },
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 13.8
+      },
+      {
+       "name": "Jacques Chaban-Delmas",
+       "percentageOfValid": 48.1
+      },
+      {
+       "name": "Jean Royer",
+       "percentageOfValid": 0.3
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 1.1
+      },
+      {
+       "name": "René Dumont",
+       "percentageOfValid": 0.2
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 0.2
+      },
+      {
+       "name": "Émile Muller",
+       "percentageOfValid": 0.2
+      },
+      {
+       "name": "Alain Krivine",
+       "percentageOfValid": 0.4
+      },
+      {
+       "name": "Bertrand Renouvin",
+       "percentageOfValid": 0.2
+      },
+      {
+       "name": "Jean-Claude Sebag",
+       "percentageOfValid": 0.4
+      },
+      {
+       "name": "Guy Héraud",
+       "percentageOfValid": 0.1
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "GUYANE",
+     "turnoutPercentage": 48.9,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 42.5
+      },
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 17.4
+      },
+      {
+       "name": "Jacques Chaban-Delmas",
+       "percentageOfValid": 36.6
+      },
+      {
+       "name": "Jean Royer",
+       "percentageOfValid": 0.6
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 1.3
+      },
+      {
+       "name": "René Dumont",
+       "percentageOfValid": 0.4
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 0.3
+      },
+      {
+       "name": "Émile Muller",
+       "percentageOfValid": 0.2
+      },
+      {
+       "name": "Alain Krivine",
+       "percentageOfValid": 0.2
+      },
+      {
+       "name": "Bertrand Renouvin",
+       "percentageOfValid": 0.2
+      },
+      {
+       "name": "Jean-Claude Sebag",
+       "percentageOfValid": 0.3
+      },
+      {
+       "name": "Guy Héraud",
+       "percentageOfValid": 0.1
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "LA REUNION",
+     "turnoutPercentage": 65,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 47.8
+      },
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 17.7
+      },
+      {
+       "name": "Jacques Chaban-Delmas",
+       "percentageOfValid": 29.3
+      },
+      {
+       "name": "Jean Royer",
+       "percentageOfValid": 0.6
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 0.8
+      },
+      {
+       "name": "René Dumont",
+       "percentageOfValid": 0.7
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 0.4
+      },
+      {
+       "name": "Émile Muller",
+       "percentageOfValid": 0.4
+      },
+      {
+       "name": "Alain Krivine",
+       "percentageOfValid": 0.3
+      },
+      {
+       "name": "Bertrand Renouvin",
+       "percentageOfValid": 0.4
+      },
+      {
+       "name": "Jean-Claude Sebag",
+       "percentageOfValid": 1.2
+      },
+      {
+       "name": "Guy Héraud",
+       "percentageOfValid": 0.3
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "SAINT-PIERRE ET MIQUELON",
+     "turnoutPercentage": 73.6,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 21.5
+      },
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 38
+      },
+      {
+       "name": "Jacques Chaban-Delmas",
+       "percentageOfValid": 32.5
+      },
+      {
+       "name": "Jean Royer",
+       "percentageOfValid": 0.3
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 6.2
+      },
+      {
+       "name": "René Dumont",
+       "percentageOfValid": 0.3
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 0.4
+      },
+      {
+       "name": "Émile Muller",
+       "percentageOfValid": 0.2
+      },
+      {
+       "name": "Alain Krivine",
+       "percentageOfValid": 0.1
+      },
+      {
+       "name": "Bertrand Renouvin",
+       "percentageOfValid": 0.2
+      },
+      {
+       "name": "Jean-Claude Sebag",
+       "percentageOfValid": 0.2
+      },
+      {
+       "name": "Guy Héraud",
+       "percentageOfValid": 0
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "COMORES",
+     "turnoutPercentage": 75.1,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 24.6
+      },
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 8.9
+      },
+      {
+       "name": "Jacques Chaban-Delmas",
+       "percentageOfValid": 65.4
+      },
+      {
+       "name": "Jean Royer",
+       "percentageOfValid": 0.1
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 0.3
+      },
+      {
+       "name": "René Dumont",
+       "percentageOfValid": 0.1
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 0.2
+      },
+      {
+       "name": "Émile Muller",
+       "percentageOfValid": 0.1
+      },
+      {
+       "name": "Alain Krivine",
+       "percentageOfValid": 0.1
+      },
+      {
+       "name": "Bertrand Renouvin",
+       "percentageOfValid": 0.1
+      },
+      {
+       "name": "Jean-Claude Sebag",
+       "percentageOfValid": 0.1
+      },
+      {
+       "name": "Guy Héraud",
+       "percentageOfValid": 0.1
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "WALLIS ET FUTUNA",
+     "turnoutPercentage": 80.4,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 1.7
+      },
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 39.7
+      },
+      {
+       "name": "Jacques Chaban-Delmas",
+       "percentageOfValid": 57.1
+      },
+      {
+       "name": "Jean Royer",
+       "percentageOfValid": 0.1
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 0.1
+      },
+      {
+       "name": "René Dumont",
+       "percentageOfValid": 0.7
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 0
+      },
+      {
+       "name": "Émile Muller",
+       "percentageOfValid": 0.1
+      },
+      {
+       "name": "Alain Krivine",
+       "percentageOfValid": 0.1
+      },
+      {
+       "name": "Bertrand Renouvin",
+       "percentageOfValid": 0.1
+      },
+      {
+       "name": "Jean-Claude Sebag",
+       "percentageOfValid": 0
+      },
+      {
+       "name": "Guy Héraud",
+       "percentageOfValid": 0.1
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "POLYNESIE FRANCAISE",
+     "turnoutPercentage": 66.4,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 50.3
+      },
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 21
+      },
+      {
+       "name": "Jacques Chaban-Delmas",
+       "percentageOfValid": 25.3
+      },
+      {
+       "name": "Jean Royer",
+       "percentageOfValid": 0.4
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 0.7
+      },
+      {
+       "name": "René Dumont",
+       "percentageOfValid": 0.6
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 0.3
+      },
+      {
+       "name": "Émile Muller",
+       "percentageOfValid": 0.3
+      },
+      {
+       "name": "Alain Krivine",
+       "percentageOfValid": 0.3
+      },
+      {
+       "name": "Bertrand Renouvin",
+       "percentageOfValid": 0.2
+      },
+      {
+       "name": "Jean-Claude Sebag",
+       "percentageOfValid": 0.5
+      },
+      {
+       "name": "Guy Héraud",
+       "percentageOfValid": 0.2
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "NOUVELLE CALEDONIE et NOUVELLES HEBRIDES",
+     "turnoutPercentage": 64.1,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 42.5
+      },
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 25
+      },
+      {
+       "name": "Jacques Chaban-Delmas",
+       "percentageOfValid": 28
+      },
+      {
+       "name": "Jean Royer",
+       "percentageOfValid": 0.4
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 1.3
+      },
+      {
+       "name": "René Dumont",
+       "percentageOfValid": 0.7
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 0.9
+      },
+      {
+       "name": "Émile Muller",
+       "percentageOfValid": 0.2
+      },
+      {
+       "name": "Alain Krivine",
+       "percentageOfValid": 0.3
+      },
+      {
+       "name": "Bertrand Renouvin",
+       "percentageOfValid": 0.2
+      },
+      {
+       "name": "Jean-Claude Sebag",
+       "percentageOfValid": 0.3
+      },
+      {
+       "name": "Guy Héraud",
+       "percentageOfValid": 0.2
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "AFARS ET ISSAS",
+     "turnoutPercentage": 70.8,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 17.7
+      },
+      {
+       "name": "Valéry Giscard d'Estaing",
+       "percentageOfValid": 9.1
+      },
+      {
+       "name": "Jacques Chaban-Delmas",
+       "percentageOfValid": 70.7
+      },
+      {
+       "name": "Jean Royer",
+       "percentageOfValid": 0.3
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 0.3
+      },
+      {
+       "name": "René Dumont",
+       "percentageOfValid": 0.2
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 0.5
+      },
+      {
+       "name": "Émile Muller",
+       "percentageOfValid": 0.2
+      },
+      {
+       "name": "Alain Krivine",
+       "percentageOfValid": 0.2
+      },
+      {
+       "name": "Bertrand Renouvin",
+       "percentageOfValid": 0.2
+      },
+      {
+       "name": "Jean-Claude Sebag",
+       "percentageOfValid": 0.2
+      },
+      {
+       "name": "Guy Héraud",
+       "percentageOfValid": 0.2
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

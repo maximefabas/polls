@@ -1,0 +1,4575 @@
+{
+ "source": {
+  "name": "Laurent de Boissieu, France-politique.fr, data.gouv.fr",
+  "urls": [
+   "https://www.data.gouv.fr/datasets/57ba02ec88ee384dd3b627aa"
+  ],
+  "license": "CC BY"
+ },
+ "rounds": [
+  {
+   "round": 1,
+   "date": "1988-04-24",
+   "territories": [
+    {
+     "code": null,
+     "name": "AIN",
+     "turnoutPercentage": 81,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 31.4
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 19.1
+      },
+      {
+       "name": "Raymond Barre",
+       "percentageOfValid": 21.2
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 16.1
+      },
+      {
+       "name": "André Lajoinie",
+       "percentageOfValid": 4.4
+      },
+      {
+       "name": "Antoine Waechter",
+       "percentageOfValid": 4
+      },
+      {
+       "name": "Pierre Juquin",
+       "percentageOfValid": 1.8
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 1.5
+      },
+      {
+       "name": "Pierre Boussel",
+       "percentageOfValid": 0.4
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "AISNE",
+     "turnoutPercentage": 83.8,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 39.5
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 17.2
+      },
+      {
+       "name": "Raymond Barre",
+       "percentageOfValid": 13.3
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 13.4
+      },
+      {
+       "name": "André Lajoinie",
+       "percentageOfValid": 9
+      },
+      {
+       "name": "Antoine Waechter",
+       "percentageOfValid": 3.3
+      },
+      {
+       "name": "Pierre Juquin",
+       "percentageOfValid": 1.4
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.5
+      },
+      {
+       "name": "Pierre Boussel",
+       "percentageOfValid": 0.5
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "ALLIER",
+     "turnoutPercentage": 82.7,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 30.3
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 19.5
+      },
+      {
+       "name": "Raymond Barre",
+       "percentageOfValid": 15
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 10.1
+      },
+      {
+       "name": "André Lajoinie",
+       "percentageOfValid": 18.1
+      },
+      {
+       "name": "Antoine Waechter",
+       "percentageOfValid": 3
+      },
+      {
+       "name": "Pierre Juquin",
+       "percentageOfValid": 2.1
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 1.5
+      },
+      {
+       "name": "Pierre Boussel",
+       "percentageOfValid": 0.4
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "ALPES DE HAUTE PROVENCE",
+     "turnoutPercentage": 82.4,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 30.4
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 18.3
+      },
+      {
+       "name": "Raymond Barre",
+       "percentageOfValid": 15.7
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 16.7
+      },
+      {
+       "name": "André Lajoinie",
+       "percentageOfValid": 9.2
+      },
+      {
+       "name": "Antoine Waechter",
+       "percentageOfValid": 4.5
+      },
+      {
+       "name": "Pierre Juquin",
+       "percentageOfValid": 3.1
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 1.7
+      },
+      {
+       "name": "Pierre Boussel",
+       "percentageOfValid": 0.4
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "HAUTES ALPES",
+     "turnoutPercentage": 81.5,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 29.1
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 20.6
+      },
+      {
+       "name": "Raymond Barre",
+       "percentageOfValid": 19.8
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 13.7
+      },
+      {
+       "name": "André Lajoinie",
+       "percentageOfValid": 6.5
+      },
+      {
+       "name": "Antoine Waechter",
+       "percentageOfValid": 5.3
+      },
+      {
+       "name": "Pierre Juquin",
+       "percentageOfValid": 2.9
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 1.8
+      },
+      {
+       "name": "Pierre Boussel",
+       "percentageOfValid": 0.4
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "ALPES MARITIMES",
+     "turnoutPercentage": 80.1,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 24.4
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 24.3
+      },
+      {
+       "name": "Raymond Barre",
+       "percentageOfValid": 15
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 24.2
+      },
+      {
+       "name": "André Lajoinie",
+       "percentageOfValid": 6.2
+      },
+      {
+       "name": "Antoine Waechter",
+       "percentageOfValid": 3
+      },
+      {
+       "name": "Pierre Juquin",
+       "percentageOfValid": 1.5
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 1.2
+      },
+      {
+       "name": "Pierre Boussel",
+       "percentageOfValid": 0.2
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "ARDECHE",
+     "turnoutPercentage": 82.7,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 30.6
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 20
+      },
+      {
+       "name": "Raymond Barre",
+       "percentageOfValid": 19
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 12.9
+      },
+      {
+       "name": "André Lajoinie",
+       "percentageOfValid": 8
+      },
+      {
+       "name": "Antoine Waechter",
+       "percentageOfValid": 4.1
+      },
+      {
+       "name": "Pierre Juquin",
+       "percentageOfValid": 2.9
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2
+      },
+      {
+       "name": "Pierre Boussel",
+       "percentageOfValid": 0.4
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "ARDENNES",
+     "turnoutPercentage": 81.6,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 37.2
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 17.3
+      },
+      {
+       "name": "Raymond Barre",
+       "percentageOfValid": 14.2
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 15.1
+      },
+      {
+       "name": "André Lajoinie",
+       "percentageOfValid": 8.2
+      },
+      {
+       "name": "Antoine Waechter",
+       "percentageOfValid": 3.6
+      },
+      {
+       "name": "Pierre Juquin",
+       "percentageOfValid": 1.7
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.3
+      },
+      {
+       "name": "Pierre Boussel",
+       "percentageOfValid": 0.4
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "ARIEGE",
+     "turnoutPercentage": 81.8,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 41.4
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 18.2
+      },
+      {
+       "name": "Raymond Barre",
+       "percentageOfValid": 10.4
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 10.3
+      },
+      {
+       "name": "André Lajoinie",
+       "percentageOfValid": 10.5
+      },
+      {
+       "name": "Antoine Waechter",
+       "percentageOfValid": 3.5
+      },
+      {
+       "name": "Pierre Juquin",
+       "percentageOfValid": 3.2
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.1
+      },
+      {
+       "name": "Pierre Boussel",
+       "percentageOfValid": 0.3
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "AUBE",
+     "turnoutPercentage": 81.2,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 33.7
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 20.5
+      },
+      {
+       "name": "Raymond Barre",
+       "percentageOfValid": 17.8
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 14.4
+      },
+      {
+       "name": "André Lajoinie",
+       "percentageOfValid": 6.5
+      },
+      {
+       "name": "Antoine Waechter",
+       "percentageOfValid": 3.5
+      },
+      {
+       "name": "Pierre Juquin",
+       "percentageOfValid": 1.3
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 1.9
+      },
+      {
+       "name": "Pierre Boussel",
+       "percentageOfValid": 0.4
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "AUDE",
+     "turnoutPercentage": 84.8,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 40.1
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 17.6
+      },
+      {
+       "name": "Raymond Barre",
+       "percentageOfValid": 10.3
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 13.7
+      },
+      {
+       "name": "André Lajoinie",
+       "percentageOfValid": 10.3
+      },
+      {
+       "name": "Antoine Waechter",
+       "percentageOfValid": 3.2
+      },
+      {
+       "name": "Pierre Juquin",
+       "percentageOfValid": 2.6
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 1.8
+      },
+      {
+       "name": "Pierre Boussel",
+       "percentageOfValid": 0.3
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "AVEYRON",
+     "turnoutPercentage": 84.5,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 33.6
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 25.8
+      },
+      {
+       "name": "Raymond Barre",
+       "percentageOfValid": 18.5
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 8.9
+      },
+      {
+       "name": "André Lajoinie",
+       "percentageOfValid": 4.5
+      },
+      {
+       "name": "Antoine Waechter",
+       "percentageOfValid": 3.9
+      },
+      {
+       "name": "Pierre Juquin",
+       "percentageOfValid": 2.3
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.2
+      },
+      {
+       "name": "Pierre Boussel",
+       "percentageOfValid": 0.4
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "BOUCHES DU RHONE",
+     "turnoutPercentage": 80.1,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 27
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 14.8
+      },
+      {
+       "name": "Raymond Barre",
+       "percentageOfValid": 13.9
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 26.4
+      },
+      {
+       "name": "André Lajoinie",
+       "percentageOfValid": 11.2
+      },
+      {
+       "name": "Antoine Waechter",
+       "percentageOfValid": 2.9
+      },
+      {
+       "name": "Pierre Juquin",
+       "percentageOfValid": 2.3
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 1.3
+      },
+      {
+       "name": "Pierre Boussel",
+       "percentageOfValid": 0.3
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "CALVADOS",
+     "turnoutPercentage": 81.9,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 37.4
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 19.9
+      },
+      {
+       "name": "Raymond Barre",
+       "percentageOfValid": 18.2
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 11.1
+      },
+      {
+       "name": "André Lajoinie",
+       "percentageOfValid": 4.6
+      },
+      {
+       "name": "Antoine Waechter",
+       "percentageOfValid": 4.1
+      },
+      {
+       "name": "Pierre Juquin",
+       "percentageOfValid": 2
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.3
+      },
+      {
+       "name": "Pierre Boussel",
+       "percentageOfValid": 0.4
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "CANTAL",
+     "turnoutPercentage": 82.7,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 31.8
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 37.4
+      },
+      {
+       "name": "Raymond Barre",
+       "percentageOfValid": 11.5
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 7.1
+      },
+      {
+       "name": "André Lajoinie",
+       "percentageOfValid": 5.7
+      },
+      {
+       "name": "Antoine Waechter",
+       "percentageOfValid": 2.4
+      },
+      {
+       "name": "Pierre Juquin",
+       "percentageOfValid": 1.8
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 1.9
+      },
+      {
+       "name": "Pierre Boussel",
+       "percentageOfValid": 0.3
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "CHARENTE",
+     "turnoutPercentage": 82.6,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 41.4
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 19.6
+      },
+      {
+       "name": "Raymond Barre",
+       "percentageOfValid": 15.3
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 8.9
+      },
+      {
+       "name": "André Lajoinie",
+       "percentageOfValid": 7
+      },
+      {
+       "name": "Antoine Waechter",
+       "percentageOfValid": 3.2
+      },
+      {
+       "name": "Pierre Juquin",
+       "percentageOfValid": 2
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.2
+      },
+      {
+       "name": "Pierre Boussel",
+       "percentageOfValid": 0.4
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "CHARENTE MARITIME",
+     "turnoutPercentage": 80.5,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 36.4
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 20.2
+      },
+      {
+       "name": "Raymond Barre",
+       "percentageOfValid": 18.1
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 11.2
+      },
+      {
+       "name": "André Lajoinie",
+       "percentageOfValid": 6
+      },
+      {
+       "name": "Antoine Waechter",
+       "percentageOfValid": 3.7
+      },
+      {
+       "name": "Pierre Juquin",
+       "percentageOfValid": 2
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.1
+      },
+      {
+       "name": "Pierre Boussel",
+       "percentageOfValid": 0.4
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "CHER",
+     "turnoutPercentage": 82.7,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 33.3
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 18.7
+      },
+      {
+       "name": "Raymond Barre",
+       "percentageOfValid": 16.6
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 11.6
+      },
+      {
+       "name": "André Lajoinie",
+       "percentageOfValid": 11.8
+      },
+      {
+       "name": "Antoine Waechter",
+       "percentageOfValid": 3.2
+      },
+      {
+       "name": "Pierre Juquin",
+       "percentageOfValid": 2.1
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.3
+      },
+      {
+       "name": "Pierre Boussel",
+       "percentageOfValid": 0.4
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "CORREZE",
+     "turnoutPercentage": 87.5,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 29
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 39.2
+      },
+      {
+       "name": "Raymond Barre",
+       "percentageOfValid": 4.8
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 5.9
+      },
+      {
+       "name": "André Lajoinie",
+       "percentageOfValid": 13.6
+      },
+      {
+       "name": "Antoine Waechter",
+       "percentageOfValid": 2.4
+      },
+      {
+       "name": "Pierre Juquin",
+       "percentageOfValid": 3.1
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 1.6
+      },
+      {
+       "name": "Pierre Boussel",
+       "percentageOfValid": 0.3
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "COTE D'OR",
+     "turnoutPercentage": 81.5,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 35.8
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 22
+      },
+      {
+       "name": "Raymond Barre",
+       "percentageOfValid": 16
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 13.9
+      },
+      {
+       "name": "André Lajoinie",
+       "percentageOfValid": 3.9
+      },
+      {
+       "name": "Antoine Waechter",
+       "percentageOfValid": 4.1
+      },
+      {
+       "name": "Pierre Juquin",
+       "percentageOfValid": 1.8
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 1.9
+      },
+      {
+       "name": "Pierre Boussel",
+       "percentageOfValid": 0.5
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "COTES D'ARMOR",
+     "turnoutPercentage": 85.5,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 38.3
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 18.9
+      },
+      {
+       "name": "Raymond Barre",
+       "percentageOfValid": 17.2
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 8.2
+      },
+      {
+       "name": "André Lajoinie",
+       "percentageOfValid": 7.6
+      },
+      {
+       "name": "Antoine Waechter",
+       "percentageOfValid": 4.1
+      },
+      {
+       "name": "Pierre Juquin",
+       "percentageOfValid": 2.8
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.5
+      },
+      {
+       "name": "Pierre Boussel",
+       "percentageOfValid": 0.3
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "CREUSE",
+     "turnoutPercentage": 80.2,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 34.8
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 28.2
+      },
+      {
+       "name": "Raymond Barre",
+       "percentageOfValid": 10
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 7.8
+      },
+      {
+       "name": "André Lajoinie",
+       "percentageOfValid": 11.2
+      },
+      {
+       "name": "Antoine Waechter",
+       "percentageOfValid": 2.5
+      },
+      {
+       "name": "Pierre Juquin",
+       "percentageOfValid": 2.8
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.3
+      },
+      {
+       "name": "Pierre Boussel",
+       "percentageOfValid": 0.4
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "DORDOGNE",
+     "turnoutPercentage": 85.4,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 34.8
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 23.8
+      },
+      {
+       "name": "Raymond Barre",
+       "percentageOfValid": 12.1
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 9.8
+      },
+      {
+       "name": "André Lajoinie",
+       "percentageOfValid": 11.3
+      },
+      {
+       "name": "Antoine Waechter",
+       "percentageOfValid": 3.2
+      },
+      {
+       "name": "Pierre Juquin",
+       "percentageOfValid": 2.8
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 1.8
+      },
+      {
+       "name": "Pierre Boussel",
+       "percentageOfValid": 0.3
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "DOUBS",
+     "turnoutPercentage": 83.3,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 35
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 21.5
+      },
+      {
+       "name": "Raymond Barre",
+       "percentageOfValid": 15.6
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 14.4
+      },
+      {
+       "name": "André Lajoinie",
+       "percentageOfValid": 3.4
+      },
+      {
+       "name": "Antoine Waechter",
+       "percentageOfValid": 4.9
+      },
+      {
+       "name": "Pierre Juquin",
+       "percentageOfValid": 2.2
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.6
+      },
+      {
+       "name": "Pierre Boussel",
+       "percentageOfValid": 0.4
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "DROME",
+     "turnoutPercentage": 82.1,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 31.6
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 18.3
+      },
+      {
+       "name": "Raymond Barre",
+       "percentageOfValid": 17.1
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 16.7
+      },
+      {
+       "name": "André Lajoinie",
+       "percentageOfValid": 6.4
+      },
+      {
+       "name": "Antoine Waechter",
+       "percentageOfValid": 4.6
+      },
+      {
+       "name": "Pierre Juquin",
+       "percentageOfValid": 3
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 1.9
+      },
+      {
+       "name": "Pierre Boussel",
+       "percentageOfValid": 0.4
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "EURE",
+     "turnoutPercentage": 83,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 36.5
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 19.7
+      },
+      {
+       "name": "Raymond Barre",
+       "percentageOfValid": 16.4
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 14
+      },
+      {
+       "name": "André Lajoinie",
+       "percentageOfValid": 5.7
+      },
+      {
+       "name": "Antoine Waechter",
+       "percentageOfValid": 3.4
+      },
+      {
+       "name": "Pierre Juquin",
+       "percentageOfValid": 1.6
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.2
+      },
+      {
+       "name": "Pierre Boussel",
+       "percentageOfValid": 0.4
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "EURE ET LOIR",
+     "turnoutPercentage": 83.4,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 35.7
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 19.3
+      },
+      {
+       "name": "Raymond Barre",
+       "percentageOfValid": 17.6
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 15.4
+      },
+      {
+       "name": "André Lajoinie",
+       "percentageOfValid": 4.5
+      },
+      {
+       "name": "Antoine Waechter",
+       "percentageOfValid": 3.4
+      },
+      {
+       "name": "Pierre Juquin",
+       "percentageOfValid": 1.6
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2
+      },
+      {
+       "name": "Pierre Boussel",
+       "percentageOfValid": 0.4
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "FINISTERE",
+     "turnoutPercentage": 83.2,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 35.7
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 20.9
+      },
+      {
+       "name": "Raymond Barre",
+       "percentageOfValid": 19.6
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 9.9
+      },
+      {
+       "name": "André Lajoinie",
+       "percentageOfValid": 4.3
+      },
+      {
+       "name": "Antoine Waechter",
+       "percentageOfValid": 4.3
+      },
+      {
+       "name": "Pierre Juquin",
+       "percentageOfValid": 2.8
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.2
+      },
+      {
+       "name": "Pierre Boussel",
+       "percentageOfValid": 0.3
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "CORSE SUD",
+     "turnoutPercentage": 68.4,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 25.8
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 31.7
+      },
+      {
+       "name": "Raymond Barre",
+       "percentageOfValid": 14.2
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 14.8
+      },
+      {
+       "name": "André Lajoinie",
+       "percentageOfValid": 8.5
+      },
+      {
+       "name": "Antoine Waechter",
+       "percentageOfValid": 2.4
+      },
+      {
+       "name": "Pierre Juquin",
+       "percentageOfValid": 1.8
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 0.6
+      },
+      {
+       "name": "Pierre Boussel",
+       "percentageOfValid": 0.1
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "HAUTE CORSE",
+     "turnoutPercentage": 66.8,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 31.2
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 30.4
+      },
+      {
+       "name": "Raymond Barre",
+       "percentageOfValid": 12
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 12
+      },
+      {
+       "name": "André Lajoinie",
+       "percentageOfValid": 7.9
+      },
+      {
+       "name": "Antoine Waechter",
+       "percentageOfValid": 2.6
+      },
+      {
+       "name": "Pierre Juquin",
+       "percentageOfValid": 3.1
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 0.7
+      },
+      {
+       "name": "Pierre Boussel",
+       "percentageOfValid": 0.1
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "GARD",
+     "turnoutPercentage": 82.6,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 29
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 15.4
+      },
+      {
+       "name": "Raymond Barre",
+       "percentageOfValid": 14.6
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 20.6
+      },
+      {
+       "name": "André Lajoinie",
+       "percentageOfValid": 12.1
+      },
+      {
+       "name": "Antoine Waechter",
+       "percentageOfValid": 3.3
+      },
+      {
+       "name": "Pierre Juquin",
+       "percentageOfValid": 2.9
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 1.8
+      },
+      {
+       "name": "Pierre Boussel",
+       "percentageOfValid": 0.4
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "HAUTE GARONNE",
+     "turnoutPercentage": 81.5,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 40.3
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 16.8
+      },
+      {
+       "name": "Raymond Barre",
+       "percentageOfValid": 14.7
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 13.2
+      },
+      {
+       "name": "André Lajoinie",
+       "percentageOfValid": 5.9
+      },
+      {
+       "name": "Antoine Waechter",
+       "percentageOfValid": 3.7
+      },
+      {
+       "name": "Pierre Juquin",
+       "percentageOfValid": 3
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2
+      },
+      {
+       "name": "Pierre Boussel",
+       "percentageOfValid": 0.3
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "GERS",
+     "turnoutPercentage": 82.4,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 40.1
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 20.3
+      },
+      {
+       "name": "Raymond Barre",
+       "percentageOfValid": 14.5
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 10.7
+      },
+      {
+       "name": "André Lajoinie",
+       "percentageOfValid": 5.9
+      },
+      {
+       "name": "Antoine Waechter",
+       "percentageOfValid": 3.8
+      },
+      {
+       "name": "Pierre Juquin",
+       "percentageOfValid": 2.4
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2
+      },
+      {
+       "name": "Pierre Boussel",
+       "percentageOfValid": 0.3
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "GIRONDE",
+     "turnoutPercentage": 82.4,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 38.9
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 19.4
+      },
+      {
+       "name": "Raymond Barre",
+       "percentageOfValid": 15.6
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 12.3
+      },
+      {
+       "name": "André Lajoinie",
+       "percentageOfValid": 6.3
+      },
+      {
+       "name": "Antoine Waechter",
+       "percentageOfValid": 3
+      },
+      {
+       "name": "Pierre Juquin",
+       "percentageOfValid": 2.2
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2
+      },
+      {
+       "name": "Pierre Boussel",
+       "percentageOfValid": 0.4
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "HERAULT",
+     "turnoutPercentage": 81.8,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 31.1
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 17.3
+      },
+      {
+       "name": "Raymond Barre",
+       "percentageOfValid": 13.6
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 19.9
+      },
+      {
+       "name": "André Lajoinie",
+       "percentageOfValid": 9
+      },
+      {
+       "name": "Antoine Waechter",
+       "percentageOfValid": 3.3
+      },
+      {
+       "name": "Pierre Juquin",
+       "percentageOfValid": 3.5
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 1.7
+      },
+      {
+       "name": "Pierre Boussel",
+       "percentageOfValid": 0.4
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "ILLE ET VILAINE",
+     "turnoutPercentage": 83,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 37.6
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 20.9
+      },
+      {
+       "name": "Raymond Barre",
+       "percentageOfValid": 20.4
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 8.6
+      },
+      {
+       "name": "André Lajoinie",
+       "percentageOfValid": 2.8
+      },
+      {
+       "name": "Antoine Waechter",
+       "percentageOfValid": 4.4
+      },
+      {
+       "name": "Pierre Juquin",
+       "percentageOfValid": 2.1
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.6
+      },
+      {
+       "name": "Pierre Boussel",
+       "percentageOfValid": 0.4
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "INDRE",
+     "turnoutPercentage": 83.8,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 37.6
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 19.9
+      },
+      {
+       "name": "Raymond Barre",
+       "percentageOfValid": 14.7
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 11.3
+      },
+      {
+       "name": "André Lajoinie",
+       "percentageOfValid": 8.4
+      },
+      {
+       "name": "Antoine Waechter",
+       "percentageOfValid": 2.9
+      },
+      {
+       "name": "Pierre Juquin",
+       "percentageOfValid": 2.1
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.6
+      },
+      {
+       "name": "Pierre Boussel",
+       "percentageOfValid": 0.4
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "INDRE ET LOIRE ",
+     "turnoutPercentage": 81.4,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 37.5
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 18.3
+      },
+      {
+       "name": "Raymond Barre",
+       "percentageOfValid": 18.7
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 12.2
+      },
+      {
+       "name": "André Lajoinie",
+       "percentageOfValid": 5
+      },
+      {
+       "name": "Antoine Waechter",
+       "percentageOfValid": 3.5
+      },
+      {
+       "name": "Pierre Juquin",
+       "percentageOfValid": 2
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.2
+      },
+      {
+       "name": "Pierre Boussel",
+       "percentageOfValid": 0.5
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "ISERE",
+     "turnoutPercentage": 81.9,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 33.9
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 16.6
+      },
+      {
+       "name": "Raymond Barre",
+       "percentageOfValid": 16.9
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 16.1
+      },
+      {
+       "name": "André Lajoinie",
+       "percentageOfValid": 6.8
+      },
+      {
+       "name": "Antoine Waechter",
+       "percentageOfValid": 4.6
+      },
+      {
+       "name": "Pierre Juquin",
+       "percentageOfValid": 2.8
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 1.8
+      },
+      {
+       "name": "Pierre Boussel",
+       "percentageOfValid": 0.4
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "JURA",
+     "turnoutPercentage": 82.6,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 33.4
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 18.8
+      },
+      {
+       "name": "Raymond Barre",
+       "percentageOfValid": 17.4
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 14.5
+      },
+      {
+       "name": "André Lajoinie",
+       "percentageOfValid": 5.6
+      },
+      {
+       "name": "Antoine Waechter",
+       "percentageOfValid": 5.4
+      },
+      {
+       "name": "Pierre Juquin",
+       "percentageOfValid": 2
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.5
+      },
+      {
+       "name": "Pierre Boussel",
+       "percentageOfValid": 0.5
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "LANDES",
+     "turnoutPercentage": 85.4,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 42.1
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 21
+      },
+      {
+       "name": "Raymond Barre",
+       "percentageOfValid": 15
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 9
+      },
+      {
+       "name": "André Lajoinie",
+       "percentageOfValid": 6.9
+      },
+      {
+       "name": "Antoine Waechter",
+       "percentageOfValid": 2.3
+      },
+      {
+       "name": "Pierre Juquin",
+       "percentageOfValid": 2
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 1.5
+      },
+      {
+       "name": "Pierre Boussel",
+       "percentageOfValid": 0.3
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "LOIR ET CHER",
+     "turnoutPercentage": 84.6,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 35.5
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 19.4
+      },
+      {
+       "name": "Raymond Barre",
+       "percentageOfValid": 18.2
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 12.8
+      },
+      {
+       "name": "André Lajoinie",
+       "percentageOfValid": 6.4
+      },
+      {
+       "name": "Antoine Waechter",
+       "percentageOfValid": 3.1
+      },
+      {
+       "name": "Pierre Juquin",
+       "percentageOfValid": 1.9
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.2
+      },
+      {
+       "name": "Pierre Boussel",
+       "percentageOfValid": 0.4
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "LOIRE",
+     "turnoutPercentage": 79.8,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 30.4
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 17.9
+      },
+      {
+       "name": "Raymond Barre",
+       "percentageOfValid": 18.5
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 17.4
+      },
+      {
+       "name": "André Lajoinie",
+       "percentageOfValid": 7
+      },
+      {
+       "name": "Antoine Waechter",
+       "percentageOfValid": 4.1
+      },
+      {
+       "name": "Pierre Juquin",
+       "percentageOfValid": 2.3
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2
+      },
+      {
+       "name": "Pierre Boussel",
+       "percentageOfValid": 0.5
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "HAUTE LOIRE",
+     "turnoutPercentage": 82.4,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 30
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 21
+      },
+      {
+       "name": "Raymond Barre",
+       "percentageOfValid": 21.4
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 14.1
+      },
+      {
+       "name": "André Lajoinie",
+       "percentageOfValid": 4.4
+      },
+      {
+       "name": "Antoine Waechter",
+       "percentageOfValid": 4
+      },
+      {
+       "name": "Pierre Juquin",
+       "percentageOfValid": 2.3
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.3
+      },
+      {
+       "name": "Pierre Boussel",
+       "percentageOfValid": 0.5
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "LOIRE ATLANTIQUE",
+     "turnoutPercentage": 81.4,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 36.8
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 19.8
+      },
+      {
+       "name": "Raymond Barre",
+       "percentageOfValid": 19.9
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 10
+      },
+      {
+       "name": "André Lajoinie",
+       "percentageOfValid": 4
+      },
+      {
+       "name": "Antoine Waechter",
+       "percentageOfValid": 4.3
+      },
+      {
+       "name": "Pierre Juquin",
+       "percentageOfValid": 2.4
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.4
+      },
+      {
+       "name": "Pierre Boussel",
+       "percentageOfValid": 0.5
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "LOIRET",
+     "turnoutPercentage": 83.7,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 31.8
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 21
+      },
+      {
+       "name": "Raymond Barre",
+       "percentageOfValid": 18.3
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 14.9
+      },
+      {
+       "name": "André Lajoinie",
+       "percentageOfValid": 6
+      },
+      {
+       "name": "Antoine Waechter",
+       "percentageOfValid": 3.7
+      },
+      {
+       "name": "Pierre Juquin",
+       "percentageOfValid": 1.8
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2
+      },
+      {
+       "name": "Pierre Boussel",
+       "percentageOfValid": 0.4
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "LOT",
+     "turnoutPercentage": 85.2,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 38.8
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 23.8
+      },
+      {
+       "name": "Raymond Barre",
+       "percentageOfValid": 12.1
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 8.3
+      },
+      {
+       "name": "André Lajoinie",
+       "percentageOfValid": 7.1
+      },
+      {
+       "name": "Antoine Waechter",
+       "percentageOfValid": 4.4
+      },
+      {
+       "name": "Pierre Juquin",
+       "percentageOfValid": 3
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.1
+      },
+      {
+       "name": "Pierre Boussel",
+       "percentageOfValid": 0.4
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "LOT ET GARONNE ",
+     "turnoutPercentage": 84.4,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 33.6
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 18.5
+      },
+      {
+       "name": "Raymond Barre",
+       "percentageOfValid": 16
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 15.4
+      },
+      {
+       "name": "André Lajoinie",
+       "percentageOfValid": 8.5
+      },
+      {
+       "name": "Antoine Waechter",
+       "percentageOfValid": 3.5
+      },
+      {
+       "name": "Pierre Juquin",
+       "percentageOfValid": 2.3
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 1.8
+      },
+      {
+       "name": "Pierre Boussel",
+       "percentageOfValid": 0.3
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "LOZERE",
+     "turnoutPercentage": 82.3,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 26.8
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 26.9
+      },
+      {
+       "name": "Raymond Barre",
+       "percentageOfValid": 21.6
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 11.6
+      },
+      {
+       "name": "André Lajoinie",
+       "percentageOfValid": 4.9
+      },
+      {
+       "name": "Antoine Waechter",
+       "percentageOfValid": 3.4
+      },
+      {
+       "name": "Pierre Juquin",
+       "percentageOfValid": 2.6
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 1.7
+      },
+      {
+       "name": "Pierre Boussel",
+       "percentageOfValid": 0.4
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "MAINE ET LOIRE ",
+     "turnoutPercentage": 84.1,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 32.6
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 22.1
+      },
+      {
+       "name": "Raymond Barre",
+       "percentageOfValid": 24.3
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 9.5
+      },
+      {
+       "name": "André Lajoinie",
+       "percentageOfValid": 2.7
+      },
+      {
+       "name": "Antoine Waechter",
+       "percentageOfValid": 4.1
+      },
+      {
+       "name": "Pierre Juquin",
+       "percentageOfValid": 1.6
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.6
+      },
+      {
+       "name": "Pierre Boussel",
+       "percentageOfValid": 0.4
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "MANCHE",
+     "turnoutPercentage": 82.6,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 33.8
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 23.3
+      },
+      {
+       "name": "Raymond Barre",
+       "percentageOfValid": 20.9
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 10.8
+      },
+      {
+       "name": "André Lajoinie",
+       "percentageOfValid": 2.8
+      },
+      {
+       "name": "Antoine Waechter",
+       "percentageOfValid": 4.3
+      },
+      {
+       "name": "Pierre Juquin",
+       "percentageOfValid": 1.5
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.2
+      },
+      {
+       "name": "Pierre Boussel",
+       "percentageOfValid": 0.5
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "MARNE",
+     "turnoutPercentage": 80.7,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 34.6
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 20.5
+      },
+      {
+       "name": "Raymond Barre",
+       "percentageOfValid": 17.2
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 14
+      },
+      {
+       "name": "André Lajoinie",
+       "percentageOfValid": 5.8
+      },
+      {
+       "name": "Antoine Waechter",
+       "percentageOfValid": 4
+      },
+      {
+       "name": "Pierre Juquin",
+       "percentageOfValid": 1.4
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.1
+      },
+      {
+       "name": "Pierre Boussel",
+       "percentageOfValid": 0.4
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "HAUTE MARNE",
+     "turnoutPercentage": 81,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 35.3
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 19.6
+      },
+      {
+       "name": "Raymond Barre",
+       "percentageOfValid": 15.6
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 15.6
+      },
+      {
+       "name": "André Lajoinie",
+       "percentageOfValid": 5.4
+      },
+      {
+       "name": "Antoine Waechter",
+       "percentageOfValid": 4.2
+      },
+      {
+       "name": "Pierre Juquin",
+       "percentageOfValid": 1.4
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.4
+      },
+      {
+       "name": "Pierre Boussel",
+       "percentageOfValid": 0.5
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "MAYENNE",
+     "turnoutPercentage": 85.3,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 33.6
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 24.1
+      },
+      {
+       "name": "Raymond Barre",
+       "percentageOfValid": 23.4
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 8.2
+      },
+      {
+       "name": "André Lajoinie",
+       "percentageOfValid": 2.2
+      },
+      {
+       "name": "Antoine Waechter",
+       "percentageOfValid": 4.1
+      },
+      {
+       "name": "Pierre Juquin",
+       "percentageOfValid": 1.6
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.3
+      },
+      {
+       "name": "Pierre Boussel",
+       "percentageOfValid": 0.5
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "MEURTHE ET MOSELLE",
+     "turnoutPercentage": 80,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 35.1
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 15.6
+      },
+      {
+       "name": "Raymond Barre",
+       "percentageOfValid": 18
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 14.8
+      },
+      {
+       "name": "André Lajoinie",
+       "percentageOfValid": 6.8
+      },
+      {
+       "name": "Antoine Waechter",
+       "percentageOfValid": 4.2
+      },
+      {
+       "name": "Pierre Juquin",
+       "percentageOfValid": 2.4
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.6
+      },
+      {
+       "name": "Pierre Boussel",
+       "percentageOfValid": 0.5
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "MEUSE",
+     "turnoutPercentage": 83.3,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 35.1
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 18.1
+      },
+      {
+       "name": "Raymond Barre",
+       "percentageOfValid": 18.4
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 15
+      },
+      {
+       "name": "André Lajoinie",
+       "percentageOfValid": 4.5
+      },
+      {
+       "name": "Antoine Waechter",
+       "percentageOfValid": 4.5
+      },
+      {
+       "name": "Pierre Juquin",
+       "percentageOfValid": 1.3
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.6
+      },
+      {
+       "name": "Pierre Boussel",
+       "percentageOfValid": 0.4
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "MORBIHAN",
+     "turnoutPercentage": 84,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 35
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 19.9
+      },
+      {
+       "name": "Raymond Barre",
+       "percentageOfValid": 19.7
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 13
+      },
+      {
+       "name": "André Lajoinie",
+       "percentageOfValid": 4.4
+      },
+      {
+       "name": "Antoine Waechter",
+       "percentageOfValid": 3.9
+      },
+      {
+       "name": "Pierre Juquin",
+       "percentageOfValid": 1.7
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.1
+      },
+      {
+       "name": "Pierre Boussel",
+       "percentageOfValid": 0.3
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "MOSELLE",
+     "turnoutPercentage": 82.2,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 33.3
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 16.3
+      },
+      {
+       "name": "Raymond Barre",
+       "percentageOfValid": 16.7
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 19.9
+      },
+      {
+       "name": "André Lajoinie",
+       "percentageOfValid": 4.1
+      },
+      {
+       "name": "Antoine Waechter",
+       "percentageOfValid": 4.8
+      },
+      {
+       "name": "Pierre Juquin",
+       "percentageOfValid": 1.4
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 3
+      },
+      {
+       "name": "Pierre Boussel",
+       "percentageOfValid": 0.5
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "NIEVRE",
+     "turnoutPercentage": 82.5,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 44.5
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 17
+      },
+      {
+       "name": "Raymond Barre",
+       "percentageOfValid": 12.5
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 9.7
+      },
+      {
+       "name": "André Lajoinie",
+       "percentageOfValid": 9.6
+      },
+      {
+       "name": "Antoine Waechter",
+       "percentageOfValid": 2.8
+      },
+      {
+       "name": "Pierre Juquin",
+       "percentageOfValid": 1.8
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 1.7
+      },
+      {
+       "name": "Pierre Boussel",
+       "percentageOfValid": 0.4
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "NORD",
+     "turnoutPercentage": 83.2,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 36.7
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 15
+      },
+      {
+       "name": "Raymond Barre",
+       "percentageOfValid": 15.6
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 15.2
+      },
+      {
+       "name": "André Lajoinie",
+       "percentageOfValid": 10.3
+      },
+      {
+       "name": "Antoine Waechter",
+       "percentageOfValid": 2.9
+      },
+      {
+       "name": "Pierre Juquin",
+       "percentageOfValid": 1.5
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.3
+      },
+      {
+       "name": "Pierre Boussel",
+       "percentageOfValid": 0.4
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "OISE",
+     "turnoutPercentage": 84.5,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 36.5
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 17.7
+      },
+      {
+       "name": "Raymond Barre",
+       "percentageOfValid": 14.1
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 16.7
+      },
+      {
+       "name": "André Lajoinie",
+       "percentageOfValid": 7.3
+      },
+      {
+       "name": "Antoine Waechter",
+       "percentageOfValid": 3.3
+      },
+      {
+       "name": "Pierre Juquin",
+       "percentageOfValid": 1.6
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.4
+      },
+      {
+       "name": "Pierre Boussel",
+       "percentageOfValid": 0.4
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "ORNE",
+     "turnoutPercentage": 83.8,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 34.1
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 23.4
+      },
+      {
+       "name": "Raymond Barre",
+       "percentageOfValid": 19.3
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 11.8
+      },
+      {
+       "name": "André Lajoinie",
+       "percentageOfValid": 3
+      },
+      {
+       "name": "Antoine Waechter",
+       "percentageOfValid": 4
+      },
+      {
+       "name": "Pierre Juquin",
+       "percentageOfValid": 1.7
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.3
+      },
+      {
+       "name": "Pierre Boussel",
+       "percentageOfValid": 0.4
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "PAS DE CALAIS",
+     "turnoutPercentage": 85.3,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 41.2
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 14.5
+      },
+      {
+       "name": "Raymond Barre",
+       "percentageOfValid": 14
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 11.4
+      },
+      {
+       "name": "André Lajoinie",
+       "percentageOfValid": 11.6
+      },
+      {
+       "name": "Antoine Waechter",
+       "percentageOfValid": 2.7
+      },
+      {
+       "name": "Pierre Juquin",
+       "percentageOfValid": 1.4
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.7
+      },
+      {
+       "name": "Pierre Boussel",
+       "percentageOfValid": 0.4
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "PUY DE DOME",
+     "turnoutPercentage": 82.5,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 34.2
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 19.6
+      },
+      {
+       "name": "Raymond Barre",
+       "percentageOfValid": 17.5
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 11.6
+      },
+      {
+       "name": "André Lajoinie",
+       "percentageOfValid": 7.1
+      },
+      {
+       "name": "Antoine Waechter",
+       "percentageOfValid": 4
+      },
+      {
+       "name": "Pierre Juquin",
+       "percentageOfValid": 3.2
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.3
+      },
+      {
+       "name": "Pierre Boussel",
+       "percentageOfValid": 0.5
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "PYRENEES ATLANTIQUES",
+     "turnoutPercentage": 82.6,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 33.8
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 24.5
+      },
+      {
+       "name": "Raymond Barre",
+       "percentageOfValid": 18.1
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 10.7
+      },
+      {
+       "name": "André Lajoinie",
+       "percentageOfValid": 4.9
+      },
+      {
+       "name": "Antoine Waechter",
+       "percentageOfValid": 3.4
+      },
+      {
+       "name": "Pierre Juquin",
+       "percentageOfValid": 2.3
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 1.9
+      },
+      {
+       "name": "Pierre Boussel",
+       "percentageOfValid": 0.3
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "HAUTES PYRENEES",
+     "turnoutPercentage": 80.8,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 37.9
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 18.3
+      },
+      {
+       "name": "Raymond Barre",
+       "percentageOfValid": 15.6
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 9.9
+      },
+      {
+       "name": "André Lajoinie",
+       "percentageOfValid": 9.8
+      },
+      {
+       "name": "Antoine Waechter",
+       "percentageOfValid": 3.2
+      },
+      {
+       "name": "Pierre Juquin",
+       "percentageOfValid": 3.1
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 1.8
+      },
+      {
+       "name": "Pierre Boussel",
+       "percentageOfValid": 0.4
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "PYRENEES ORIENTALES",
+     "turnoutPercentage": 80.3,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 31.4
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 17.8
+      },
+      {
+       "name": "Raymond Barre",
+       "percentageOfValid": 13.4
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 20.5
+      },
+      {
+       "name": "André Lajoinie",
+       "percentageOfValid": 9.4
+      },
+      {
+       "name": "Antoine Waechter",
+       "percentageOfValid": 3.2
+      },
+      {
+       "name": "Pierre Juquin",
+       "percentageOfValid": 2.4
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 1.6
+      },
+      {
+       "name": "Pierre Boussel",
+       "percentageOfValid": 0.3
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "BAS RHIN",
+     "turnoutPercentage": 81.6,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 28.2
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 17.6
+      },
+      {
+       "name": "Raymond Barre",
+       "percentageOfValid": 18.6
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 21.9
+      },
+      {
+       "name": "André Lajoinie",
+       "percentageOfValid": 1.3
+      },
+      {
+       "name": "Antoine Waechter",
+       "percentageOfValid": 9.4
+      },
+      {
+       "name": "Pierre Juquin",
+       "percentageOfValid": 0.9
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 1.8
+      },
+      {
+       "name": "Pierre Boussel",
+       "percentageOfValid": 0.3
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "HAUT RHIN",
+     "turnoutPercentage": 82.2,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 29.6
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 17.1
+      },
+      {
+       "name": "Raymond Barre",
+       "percentageOfValid": 18.1
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 21.7
+      },
+      {
+       "name": "André Lajoinie",
+       "percentageOfValid": 1.5
+      },
+      {
+       "name": "Antoine Waechter",
+       "percentageOfValid": 9.3
+      },
+      {
+       "name": "Pierre Juquin",
+       "percentageOfValid": 0.8
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 1.7
+      },
+      {
+       "name": "Pierre Boussel",
+       "percentageOfValid": 0.3
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "RHONE",
+     "turnoutPercentage": 80.3,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 29.3
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 17.4
+      },
+      {
+       "name": "Raymond Barre",
+       "percentageOfValid": 22
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 18
+      },
+      {
+       "name": "André Lajoinie",
+       "percentageOfValid": 5.5
+      },
+      {
+       "name": "Antoine Waechter",
+       "percentageOfValid": 3.8
+      },
+      {
+       "name": "Pierre Juquin",
+       "percentageOfValid": 2.2
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 1.5
+      },
+      {
+       "name": "Pierre Boussel",
+       "percentageOfValid": 0.3
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "HAUTE SAONE",
+     "turnoutPercentage": 84,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 37.4
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 20.1
+      },
+      {
+       "name": "Raymond Barre",
+       "percentageOfValid": 15.5
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 13.9
+      },
+      {
+       "name": "André Lajoinie",
+       "percentageOfValid": 4.6
+      },
+      {
+       "name": "Antoine Waechter",
+       "percentageOfValid": 4.1
+      },
+      {
+       "name": "Pierre Juquin",
+       "percentageOfValid": 1.6
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.3
+      },
+      {
+       "name": "Pierre Boussel",
+       "percentageOfValid": 0.4
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "SAONE ET LOIRE ",
+     "turnoutPercentage": 79.9,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 37.6
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 20.6
+      },
+      {
+       "name": "Raymond Barre",
+       "percentageOfValid": 17.2
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 11.1
+      },
+      {
+       "name": "André Lajoinie",
+       "percentageOfValid": 6.5
+      },
+      {
+       "name": "Antoine Waechter",
+       "percentageOfValid": 3.3
+      },
+      {
+       "name": "Pierre Juquin",
+       "percentageOfValid": 1.6
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 1.9
+      },
+      {
+       "name": "Pierre Boussel",
+       "percentageOfValid": 0.4
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "SARTHE",
+     "turnoutPercentage": 82.2,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 38.1
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 19.3
+      },
+      {
+       "name": "Raymond Barre",
+       "percentageOfValid": 18.1
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 9.3
+      },
+      {
+       "name": "André Lajoinie",
+       "percentageOfValid": 6.2
+      },
+      {
+       "name": "Antoine Waechter",
+       "percentageOfValid": 3.6
+      },
+      {
+       "name": "Pierre Juquin",
+       "percentageOfValid": 2.2
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.7
+      },
+      {
+       "name": "Pierre Boussel",
+       "percentageOfValid": 0.5
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "SAVOIE",
+     "turnoutPercentage": 79.9,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 30.4
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 21
+      },
+      {
+       "name": "Raymond Barre",
+       "percentageOfValid": 18
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 15.2
+      },
+      {
+       "name": "André Lajoinie",
+       "percentageOfValid": 5.9
+      },
+      {
+       "name": "Antoine Waechter",
+       "percentageOfValid": 5
+      },
+      {
+       "name": "Pierre Juquin",
+       "percentageOfValid": 2.2
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 1.9
+      },
+      {
+       "name": "Pierre Boussel",
+       "percentageOfValid": 0.4
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "HAUTE SAVOIE",
+     "turnoutPercentage": 80.2,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 27.2
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 22.5
+      },
+      {
+       "name": "Raymond Barre",
+       "percentageOfValid": 22.8
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 15.5
+      },
+      {
+       "name": "André Lajoinie",
+       "percentageOfValid": 3.2
+      },
+      {
+       "name": "Antoine Waechter",
+       "percentageOfValid": 5.4
+      },
+      {
+       "name": "Pierre Juquin",
+       "percentageOfValid": 1.6
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 1.5
+      },
+      {
+       "name": "Pierre Boussel",
+       "percentageOfValid": 0.3
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "PARIS",
+     "turnoutPercentage": 76.9,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 29.5
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 31.6
+      },
+      {
+       "name": "Raymond Barre",
+       "percentageOfValid": 13.6
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 13.4
+      },
+      {
+       "name": "André Lajoinie",
+       "percentageOfValid": 3.7
+      },
+      {
+       "name": "Antoine Waechter",
+       "percentageOfValid": 3.6
+      },
+      {
+       "name": "Pierre Juquin",
+       "percentageOfValid": 2.8
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 1.6
+      },
+      {
+       "name": "Pierre Boussel",
+       "percentageOfValid": 0.3
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "SEINE MARITIME ",
+     "turnoutPercentage": 82.2,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 39
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 16.8
+      },
+      {
+       "name": "Raymond Barre",
+       "percentageOfValid": 16.1
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 11.2
+      },
+      {
+       "name": "André Lajoinie",
+       "percentageOfValid": 8.7
+      },
+      {
+       "name": "Antoine Waechter",
+       "percentageOfValid": 3.4
+      },
+      {
+       "name": "Pierre Juquin",
+       "percentageOfValid": 2.1
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.4
+      },
+      {
+       "name": "Pierre Boussel",
+       "percentageOfValid": 0.4
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "SEINE ET MARNE ",
+     "turnoutPercentage": 81.5,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 33
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 19.9
+      },
+      {
+       "name": "Raymond Barre",
+       "percentageOfValid": 15.1
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 17.8
+      },
+      {
+       "name": "André Lajoinie",
+       "percentageOfValid": 6.3
+      },
+      {
+       "name": "Antoine Waechter",
+       "percentageOfValid": 3.8
+      },
+      {
+       "name": "Pierre Juquin",
+       "percentageOfValid": 1.9
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 1.8
+      },
+      {
+       "name": "Pierre Boussel",
+       "percentageOfValid": 0.4
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "YVELINES",
+     "turnoutPercentage": 82.1,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 29.4
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 24.5
+      },
+      {
+       "name": "Raymond Barre",
+       "percentageOfValid": 18.5
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 15.1
+      },
+      {
+       "name": "André Lajoinie",
+       "percentageOfValid": 4.7
+      },
+      {
+       "name": "Antoine Waechter",
+       "percentageOfValid": 4
+      },
+      {
+       "name": "Pierre Juquin",
+       "percentageOfValid": 2
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 1.6
+      },
+      {
+       "name": "Pierre Boussel",
+       "percentageOfValid": 0.4
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "DEUX SEVRES",
+     "turnoutPercentage": 84.2,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 37.5
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 21.2
+      },
+      {
+       "name": "Raymond Barre",
+       "percentageOfValid": 21.1
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 7.5
+      },
+      {
+       "name": "André Lajoinie",
+       "percentageOfValid": 3.2
+      },
+      {
+       "name": "Antoine Waechter",
+       "percentageOfValid": 4.5
+      },
+      {
+       "name": "Pierre Juquin",
+       "percentageOfValid": 1.8
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.7
+      },
+      {
+       "name": "Pierre Boussel",
+       "percentageOfValid": 0.6
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "SOMME",
+     "turnoutPercentage": 85.7,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 36.7
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 16.9
+      },
+      {
+       "name": "Raymond Barre",
+       "percentageOfValid": 14.9
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 13.8
+      },
+      {
+       "name": "André Lajoinie",
+       "percentageOfValid": 10.1
+      },
+      {
+       "name": "Antoine Waechter",
+       "percentageOfValid": 2.9
+      },
+      {
+       "name": "Pierre Juquin",
+       "percentageOfValid": 1.8
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.6
+      },
+      {
+       "name": "Pierre Boussel",
+       "percentageOfValid": 0.4
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "TARN",
+     "turnoutPercentage": 85.3,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 36.5
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 19.2
+      },
+      {
+       "name": "Raymond Barre",
+       "percentageOfValid": 14.7
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 14.8
+      },
+      {
+       "name": "André Lajoinie",
+       "percentageOfValid": 6.2
+      },
+      {
+       "name": "Antoine Waechter",
+       "percentageOfValid": 3.9
+      },
+      {
+       "name": "Pierre Juquin",
+       "percentageOfValid": 2.3
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.1
+      },
+      {
+       "name": "Pierre Boussel",
+       "percentageOfValid": 0.4
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "TARN ET GARONNE",
+     "turnoutPercentage": 83.8,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 36.4
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 20.4
+      },
+      {
+       "name": "Raymond Barre",
+       "percentageOfValid": 13.7
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 15.2
+      },
+      {
+       "name": "André Lajoinie",
+       "percentageOfValid": 5.9
+      },
+      {
+       "name": "Antoine Waechter",
+       "percentageOfValid": 3.9
+      },
+      {
+       "name": "Pierre Juquin",
+       "percentageOfValid": 2.1
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2
+      },
+      {
+       "name": "Pierre Boussel",
+       "percentageOfValid": 0.4
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "VAR",
+     "turnoutPercentage": 81.1,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 25.5
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 19.9
+      },
+      {
+       "name": "Raymond Barre",
+       "percentageOfValid": 16.2
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 25.1
+      },
+      {
+       "name": "André Lajoinie",
+       "percentageOfValid": 7.1
+      },
+      {
+       "name": "Antoine Waechter",
+       "percentageOfValid": 2.8
+      },
+      {
+       "name": "Pierre Juquin",
+       "percentageOfValid": 1.9
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 1.2
+      },
+      {
+       "name": "Pierre Boussel",
+       "percentageOfValid": 0.3
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "VAUCLUSE",
+     "turnoutPercentage": 83.9,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 29.4
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 16.7
+      },
+      {
+       "name": "Raymond Barre",
+       "percentageOfValid": 15.2
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 23.1
+      },
+      {
+       "name": "André Lajoinie",
+       "percentageOfValid": 7.8
+      },
+      {
+       "name": "Antoine Waechter",
+       "percentageOfValid": 3.7
+      },
+      {
+       "name": "Pierre Juquin",
+       "percentageOfValid": 2
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 1.6
+      },
+      {
+       "name": "Pierre Boussel",
+       "percentageOfValid": 0.4
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "VENDEE",
+     "turnoutPercentage": 86.1,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 32.2
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 24.5
+      },
+      {
+       "name": "Raymond Barre",
+       "percentageOfValid": 24
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 8.7
+      },
+      {
+       "name": "André Lajoinie",
+       "percentageOfValid": 2.7
+      },
+      {
+       "name": "Antoine Waechter",
+       "percentageOfValid": 3.9
+      },
+      {
+       "name": "Pierre Juquin",
+       "percentageOfValid": 1.4
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.2
+      },
+      {
+       "name": "Pierre Boussel",
+       "percentageOfValid": 0.4
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "VIENNE",
+     "turnoutPercentage": 82.9,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 37.9
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 21.8
+      },
+      {
+       "name": "Raymond Barre",
+       "percentageOfValid": 16.4
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 9.3
+      },
+      {
+       "name": "André Lajoinie",
+       "percentageOfValid": 5.8
+      },
+      {
+       "name": "Antoine Waechter",
+       "percentageOfValid": 3.8
+      },
+      {
+       "name": "Pierre Juquin",
+       "percentageOfValid": 2.3
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.3
+      },
+      {
+       "name": "Pierre Boussel",
+       "percentageOfValid": 0.5
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "HAUTE VIENNE",
+     "turnoutPercentage": 84.4,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 37.9
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 22.1
+      },
+      {
+       "name": "Raymond Barre",
+       "percentageOfValid": 11
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 7.8
+      },
+      {
+       "name": "André Lajoinie",
+       "percentageOfValid": 11.4
+      },
+      {
+       "name": "Antoine Waechter",
+       "percentageOfValid": 3.1
+      },
+      {
+       "name": "Pierre Juquin",
+       "percentageOfValid": 4.1
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.3
+      },
+      {
+       "name": "Pierre Boussel",
+       "percentageOfValid": 0.4
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "VOSGES",
+     "turnoutPercentage": 82.7,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 35.4
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 19.2
+      },
+      {
+       "name": "Raymond Barre",
+       "percentageOfValid": 17.4
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 14.9
+      },
+      {
+       "name": "André Lajoinie",
+       "percentageOfValid": 3.9
+      },
+      {
+       "name": "Antoine Waechter",
+       "percentageOfValid": 4.8
+      },
+      {
+       "name": "Pierre Juquin",
+       "percentageOfValid": 1.4
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.5
+      },
+      {
+       "name": "Pierre Boussel",
+       "percentageOfValid": 0.5
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "YONNE",
+     "turnoutPercentage": 82.1,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 33.2
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 20
+      },
+      {
+       "name": "Raymond Barre",
+       "percentageOfValid": 17.2
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 15.7
+      },
+      {
+       "name": "André Lajoinie",
+       "percentageOfValid": 6.3
+      },
+      {
+       "name": "Antoine Waechter",
+       "percentageOfValid": 3.6
+      },
+      {
+       "name": "Pierre Juquin",
+       "percentageOfValid": 1.7
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 1.8
+      },
+      {
+       "name": "Pierre Boussel",
+       "percentageOfValid": 0.5
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "TERRITOIRE DE BELFORT",
+     "turnoutPercentage": 81.9,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 36.8
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 17.3
+      },
+      {
+       "name": "Raymond Barre",
+       "percentageOfValid": 13.9
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 16.8
+      },
+      {
+       "name": "André Lajoinie",
+       "percentageOfValid": 4.5
+      },
+      {
+       "name": "Antoine Waechter",
+       "percentageOfValid": 5.3
+      },
+      {
+       "name": "Pierre Juquin",
+       "percentageOfValid": 2.1
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.9
+      },
+      {
+       "name": "Pierre Boussel",
+       "percentageOfValid": 0.5
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "ESSONNE",
+     "turnoutPercentage": 81.7,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 32.9
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 19.3
+      },
+      {
+       "name": "Raymond Barre",
+       "percentageOfValid": 15.8
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 15
+      },
+      {
+       "name": "André Lajoinie",
+       "percentageOfValid": 6.9
+      },
+      {
+       "name": "Antoine Waechter",
+       "percentageOfValid": 4.3
+      },
+      {
+       "name": "Pierre Juquin",
+       "percentageOfValid": 3.4
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 1.9
+      },
+      {
+       "name": "Pierre Boussel",
+       "percentageOfValid": 0.4
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "HAUTS DE SEINE ",
+     "turnoutPercentage": 80.9,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 29.1
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 24.7
+      },
+      {
+       "name": "Raymond Barre",
+       "percentageOfValid": 16.5
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 14.8
+      },
+      {
+       "name": "André Lajoinie",
+       "percentageOfValid": 6.9
+      },
+      {
+       "name": "Antoine Waechter",
+       "percentageOfValid": 3.7
+      },
+      {
+       "name": "Pierre Juquin",
+       "percentageOfValid": 2.4
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 1.6
+      },
+      {
+       "name": "Pierre Boussel",
+       "percentageOfValid": 0.4
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "SEINE SAINT-DENIS",
+     "turnoutPercentage": 77.8,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 32.9
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 14.6
+      },
+      {
+       "name": "Raymond Barre",
+       "percentageOfValid": 11.1
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 19.8
+      },
+      {
+       "name": "André Lajoinie",
+       "percentageOfValid": 13.5
+      },
+      {
+       "name": "Antoine Waechter",
+       "percentageOfValid": 3.3
+      },
+      {
+       "name": "Pierre Juquin",
+       "percentageOfValid": 2.6
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 1.8
+      },
+      {
+       "name": "Pierre Boussel",
+       "percentageOfValid": 0.4
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "VAL DE MARNE",
+     "turnoutPercentage": 80.1,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 31.5
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 19.4
+      },
+      {
+       "name": "Raymond Barre",
+       "percentageOfValid": 14
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 15.6
+      },
+      {
+       "name": "André Lajoinie",
+       "percentageOfValid": 10.9
+      },
+      {
+       "name": "Antoine Waechter",
+       "percentageOfValid": 3.8
+      },
+      {
+       "name": "Pierre Juquin",
+       "percentageOfValid": 2.7
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 1.6
+      },
+      {
+       "name": "Pierre Boussel",
+       "percentageOfValid": 0.4
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "VAL D'OISE",
+     "turnoutPercentage": 80.9,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 33.2
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 18
+      },
+      {
+       "name": "Raymond Barre",
+       "percentageOfValid": 14.5
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 18.1
+      },
+      {
+       "name": "André Lajoinie",
+       "percentageOfValid": 7.9
+      },
+      {
+       "name": "Antoine Waechter",
+       "percentageOfValid": 3.8
+      },
+      {
+       "name": "Pierre Juquin",
+       "percentageOfValid": 2.2
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 1.8
+      },
+      {
+       "name": "Pierre Boussel",
+       "percentageOfValid": 0.4
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "GUADELOUPE",
+     "turnoutPercentage": 41.9,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 55
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 25.3
+      },
+      {
+       "name": "Raymond Barre",
+       "percentageOfValid": 10.6
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 1.7
+      },
+      {
+       "name": "André Lajoinie",
+       "percentageOfValid": 5.5
+      },
+      {
+       "name": "Antoine Waechter",
+       "percentageOfValid": 0.6
+      },
+      {
+       "name": "Pierre Juquin",
+       "percentageOfValid": 0.4
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 0.8
+      },
+      {
+       "name": "Pierre Boussel",
+       "percentageOfValid": 0.2
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "MARTINIQUE",
+     "turnoutPercentage": 57.6,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 58.9
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 19.9
+      },
+      {
+       "name": "Raymond Barre",
+       "percentageOfValid": 16.4
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 1.2
+      },
+      {
+       "name": "André Lajoinie",
+       "percentageOfValid": 2
+      },
+      {
+       "name": "Antoine Waechter",
+       "percentageOfValid": 0.6
+      },
+      {
+       "name": "Pierre Juquin",
+       "percentageOfValid": 0.3
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 0.7
+      },
+      {
+       "name": "Pierre Boussel",
+       "percentageOfValid": 0.2
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "GUYANE",
+     "turnoutPercentage": 56,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 51.9
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 30.6
+      },
+      {
+       "name": "Raymond Barre",
+       "percentageOfValid": 9.2
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 4.7
+      },
+      {
+       "name": "André Lajoinie",
+       "percentageOfValid": 0.7
+      },
+      {
+       "name": "Antoine Waechter",
+       "percentageOfValid": 1.2
+      },
+      {
+       "name": "Pierre Juquin",
+       "percentageOfValid": 0.6
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 0.9
+      },
+      {
+       "name": "Pierre Boussel",
+       "percentageOfValid": 0.2
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "LA REUNION",
+     "turnoutPercentage": 73.6,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 51.1
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 17.5
+      },
+      {
+       "name": "Raymond Barre",
+       "percentageOfValid": 24.5
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 1.8
+      },
+      {
+       "name": "André Lajoinie",
+       "percentageOfValid": 2.5
+      },
+      {
+       "name": "Antoine Waechter",
+       "percentageOfValid": 0.8
+      },
+      {
+       "name": "Pierre Juquin",
+       "percentageOfValid": 0.6
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 0.9
+      },
+      {
+       "name": "Pierre Boussel",
+       "percentageOfValid": 0.3
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "SAINT PIERRE ET MIQUELON",
+     "turnoutPercentage": 56,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 32.2
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 35
+      },
+      {
+       "name": "Raymond Barre",
+       "percentageOfValid": 14.1
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 4.9
+      },
+      {
+       "name": "André Lajoinie",
+       "percentageOfValid": 0.9
+      },
+      {
+       "name": "Antoine Waechter",
+       "percentageOfValid": 8.4
+      },
+      {
+       "name": "Pierre Juquin",
+       "percentageOfValid": 0.9
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 2.8
+      },
+      {
+       "name": "Pierre Boussel",
+       "percentageOfValid": 0.7
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "MAYOTTE",
+     "turnoutPercentage": 69,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 4
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 36.9
+      },
+      {
+       "name": "Raymond Barre",
+       "percentageOfValid": 54.9
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 1.3
+      },
+      {
+       "name": "André Lajoinie",
+       "percentageOfValid": 1.2
+      },
+      {
+       "name": "Antoine Waechter",
+       "percentageOfValid": 0.2
+      },
+      {
+       "name": "Pierre Juquin",
+       "percentageOfValid": 0.6
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 0.5
+      },
+      {
+       "name": "Pierre Boussel",
+       "percentageOfValid": 0.4
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "WALLIS ET FUTUNA",
+     "turnoutPercentage": 72.4,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 7.2
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 52.3
+      },
+      {
+       "name": "Raymond Barre",
+       "percentageOfValid": 39.3
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 0.6
+      },
+      {
+       "name": "André Lajoinie",
+       "percentageOfValid": 0
+      },
+      {
+       "name": "Antoine Waechter",
+       "percentageOfValid": 0.2
+      },
+      {
+       "name": "Pierre Juquin",
+       "percentageOfValid": 0.1
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 0.2
+      },
+      {
+       "name": "Pierre Boussel",
+       "percentageOfValid": 0.1
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "POLYNESIE FRANCAISE",
+     "turnoutPercentage": 56.1,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 43.9
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 39.9
+      },
+      {
+       "name": "Raymond Barre",
+       "percentageOfValid": 10.1
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 2.9
+      },
+      {
+       "name": "André Lajoinie",
+       "percentageOfValid": 0.9
+      },
+      {
+       "name": "Antoine Waechter",
+       "percentageOfValid": 0.9
+      },
+      {
+       "name": "Pierre Juquin",
+       "percentageOfValid": 0.5
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 0.7
+      },
+      {
+       "name": "Pierre Boussel",
+       "percentageOfValid": 0.2
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "NOUVELLE CALEDONIE",
+     "turnoutPercentage": 58.2,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 5
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 74.6
+      },
+      {
+       "name": "Raymond Barre",
+       "percentageOfValid": 6.1
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 12.4
+      },
+      {
+       "name": "André Lajoinie",
+       "percentageOfValid": 0.3
+      },
+      {
+       "name": "Antoine Waechter",
+       "percentageOfValid": 0.6
+      },
+      {
+       "name": "Pierre Juquin",
+       "percentageOfValid": 0.2
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 0.6
+      },
+      {
+       "name": "Pierre Boussel",
+       "percentageOfValid": 0.2
+      }
+     ]
+    },
+    {
+     "code": null,
+     "name": "FRANCAIS DE L'ETRANGER",
+     "turnoutPercentage": 62.8,
+     "candidates": [
+      {
+       "name": "François Mitterrand",
+       "percentageOfValid": 28.5
+      },
+      {
+       "name": "Jacques Chirac",
+       "percentageOfValid": 35
+      },
+      {
+       "name": "Raymond Barre",
+       "percentageOfValid": 19.6
+      },
+      {
+       "name": "Jean-Marie Le Pen",
+       "percentageOfValid": 9.6
+      },
+      {
+       "name": "André Lajoinie",
+       "percentageOfValid": 0.9
+      },
+      {
+       "name": "Antoine Waechter",
+       "percentageOfValid": 3.9
+      },
+      {
+       "name": "Pierre Juquin",
+       "percentageOfValid": 1.6
+      },
+      {
+       "name": "Arlette Laguiller",
+       "percentageOfValid": 0.8
+      },
+      {
+       "name": "Pierre Boussel",
+       "percentageOfValid": 0.2
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

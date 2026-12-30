@@ -1,0 +1,2561 @@
+{
+ "source": {
+  "name": "Ministère de l'Intérieur, data.gouv.fr",
+  "urls": [
+   "https://www.data.gouv.fr/datasets/5369937da3a729239d2041e3"
+  ],
+  "license": "Licence Ouverte"
+ },
+ "rounds": [
+  {
+   "round": 1,
+   "date": "2012-04-22",
+   "territories": [
+    {
+     "code": "42",
+     "name": "ALSACE",
+     "registered": 1269261,
+     "abstentions": 258270,
+     "voters": 1010991,
+     "blankAndNull": 19648,
+     "valid": 991343,
+     "candidates": [
+      {
+       "name": "Eva Joly",
+       "votes": 27168,
+       "percentageOfRegistered": 2.14,
+       "percentageOfValid": 2.74
+      },
+      {
+       "name": "Marine Le Pen",
+       "votes": 219252,
+       "percentageOfRegistered": 17.27,
+       "percentageOfValid": 22.12
+      },
+      {
+       "name": "Nicolas Sarkozy",
+       "votes": 326317,
+       "percentageOfRegistered": 25.71,
+       "percentageOfValid": 32.92
+      },
+      {
+       "name": "Jean-Luc Mélenchon",
+       "votes": 72378,
+       "percentageOfRegistered": 5.7,
+       "percentageOfValid": 7.3
+      },
+      {
+       "name": "Philippe Poutou",
+       "votes": 10817,
+       "percentageOfRegistered": 0.85,
+       "percentageOfValid": 1.09
+      },
+      {
+       "name": "Nathalie Arthaud",
+       "votes": 6387,
+       "percentageOfRegistered": 0.5,
+       "percentageOfValid": 0.64
+      },
+      {
+       "name": "Jacques Cheminade",
+       "votes": 2977,
+       "percentageOfRegistered": 0.23,
+       "percentageOfValid": 0.3
+      },
+      {
+       "name": "François Bayrou",
+       "votes": 116116,
+       "percentageOfRegistered": 9.15,
+       "percentageOfValid": 11.71
+      },
+      {
+       "name": "Nicolas Dupont-Aignan",
+       "votes": 18649,
+       "percentageOfRegistered": 1.47,
+       "percentageOfValid": 1.88
+      },
+      {
+       "name": "François Hollande",
+       "votes": 191282,
+       "percentageOfRegistered": 15.07,
+       "percentageOfValid": 19.3
+      }
+     ]
+    },
+    {
+     "code": "72",
+     "name": "AQUITAINE",
+     "registered": 2346208,
+     "abstentions": 397170,
+     "voters": 1949038,
+     "blankAndNull": 37299,
+     "valid": 1911739,
+     "candidates": [
+      {
+       "name": "Eva Joly",
+       "votes": 45051,
+       "percentageOfRegistered": 1.92,
+       "percentageOfValid": 2.36
+      },
+      {
+       "name": "Marine Le Pen",
+       "votes": 296151,
+       "percentageOfRegistered": 12.62,
+       "percentageOfValid": 15.49
+      },
+      {
+       "name": "Nicolas Sarkozy",
+       "votes": 465365,
+       "percentageOfRegistered": 19.83,
+       "percentageOfValid": 24.34
+      },
+      {
+       "name": "Jean-Luc Mélenchon",
+       "votes": 231877,
+       "percentageOfRegistered": 9.88,
+       "percentageOfValid": 12.13
+      },
+      {
+       "name": "Philippe Poutou",
+       "votes": 30275,
+       "percentageOfRegistered": 1.29,
+       "percentageOfValid": 1.58
+      },
+      {
+       "name": "Nathalie Arthaud",
+       "votes": 9112,
+       "percentageOfRegistered": 0.39,
+       "percentageOfValid": 0.48
+      },
+      {
+       "name": "Jacques Cheminade",
+       "votes": 4364,
+       "percentageOfRegistered": 0.19,
+       "percentageOfValid": 0.23
+      },
+      {
+       "name": "François Bayrou",
+       "votes": 204687,
+       "percentageOfRegistered": 8.72,
+       "percentageOfValid": 10.71
+      },
+      {
+       "name": "Nicolas Dupont-Aignan",
+       "votes": 31187,
+       "percentageOfRegistered": 1.33,
+       "percentageOfValid": 1.63
+      },
+      {
+       "name": "François Hollande",
+       "votes": 593670,
+       "percentageOfRegistered": 25.3,
+       "percentageOfValid": 31.05
+      }
+     ]
+    },
+    {
+     "code": "83",
+     "name": "AUVERGNE",
+     "registered": 1002587,
+     "abstentions": 164438,
+     "voters": 838149,
+     "blankAndNull": 19250,
+     "valid": 818899,
+     "candidates": [
+      {
+       "name": "Eva Joly",
+       "votes": 15356,
+       "percentageOfRegistered": 1.53,
+       "percentageOfValid": 1.88
+      },
+      {
+       "name": "Marine Le Pen",
+       "votes": 139768,
+       "percentageOfRegistered": 13.94,
+       "percentageOfValid": 17.07
+      },
+      {
+       "name": "Nicolas Sarkozy",
+       "votes": 192190,
+       "percentageOfRegistered": 19.17,
+       "percentageOfValid": 23.47
+      },
+      {
+       "name": "Jean-Luc Mélenchon",
+       "votes": 104710,
+       "percentageOfRegistered": 10.44,
+       "percentageOfValid": 12.79
+      },
+      {
+       "name": "Philippe Poutou",
+       "votes": 10328,
+       "percentageOfRegistered": 1.03,
+       "percentageOfValid": 1.26
+      },
+      {
+       "name": "Nathalie Arthaud",
+       "votes": 5508,
+       "percentageOfRegistered": 0.55,
+       "percentageOfValid": 0.67
+      },
+      {
+       "name": "Jacques Cheminade",
+       "votes": 2007,
+       "percentageOfRegistered": 0.2,
+       "percentageOfValid": 0.25
+      },
+      {
+       "name": "François Bayrou",
+       "votes": 81777,
+       "percentageOfRegistered": 8.16,
+       "percentageOfValid": 9.99
+      },
+      {
+       "name": "Nicolas Dupont-Aignan",
+       "votes": 15274,
+       "percentageOfRegistered": 1.52,
+       "percentageOfValid": 1.87
+      },
+      {
+       "name": "François Hollande",
+       "votes": 251981,
+       "percentageOfRegistered": 25.13,
+       "percentageOfValid": 30.77
+      }
+     ]
+    },
+    {
+     "code": "26",
+     "name": "BOURGOGNE",
+     "registered": 1174945,
+     "abstentions": 216817,
+     "voters": 958128,
+     "blankAndNull": 19159,
+     "valid": 938969,
+     "candidates": [
+      {
+       "name": "Eva Joly",
+       "votes": 17077,
+       "percentageOfRegistered": 1.45,
+       "percentageOfValid": 1.82
+      },
+      {
+       "name": "Marine Le Pen",
+       "votes": 191148,
+       "percentageOfRegistered": 16.27,
+       "percentageOfValid": 20.36
+      },
+      {
+       "name": "Nicolas Sarkozy",
+       "votes": 250206,
+       "percentageOfRegistered": 21.3,
+       "percentageOfValid": 26.65
+      },
+      {
+       "name": "Jean-Luc Mélenchon",
+       "votes": 97185,
+       "percentageOfRegistered": 8.27,
+       "percentageOfValid": 10.35
+      },
+      {
+       "name": "Philippe Poutou",
+       "votes": 11193,
+       "percentageOfRegistered": 0.95,
+       "percentageOfValid": 1.19
+      },
+      {
+       "name": "Nathalie Arthaud",
+       "votes": 5937,
+       "percentageOfRegistered": 0.51,
+       "percentageOfValid": 0.63
+      },
+      {
+       "name": "Jacques Cheminade",
+       "votes": 2318,
+       "percentageOfRegistered": 0.2,
+       "percentageOfValid": 0.25
+      },
+      {
+       "name": "François Bayrou",
+       "votes": 81987,
+       "percentageOfRegistered": 6.98,
+       "percentageOfValid": 8.73
+      },
+      {
+       "name": "Nicolas Dupont-Aignan",
+       "votes": 19101,
+       "percentageOfRegistered": 1.63,
+       "percentageOfValid": 2.03
+      },
+      {
+       "name": "François Hollande",
+       "votes": 262817,
+       "percentageOfRegistered": 22.37,
+       "percentageOfValid": 27.99
+      }
+     ]
+    },
+    {
+     "code": "53",
+     "name": "BRETAGNE",
+     "registered": 2380594,
+     "abstentions": 364724,
+     "voters": 2015870,
+     "blankAndNull": 36077,
+     "valid": 1979793,
+     "candidates": [
+      {
+       "name": "Eva Joly",
+       "votes": 58396,
+       "percentageOfRegistered": 2.45,
+       "percentageOfValid": 2.95
+      },
+      {
+       "name": "Marine Le Pen",
+       "votes": 262095,
+       "percentageOfRegistered": 11.01,
+       "percentageOfValid": 13.24
+      },
+      {
+       "name": "Nicolas Sarkozy",
+       "votes": 508072,
+       "percentageOfRegistered": 21.34,
+       "percentageOfValid": 25.66
+      },
+      {
+       "name": "Jean-Luc Mélenchon",
+       "votes": 217929,
+       "percentageOfRegistered": 9.15,
+       "percentageOfValid": 11.01
+      },
+      {
+       "name": "Philippe Poutou",
+       "votes": 26693,
+       "percentageOfRegistered": 1.12,
+       "percentageOfValid": 1.35
+      },
+      {
+       "name": "Nathalie Arthaud",
+       "votes": 12593,
+       "percentageOfRegistered": 0.53,
+       "percentageOfValid": 0.64
+      },
+      {
+       "name": "Jacques Cheminade",
+       "votes": 5085,
+       "percentageOfRegistered": 0.21,
+       "percentageOfValid": 0.26
+      },
+      {
+       "name": "François Bayrou",
+       "votes": 224902,
+       "percentageOfRegistered": 9.45,
+       "percentageOfValid": 11.36
+      },
+      {
+       "name": "Nicolas Dupont-Aignan",
+       "votes": 35587,
+       "percentageOfRegistered": 1.49,
+       "percentageOfValid": 1.8
+      },
+      {
+       "name": "François Hollande",
+       "votes": 628441,
+       "percentageOfRegistered": 26.4,
+       "percentageOfValid": 31.74
+      }
+     ]
+    },
+    {
+     "code": "21",
+     "name": "CHAMPAGNE-ARDENNE",
+     "registered": 921101,
+     "abstentions": 185831,
+     "voters": 735270,
+     "blankAndNull": 13154,
+     "valid": 722116,
+     "candidates": [
+      {
+       "name": "Eva Joly",
+       "votes": 10150,
+       "percentageOfRegistered": 1.1,
+       "percentageOfValid": 1.41
+      },
+      {
+       "name": "Marine Le Pen",
+       "votes": 172632,
+       "percentageOfRegistered": 18.74,
+       "percentageOfValid": 23.91
+      },
+      {
+       "name": "Nicolas Sarkozy",
+       "votes": 206031,
+       "percentageOfRegistered": 22.37,
+       "percentageOfValid": 28.53
+      },
+      {
+       "name": "Jean-Luc Mélenchon",
+       "votes": 62132,
+       "percentageOfRegistered": 6.75,
+       "percentageOfValid": 8.6
+      },
+      {
+       "name": "Philippe Poutou",
+       "votes": 8602,
+       "percentageOfRegistered": 0.93,
+       "percentageOfValid": 1.19
+      },
+      {
+       "name": "Nathalie Arthaud",
+       "votes": 4984,
+       "percentageOfRegistered": 0.54,
+       "percentageOfValid": 0.69
+      },
+      {
+       "name": "Jacques Cheminade",
+       "votes": 1750,
+       "percentageOfRegistered": 0.19,
+       "percentageOfValid": 0.24
+      },
+      {
+       "name": "François Bayrou",
+       "votes": 62048,
+       "percentageOfRegistered": 6.74,
+       "percentageOfValid": 8.59
+      },
+      {
+       "name": "Nicolas Dupont-Aignan",
+       "votes": 14977,
+       "percentageOfRegistered": 1.63,
+       "percentageOfValid": 2.07
+      },
+      {
+       "name": "François Hollande",
+       "votes": 178810,
+       "percentageOfRegistered": 19.41,
+       "percentageOfValid": 24.76
+      }
+     ]
+    },
+    {
+     "code": "43",
+     "name": "FRANCHE-COMTE",
+     "registered": 822980,
+     "abstentions": 141504,
+     "voters": 681476,
+     "blankAndNull": 14512,
+     "valid": 666964,
+     "candidates": [
+      {
+       "name": "Eva Joly",
+       "votes": 14369,
+       "percentageOfRegistered": 1.75,
+       "percentageOfValid": 2.15
+      },
+      {
+       "name": "Marine Le Pen",
+       "votes": 141972,
+       "percentageOfRegistered": 17.25,
+       "percentageOfValid": 21.29
+      },
+      {
+       "name": "Nicolas Sarkozy",
+       "votes": 177702,
+       "percentageOfRegistered": 21.59,
+       "percentageOfValid": 26.64
+      },
+      {
+       "name": "Jean-Luc Mélenchon",
+       "votes": 73946,
+       "percentageOfRegistered": 8.99,
+       "percentageOfValid": 11.09
+      },
+      {
+       "name": "Philippe Poutou",
+       "votes": 8460,
+       "percentageOfRegistered": 1.03,
+       "percentageOfValid": 1.27
+      },
+      {
+       "name": "Nathalie Arthaud",
+       "votes": 4615,
+       "percentageOfRegistered": 0.56,
+       "percentageOfValid": 0.69
+      },
+      {
+       "name": "Jacques Cheminade",
+       "votes": 1797,
+       "percentageOfRegistered": 0.22,
+       "percentageOfValid": 0.27
+      },
+      {
+       "name": "François Bayrou",
+       "votes": 58235,
+       "percentageOfRegistered": 7.08,
+       "percentageOfValid": 8.73
+      },
+      {
+       "name": "Nicolas Dupont-Aignan",
+       "votes": 13221,
+       "percentageOfRegistered": 1.61,
+       "percentageOfValid": 1.98
+      },
+      {
+       "name": "François Hollande",
+       "votes": 172647,
+       "percentageOfRegistered": 20.98,
+       "percentageOfValid": 25.89
+      }
+     ]
+    },
+    {
+     "code": "91",
+     "name": "LANGUEDOC-ROUSSILLON",
+     "registered": 1913175,
+     "abstentions": 333619,
+     "voters": 1579556,
+     "blankAndNull": 28038,
+     "valid": 1551518,
+     "candidates": [
+      {
+       "name": "Eva Joly",
+       "votes": 35465,
+       "percentageOfRegistered": 1.85,
+       "percentageOfValid": 2.29
+      },
+      {
+       "name": "Marine Le Pen",
+       "votes": 363880,
+       "percentageOfRegistered": 19.02,
+       "percentageOfValid": 23.45
+      },
+      {
+       "name": "Nicolas Sarkozy",
+       "votes": 384097,
+       "percentageOfRegistered": 20.08,
+       "percentageOfValid": 24.76
+      },
+      {
+       "name": "Jean-Luc Mélenchon",
+       "votes": 204170,
+       "percentageOfRegistered": 10.67,
+       "percentageOfValid": 13.16
+      },
+      {
+       "name": "Philippe Poutou",
+       "votes": 17072,
+       "percentageOfRegistered": 0.89,
+       "percentageOfValid": 1.1
+      },
+      {
+       "name": "Nathalie Arthaud",
+       "votes": 7027,
+       "percentageOfRegistered": 0.37,
+       "percentageOfValid": 0.45
+      },
+      {
+       "name": "Jacques Cheminade",
+       "votes": 3482,
+       "percentageOfRegistered": 0.18,
+       "percentageOfValid": 0.22
+      },
+      {
+       "name": "François Bayrou",
+       "votes": 105433,
+       "percentageOfRegistered": 5.51,
+       "percentageOfValid": 6.8
+      },
+      {
+       "name": "Nicolas Dupont-Aignan",
+       "votes": 22228,
+       "percentageOfRegistered": 1.16,
+       "percentageOfValid": 1.43
+      },
+      {
+       "name": "François Hollande",
+       "votes": 408664,
+       "percentageOfRegistered": 21.36,
+       "percentageOfValid": 26.34
+      }
+     ]
+    },
+    {
+     "code": "74",
+     "name": "LIMOUSIN",
+     "registered": 548490,
+     "abstentions": 85575,
+     "voters": 462915,
+     "blankAndNull": 11131,
+     "valid": 451784,
+     "candidates": [
+      {
+       "name": "Eva Joly",
+       "votes": 7449,
+       "percentageOfRegistered": 1.36,
+       "percentageOfValid": 1.65
+      },
+      {
+       "name": "Marine Le Pen",
+       "votes": 69256,
+       "percentageOfRegistered": 12.63,
+       "percentageOfValid": 15.33
+      },
+      {
+       "name": "Nicolas Sarkozy",
+       "votes": 94211,
+       "percentageOfRegistered": 17.18,
+       "percentageOfValid": 20.85
+      },
+      {
+       "name": "Jean-Luc Mélenchon",
+       "votes": 57883,
+       "percentageOfRegistered": 10.55,
+       "percentageOfValid": 12.81
+      },
+      {
+       "name": "Philippe Poutou",
+       "votes": 5378,
+       "percentageOfRegistered": 0.98,
+       "percentageOfValid": 1.19
+      },
+      {
+       "name": "Nathalie Arthaud",
+       "votes": 2651,
+       "percentageOfRegistered": 0.48,
+       "percentageOfValid": 0.59
+      },
+      {
+       "name": "Jacques Cheminade",
+       "votes": 988,
+       "percentageOfRegistered": 0.18,
+       "percentageOfValid": 0.22
+      },
+      {
+       "name": "François Bayrou",
+       "votes": 34489,
+       "percentageOfRegistered": 6.29,
+       "percentageOfValid": 7.63
+      },
+      {
+       "name": "Nicolas Dupont-Aignan",
+       "votes": 7713,
+       "percentageOfRegistered": 1.41,
+       "percentageOfValid": 1.71
+      },
+      {
+       "name": "François Hollande",
+       "votes": 171766,
+       "percentageOfRegistered": 31.32,
+       "percentageOfValid": 38.02
+      }
+     ]
+    },
+    {
+     "code": "41",
+     "name": "LORRAINE",
+     "registered": 1666727,
+     "abstentions": 339247,
+     "voters": 1327480,
+     "blankAndNull": 24149,
+     "valid": 1303331,
+     "candidates": [
+      {
+       "name": "Eva Joly",
+       "votes": 22753,
+       "percentageOfRegistered": 1.37,
+       "percentageOfValid": 1.75
+      },
+      {
+       "name": "Marine Le Pen",
+       "votes": 308392,
+       "percentageOfRegistered": 18.5,
+       "percentageOfValid": 23.66
+      },
+      {
+       "name": "Nicolas Sarkozy",
+       "votes": 330570,
+       "percentageOfRegistered": 19.83,
+       "percentageOfValid": 25.36
+      },
+      {
+       "name": "Jean-Luc Mélenchon",
+       "votes": 133610,
+       "percentageOfRegistered": 8.02,
+       "percentageOfValid": 10.25
+      },
+      {
+       "name": "Philippe Poutou",
+       "votes": 18173,
+       "percentageOfRegistered": 1.09,
+       "percentageOfValid": 1.39
+      },
+      {
+       "name": "Nathalie Arthaud",
+       "votes": 9437,
+       "percentageOfRegistered": 0.57,
+       "percentageOfValid": 0.72
+      },
+      {
+       "name": "Jacques Cheminade",
+       "votes": 3619,
+       "percentageOfRegistered": 0.22,
+       "percentageOfValid": 0.28
+      },
+      {
+       "name": "François Bayrou",
+       "votes": 118922,
+       "percentageOfRegistered": 7.14,
+       "percentageOfValid": 9.12
+      },
+      {
+       "name": "Nicolas Dupont-Aignan",
+       "votes": 25854,
+       "percentageOfRegistered": 1.55,
+       "percentageOfValid": 1.98
+      },
+      {
+       "name": "François Hollande",
+       "votes": 332001,
+       "percentageOfRegistered": 19.92,
+       "percentageOfValid": 25.47
+      }
+     ]
+    },
+    {
+     "code": "73",
+     "name": "MIDI-PYRENEES",
+     "registered": 2095341,
+     "abstentions": 327295,
+     "voters": 1768046,
+     "blankAndNull": 34694,
+     "valid": 1733352,
+     "candidates": [
+      {
+       "name": "Eva Joly",
+       "votes": 44753,
+       "percentageOfRegistered": 2.14,
+       "percentageOfValid": 2.58
+      },
+      {
+       "name": "Marine Le Pen",
+       "votes": 281085,
+       "percentageOfRegistered": 13.41,
+       "percentageOfValid": 16.22
+      },
+      {
+       "name": "Nicolas Sarkozy",
+       "votes": 397594,
+       "percentageOfRegistered": 18.98,
+       "percentageOfValid": 22.94
+      },
+      {
+       "name": "Jean-Luc Mélenchon",
+       "votes": 229282,
+       "percentageOfRegistered": 10.94,
+       "percentageOfValid": 13.23
+      },
+      {
+       "name": "Philippe Poutou",
+       "votes": 21319,
+       "percentageOfRegistered": 1.02,
+       "percentageOfValid": 1.23
+      },
+      {
+       "name": "Nathalie Arthaud",
+       "votes": 8295,
+       "percentageOfRegistered": 0.4,
+       "percentageOfValid": 0.48
+      },
+      {
+       "name": "Jacques Cheminade",
+       "votes": 4173,
+       "percentageOfRegistered": 0.2,
+       "percentageOfValid": 0.24
+      },
+      {
+       "name": "François Bayrou",
+       "votes": 165583,
+       "percentageOfRegistered": 7.9,
+       "percentageOfValid": 9.55
+      },
+      {
+       "name": "Nicolas Dupont-Aignan",
+       "votes": 28335,
+       "percentageOfRegistered": 1.35,
+       "percentageOfValid": 1.63
+      },
+      {
+       "name": "François Hollande",
+       "votes": 552933,
+       "percentageOfRegistered": 26.39,
+       "percentageOfValid": 31.9
+      }
+     ]
+    },
+    {
+     "code": "31",
+     "name": "NORD-PAS-DE-CALAIS",
+     "registered": 2876087,
+     "abstentions": 614690,
+     "voters": 2261397,
+     "blankAndNull": 41159,
+     "valid": 2220238,
+     "candidates": [
+      {
+       "name": "Eva Joly",
+       "votes": 34291,
+       "percentageOfRegistered": 1.19,
+       "percentageOfValid": 1.54
+      },
+      {
+       "name": "Marine Le Pen",
+       "votes": 517115,
+       "percentageOfRegistered": 17.98,
+       "percentageOfValid": 23.29
+      },
+      {
+       "name": "Nicolas Sarkozy",
+       "votes": 524346,
+       "percentageOfRegistered": 18.23,
+       "percentageOfValid": 23.62
+      },
+      {
+       "name": "Jean-Luc Mélenchon",
+       "votes": 271011,
+       "percentageOfRegistered": 9.42,
+       "percentageOfValid": 12.21
+      },
+      {
+       "name": "Philippe Poutou",
+       "votes": 26086,
+       "percentageOfRegistered": 0.91,
+       "percentageOfValid": 1.17
+      },
+      {
+       "name": "Nathalie Arthaud",
+       "votes": 16791,
+       "percentageOfRegistered": 0.58,
+       "percentageOfValid": 0.76
+      },
+      {
+       "name": "Jacques Cheminade",
+       "votes": 5009,
+       "percentageOfRegistered": 0.17,
+       "percentageOfValid": 0.23
+      },
+      {
+       "name": "François Bayrou",
+       "votes": 156865,
+       "percentageOfRegistered": 5.45,
+       "percentageOfValid": 7.07
+      },
+      {
+       "name": "Nicolas Dupont-Aignan",
+       "votes": 35282,
+       "percentageOfRegistered": 1.23,
+       "percentageOfValid": 1.59
+      },
+      {
+       "name": "François Hollande",
+       "votes": 633442,
+       "percentageOfRegistered": 22.02,
+       "percentageOfValid": 28.53
+      }
+     ]
+    },
+    {
+     "code": "25",
+     "name": "BASSE-NORMANDIE",
+     "registered": 1078784,
+     "abstentions": 181511,
+     "voters": 897273,
+     "blankAndNull": 15958,
+     "valid": 881315,
+     "candidates": [
+      {
+       "name": "Eva Joly",
+       "votes": 17279,
+       "percentageOfRegistered": 1.6,
+       "percentageOfValid": 1.96
+      },
+      {
+       "name": "Marine Le Pen",
+       "votes": 150810,
+       "percentageOfRegistered": 13.98,
+       "percentageOfValid": 17.11
+      },
+      {
+       "name": "Nicolas Sarkozy",
+       "votes": 249477,
+       "percentageOfRegistered": 23.13,
+       "percentageOfValid": 28.31
+      },
+      {
+       "name": "Jean-Luc Mélenchon",
+       "votes": 88064,
+       "percentageOfRegistered": 8.16,
+       "percentageOfValid": 9.99
+      },
+      {
+       "name": "Philippe Poutou",
+       "votes": 12031,
+       "percentageOfRegistered": 1.12,
+       "percentageOfValid": 1.37
+      },
+      {
+       "name": "Nathalie Arthaud",
+       "votes": 6141,
+       "percentageOfRegistered": 0.57,
+       "percentageOfValid": 0.7
+      },
+      {
+       "name": "Jacques Cheminade",
+       "votes": 2312,
+       "percentageOfRegistered": 0.21,
+       "percentageOfValid": 0.26
+      },
+      {
+       "name": "François Bayrou",
+       "votes": 93160,
+       "percentageOfRegistered": 8.64,
+       "percentageOfValid": 10.57
+      },
+      {
+       "name": "Nicolas Dupont-Aignan",
+       "votes": 19336,
+       "percentageOfRegistered": 1.79,
+       "percentageOfValid": 2.19
+      },
+      {
+       "name": "François Hollande",
+       "votes": 242705,
+       "percentageOfRegistered": 22.5,
+       "percentageOfValid": 27.54
+      }
+     ]
+    },
+    {
+     "code": "23",
+     "name": "HAUTE-NORMANDIE",
+     "registered": 1293995,
+     "abstentions": 244564,
+     "voters": 1049431,
+     "blankAndNull": 19555,
+     "valid": 1029876,
+     "candidates": [
+      {
+       "name": "Eva Joly",
+       "votes": 16900,
+       "percentageOfRegistered": 1.31,
+       "percentageOfValid": 1.64
+      },
+      {
+       "name": "Marine Le Pen",
+       "votes": 207520,
+       "percentageOfRegistered": 16.04,
+       "percentageOfValid": 20.15
+      },
+      {
+       "name": "Nicolas Sarkozy",
+       "votes": 266934,
+       "percentageOfRegistered": 20.63,
+       "percentageOfValid": 25.92
+      },
+      {
+       "name": "Jean-Luc Mélenchon",
+       "votes": 126331,
+       "percentageOfRegistered": 9.76,
+       "percentageOfValid": 12.27
+      },
+      {
+       "name": "Philippe Poutou",
+       "votes": 13502,
+       "percentageOfRegistered": 1.04,
+       "percentageOfValid": 1.31
+      },
+      {
+       "name": "Nathalie Arthaud",
+       "votes": 7107,
+       "percentageOfRegistered": 0.55,
+       "percentageOfValid": 0.69
+      },
+      {
+       "name": "Jacques Cheminade",
+       "votes": 2561,
+       "percentageOfRegistered": 0.2,
+       "percentageOfValid": 0.25
+      },
+      {
+       "name": "François Bayrou",
+       "votes": 82590,
+       "percentageOfRegistered": 6.38,
+       "percentageOfValid": 8.02
+      },
+      {
+       "name": "Nicolas Dupont-Aignan",
+       "votes": 19519,
+       "percentageOfRegistered": 1.51,
+       "percentageOfValid": 1.9
+      },
+      {
+       "name": "François Hollande",
+       "votes": 286912,
+       "percentageOfRegistered": 22.17,
+       "percentageOfValid": 27.86
+      }
+     ]
+    },
+    {
+     "code": "52",
+     "name": "PAYS DE LA LOIRE",
+     "registered": 2605438,
+     "abstentions": 412509,
+     "voters": 2192929,
+     "blankAndNull": 47677,
+     "valid": 2145252,
+     "candidates": [
+      {
+       "name": "Eva Joly",
+       "votes": 52816,
+       "percentageOfRegistered": 2.03,
+       "percentageOfValid": 2.46
+      },
+      {
+       "name": "Marine Le Pen",
+       "votes": 308806,
+       "percentageOfRegistered": 11.85,
+       "percentageOfValid": 14.39
+      },
+      {
+       "name": "Nicolas Sarkozy",
+       "votes": 614195,
+       "percentageOfRegistered": 23.57,
+       "percentageOfValid": 28.63
+      },
+      {
+       "name": "Jean-Luc Mélenchon",
+       "votes": 217491,
+       "percentageOfRegistered": 8.35,
+       "percentageOfValid": 10.14
+      },
+      {
+       "name": "Philippe Poutou",
+       "votes": 28637,
+       "percentageOfRegistered": 1.1,
+       "percentageOfValid": 1.33
+      },
+      {
+       "name": "Nathalie Arthaud",
+       "votes": 14335,
+       "percentageOfRegistered": 0.55,
+       "percentageOfValid": 0.67
+      },
+      {
+       "name": "Jacques Cheminade",
+       "votes": 5092,
+       "percentageOfRegistered": 0.2,
+       "percentageOfValid": 0.24
+      },
+      {
+       "name": "François Bayrou",
+       "votes": 249971,
+       "percentageOfRegistered": 9.59,
+       "percentageOfValid": 11.65
+      },
+      {
+       "name": "Nicolas Dupont-Aignan",
+       "votes": 44720,
+       "percentageOfRegistered": 1.72,
+       "percentageOfValid": 2.08
+      },
+      {
+       "name": "François Hollande",
+       "votes": 609189,
+       "percentageOfRegistered": 23.38,
+       "percentageOfValid": 28.4
+      }
+     ]
+    },
+    {
+     "code": "22",
+     "name": "PICARDIE",
+     "registered": 1334357,
+     "abstentions": 251865,
+     "voters": 1082492,
+     "blankAndNull": 19442,
+     "valid": 1063050,
+     "candidates": [
+      {
+       "name": "Eva Joly",
+       "votes": 14084,
+       "percentageOfRegistered": 1.06,
+       "percentageOfValid": 1.32
+      },
+      {
+       "name": "Marine Le Pen",
+       "votes": 266041,
+       "percentageOfRegistered": 19.94,
+       "percentageOfValid": 25.03
+      },
+      {
+       "name": "Nicolas Sarkozy",
+       "votes": 266696,
+       "percentageOfRegistered": 19.99,
+       "percentageOfValid": 25.09
+      },
+      {
+       "name": "Jean-Luc Mélenchon",
+       "votes": 110630,
+       "percentageOfRegistered": 8.29,
+       "percentageOfValid": 10.41
+      },
+      {
+       "name": "Philippe Poutou",
+       "votes": 13420,
+       "percentageOfRegistered": 1.01,
+       "percentageOfValid": 1.26
+      },
+      {
+       "name": "Nathalie Arthaud",
+       "votes": 8798,
+       "percentageOfRegistered": 0.66,
+       "percentageOfValid": 0.83
+      },
+      {
+       "name": "Jacques Cheminade",
+       "votes": 2545,
+       "percentageOfRegistered": 0.19,
+       "percentageOfValid": 0.24
+      },
+      {
+       "name": "François Bayrou",
+       "votes": 77121,
+       "percentageOfRegistered": 5.78,
+       "percentageOfValid": 7.25
+      },
+      {
+       "name": "Nicolas Dupont-Aignan",
+       "votes": 21011,
+       "percentageOfRegistered": 1.57,
+       "percentageOfValid": 1.98
+      },
+      {
+       "name": "François Hollande",
+       "votes": 282704,
+       "percentageOfRegistered": 21.19,
+       "percentageOfValid": 26.59
+      }
+     ]
+    },
+    {
+     "code": "54",
+     "name": "POITOU-CHARENTES",
+     "registered": 1307076,
+     "abstentions": 228272,
+     "voters": 1078804,
+     "blankAndNull": 23199,
+     "valid": 1055605,
+     "candidates": [
+      {
+       "name": "Eva Joly",
+       "votes": 22036,
+       "percentageOfRegistered": 1.69,
+       "percentageOfValid": 2.09
+      },
+      {
+       "name": "Marine Le Pen",
+       "votes": 173595,
+       "percentageOfRegistered": 13.28,
+       "percentageOfValid": 16.45
+      },
+      {
+       "name": "Nicolas Sarkozy",
+       "votes": 270372,
+       "percentageOfRegistered": 20.69,
+       "percentageOfValid": 25.61
+      },
+      {
+       "name": "Jean-Luc Mélenchon",
+       "votes": 112766,
+       "percentageOfRegistered": 8.63,
+       "percentageOfValid": 10.68
+      },
+      {
+       "name": "Philippe Poutou",
+       "votes": 15347,
+       "percentageOfRegistered": 1.17,
+       "percentageOfValid": 1.45
+      },
+      {
+       "name": "Nathalie Arthaud",
+       "votes": 6974,
+       "percentageOfRegistered": 0.53,
+       "percentageOfValid": 0.66
+      },
+      {
+       "name": "Jacques Cheminade",
+       "votes": 2531,
+       "percentageOfRegistered": 0.19,
+       "percentageOfValid": 0.24
+      },
+      {
+       "name": "François Bayrou",
+       "votes": 100802,
+       "percentageOfRegistered": 7.71,
+       "percentageOfValid": 9.55
+      },
+      {
+       "name": "Nicolas Dupont-Aignan",
+       "votes": 22168,
+       "percentageOfRegistered": 1.7,
+       "percentageOfValid": 2.1
+      },
+      {
+       "name": "François Hollande",
+       "votes": 329014,
+       "percentageOfRegistered": 25.17,
+       "percentageOfValid": 31.17
+      }
+     ]
+    },
+    {
+     "code": "93",
+     "name": "PROVENCE-ALPES-COTE D'AZUR",
+     "registered": 3436084,
+     "abstentions": 666729,
+     "voters": 2769355,
+     "blankAndNull": 44706,
+     "valid": 2724649,
+     "candidates": [
+      {
+       "name": "Eva Joly",
+       "votes": 59009,
+       "percentageOfRegistered": 1.72,
+       "percentageOfValid": 2.17
+      },
+      {
+       "name": "Marine Le Pen",
+       "votes": 650336,
+       "percentageOfRegistered": 18.93,
+       "percentageOfValid": 23.87
+      },
+      {
+       "name": "Nicolas Sarkozy",
+       "votes": 846367,
+       "percentageOfRegistered": 24.63,
+       "percentageOfValid": 31.06
+      },
+      {
+       "name": "Jean-Luc Mélenchon",
+       "votes": 306088,
+       "percentageOfRegistered": 8.91,
+       "percentageOfValid": 11.23
+      },
+      {
+       "name": "Philippe Poutou",
+       "votes": 23107,
+       "percentageOfRegistered": 0.67,
+       "percentageOfValid": 0.85
+      },
+      {
+       "name": "Nathalie Arthaud",
+       "votes": 9493,
+       "percentageOfRegistered": 0.28,
+       "percentageOfValid": 0.35
+      },
+      {
+       "name": "Jacques Cheminade",
+       "votes": 5886,
+       "percentageOfRegistered": 0.17,
+       "percentageOfValid": 0.22
+      },
+      {
+       "name": "François Bayrou",
+       "votes": 182178,
+       "percentageOfRegistered": 5.3,
+       "percentageOfValid": 6.69
+      },
+      {
+       "name": "Nicolas Dupont-Aignan",
+       "votes": 41443,
+       "percentageOfRegistered": 1.21,
+       "percentageOfValid": 1.52
+      },
+      {
+       "name": "François Hollande",
+       "votes": 600742,
+       "percentageOfRegistered": 17.48,
+       "percentageOfValid": 22.05
+      }
+     ]
+    },
+    {
+     "code": "82",
+     "name": "RHONE-ALPES",
+     "registered": 4225286,
+     "abstentions": 744846,
+     "voters": 3480440,
+     "blankAndNull": 62567,
+     "valid": 3417873,
+     "candidates": [
+      {
+       "name": "Eva Joly",
+       "votes": 97801,
+       "percentageOfRegistered": 2.31,
+       "percentageOfValid": 2.86
+      },
+      {
+       "name": "Marine Le Pen",
+       "votes": 628332,
+       "percentageOfRegistered": 14.87,
+       "percentageOfValid": 18.38
+      },
+      {
+       "name": "Nicolas Sarkozy",
+       "votes": 968812,
+       "percentageOfRegistered": 22.93,
+       "percentageOfValid": 28.35
+      },
+      {
+       "name": "Jean-Luc Mélenchon",
+       "votes": 382651,
+       "percentageOfRegistered": 9.06,
+       "percentageOfValid": 11.2
+      },
+      {
+       "name": "Philippe Poutou",
+       "votes": 35386,
+       "percentageOfRegistered": 0.84,
+       "percentageOfValid": 1.04
+      },
+      {
+       "name": "Nathalie Arthaud",
+       "votes": 18287,
+       "percentageOfRegistered": 0.43,
+       "percentageOfValid": 0.54
+      },
+      {
+       "name": "Jacques Cheminade",
+       "votes": 8975,
+       "percentageOfRegistered": 0.21,
+       "percentageOfValid": 0.26
+      },
+      {
+       "name": "François Bayrou",
+       "votes": 340073,
+       "percentageOfRegistered": 8.05,
+       "percentageOfValid": 9.95
+      },
+      {
+       "name": "Nicolas Dupont-Aignan",
+       "votes": 67707,
+       "percentageOfRegistered": 1.6,
+       "percentageOfValid": 1.98
+      },
+      {
+       "name": "François Hollande",
+       "votes": 869849,
+       "percentageOfRegistered": 20.59,
+       "percentageOfValid": 25.45
+      }
+     ]
+    },
+    {
+     "code": "11",
+     "name": "ILE-DE-FRANCE",
+     "registered": 6942361,
+     "abstentions": 1515884,
+     "voters": 5426477,
+     "blankAndNull": 85997,
+     "valid": 5340480,
+     "candidates": [
+      {
+       "name": "Eva Joly",
+       "votes": 144346,
+       "percentageOfRegistered": 2.08,
+       "percentageOfValid": 2.7
+      },
+      {
+       "name": "Marine Le Pen",
+       "votes": 655926,
+       "percentageOfRegistered": 9.45,
+       "percentageOfValid": 12.28
+      },
+      {
+       "name": "Nicolas Sarkozy",
+       "votes": 1550000,
+       "percentageOfRegistered": 22.33,
+       "percentageOfValid": 29.02
+      },
+      {
+       "name": "Jean-Luc Mélenchon",
+       "votes": 632208,
+       "percentageOfRegistered": 9.11,
+       "percentageOfValid": 11.84
+      },
+      {
+       "name": "Philippe Poutou",
+       "votes": 44561,
+       "percentageOfRegistered": 0.64,
+       "percentageOfValid": 0.83
+      },
+      {
+       "name": "Nathalie Arthaud",
+       "votes": 20133,
+       "percentageOfRegistered": 0.29,
+       "percentageOfValid": 0.38
+      },
+      {
+       "name": "Jacques Cheminade",
+       "votes": 13411,
+       "percentageOfRegistered": 0.19,
+       "percentageOfValid": 0.25
+      },
+      {
+       "name": "François Bayrou",
+       "votes": 492070,
+       "percentageOfRegistered": 7.09,
+       "percentageOfValid": 9.21
+      },
+      {
+       "name": "Nicolas Dupont-Aignan",
+       "votes": 92453,
+       "percentageOfRegistered": 1.33,
+       "percentageOfValid": 1.73
+      },
+      {
+       "name": "François Hollande",
+       "votes": 1695372,
+       "percentageOfRegistered": 24.42,
+       "percentageOfValid": 31.75
+      }
+     ]
+    },
+    {
+     "code": "24",
+     "name": "CENTRE",
+     "registered": 1801366,
+     "abstentions": 326560,
+     "voters": 1474806,
+     "blankAndNull": 28827,
+     "valid": 1445979,
+     "candidates": [
+      {
+       "name": "Eva Joly",
+       "votes": 26314,
+       "percentageOfRegistered": 1.46,
+       "percentageOfValid": 1.82
+      },
+      {
+       "name": "Marine Le Pen",
+       "votes": 280096,
+       "percentageOfRegistered": 15.55,
+       "percentageOfValid": 19.37
+      },
+      {
+       "name": "Nicolas Sarkozy",
+       "votes": 403460,
+       "percentageOfRegistered": 22.4,
+       "percentageOfValid": 27.9
+      },
+      {
+       "name": "Jean-Luc Mélenchon",
+       "votes": 151971,
+       "percentageOfRegistered": 8.44,
+       "percentageOfValid": 10.51
+      },
+      {
+       "name": "Philippe Poutou",
+       "votes": 17609,
+       "percentageOfRegistered": 0.98,
+       "percentageOfValid": 1.22
+      },
+      {
+       "name": "Nathalie Arthaud",
+       "votes": 9827,
+       "percentageOfRegistered": 0.55,
+       "percentageOfValid": 0.68
+      },
+      {
+       "name": "Jacques Cheminade",
+       "votes": 3752,
+       "percentageOfRegistered": 0.21,
+       "percentageOfValid": 0.26
+      },
+      {
+       "name": "François Bayrou",
+       "votes": 137172,
+       "percentageOfRegistered": 7.61,
+       "percentageOfValid": 9.49
+      },
+      {
+       "name": "Nicolas Dupont-Aignan",
+       "votes": 30609,
+       "percentageOfRegistered": 1.7,
+       "percentageOfValid": 2.12
+      },
+      {
+       "name": "François Hollande",
+       "votes": 385169,
+       "percentageOfRegistered": 21.38,
+       "percentageOfValid": 26.64
+      }
+     ]
+    },
+    {
+     "code": "94",
+     "name": "CORSE",
+     "registered": 220349,
+     "abstentions": 56696,
+     "voters": 163653,
+     "blankAndNull": 2921,
+     "valid": 160732,
+     "candidates": [
+      {
+       "name": "Eva Joly",
+       "votes": 3678,
+       "percentageOfRegistered": 1.67,
+       "percentageOfValid": 2.29
+      },
+      {
+       "name": "Marine Le Pen",
+       "votes": 39209,
+       "percentageOfRegistered": 17.79,
+       "percentageOfValid": 24.39
+      },
+      {
+       "name": "Nicolas Sarkozy",
+       "votes": 50492,
+       "percentageOfRegistered": 22.91,
+       "percentageOfValid": 31.41
+      },
+      {
+       "name": "Jean-Luc Mélenchon",
+       "votes": 15834,
+       "percentageOfRegistered": 7.19,
+       "percentageOfValid": 9.85
+      },
+      {
+       "name": "Philippe Poutou",
+       "votes": 1874,
+       "percentageOfRegistered": 0.85,
+       "percentageOfValid": 1.17
+      },
+      {
+       "name": "Nathalie Arthaud",
+       "votes": 502,
+       "percentageOfRegistered": 0.23,
+       "percentageOfValid": 0.31
+      },
+      {
+       "name": "Jacques Cheminade",
+       "votes": 337,
+       "percentageOfRegistered": 0.15,
+       "percentageOfValid": 0.21
+      },
+      {
+       "name": "François Bayrou",
+       "votes": 8050,
+       "percentageOfRegistered": 3.65,
+       "percentageOfValid": 5.01
+      },
+      {
+       "name": "Nicolas Dupont-Aignan",
+       "votes": 1727,
+       "percentageOfRegistered": 0.78,
+       "percentageOfValid": 1.07
+      },
+      {
+       "name": "François Hollande",
+       "votes": 39029,
+       "percentageOfRegistered": 17.71,
+       "percentageOfValid": 24.28
+      }
+     ]
+    },
+    {
+     "code": "01",
+     "name": "GUADELOUPE",
+     "registered": 298108,
+     "abstentions": 141585,
+     "voters": 156523,
+     "blankAndNull": 11364,
+     "valid": 145159,
+     "candidates": [
+      {
+       "name": "Eva Joly",
+       "votes": 2134,
+       "percentageOfRegistered": 0.72,
+       "percentageOfValid": 1.47
+      },
+      {
+       "name": "Marine Le Pen",
+       "votes": 7486,
+       "percentageOfRegistered": 2.51,
+       "percentageOfValid": 5.16
+      },
+      {
+       "name": "Nicolas Sarkozy",
+       "votes": 33973,
+       "percentageOfRegistered": 11.4,
+       "percentageOfValid": 23.4
+      },
+      {
+       "name": "Jean-Luc Mélenchon",
+       "votes": 7806,
+       "percentageOfRegistered": 2.62,
+       "percentageOfValid": 5.38
+      },
+      {
+       "name": "Philippe Poutou",
+       "votes": 1151,
+       "percentageOfRegistered": 0.39,
+       "percentageOfValid": 0.79
+      },
+      {
+       "name": "Nathalie Arthaud",
+       "votes": 1335,
+       "percentageOfRegistered": 0.45,
+       "percentageOfValid": 0.92
+      },
+      {
+       "name": "Jacques Cheminade",
+       "votes": 441,
+       "percentageOfRegistered": 0.15,
+       "percentageOfValid": 0.3
+      },
+      {
+       "name": "François Bayrou",
+       "votes": 6861,
+       "percentageOfRegistered": 2.3,
+       "percentageOfValid": 4.73
+      },
+      {
+       "name": "Nicolas Dupont-Aignan",
+       "votes": 1237,
+       "percentageOfRegistered": 0.41,
+       "percentageOfValid": 0.85
+      },
+      {
+       "name": "François Hollande",
+       "votes": 82735,
+       "percentageOfRegistered": 27.75,
+       "percentageOfValid": 57
+      }
+     ]
+    },
+    {
+     "code": "02",
+     "name": "MARTINIQUE",
+     "registered": 302903,
+     "abstentions": 144126,
+     "voters": 158777,
+     "blankAndNull": 12507,
+     "valid": 146270,
+     "candidates": [
+      {
+       "name": "Eva Joly",
+       "votes": 2275,
+       "percentageOfRegistered": 0.75,
+       "percentageOfValid": 1.56
+      },
+      {
+       "name": "Marine Le Pen",
+       "votes": 6960,
+       "percentageOfRegistered": 2.3,
+       "percentageOfValid": 4.76
+      },
+      {
+       "name": "Nicolas Sarkozy",
+       "votes": 38443,
+       "percentageOfRegistered": 12.69,
+       "percentageOfValid": 26.28
+      },
+      {
+       "name": "Jean-Luc Mélenchon",
+       "votes": 8600,
+       "percentageOfRegistered": 2.84,
+       "percentageOfValid": 5.88
+      },
+      {
+       "name": "Philippe Poutou",
+       "votes": 1712,
+       "percentageOfRegistered": 0.57,
+       "percentageOfValid": 1.17
+      },
+      {
+       "name": "Nathalie Arthaud",
+       "votes": 1442,
+       "percentageOfRegistered": 0.48,
+       "percentageOfValid": 0.99
+      },
+      {
+       "name": "Jacques Cheminade",
+       "votes": 560,
+       "percentageOfRegistered": 0.18,
+       "percentageOfValid": 0.38
+      },
+      {
+       "name": "François Bayrou",
+       "votes": 8681,
+       "percentageOfRegistered": 2.87,
+       "percentageOfValid": 5.93
+      },
+      {
+       "name": "Nicolas Dupont-Aignan",
+       "votes": 1563,
+       "percentageOfRegistered": 0.52,
+       "percentageOfValid": 1.07
+      },
+      {
+       "name": "François Hollande",
+       "votes": 76034,
+       "percentageOfRegistered": 25.1,
+       "percentageOfValid": 51.98
+      }
+     ]
+    },
+    {
+     "code": "03",
+     "name": "GUYANE",
+     "registered": 76874,
+     "abstentions": 37706,
+     "voters": 39168,
+     "blankAndNull": 1756,
+     "valid": 37412,
+     "candidates": [
+      {
+       "name": "Eva Joly",
+       "votes": 843,
+       "percentageOfRegistered": 1.1,
+       "percentageOfValid": 2.25
+      },
+      {
+       "name": "Marine Le Pen",
+       "votes": 3920,
+       "percentageOfRegistered": 5.1,
+       "percentageOfValid": 10.48
+      },
+      {
+       "name": "Nicolas Sarkozy",
+       "votes": 10174,
+       "percentageOfRegistered": 13.23,
+       "percentageOfValid": 27.19
+      },
+      {
+       "name": "Jean-Luc Mélenchon",
+       "votes": 2952,
+       "percentageOfRegistered": 3.84,
+       "percentageOfValid": 7.89
+      },
+      {
+       "name": "Philippe Poutou",
+       "votes": 479,
+       "percentageOfRegistered": 0.62,
+       "percentageOfValid": 1.28
+      },
+      {
+       "name": "Nathalie Arthaud",
+       "votes": 208,
+       "percentageOfRegistered": 0.27,
+       "percentageOfValid": 0.56
+      },
+      {
+       "name": "Jacques Cheminade",
+       "votes": 148,
+       "percentageOfRegistered": 0.19,
+       "percentageOfValid": 0.4
+      },
+      {
+       "name": "François Bayrou",
+       "votes": 2329,
+       "percentageOfRegistered": 3.03,
+       "percentageOfValid": 6.23
+      },
+      {
+       "name": "Nicolas Dupont-Aignan",
+       "votes": 416,
+       "percentageOfRegistered": 0.54,
+       "percentageOfValid": 1.11
+      },
+      {
+       "name": "François Hollande",
+       "votes": 15943,
+       "percentageOfRegistered": 20.74,
+       "percentageOfValid": 42.61
+      }
+     ]
+    },
+    {
+     "code": "04",
+     "name": "LA REUNION",
+     "registered": 578409,
+     "abstentions": 199021,
+     "voters": 379388,
+     "blankAndNull": 15303,
+     "valid": 364085,
+     "candidates": [
+      {
+       "name": "Eva Joly",
+       "votes": 7737,
+       "percentageOfRegistered": 1.34,
+       "percentageOfValid": 2.13
+      },
+      {
+       "name": "Marine Le Pen",
+       "votes": 37549,
+       "percentageOfRegistered": 6.49,
+       "percentageOfValid": 10.31
+      },
+      {
+       "name": "Nicolas Sarkozy",
+       "votes": 65377,
+       "percentageOfRegistered": 11.3,
+       "percentageOfValid": 17.96
+      },
+      {
+       "name": "Jean-Luc Mélenchon",
+       "votes": 24503,
+       "percentageOfRegistered": 4.24,
+       "percentageOfValid": 6.73
+      },
+      {
+       "name": "Philippe Poutou",
+       "votes": 3170,
+       "percentageOfRegistered": 0.55,
+       "percentageOfValid": 0.87
+      },
+      {
+       "name": "Nathalie Arthaud",
+       "votes": 2190,
+       "percentageOfRegistered": 0.38,
+       "percentageOfValid": 0.6
+      },
+      {
+       "name": "Jacques Cheminade",
+       "votes": 1066,
+       "percentageOfRegistered": 0.18,
+       "percentageOfValid": 0.29
+      },
+      {
+       "name": "François Bayrou",
+       "votes": 24853,
+       "percentageOfRegistered": 4.3,
+       "percentageOfValid": 6.83
+      },
+      {
+       "name": "Nicolas Dupont-Aignan",
+       "votes": 3631,
+       "percentageOfRegistered": 0.63,
+       "percentageOfValid": 1
+      },
+      {
+       "name": "François Hollande",
+       "votes": 194009,
+       "percentageOfRegistered": 33.54,
+       "percentageOfValid": 53.29
+      }
+     ]
+    },
+    {
+     "code": "06",
+     "name": "MAYOTTE",
+     "registered": 77413,
+     "abstentions": 39731,
+     "voters": 37682,
+     "blankAndNull": 1699,
+     "valid": 35983,
+     "candidates": [
+      {
+       "name": "Eva Joly",
+       "votes": 789,
+       "percentageOfRegistered": 1.02,
+       "percentageOfValid": 2.19
+      },
+      {
+       "name": "Marine Le Pen",
+       "votes": 996,
+       "percentageOfRegistered": 1.29,
+       "percentageOfValid": 2.77
+      },
+      {
+       "name": "Nicolas Sarkozy",
+       "votes": 17536,
+       "percentageOfRegistered": 22.65,
+       "percentageOfValid": 48.73
+      },
+      {
+       "name": "Jean-Luc Mélenchon",
+       "votes": 944,
+       "percentageOfRegistered": 1.22,
+       "percentageOfValid": 2.62
+      },
+      {
+       "name": "Philippe Poutou",
+       "votes": 299,
+       "percentageOfRegistered": 0.39,
+       "percentageOfValid": 0.83
+      },
+      {
+       "name": "Nathalie Arthaud",
+       "votes": 192,
+       "percentageOfRegistered": 0.25,
+       "percentageOfValid": 0.53
+      },
+      {
+       "name": "Jacques Cheminade",
+       "votes": 175,
+       "percentageOfRegistered": 0.23,
+       "percentageOfValid": 0.49
+      },
+      {
+       "name": "François Bayrou",
+       "votes": 1505,
+       "percentageOfRegistered": 1.94,
+       "percentageOfValid": 4.18
+      },
+      {
+       "name": "Nicolas Dupont-Aignan",
+       "votes": 395,
+       "percentageOfRegistered": 0.51,
+       "percentageOfValid": 1.1
+      },
+      {
+       "name": "François Hollande",
+       "votes": 13152,
+       "percentageOfRegistered": 16.99,
+       "percentageOfValid": 36.55
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "date": "2012-05-06",
+   "territories": [
+    {
+     "code": "42",
+     "name": "ALSACE",
+     "registered": 1267703,
+     "abstentions": 252038,
+     "voters": 1015665,
+     "blankAndNull": 60504,
+     "valid": 955161,
+     "candidates": [
+      {
+       "name": "François Hollande",
+       "votes": 349615,
+       "percentageOfRegistered": 27.58,
+       "percentageOfValid": 36.6
+      },
+      {
+       "name": "Nicolas Sarkozy",
+       "votes": 605546,
+       "percentageOfRegistered": 47.77,
+       "percentageOfValid": 63.4
+      }
+     ]
+    },
+    {
+     "code": "72",
+     "name": "AQUITAINE",
+     "registered": 2345982,
+     "abstentions": 373450,
+     "voters": 1972532,
+     "blankAndNull": 121310,
+     "valid": 1851222,
+     "candidates": [
+      {
+       "name": "François Hollande",
+       "votes": 1047247,
+       "percentageOfRegistered": 44.64,
+       "percentageOfValid": 56.57
+      },
+      {
+       "name": "Nicolas Sarkozy",
+       "votes": 803975,
+       "percentageOfRegistered": 34.27,
+       "percentageOfValid": 43.43
+      }
+     ]
+    },
+    {
+     "code": "83",
+     "name": "AUVERGNE",
+     "registered": 1002451,
+     "abstentions": 164566,
+     "voters": 837885,
+     "blankAndNull": 57254,
+     "valid": 780631,
+     "candidates": [
+      {
+       "name": "François Hollande",
+       "votes": 444243,
+       "percentageOfRegistered": 44.32,
+       "percentageOfValid": 56.91
+      },
+      {
+       "name": "Nicolas Sarkozy",
+       "votes": 336388,
+       "percentageOfRegistered": 33.56,
+       "percentageOfValid": 43.09
+      }
+     ]
+    },
+    {
+     "code": "26",
+     "name": "BOURGOGNE",
+     "registered": 1174807,
+     "abstentions": 213433,
+     "voters": 961374,
+     "blankAndNull": 63310,
+     "valid": 898064,
+     "candidates": [
+      {
+       "name": "François Hollande",
+       "votes": 455721,
+       "percentageOfRegistered": 38.79,
+       "percentageOfValid": 50.74
+      },
+      {
+       "name": "Nicolas Sarkozy",
+       "votes": 442343,
+       "percentageOfRegistered": 37.65,
+       "percentageOfValid": 49.26
+      }
+     ]
+    },
+    {
+     "code": "53",
+     "name": "BRETAGNE",
+     "registered": 2380266,
+     "abstentions": 360356,
+     "voters": 2019910,
+     "blankAndNull": 107827,
+     "valid": 1912083,
+     "candidates": [
+      {
+       "name": "François Hollande",
+       "votes": 1077551,
+       "percentageOfRegistered": 45.27,
+       "percentageOfValid": 56.35
+      },
+      {
+       "name": "Nicolas Sarkozy",
+       "votes": 834532,
+       "percentageOfRegistered": 35.06,
+       "percentageOfValid": 43.65
+      }
+     ]
+    },
+    {
+     "code": "21",
+     "name": "CHAMPAGNE-ARDENNE",
+     "registered": 921102,
+     "abstentions": 187191,
+     "voters": 733911,
+     "blankAndNull": 49030,
+     "valid": 684881,
+     "candidates": [
+      {
+       "name": "François Hollande",
+       "votes": 314301,
+       "percentageOfRegistered": 34.12,
+       "percentageOfValid": 45.89
+      },
+      {
+       "name": "Nicolas Sarkozy",
+       "votes": 370580,
+       "percentageOfRegistered": 40.23,
+       "percentageOfValid": 54.11
+      }
+     ]
+    },
+    {
+     "code": "43",
+     "name": "FRANCHE-COMTE",
+     "registered": 822856,
+     "abstentions": 138635,
+     "voters": 684221,
+     "blankAndNull": 48738,
+     "valid": 635483,
+     "candidates": [
+      {
+       "name": "François Hollande",
+       "votes": 311418,
+       "percentageOfRegistered": 37.85,
+       "percentageOfValid": 49
+      },
+      {
+       "name": "Nicolas Sarkozy",
+       "votes": 324065,
+       "percentageOfRegistered": 39.38,
+       "percentageOfValid": 51
+      }
+     ]
+    },
+    {
+     "code": "91",
+     "name": "LANGUEDOC-ROUSSILLON",
+     "registered": 1912992,
+     "abstentions": 330584,
+     "voters": 1582408,
+     "blankAndNull": 102793,
+     "valid": 1479615,
+     "candidates": [
+      {
+       "name": "François Hollande",
+       "votes": 756925,
+       "percentageOfRegistered": 39.57,
+       "percentageOfValid": 51.16
+      },
+      {
+       "name": "Nicolas Sarkozy",
+       "votes": 722690,
+       "percentageOfRegistered": 37.78,
+       "percentageOfValid": 48.84
+      }
+     ]
+    },
+    {
+     "code": "74",
+     "name": "LIMOUSIN",
+     "registered": 548337,
+     "abstentions": 82453,
+     "voters": 465884,
+     "blankAndNull": 29880,
+     "valid": 436004,
+     "candidates": [
+      {
+       "name": "François Hollande",
+       "votes": 278101,
+       "percentageOfRegistered": 50.72,
+       "percentageOfValid": 63.78
+      },
+      {
+       "name": "Nicolas Sarkozy",
+       "votes": 157903,
+       "percentageOfRegistered": 28.8,
+       "percentageOfValid": 36.22
+      }
+     ]
+    },
+    {
+     "code": "41",
+     "name": "LORRAINE",
+     "registered": 1666733,
+     "abstentions": 341115,
+     "voters": 1325618,
+     "blankAndNull": 89879,
+     "valid": 1235739,
+     "candidates": [
+      {
+       "name": "François Hollande",
+       "votes": 604140,
+       "percentageOfRegistered": 36.25,
+       "percentageOfValid": 48.89
+      },
+      {
+       "name": "Nicolas Sarkozy",
+       "votes": 631599,
+       "percentageOfRegistered": 37.89,
+       "percentageOfValid": 51.11
+      }
+     ]
+    },
+    {
+     "code": "73",
+     "name": "MIDI-PYRENEES",
+     "registered": 2095722,
+     "abstentions": 329831,
+     "voters": 1765891,
+     "blankAndNull": 108625,
+     "valid": 1657266,
+     "candidates": [
+      {
+       "name": "François Hollande",
+       "votes": 960283,
+       "percentageOfRegistered": 45.82,
+       "percentageOfValid": 57.94
+      },
+      {
+       "name": "Nicolas Sarkozy",
+       "votes": 696983,
+       "percentageOfRegistered": 33.26,
+       "percentageOfValid": 42.06
+      }
+     ]
+    },
+    {
+     "code": "31",
+     "name": "NORD-PAS-DE-CALAIS",
+     "registered": 2876276,
+     "abstentions": 617024,
+     "voters": 2259252,
+     "blankAndNull": 148979,
+     "valid": 2110273,
+     "candidates": [
+      {
+       "name": "François Hollande",
+       "votes": 1142376,
+       "percentageOfRegistered": 39.72,
+       "percentageOfValid": 54.13
+      },
+      {
+       "name": "Nicolas Sarkozy",
+       "votes": 967897,
+       "percentageOfRegistered": 33.65,
+       "percentageOfValid": 45.87
+      }
+     ]
+    },
+    {
+     "code": "25",
+     "name": "BASSE-NORMANDIE",
+     "registered": 1078961,
+     "abstentions": 180136,
+     "voters": 898825,
+     "blankAndNull": 52614,
+     "valid": 846211,
+     "candidates": [
+      {
+       "name": "François Hollande",
+       "votes": 430129,
+       "percentageOfRegistered": 39.87,
+       "percentageOfValid": 50.83
+      },
+      {
+       "name": "Nicolas Sarkozy",
+       "votes": 416082,
+       "percentageOfRegistered": 38.56,
+       "percentageOfValid": 49.17
+      }
+     ]
+    },
+    {
+     "code": "23",
+     "name": "HAUTE-NORMANDIE",
+     "registered": 1293934,
+     "abstentions": 243032,
+     "voters": 1050902,
+     "blankAndNull": 65353,
+     "valid": 985549,
+     "candidates": [
+      {
+       "name": "François Hollande",
+       "votes": 517943,
+       "percentageOfRegistered": 40.03,
+       "percentageOfValid": 52.55
+      },
+      {
+       "name": "Nicolas Sarkozy",
+       "votes": 467606,
+       "percentageOfRegistered": 36.14,
+       "percentageOfValid": 47.45
+      }
+     ]
+    },
+    {
+     "code": "52",
+     "name": "PAYS DE LA LOIRE",
+     "registered": 2605989,
+     "abstentions": 422328,
+     "voters": 2183661,
+     "blankAndNull": 126861,
+     "valid": 2056800,
+     "candidates": [
+      {
+       "name": "François Hollande",
+       "votes": 1051678,
+       "percentageOfRegistered": 40.36,
+       "percentageOfValid": 51.13
+      },
+      {
+       "name": "Nicolas Sarkozy",
+       "votes": 1005122,
+       "percentageOfRegistered": 38.57,
+       "percentageOfValid": 48.87
+      }
+     ]
+    },
+    {
+     "code": "22",
+     "name": "PICARDIE",
+     "registered": 1334536,
+     "abstentions": 253270,
+     "voters": 1081266,
+     "blankAndNull": 73390,
+     "valid": 1007876,
+     "candidates": [
+      {
+       "name": "François Hollande",
+       "votes": 513490,
+       "percentageOfRegistered": 38.48,
+       "percentageOfValid": 50.95
+      },
+      {
+       "name": "Nicolas Sarkozy",
+       "votes": 494386,
+       "percentageOfRegistered": 37.05,
+       "percentageOfValid": 49.05
+      }
+     ]
+    },
+    {
+     "code": "54",
+     "name": "POITOU-CHARENTES",
+     "registered": 1307006,
+     "abstentions": 224691,
+     "voters": 1082315,
+     "blankAndNull": 66120,
+     "valid": 1016195,
+     "candidates": [
+      {
+       "name": "François Hollande",
+       "votes": 564099,
+       "percentageOfRegistered": 43.16,
+       "percentageOfValid": 55.51
+      },
+      {
+       "name": "Nicolas Sarkozy",
+       "votes": 452096,
+       "percentageOfRegistered": 34.59,
+       "percentageOfValid": 44.49
+      }
+     ]
+    },
+    {
+     "code": "93",
+     "name": "PROVENCE-ALPES-COTE D'AZUR",
+     "registered": 3436386,
+     "abstentions": 645232,
+     "voters": 2791154,
+     "blankAndNull": 154415,
+     "valid": 2636739,
+     "candidates": [
+      {
+       "name": "François Hollande",
+       "votes": 1117419,
+       "percentageOfRegistered": 32.52,
+       "percentageOfValid": 42.38
+      },
+      {
+       "name": "Nicolas Sarkozy",
+       "votes": 1519320,
+       "percentageOfRegistered": 44.21,
+       "percentageOfValid": 57.62
+      }
+     ]
+    },
+    {
+     "code": "82",
+     "name": "RHONE-ALPES",
+     "registered": 4226033,
+     "abstentions": 761933,
+     "voters": 3464100,
+     "blankAndNull": 196918,
+     "valid": 3267182,
+     "candidates": [
+      {
+       "name": "François Hollande",
+       "votes": 1567995,
+       "percentageOfRegistered": 37.1,
+       "percentageOfValid": 47.99
+      },
+      {
+       "name": "Nicolas Sarkozy",
+       "votes": 1699187,
+       "percentageOfRegistered": 40.21,
+       "percentageOfValid": 52.01
+      }
+     ]
+    },
+    {
+     "code": "11",
+     "name": "ILE-DE-FRANCE",
+     "registered": 6945073,
+     "abstentions": 1308488,
+     "voters": 5636585,
+     "blankAndNull": 250543,
+     "valid": 5386042,
+     "candidates": [
+      {
+       "name": "François Hollande",
+       "votes": 2872034,
+       "percentageOfRegistered": 41.35,
+       "percentageOfValid": 53.32
+      },
+      {
+       "name": "Nicolas Sarkozy",
+       "votes": 2514008,
+       "percentageOfRegistered": 36.2,
+       "percentageOfValid": 46.68
+      }
+     ]
+    },
+    {
+     "code": "24",
+     "name": "CENTRE",
+     "registered": 1801573,
+     "abstentions": 325217,
+     "voters": 1476356,
+     "blankAndNull": 95069,
+     "valid": 1381287,
+     "candidates": [
+      {
+       "name": "François Hollande",
+       "votes": 682913,
+       "percentageOfRegistered": 37.91,
+       "percentageOfValid": 49.44
+      },
+      {
+       "name": "Nicolas Sarkozy",
+       "votes": 698374,
+       "percentageOfRegistered": 38.76,
+       "percentageOfValid": 50.56
+      }
+     ]
+    },
+    {
+     "code": "94",
+     "name": "CORSE",
+     "registered": 220315,
+     "abstentions": 52146,
+     "voters": 168169,
+     "blankAndNull": 9221,
+     "valid": 158948,
+     "candidates": [
+      {
+       "name": "François Hollande",
+       "votes": 70148,
+       "percentageOfRegistered": 31.84,
+       "percentageOfValid": 44.13
+      },
+      {
+       "name": "Nicolas Sarkozy",
+       "votes": 88800,
+       "percentageOfRegistered": 40.31,
+       "percentageOfValid": 55.87
+      }
+     ]
+    },
+    {
+     "code": "01",
+     "name": "GUADELOUPE",
+     "registered": 298169,
+     "abstentions": 112867,
+     "voters": 185302,
+     "blankAndNull": 13294,
+     "valid": 172008,
+     "candidates": [
+      {
+       "name": "François Hollande",
+       "votes": 123737,
+       "percentageOfRegistered": 41.5,
+       "percentageOfValid": 71.94
+      },
+      {
+       "name": "Nicolas Sarkozy",
+       "votes": 48271,
+       "percentageOfRegistered": 16.19,
+       "percentageOfValid": 28.06
+      }
+     ]
+    },
+    {
+     "code": "02",
+     "name": "MARTINIQUE",
+     "registered": 302712,
+     "abstentions": 121764,
+     "voters": 180948,
+     "blankAndNull": 13592,
+     "valid": 167356,
+     "candidates": [
+      {
+       "name": "François Hollande",
+       "votes": 114527,
+       "percentageOfRegistered": 37.83,
+       "percentageOfValid": 68.43
+      },
+      {
+       "name": "Nicolas Sarkozy",
+       "votes": 52829,
+       "percentageOfRegistered": 17.45,
+       "percentageOfValid": 31.57
+      }
+     ]
+    },
+    {
+     "code": "03",
+     "name": "GUYANE",
+     "registered": 77089,
+     "abstentions": 32988,
+     "voters": 44101,
+     "blankAndNull": 2391,
+     "valid": 41710,
+     "candidates": [
+      {
+       "name": "François Hollande",
+       "votes": 25880,
+       "percentageOfRegistered": 33.57,
+       "percentageOfValid": 62.05
+      },
+      {
+       "name": "Nicolas Sarkozy",
+       "votes": 15830,
+       "percentageOfRegistered": 20.53,
+       "percentageOfValid": 37.95
+      }
+     ]
+    },
+    {
+     "code": "04",
+     "name": "LA REUNION",
+     "registered": 578355,
+     "abstentions": 156961,
+     "voters": 421394,
+     "blankAndNull": 21165,
+     "valid": 400229,
+     "candidates": [
+      {
+       "name": "François Hollande",
+       "votes": 286109,
+       "percentageOfRegistered": 49.47,
+       "percentageOfValid": 71.49
+      },
+      {
+       "name": "Nicolas Sarkozy",
+       "votes": 114120,
+       "percentageOfRegistered": 19.73,
+       "percentageOfValid": 28.51
+      }
+     ]
+    },
+    {
+     "code": "06",
+     "name": "MAYOTTE",
+     "registered": 77544,
+     "abstentions": 37262,
+     "voters": 40282,
+     "blankAndNull": 1660,
+     "valid": 38622,
+     "candidates": [
+      {
+       "name": "François Hollande",
+       "votes": 18946,
+       "percentageOfRegistered": 24.43,
+       "percentageOfValid": 49.05
+      },
+      {
+       "name": "Nicolas Sarkozy",
+       "votes": 19676,
+       "percentageOfRegistered": 25.37,
+       "percentageOfValid": 50.95
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

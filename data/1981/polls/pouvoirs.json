@@ -1,0 +1,1117 @@
+{
+ "source": {
+  "name": "Olivier Duhamel and Jean-Luc Parodi, « L'évolution des intentions de vote, contribution à l'explication de l'élection présidentielle de 1981 », Pouvoirs, no. 18, 1981, graphs 1 and 7, table 6",
+  "url": "https://revue-pouvoirs.fr/wp-content/uploads/pdfs_articles/Pouvoirs18_p159-174_explication_election_81.pdf",
+  "license": null,
+  "note": "The Sofres polls already listed by Wikipedia are not repeated. The Louis Harris poll of October 1980 is left out: it is printed as 53 to 41, which does not add up."
+ },
+ "polls": [
+  {
+   "id": "pouvoirs-1981-0001",
+   "election": 1981,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Ifop",
+   "dates": {
+    "raw": "30 oct.-20 nov. 1979",
+    "start": "1979-10-30",
+    "end": "1979-11-20"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Valéry Giscard d'Estaing",
+     "party": "UDF",
+     "percentage": 39
+    },
+    {
+     "name": "François Mitterrand",
+     "party": "PS",
+     "percentage": 20
+    },
+    {
+     "name": "Georges Marchais",
+     "party": "PCF",
+     "percentage": 16
+    },
+    {
+     "name": "Jacques Chirac",
+     "party": "RPR",
+     "percentage": 12
+    },
+    {
+     "name": "Brice Lalonde",
+     "party": "MEP",
+     "percentage": 7
+    }
+   ],
+   "sources": [
+    "https://revue-pouvoirs.fr/wp-content/uploads/pdfs_articles/Pouvoirs18_p159-174_explication_election_81.pdf"
+   ],
+   "isResult": false,
+   "note": "Graph 1 gives the main candidates only. Lalonde's figure is read from the curve, which carries no label.",
+   "daysBeforeVote": 523,
+   "reliabilityScore": 6.38
+  },
+  {
+   "id": "pouvoirs-1981-0002",
+   "election": 1981,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Ifop",
+   "dates": {
+    "raw": "8-28 janv. 1980",
+    "start": "1980-01-08",
+    "end": "1980-01-28"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Valéry Giscard d'Estaing",
+     "party": "UDF",
+     "percentage": 40
+    },
+    {
+     "name": "François Mitterrand",
+     "party": "PS",
+     "percentage": 18
+    },
+    {
+     "name": "Georges Marchais",
+     "party": "PCF",
+     "percentage": 16
+    },
+    {
+     "name": "Jacques Chirac",
+     "party": "RPR",
+     "percentage": 12
+    },
+    {
+     "name": "Brice Lalonde",
+     "party": "MEP",
+     "percentage": 7
+    }
+   ],
+   "sources": [
+    "https://revue-pouvoirs.fr/wp-content/uploads/pdfs_articles/Pouvoirs18_p159-174_explication_election_81.pdf"
+   ],
+   "isResult": false,
+   "note": "Graph 1 gives the main candidates only. Lalonde's figure is read from the curve, which carries no label.",
+   "daysBeforeVote": 454,
+   "reliabilityScore": 7.21
+  },
+  {
+   "id": "pouvoirs-1981-0003",
+   "election": 1981,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Ifop",
+   "dates": {
+    "raw": "31 mars-19 avril 1980",
+    "start": "1980-03-31",
+    "end": "1980-04-19"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Valéry Giscard d'Estaing",
+     "party": "UDF",
+     "percentage": 37
+    },
+    {
+     "name": "François Mitterrand",
+     "party": "PS",
+     "percentage": 18
+    },
+    {
+     "name": "Georges Marchais",
+     "party": "PCF",
+     "percentage": 14
+    },
+    {
+     "name": "Jacques Chirac",
+     "party": "RPR",
+     "percentage": 15
+    },
+    {
+     "name": "Brice Lalonde",
+     "party": "MEP",
+     "percentage": 7
+    }
+   ],
+   "sources": [
+    "https://revue-pouvoirs.fr/wp-content/uploads/pdfs_articles/Pouvoirs18_p159-174_explication_election_81.pdf"
+   ],
+   "isResult": false,
+   "note": "Graph 1 gives the main candidates only. Lalonde's figure is read from the curve, which carries no label.",
+   "daysBeforeVote": 372,
+   "reliabilityScore": 5.76
+  },
+  {
+   "id": "pouvoirs-1981-0004",
+   "election": 1981,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Ifop",
+   "dates": {
+    "raw": "28 mai-13 juin 1980",
+    "start": "1980-05-28",
+    "end": "1980-06-13"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Valéry Giscard d'Estaing",
+     "party": "UDF",
+     "percentage": 38
+    },
+    {
+     "name": "François Mitterrand",
+     "party": "PS",
+     "percentage": 18
+    },
+    {
+     "name": "Georges Marchais",
+     "party": "PCF",
+     "percentage": 15
+    },
+    {
+     "name": "Jacques Chirac",
+     "party": "RPR",
+     "percentage": 14
+    },
+    {
+     "name": "Brice Lalonde",
+     "party": "MEP",
+     "percentage": 7
+    }
+   ],
+   "sources": [
+    "https://revue-pouvoirs.fr/wp-content/uploads/pdfs_articles/Pouvoirs18_p159-174_explication_election_81.pdf"
+   ],
+   "isResult": false,
+   "note": "Graph 1 gives the main candidates only. Lalonde's figure is read from the curve, which carries no label.",
+   "daysBeforeVote": 317,
+   "reliabilityScore": 6.12
+  },
+  {
+   "id": "pouvoirs-1981-0005",
+   "election": 1981,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Ifop",
+   "dates": {
+    "raw": "18-22 août 1980",
+    "start": "1980-08-18",
+    "end": "1980-08-22"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Valéry Giscard d'Estaing",
+     "party": "UDF",
+     "percentage": 37
+    },
+    {
+     "name": "François Mitterrand",
+     "party": "PS",
+     "percentage": 18
+    },
+    {
+     "name": "Georges Marchais",
+     "party": "PCF",
+     "percentage": 13
+    },
+    {
+     "name": "Jacques Chirac",
+     "party": "RPR",
+     "percentage": 11
+    },
+    {
+     "name": "Brice Lalonde",
+     "party": "MEP",
+     "percentage": 7
+    },
+    {
+     "name": "Michel Debré",
+     "party": "RPR",
+     "percentage": 5
+    }
+   ],
+   "sources": [
+    "https://revue-pouvoirs.fr/wp-content/uploads/pdfs_articles/Pouvoirs18_p159-174_explication_election_81.pdf"
+   ],
+   "isResult": false,
+   "note": "Graph 1 gives the main candidates only. Lalonde's figure is read from the curve, which carries no label.",
+   "daysBeforeVote": 247,
+   "reliabilityScore": 6.55
+  },
+  {
+   "id": "pouvoirs-1981-0006",
+   "election": 1981,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Ifop",
+   "dates": {
+    "raw": "28 oct.-8 nov. 1980",
+    "start": "1980-10-28",
+    "end": "1980-11-08"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Valéry Giscard d'Estaing",
+     "party": "UDF",
+     "percentage": 36
+    },
+    {
+     "name": "François Mitterrand",
+     "party": "PS",
+     "percentage": 18
+    },
+    {
+     "name": "Georges Marchais",
+     "party": "PCF",
+     "percentage": 16
+    },
+    {
+     "name": "Jacques Chirac",
+     "party": "RPR",
+     "percentage": 8
+    },
+    {
+     "name": "Brice Lalonde",
+     "party": "MEP",
+     "percentage": 6
+    },
+    {
+     "name": "Michel Debré",
+     "party": "RPR",
+     "percentage": 7.5
+    }
+   ],
+   "sources": [
+    "https://revue-pouvoirs.fr/wp-content/uploads/pdfs_articles/Pouvoirs18_p159-174_explication_election_81.pdf"
+   ],
+   "isResult": false,
+   "note": "Graph 1 gives the main candidates only. Lalonde's figure is read from the curve, which carries no label. Graph 7 ends the fieldwork on 4 November instead of 8.",
+   "daysBeforeVote": 169,
+   "reliabilityScore": 6.3
+  },
+  {
+   "id": "pouvoirs-1981-0007",
+   "election": 1981,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Ifop",
+   "dates": {
+    "raw": "18 déc. 1980-2 janv. 1981",
+    "start": "1980-12-18",
+    "end": "1981-01-02"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Valéry Giscard d'Estaing",
+     "party": "UDF",
+     "percentage": 34
+    },
+    {
+     "name": "François Mitterrand",
+     "party": "PS",
+     "percentage": 21
+    },
+    {
+     "name": "Georges Marchais",
+     "party": "PCF",
+     "percentage": 15
+    },
+    {
+     "name": "Jacques Chirac",
+     "party": "RPR",
+     "percentage": 8
+    },
+    {
+     "name": "Brice Lalonde",
+     "party": "MEP",
+     "percentage": 5
+    },
+    {
+     "name": "Michel Debré",
+     "party": "RPR",
+     "percentage": 7.5
+    }
+   ],
+   "sources": [
+    "https://revue-pouvoirs.fr/wp-content/uploads/pdfs_articles/Pouvoirs18_p159-174_explication_election_81.pdf"
+   ],
+   "isResult": false,
+   "note": "Graph 1 gives the main candidates only. Lalonde's figure is read from the curve, which carries no label.",
+   "daysBeforeVote": 114,
+   "reliabilityScore": 4.87
+  },
+  {
+   "id": "pouvoirs-1981-0008",
+   "election": 1981,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Ifop",
+   "dates": {
+    "raw": "17 janv.-7 fév. 1981",
+    "start": "1981-01-17",
+    "end": "1981-02-07"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Valéry Giscard d'Estaing",
+     "party": "UDF",
+     "percentage": 33
+    },
+    {
+     "name": "François Mitterrand",
+     "party": "PS",
+     "percentage": 21.5
+    },
+    {
+     "name": "Georges Marchais",
+     "party": "PCF",
+     "percentage": 14
+    },
+    {
+     "name": "Jacques Chirac",
+     "party": "RPR",
+     "percentage": 11
+    },
+    {
+     "name": "Brice Lalonde",
+     "party": "MEP",
+     "percentage": 5
+    },
+    {
+     "name": "Michel Debré",
+     "party": "RPR",
+     "percentage": 4
+    }
+   ],
+   "sources": [
+    "https://revue-pouvoirs.fr/wp-content/uploads/pdfs_articles/Pouvoirs18_p159-174_explication_election_81.pdf"
+   ],
+   "isResult": false,
+   "note": "Graph 1 gives the main candidates only. Lalonde's figure is read from the curve, which carries no label.",
+   "daysBeforeVote": 78,
+   "reliabilityScore": 4.09
+  },
+  {
+   "id": "pouvoirs-1981-0009",
+   "election": 1981,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Ifop",
+   "dates": {
+    "raw": "16-18 mars 1981",
+    "start": "1981-03-16",
+    "end": "1981-03-18"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Valéry Giscard d'Estaing",
+     "party": "UDF",
+     "percentage": 30
+    },
+    {
+     "name": "François Mitterrand",
+     "party": "PS",
+     "percentage": 24.5
+    },
+    {
+     "name": "Georges Marchais",
+     "party": "PCF",
+     "percentage": 15
+    },
+    {
+     "name": "Jacques Chirac",
+     "party": "RPR",
+     "percentage": 13
+    },
+    {
+     "name": "Brice Lalonde",
+     "party": "MEP",
+     "percentage": 5
+    },
+    {
+     "name": "Michel Debré",
+     "party": "RPR",
+     "percentage": 2
+    }
+   ],
+   "sources": [
+    "https://revue-pouvoirs.fr/wp-content/uploads/pdfs_articles/Pouvoirs18_p159-174_explication_election_81.pdf"
+   ],
+   "isResult": false,
+   "note": "Graph 1 gives the main candidates only. Lalonde's figure is read from the curve, which carries no label.",
+   "daysBeforeVote": 39,
+   "reliabilityScore": 1.88
+  },
+  {
+   "id": "pouvoirs-1981-0010",
+   "election": 1981,
+   "round": 1,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Ifop",
+   "dates": {
+    "raw": "13-14 avril 1981",
+    "start": "1981-04-13",
+    "end": "1981-04-14"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Valéry Giscard d'Estaing",
+     "party": "UDF",
+     "percentage": 26.5
+    },
+    {
+     "name": "François Mitterrand",
+     "party": "PS",
+     "percentage": 23.5
+    },
+    {
+     "name": "Georges Marchais",
+     "party": "PCF",
+     "percentage": 17
+    },
+    {
+     "name": "Jacques Chirac",
+     "party": "RPR",
+     "percentage": 17
+    },
+    {
+     "name": "Brice Lalonde",
+     "party": "MEP",
+     "percentage": 4.5
+    },
+    {
+     "name": "Michel Debré",
+     "party": "RPR",
+     "percentage": 2
+    }
+   ],
+   "sources": [
+    "https://revue-pouvoirs.fr/wp-content/uploads/pdfs_articles/Pouvoirs18_p159-174_explication_election_81.pdf"
+   ],
+   "isResult": false,
+   "note": "Graph 1 gives the main candidates only. Lalonde's figure is read from the curve, which carries no label.",
+   "daysBeforeVote": 12,
+   "reliabilityScore": 1.7
+  },
+  {
+   "id": "pouvoirs-1981-0011",
+   "election": 1981,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Ifop",
+   "dates": {
+    "raw": "30 oct.-20 nov. 1979",
+    "start": "1979-10-30",
+    "end": "1979-11-20"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Valéry Giscard d'Estaing",
+     "party": null,
+     "percentage": 57
+    },
+    {
+     "name": "François Mitterrand",
+     "party": null,
+     "percentage": 43
+    }
+   ],
+   "sources": [
+    "https://revue-pouvoirs.fr/wp-content/uploads/pdfs_articles/Pouvoirs18_p159-174_explication_election_81.pdf"
+   ],
+   "isResult": false,
+   "noAnswerPercentage": 28,
+   "daysBeforeVote": 537,
+   "reliabilityScore": 8.76
+  },
+  {
+   "id": "pouvoirs-1981-0012",
+   "election": 1981,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Ifop",
+   "dates": {
+    "raw": "8-28 janv. 1980",
+    "start": "1980-01-08",
+    "end": "1980-01-28"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Valéry Giscard d'Estaing",
+     "party": null,
+     "percentage": 60
+    },
+    {
+     "name": "François Mitterrand",
+     "party": null,
+     "percentage": 40
+    }
+   ],
+   "sources": [
+    "https://revue-pouvoirs.fr/wp-content/uploads/pdfs_articles/Pouvoirs18_p159-174_explication_election_81.pdf"
+   ],
+   "isResult": false,
+   "noAnswerPercentage": 30,
+   "daysBeforeVote": 468,
+   "reliabilityScore": 11.76
+  },
+  {
+   "id": "pouvoirs-1981-0013",
+   "election": 1981,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Ifop",
+   "dates": {
+    "raw": "31 mars-19 avril 1980",
+    "start": "1980-03-31",
+    "end": "1980-04-19"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Valéry Giscard d'Estaing",
+     "party": null,
+     "percentage": 61
+    },
+    {
+     "name": "François Mitterrand",
+     "party": null,
+     "percentage": 39
+    }
+   ],
+   "sources": [
+    "https://revue-pouvoirs.fr/wp-content/uploads/pdfs_articles/Pouvoirs18_p159-174_explication_election_81.pdf"
+   ],
+   "isResult": false,
+   "noAnswerPercentage": 33,
+   "daysBeforeVote": 386,
+   "reliabilityScore": 12.76
+  },
+  {
+   "id": "pouvoirs-1981-0014",
+   "election": 1981,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Ifop",
+   "dates": {
+    "raw": "28 mai-13 juin 1980",
+    "start": "1980-05-28",
+    "end": "1980-06-13"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Valéry Giscard d'Estaing",
+     "party": null,
+     "percentage": 60
+    },
+    {
+     "name": "François Mitterrand",
+     "party": null,
+     "percentage": 40
+    }
+   ],
+   "sources": [
+    "https://revue-pouvoirs.fr/wp-content/uploads/pdfs_articles/Pouvoirs18_p159-174_explication_election_81.pdf"
+   ],
+   "isResult": false,
+   "noAnswerPercentage": 32,
+   "daysBeforeVote": 331,
+   "reliabilityScore": 11.76
+  },
+  {
+   "id": "pouvoirs-1981-0015",
+   "election": 1981,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Ifop",
+   "dates": {
+    "raw": "18-22 août 1980",
+    "start": "1980-08-18",
+    "end": "1980-08-22"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Valéry Giscard d'Estaing",
+     "party": null,
+     "percentage": 61
+    },
+    {
+     "name": "François Mitterrand",
+     "party": null,
+     "percentage": 39
+    }
+   ],
+   "sources": [
+    "https://revue-pouvoirs.fr/wp-content/uploads/pdfs_articles/Pouvoirs18_p159-174_explication_election_81.pdf"
+   ],
+   "isResult": false,
+   "noAnswerPercentage": 25,
+   "daysBeforeVote": 261,
+   "reliabilityScore": 12.76
+  },
+  {
+   "id": "pouvoirs-1981-0016",
+   "election": 1981,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Ifop",
+   "dates": {
+    "raw": "28 oct.-8 nov. 1980",
+    "start": "1980-10-28",
+    "end": "1980-11-08"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Valéry Giscard d'Estaing",
+     "party": null,
+     "percentage": 60
+    },
+    {
+     "name": "François Mitterrand",
+     "party": null,
+     "percentage": 40
+    }
+   ],
+   "sources": [
+    "https://revue-pouvoirs.fr/wp-content/uploads/pdfs_articles/Pouvoirs18_p159-174_explication_election_81.pdf"
+   ],
+   "isResult": false,
+   "noAnswerPercentage": 30,
+   "daysBeforeVote": 183,
+   "reliabilityScore": 11.76
+  },
+  {
+   "id": "pouvoirs-1981-0017",
+   "election": 1981,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Ifop",
+   "dates": {
+    "raw": "18 déc. 1980-2 janv. 1981",
+    "start": "1980-12-18",
+    "end": "1981-01-02"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Valéry Giscard d'Estaing",
+     "party": null,
+     "percentage": 54
+    },
+    {
+     "name": "François Mitterrand",
+     "party": null,
+     "percentage": 46
+    }
+   ],
+   "sources": [
+    "https://revue-pouvoirs.fr/wp-content/uploads/pdfs_articles/Pouvoirs18_p159-174_explication_election_81.pdf"
+   ],
+   "isResult": false,
+   "noAnswerPercentage": 32,
+   "daysBeforeVote": 128,
+   "reliabilityScore": 5.76
+  },
+  {
+   "id": "pouvoirs-1981-0018",
+   "election": 1981,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Ifop",
+   "dates": {
+    "raw": "17 janv.-7 fév. 1981",
+    "start": "1981-01-17",
+    "end": "1981-02-07"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Valéry Giscard d'Estaing",
+     "party": null,
+     "percentage": 53
+    },
+    {
+     "name": "François Mitterrand",
+     "party": null,
+     "percentage": 47
+    }
+   ],
+   "sources": [
+    "https://revue-pouvoirs.fr/wp-content/uploads/pdfs_articles/Pouvoirs18_p159-174_explication_election_81.pdf"
+   ],
+   "isResult": false,
+   "noAnswerPercentage": 29,
+   "daysBeforeVote": 92,
+   "reliabilityScore": 4.76
+  },
+  {
+   "id": "pouvoirs-1981-0019",
+   "election": 1981,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Ifop",
+   "dates": {
+    "raw": "16-18 mars 1981",
+    "start": "1981-03-16",
+    "end": "1981-03-18"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Valéry Giscard d'Estaing",
+     "party": null,
+     "percentage": 51
+    },
+    {
+     "name": "François Mitterrand",
+     "party": null,
+     "percentage": 49
+    }
+   ],
+   "sources": [
+    "https://revue-pouvoirs.fr/wp-content/uploads/pdfs_articles/Pouvoirs18_p159-174_explication_election_81.pdf"
+   ],
+   "isResult": false,
+   "noAnswerPercentage": 20,
+   "note": "Table 6 prints 51 to 43. Graph 7 (41 to 39 of all respondents) shows that 43 is a misprint for 49.",
+   "daysBeforeVote": 53,
+   "reliabilityScore": 2.76
+  },
+  {
+   "id": "pouvoirs-1981-0020",
+   "election": 1981,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Ifop",
+   "dates": {
+    "raw": "13-14 avril 1981",
+    "start": "1981-04-13",
+    "end": "1981-04-14"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Valéry Giscard d'Estaing",
+     "party": null,
+     "percentage": 48.5
+    },
+    {
+     "name": "François Mitterrand",
+     "party": null,
+     "percentage": 51.5
+    }
+   ],
+   "sources": [
+    "https://revue-pouvoirs.fr/wp-content/uploads/pdfs_articles/Pouvoirs18_p159-174_explication_election_81.pdf"
+   ],
+   "isResult": false,
+   "noAnswerPercentage": 16,
+   "daysBeforeVote": 26,
+   "reliabilityScore": 0.26
+  },
+  {
+   "id": "pouvoirs-1981-0021",
+   "election": 1981,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Ifop",
+   "dates": {
+    "raw": "27-28 avril 1981",
+    "start": "1981-04-27",
+    "end": "1981-04-28"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Valéry Giscard d'Estaing",
+     "party": null,
+     "percentage": 48.5
+    },
+    {
+     "name": "François Mitterrand",
+     "party": null,
+     "percentage": 51.5
+    }
+   ],
+   "sources": [
+    "https://revue-pouvoirs.fr/wp-content/uploads/pdfs_articles/Pouvoirs18_p159-174_explication_election_81.pdf"
+   ],
+   "isResult": false,
+   "noAnswerPercentage": 16,
+   "daysBeforeVote": 12,
+   "reliabilityScore": 0.26
+  },
+  {
+   "id": "pouvoirs-1981-0022",
+   "election": 1981,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Sofres",
+   "dates": {
+    "raw": "avril 1980",
+    "start": "1980-04",
+    "end": "1980-04"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Valéry Giscard d'Estaing",
+     "party": null,
+     "percentage": 57
+    },
+    {
+     "name": "François Mitterrand",
+     "party": null,
+     "percentage": 43
+    }
+   ],
+   "sources": [
+    "https://revue-pouvoirs.fr/wp-content/uploads/pdfs_articles/Pouvoirs18_p159-174_explication_election_81.pdf"
+   ],
+   "isResult": false,
+   "noAnswerPercentage": 19,
+   "daysBeforeVote": 375,
+   "reliabilityScore": 8.76
+  },
+  {
+   "id": "pouvoirs-1981-0023",
+   "election": 1981,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Louis Harris",
+   "dates": {
+    "raw": "undated, between June and August 1980",
+    "start": "1980-06",
+    "end": "1980-08"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Valéry Giscard d'Estaing",
+     "party": null,
+     "percentage": 55
+    },
+    {
+     "name": "François Mitterrand",
+     "party": null,
+     "percentage": 45
+    }
+   ],
+   "sources": [
+    "https://revue-pouvoirs.fr/wp-content/uploads/pdfs_articles/Pouvoirs18_p159-174_explication_election_81.pdf"
+   ],
+   "isResult": false,
+   "noAnswerPercentage": 20,
+   "note": "Table 6 gives no date. The columns are in order of time.",
+   "daysBeforeVote": 252,
+   "reliabilityScore": 6.76
+  },
+  {
+   "id": "pouvoirs-1981-0024",
+   "election": 1981,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Louis Harris",
+   "dates": {
+    "raw": "undated, between November and December 1980",
+    "start": "1980-11",
+    "end": "1980-12"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Valéry Giscard d'Estaing",
+     "party": null,
+     "percentage": 58
+    },
+    {
+     "name": "François Mitterrand",
+     "party": null,
+     "percentage": 42
+    }
+   ],
+   "sources": [
+    "https://revue-pouvoirs.fr/wp-content/uploads/pdfs_articles/Pouvoirs18_p159-174_explication_election_81.pdf"
+   ],
+   "isResult": false,
+   "noAnswerPercentage": 21,
+   "note": "Table 6 gives no date. The columns are in order of time.",
+   "daysBeforeVote": 130,
+   "reliabilityScore": 9.76
+  },
+  {
+   "id": "pouvoirs-1981-0025",
+   "election": 1981,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Louis Harris",
+   "dates": {
+    "raw": "12-16 janvier 1981",
+    "start": "1981-01-12",
+    "end": "1981-01-16"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Valéry Giscard d'Estaing",
+     "party": null,
+     "percentage": 51
+    },
+    {
+     "name": "François Mitterrand",
+     "party": null,
+     "percentage": 49
+    }
+   ],
+   "sources": [
+    "https://revue-pouvoirs.fr/wp-content/uploads/pdfs_articles/Pouvoirs18_p159-174_explication_election_81.pdf"
+   ],
+   "isResult": false,
+   "noAnswerPercentage": 22,
+   "daysBeforeVote": 114,
+   "reliabilityScore": 2.76
+  },
+  {
+   "id": "pouvoirs-1981-0026",
+   "election": 1981,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Louis Harris",
+   "dates": {
+    "raw": "9-14 février 1981",
+    "start": "1981-02-09",
+    "end": "1981-02-14"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Valéry Giscard d'Estaing",
+     "party": null,
+     "percentage": 50
+    },
+    {
+     "name": "François Mitterrand",
+     "party": null,
+     "percentage": 50
+    }
+   ],
+   "sources": [
+    "https://revue-pouvoirs.fr/wp-content/uploads/pdfs_articles/Pouvoirs18_p159-174_explication_election_81.pdf"
+   ],
+   "isResult": false,
+   "noAnswerPercentage": 20,
+   "daysBeforeVote": 85,
+   "reliabilityScore": 1.76
+  },
+  {
+   "id": "pouvoirs-1981-0027",
+   "election": 1981,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Louis Harris",
+   "dates": {
+    "raw": "mars 1981",
+    "start": "1981-03",
+    "end": "1981-03"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Valéry Giscard d'Estaing",
+     "party": null,
+     "percentage": 52
+    },
+    {
+     "name": "François Mitterrand",
+     "party": null,
+     "percentage": 48
+    }
+   ],
+   "sources": [
+    "https://revue-pouvoirs.fr/wp-content/uploads/pdfs_articles/Pouvoirs18_p159-174_explication_election_81.pdf"
+   ],
+   "isResult": false,
+   "noAnswerPercentage": 18,
+   "daysBeforeVote": 40,
+   "reliabilityScore": 3.76
+  },
+  {
+   "id": "pouvoirs-1981-0028",
+   "election": 1981,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Louis Harris",
+   "dates": {
+    "raw": "avril 1981",
+    "start": "1981-04",
+    "end": "1981-04"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Valéry Giscard d'Estaing",
+     "party": null,
+     "percentage": 50
+    },
+    {
+     "name": "François Mitterrand",
+     "party": null,
+     "percentage": 50
+    }
+   ],
+   "sources": [
+    "https://revue-pouvoirs.fr/wp-content/uploads/pdfs_articles/Pouvoirs18_p159-174_explication_election_81.pdf"
+   ],
+   "isResult": false,
+   "noAnswerPercentage": 17,
+   "daysBeforeVote": 10,
+   "reliabilityScore": 1.76
+  }
+ ]
+}

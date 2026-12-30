@@ -1,0 +1,120 @@
+{
+ "source": {
+  "name": "Wikipedia",
+  "language": "fr",
+  "title": "Élection présidentielle française de 2022",
+  "revisionId": 242655897,
+  "url": "https://fr.wikipedia.org/w/index.php?oldid=242655897",
+  "license": "CC BY-SA 4.0"
+ },
+ "rounds": [
+  {
+   "round": 1,
+   "date": "2022-04-10",
+   "registered": 48747876,
+   "abstentions": 12824169,
+   "voters": 35923707,
+   "valid": 35132947,
+   "candidates": [
+    {
+     "name": "Emmanuel Macron",
+     "party": "LREM",
+     "votes": 9783058,
+     "percentageOfValid": 27.85
+    },
+    {
+     "name": "Marine Le Pen",
+     "party": "RN",
+     "votes": 8133828,
+     "percentageOfValid": 23.15
+    },
+    {
+     "name": "Jean-Luc Mélenchon",
+     "party": "LFI",
+     "votes": 7712520,
+     "percentageOfValid": 21.95
+    },
+    {
+     "name": "Éric Zemmour",
+     "party": "REC",
+     "votes": 2485226,
+     "percentageOfValid": 7.07
+    },
+    {
+     "name": "Valérie Pécresse",
+     "party": "LR",
+     "votes": 1679001,
+     "percentageOfValid": 4.78
+    },
+    {
+     "name": "Yannick Jadot",
+     "party": "EELV",
+     "votes": 1627853,
+     "percentageOfValid": 4.63
+    },
+    {
+     "name": "Jean Lassalle",
+     "party": "RES",
+     "votes": 1101387,
+     "percentageOfValid": 3.13
+    },
+    {
+     "name": "Fabien Roussel",
+     "party": "PCF",
+     "votes": 802422,
+     "percentageOfValid": 2.28
+    },
+    {
+     "name": "Nicolas Dupont-Aignan",
+     "party": "DLF",
+     "votes": 725176,
+     "percentageOfValid": 2.06
+    },
+    {
+     "name": "Anne Hidalgo",
+     "party": "PS",
+     "votes": 616478,
+     "percentageOfValid": 1.75
+    },
+    {
+     "name": "Philippe Poutou",
+     "party": "NPA",
+     "votes": 268904,
+     "percentageOfValid": 0.77
+    },
+    {
+     "name": "Nathalie Arthaud",
+     "party": "LO",
+     "votes": 197094,
+     "percentageOfValid": 0.56
+    }
+   ],
+   "blank": 543609,
+   "null": 247151
+  },
+  {
+   "round": 2,
+   "date": "2022-04-24",
+   "registered": 48752339,
+   "abstentions": 13655861,
+   "voters": 35096478,
+   "valid": 32057325,
+   "candidates": [
+    {
+     "name": "Emmanuel Macron",
+     "party": "LREM",
+     "votes": 18768639,
+     "percentageOfValid": 58.55
+    },
+    {
+     "name": "Marine Le Pen",
+     "party": "RN",
+     "votes": 13288686,
+     "percentageOfValid": 41.45
+    }
+   ],
+   "blank": 2233904,
+   "null": 805249
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "source": {
+  "name": "Alain Lancelot, \"Opinion Polls and the Presidential Election, May 1974\", in France at the Polls: The Presidential Election of 1974, American Enterprise Institute, 1975, table 6-13",
+  "url": "http://www.aei.org/wp-content/uploads/2014/07/-france-at-the-polls_113002720382.pdf",
+  "license": null,
+  "note": "Tables 6-3, 6-4 and 6-13 confirm the Ifop and Sofres polls listed by Wikipedia. Only the poll missing there is given here."
+ },
+ "polls": [
+  {
+   "id": "lancelot-1974-0001",
+   "election": 1974,
+   "round": 2,
+   "population": "national",
+   "subgroup": null,
+   "pollster": "Ifop",
+   "dates": {
+    "raw": "7 May",
+    "start": "1974-05-07",
+    "end": "1974-05-07"
+   },
+   "sampleSize": null,
+   "candidates": [
+    {
+     "name": "Valéry Giscard d'Estaing",
+     "party": null,
+     "percentage": 51
+    },
+    {
+     "name": "François Mitterrand",
+     "party": null,
+     "percentage": 49
+    }
+   ],
+   "sources": [
+    "http://www.aei.org/wp-content/uploads/2014/07/-france-at-the-polls_113002720382.pdf"
+   ],
+   "isResult": false,
+   "daysBeforeVote": 12,
+   "reliabilityScore": 0.19
+  }
+ ]
+}

@@ -1,0 +1,428 @@
+{
+ "description": "Tables kept as printed on Wikipedia: vote transfers, exit polls, campaign accounts, endorsements. Merged cells are repeated.",
+ "license": "CC BY-SA 4.0",
+ "tables": [
+  {
+   "section": [
+    "Candidats déclarés"
+   ],
+   "caption": null,
+   "sourceUrl": "https://fr.wikipedia.org/w/index.php?oldid=242668858",
+   "rows": [
+    [
+     "Candidat (nom et âge) Parti politique",
+     "Candidat (nom et âge) Parti politique",
+     "Candidat (nom et âge) Parti politique",
+     "Fonction(s) politique(s) lors de la campagne",
+     "Campagne, slogan(s) et consigne de vote",
+     "Commentaires / Anciens engagements politiques"
+    ],
+    [
+     "Arthaud, Nathalie Nathalie Arthaud (57 ans) Lutte ouvrière",
+     "Nathalie Arthaud",
+     "",
+     "Porte-parole de Lutte ouvrière (depuis 2008)",
+     "Le camp des travailleurs Positions",
+     "Conseillère municipale de Vaulx-en-Velin (2008-2014) Le 8 décembre 2025, elle annonce sa candidature à la présidentielle pour Lutte ouvrière. Candidate à l'élection présidentielle de 2012 (9e - 0,56 %), 2017 (10e - 0,64 %) et 2022 (12e - 0,56 %)"
+    ],
+    [
+     "Asselineau, François François Asselineau (69 ans) Union populaire républicaine",
+     "François Asselineau",
+     "",
+     "Président de l'Union populaire républicaine (depuis 2007)",
+     "La France retrouvée Positions",
+     "Conseiller de Paris (2001-2008) Il annonce vouloir se présenter de nouveau en 2027 dans un entretien avec Le Dauphiné libéré le 31 août 2023. Candidat à l'élection présidentielle en 2017 (9e - 0,92 %)."
+    ],
+    [
+     "Attal, Gabriel Gabriel Attal (38 ans) Renaissance",
+     "Gabriel Attal",
+     "",
+     "Secrétaire général de Renaissance (depuis 2024) Président du groupe EPR à l'Assemblée nationale (depuis 2024) Député de la 10e circonscription des Hauts-de-Seine (depuis 2017) Conseiller municipal de Vanves (depuis 2014)",
+     "La force d'agir",
+     "Premier ministre (2024) Ministre de l'Éducation nationale et de la Jeunesse (2023-2024) Ministre délégué chargé des Comptes publics (2022-2023) Porte-parole du gouvernement (2020-2022) Secrétaire d'État auprès du ministre de l'Éducation nationale et de la Jeunesse (2018-2020) Il annonce sa candidature le 22 mai 2026 à l'occasion d'un déplacement à Mur-de-Barrez, dans l'Aveyron. Il annonce vouloir participer à une grande primaire des démocrates au 20 h de TF1 le 28 octobre 2026."
+    ],
+    [
+     "Batho, Delphine Delphine Batho (54 ans) Génération écologie",
+     "Delphine Batho",
+     "",
+     "Présidente de Génération écologie (depuis 2018) Députée de la 2e circonscription des Deux-Sèvres (depuis 2013)",
+     "L'espérance",
+     "Députée de la 2e circonscription des Deux-Sèvres (2007-2012) Ministre de l'Écologie, du Développement durable et de l'Énergie (juin 2012-juillet 2013) Ministre déléguée auprès de la Ministre de la Justice (mai-juin 2012) Le 25 novembre 2025, elle annonce sa candidature à la présidentielle de 2027 « pour reconstruire une écologie capable de gouverner ». Elle se dit opposée à une primaire de la gauche unitaire."
+    ],
+    [
+     "Becht, Olivier Olivier Becht (50 ans) Divers centre",
+     "",
+     "",
+     "Député de la 5e circonscription du Haut-Rhin apparenté Renaissance (depuis 2024)",
+     "Le projet France",
+     "Député de la 5e circonscription du Haut-Rhin (2017-2022) Ministre délégué chargé du Commerce extérieur, de l'Attractivité et des Français de l'étranger (2022-2024) Président du groupe Agir Ensemble à l'Assemblée nationale (2020-2022) Maire de Rixheim (2008-2017) Conseiller départemental du Haut-Rhin (2015-2017) Président délégué de Mulhouse Alsace Agglomération (2010-2017) Conseiller municipal de Rixheim (2001-2008) à nouveau en fonction depuis le 24 septembre 2017 Il se déclare candidat le 24 septembre 2026 dans Paris Match."
+    ],
+    [
+     "Bertrand, Xavier Xavier Bertrand (62 ans) Nous France / Les Républicains",
+     "Xavier Bertrand",
+     "",
+     "Président du conseil régional des Hauts-de-France (depuis 2016)",
+     "Positions",
+     "Président de la communauté d'agglomération du Saint-Quentinois (2014-2020) Maire de Saint-Quentin (2010-2016) Ministre du Travail, de l'Emploi et de la Santé (2010-2012) Secrétaire général de l'UMP (2008-2010) Ministre du Travail, des Relations sociales, de la Solidarité et de la Famille (2007-2009) Ministre de la Santé et des Solidarités (2005-2007) Secrétaire d'État auprès du ministre des Solidarités, de la Santé et de la Famille chargé de l'Assurance maladie (2004-2005) Député de la 2e circonscription de l'Aisne (2002-2016) Conseiller départemental de l'Aisne (1998-2002) Il annonce sa candidature à l'élection présidentielle de 2027 dans un entretien avec Ouest-France le 3 février 2024. Candidat à la primaire de la droite en vue de l'élection présidentielle de 2022 (4e - 22,36 %)"
+    ],
+    [
+     "Dupont-Aignan, Nicolas Nicolas Dupont-Aignan (66 ans) Debout la France",
+     "Nicolas Dupont-Aignan",
+     "",
+     "Président de Debout la France (depuis 2008) Conseiller municipal d'Yerres (depuis 1995) Maire d'Yerres (depuis mars 2026)",
+     "Positions • Campagne Libérons la France !",
+     "Député de la 8e circonscription de l'Essonne (1997-2024) Président de la communauté d'agglomération Val d'Yerres Val de Seine (2016-2017) Président de la communauté d'agglomération du Val d'Yerres (2002-2015) Maire d'Yerres (1995-2017) Il annonce le 8 mars 2025 lors d’une réunion publique devant des militants de son parti à Yerres avoir « le devoir d'être candidat à l'élection présidentielle » et officialise sa candidature le 19 septembre 2026 dans un entretien au Journal du dimanche. Candidat à l'élection présidentielle de 2012 (7e - 1,79 %), 2017 (6e - 4,70 %) et 2022 (9e - 2,06 %)"
+    ],
+    [
+     "Durif, Sylvain Sylvain Durif (57 ans) Elvita",
+     "",
+     "",
+     "Aucune",
+     "Campagne Paix · Souveraineté · Lumière",
+     "Il annonce sa candidature le 23 août 2026."
+    ],
+    [
+     "Raphaël Glucksmann (47 ans) Place publique",
+     "Raphaël Glucksmann",
+     "",
+     "Coprésident de Place publique (depuis 2022) Député européen (depuis 2019)",
+     "Campagne • Positions La France libre, forte et fraternelle",
+     "Conseiller spécial auprès de la présidence de la Géorgie (2009-2012) Président de la Commission spéciale sur l'ingérence étrangère dans l'ensemble des processus démocratiques de l'Union européenne, y compris la désinformation (2020-2023) Vice-président de la sous-commission des droits de l'homme du Parlement européen (2019-2024) Il annonce sa candidature à la primaire présidentielle socialiste française de 2026 le 23 août 2026, et l'emporte le 11 octobre."
+    ],
+    [
+     "Kazib, Anasse Anasse Kazib (40 ans) Révolution permanente",
+     "Anasse Kazib",
+     "",
+     "Porte-parole de Révolution permanente (depuis 2022)",
+     "Campagne • Positions Faire entendre la voix de notre classe",
+     "Il annonce sa candidature le 1er juin 2026."
+    ],
+    [
+     "Labib, Selma Selma Labib (31 ans) NPA – Révolutionnaires",
+     "",
+     "",
+     "Porte-parole du NPA – Révolutionnaires",
+     "",
+     "Le NPA-R annonce sa candidature le 17 juin 2026."
+    ],
+    [
+     "Lalanne, Francis Francis Lalanne (68 ans) Front antirépublicain",
+     "Francis Lalanne",
+     "",
+     "Aucune",
+     "Positions Pour une France Libre, Souveraine et Solaire",
+     "Il déclare dans un communiqué le 19 août 2026 sa candidature au grand public."
+    ],
+    [
+     "Legrand, Pierre Pierre Legrand (53 ans) Citoyens souverains",
+     "",
+     "",
+     "Aucune",
+     "",
+     "Il déclare sa candidature sur TikTok le 17 juillet 2026."
+    ],
+    [
+     "Le Pen, Marine Marine Le Pen (58 ans) Rassemblement national",
+     "Marine Le Pen",
+     "",
+     "Députée de la 11e circonscription du Pas-de-Calais (depuis 2017)",
+     "Campagne • Positions",
+     "Présidente du groupe Rassemblement national (2022-2026) Conseillère départementale du Pas-de-Calais (2021-2025) Coprésidente du groupe ENL au Parlement européen (2015-2017) Présidente du Rassemblement national (2011-2021) Députée européenne (2004-2017) Conseillère régionale des Hauts-de-France (1998-2004 ; 2010-2021) Conseillère régionale d'Île-de-France (2004-2010) Elle se présente en septembre 2023 comme la « candidate naturelle » de son camp, réaffirme sa candidature lors d’un déplacement en Nouvelle-Calédonie en mai 2025, après sa condamnation dans l'affaire des assistants parlementaires, puis la confirme le 7 juillet 2026, après la décision rendue en appel dans cette affaire. Candidate à l'élection présidentielle en 2012 (3e - 17,90 %), 2017 (1er tour : 2e - 21,30 % // 2d tour : 2e - 33,90 %) et 2022 (1er tour : 2e - 23,15 % // 2d tour : 2e - 41,45 %)"
+    ],
+    [
+     "Lisnard, David David Lisnard (58 ans) Nouvelle Énergie",
+     "David Lisnard",
+     "",
+     "Président de l'Association des maires de France (depuis novembre 2021) Président de la communauté d'agglomération Cannes Pays de Lérins (depuis 2017) Maire de Cannes (depuis 2014) Conseiller départemental des Alpes-Maritimes (depuis 2008)",
+     "Positions L'espoir",
+     "Il annonce lors de ses vœux à la presse le 17 janvier 2025 sa volonté d'être candidat à l'Élysée, dans le cadre d'une hypothétique primaire de la droite. Il déclare sa candidature pour la présidentielle le 31 mars 2026 en même temps que son départ du parti Les Républicains. Il maintient sa volonté d'une primaire de la droite."
+    ],
+    [
+     "Markovic, Mira Mira Markovic (48 ans) Parti animaliste",
+     "",
+     "",
+     "Cofondatrice du Parti animaliste en 2016",
+     "#animaliste",
+     "Elle annonce sa candidature le 2 octobre 2026."
+    ],
+    [
+     "Mathieu, Benoît Benoît Mathieu (28 ans) Sans étiquette",
+     "",
+     "",
+     "Aucune",
+     "",
+     "Il se déclare candidat le 30 mars 2026 en sillonnant les routes de France à la rencontre de maires afin d'avoir les 500 parrainages nécessaires. Le 22 décembre 2026, il annonce avec d'autres candidats citoyens une alliance afin d'avoir les 500 parrainages."
+    ],
+    [
+     "Mélenchon, Jean-Luc Jean-Luc Mélenchon (75 ans) La France insoumise",
+     "Jean-Luc Mélenchon en 2026",
+     "",
+     "Aucune",
+     "Campagne • Positions La force de tout changer",
+     "Député de la 4e circonscription des Bouches-du-Rhône (2017-2022) Président du groupe LFI à l'Assemblée nationale (2017-2021) Député européen (2009-2017) Président du Parti de gauche (2009-2014) Ministre délégué à l'Enseignement professionnel (2000-2002) Sénateur de l'Essonne (1986-2000 ; 2004-2010) Président délégué du conseil général de l'Essonne (1998-2004) Conseiller général de l'Essonne (1985-1992 ; 1998-2004) Adjoint au maire de Massy (1989-1995) Il annonce sa candidature le 3 mai 2026 lors du Journal de 20 heures de TF1. Candidat à l'élection présidentielle en 2012 (4e - 11,10 %), 2017 (4e - 19,58 %) et 2022 (3e - 21,95 %)"
+    ],
+    [
+     "Mikolajczak, Antoine Antoine Mikolajczak (28 ans) Équinoxe",
+     "",
+     "",
+     "Aucune",
+     "Renouer avec notre avenir",
+     "Il est désigné le 27 juin 2026 par son parti, en trinôme avec Alexia de Montgolfier et Louis Brémaud. Il parcourt la France en quête de parrainages, parfois avec des moyens originaux, comme le vélo."
+    ],
+    [
+     "Mlekuz, Manolo Manolo Mlekuz (20 ans) Trajectoire",
+     "",
+     "",
+     "Aucune",
+     "",
+     "Il présente sa candidature début 2026 en sillonnant la France en van afin de recevoir les 500 parrainages. Le 22 décembre 2026, il annonce avec d'autres candidats citoyens une alliance afin d'avoir les 500 parrainages."
+    ],
+    [
+     "Philippe, Édouard Édouard Philippe (56 ans) Horizons",
+     "Édouard Philippe",
+     "",
+     "Président d'Horizons (depuis octobre 2021) Maire du Havre (depuis juillet 2020) Président de Le Havre Seine Métropole (depuis 2020)",
+     "Croire en nous Campagne • Positions",
+     "Premier ministre (2017-2020) Député de la 7e circonscription de la Seine-Maritime (2012-2017) Maire du Havre (octobre 2010-mai 2017) Président de la communauté de l'agglomération havraise (2010-2017) Conseiller départemental de la Seine-Maritime (2008-2012) Conseiller régional de Haute-Normandie (2004-2008) Il annonce se présenter dans un entretien au Point le 3 septembre 2024."
+    ],
+    [
+     "Philippot, Florian Florian Philippot (45 ans) Les Patriotes",
+     "Florian Philippot",
+     "",
+     "Président des Patriotes (depuis 2017)",
+     "Campagne • Positions",
+     "Conseiller régional du Grand Est (2016-2021) Député européen (2014-2019) Vice-président du Front national chargé de la stratégie de la communication (2012-2017) Conseiller municipal de Forbach (2014-2016) Il annonce sa candidature à l'élection présidentielle le 9 mai 2026 sur France 2. Il affirme être prêt à se retirer si une autre candidature de droite souverainiste « plus rassembleuse » comme celle de Philippe de Villiers venait à émerger."
+    ],
+    [
+     "Platret, Gilles Gilles Platret (53 ans) Divers droite",
+     "Gilles Platret",
+     "",
+     "Conseiller régional de Bourgogne-Franche-Comté (depuis 2015) Maire de Chalon-sur-Saône (depuis 2014) Conseiller communautaire du Grand Chalon (depuis 2014)",
+     "Parlons de la France !",
+     "Vice-président des Républicains (2019-2023) Il annonce sa candidature le 8 octobre 2026 lors d'un meeting organisé à Chalon-sur-Saône."
+    ],
+    [
+     "Natacha Polony (51 ans) Sans étiquette",
+     "Natacha Polony",
+     "",
+     "Aucune",
+     "Nous sommes la France Campagne • Positions",
+     "Elle annonce sa candidature le 14 octobre 2026 sur France Inter."
+    ],
+    [
+     "Retailleau, Bruno Bruno Retailleau (66 ans) Les Républicains",
+     "Bruno Retailleau",
+     "",
+     "Président des Républicains (depuis 2025) Sénateur de la Vendée (depuis 2025) Conseiller régional des Pays de la Loire (depuis 2015)",
+     "Ne plus subir. Campagne • Positions",
+     "Ministre d’État, Ministre de l'Intérieur (2024-2025) Président du groupe LR au Sénat (2014-2024) Sénateur de la Vendée (2004-2024) Président du conseil régional des Pays de la Loire (2016-2017) Président du conseil général de la Vendée (2010-2015) Vice-président du conseil régional des Pays de la Loire (1998-2004) Député de la 4e circonscription de la Vendée (1994-1997) Conseiller général de la Vendée (1988-2005) Il est désigné candidat par son parti Les Républicains le 19 avril 2026 lors d'une consultation interne. Le 28 octobre 2026, il se dit ouvert à l'organisation d'une primaire, uniquement si Édouard Philippe y participe. Il critique également la proposition de grande primaire des démocrates de Gabriel Attal, la qualifiant de fantaisiste et ridicule si Raphaël Glucksmann y prend part."
+    ],
+    [
+     "Riner, Teddy Teddy Riner (38 ans) Sans étiquette",
+     "Teddy Riner",
+     "",
+     "Aucune",
+     "La France qu'on veut.",
+     "Il annonce sa candidature le 9 novembre 2026, se positionnant « ni à droite, ni à gauche »"
+    ],
+    [
+     "Roussel, Fabien Fabien Roussel (57 ans) Parti communiste français",
+     "Fabien Roussel",
+     "",
+     "Maire de Saint-Amand-les-Eaux (depuis 2025) Secrétaire national du Parti communiste français (depuis 2018)",
+     "Campagne • Positions Vivre !",
+     "Député de la 20e circonscription du Nord (2017-2024) Candidat à l'élection présidentielle en 2022 (8e - 2,28 %) Il est désigné candidat par son parti le PCF lors d'une consultation interne le 6 septembre 2026."
+    ],
+    [
+     "Dominique de Villepin (73 ans) La France humaniste",
+     "Dominique de Villepin",
+     "",
+     "Président d'honneur de La France humaniste (depuis 2025)",
+     "Et si on s'aimait encore ?",
+     "Premier ministre (2005-2007) Ministre de l'Intérieur, de la Sécurité intérieure et des Libertés locales (2004-2005) Ministre des Affaires étrangères (2002-2004) Secrétaire général de la présidence de la République (1995-2002) Candidat à la candidature à l'élection présidentielle de 2012, il échoue à obtenir le nombre de parrainages nécessaire. Il annonce sa candidature le 20 novembre 2026."
+    ],
+    [
+     "Zemmour, Éric Éric Zemmour (68 ans) Reconquête",
+     "Éric Zemmour",
+     "",
+     "Président de Reconquête (depuis 2021)",
+     "Notre avenir sera français Campagne • Positions",
+     "Candidat à l'élection présidentielle en 2022 (4e - 7,07 %) Il annonce sa candidature sur BFM TV le 17 septembre 2026, qu'il confirme le 10 novembre."
+    ]
+   ]
+  },
+  {
+   "section": [
+    "Débats télévisés",
+    "Tableau récapitulatif des invités aux débats"
+   ],
+   "caption": "Tableau récapitulatif des invités aux débats",
+   "sourceUrl": "https://fr.wikipedia.org/w/index.php?oldid=242668858",
+   "rows": [
+    [
+     "Date",
+     "Organisateurs",
+     "Présentateurs",
+     "Présence des candidats ou de leurs représentant dans les débats : P Présent NI Non invité A Absent",
+     "Présence des candidats ou de leurs représentant dans les débats : P Présent NI Non invité A Absent",
+     "Présence des candidats ou de leurs représentant dans les débats : P Présent NI Non invité A Absent",
+     "Présence des candidats ou de leurs représentant dans les débats : P Présent NI Non invité A Absent",
+     "Présence des candidats ou de leurs représentant dans les débats : P Présent NI Non invité A Absent",
+     "Présence des candidats ou de leurs représentant dans les débats : P Présent NI Non invité A Absent",
+     "Présence des candidats ou de leurs représentant dans les débats : P Présent NI Non invité A Absent",
+     "Présence des candidats ou de leurs représentant dans les débats : P Présent NI Non invité A Absent",
+     "Réf."
+    ],
+    [
+     "Date",
+     "Organisateurs",
+     "Présentateurs",
+     "Mélenchon (LFI)",
+     "Tondelier (LE)",
+     "Glucksmann (PP)",
+     "Attal (RE)",
+     "Philippe (HOR)",
+     "Retailleau (LR)",
+     "Lisnard (NE)",
+     "Le Pen (RN)",
+     "Réf."
+    ],
+    [
+     "Date",
+     "Organisateurs",
+     "Présentateurs",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "Réf."
+    ],
+    [
+     "Nombre de présences",
+     "Nombre de présences",
+     "Nombre de présences",
+     "2",
+     "1",
+     "3",
+     "3",
+     "2",
+     "3",
+     "0",
+     "3",
+     "Réf."
+    ],
+    [
+     "27 août 2026",
+     "LCI MEDEF",
+     "Amélie Carrouër",
+     "P",
+     "P",
+     "P",
+     "P",
+     "P",
+     "P",
+     "NI",
+     "P",
+     ""
+    ],
+    [
+     "16 novembre 2026",
+     "TF1 LCI Restos du Cœur",
+     "Gilles Bouleau Amélie Carrouër",
+     "P",
+     "NI",
+     "P",
+     "P",
+     "A",
+     "P",
+     "NI",
+     "P",
+     ""
+    ],
+    [
+     "4 décembre 2026",
+     "BFM TV Artefact",
+     "Apolline de Malherbe Melissa Bell",
+     "A",
+     "NI",
+     "P",
+     "P",
+     "P",
+     "P",
+     "A",
+     "P",
+     ""
+    ]
+   ]
+  },
+  {
+   "section": [
+    "Primaries and congresses",
+    "The Ecologists primary"
+   ],
+   "caption": null,
+   "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1393186238",
+   "rows": [
+    [
+     "Candidate",
+     "Votes",
+     "Of total"
+    ],
+    [
+     "Marine Tondelier",
+     "",
+     "86%"
+    ],
+    [
+     "Waleed Mouhali",
+     "",
+     "14%"
+    ]
+   ]
+  },
+  {
+   "section": [
+    "Primaries and congresses",
+    "Socialist primary"
+   ],
+   "caption": null,
+   "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1393186238",
+   "rows": [
+    [
+     "Candidate",
+     "Votes",
+     "Of total"
+    ],
+    [
+     "Raphaël Glucksmann",
+     "",
+     "66.17%"
+    ],
+    [
+     "Olivier Faure",
+     "",
+     "14.46%"
+    ],
+    [
+     "Ségolène Royal",
+     "",
+     "7.62%"
+    ],
+    [
+     "Emmanuel Maurel",
+     "",
+     "5.92%"
+    ],
+    [
+     "Jérôme Guedj",
+     "",
+     "5.83%"
+    ]
+   ]
+  }
+ ]
+}

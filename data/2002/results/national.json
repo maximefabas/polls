@@ -1,0 +1,142 @@
+{
+ "source": {
+  "name": "Wikipedia",
+  "language": "fr",
+  "title": "Élection présidentielle française de 2002",
+  "revisionId": 242655971,
+  "url": "https://fr.wikipedia.org/w/index.php?oldid=242655971",
+  "license": "CC BY-SA 4.0"
+ },
+ "rounds": [
+  {
+   "round": 1,
+   "date": "2002-04-21",
+   "registered": 41194689,
+   "abstentions": 11698956,
+   "voters": 29495733,
+   "valid": 28498471,
+   "candidates": [
+    {
+     "name": "Jacques Chirac",
+     "party": "RPR",
+     "votes": 5665855,
+     "percentageOfValid": 19.88
+    },
+    {
+     "name": "Jean-Marie Le Pen",
+     "party": "FN",
+     "votes": 4804713,
+     "percentageOfValid": 16.86
+    },
+    {
+     "name": "Lionel Jospin",
+     "party": "PS",
+     "votes": 4610113,
+     "percentageOfValid": 16.18
+    },
+    {
+     "name": "François Bayrou",
+     "party": "UDF",
+     "votes": 1949170,
+     "percentageOfValid": 6.84
+    },
+    {
+     "name": "Arlette Laguiller",
+     "party": "LO",
+     "votes": 1630045,
+     "percentageOfValid": 5.72
+    },
+    {
+     "name": "Jean-Pierre Chevènement",
+     "party": "MDC",
+     "votes": 1518528,
+     "percentageOfValid": 5.33
+    },
+    {
+     "name": "Noël Mamère",
+     "party": "LV",
+     "votes": 1495724,
+     "percentageOfValid": 5.25
+    },
+    {
+     "name": "Olivier Besancenot",
+     "party": "LCR",
+     "votes": 1210562,
+     "percentageOfValid": 4.25
+    },
+    {
+     "name": "Jean Saint-Josse",
+     "party": "CPNT",
+     "votes": 1204689,
+     "percentageOfValid": 4.23
+    },
+    {
+     "name": "Alain Madelin",
+     "party": "DL",
+     "votes": 1113484,
+     "percentageOfValid": 3.91
+    },
+    {
+     "name": "Robert Hue",
+     "party": "PCF",
+     "votes": 960480,
+     "percentageOfValid": 3.37
+    },
+    {
+     "name": "Bruno Mégret",
+     "party": "MNR",
+     "votes": 667026,
+     "percentageOfValid": 2.34
+    },
+    {
+     "name": "Christiane Taubira",
+     "party": "PRG",
+     "votes": 660447,
+     "percentageOfValid": 2.32
+    },
+    {
+     "name": "Corinne Lepage",
+     "party": "Cap21",
+     "votes": 535837,
+     "percentageOfValid": 1.88
+    },
+    {
+     "name": "Christine Boutin",
+     "party": "FRS",
+     "votes": 339112,
+     "percentageOfValid": 1.19
+    },
+    {
+     "name": "Daniel Gluckstein",
+     "party": "PT",
+     "votes": 132686,
+     "percentageOfValid": 0.47
+    }
+   ],
+   "blankAndNull": 997262
+  },
+  {
+   "round": 2,
+   "date": "2002-05-05",
+   "registered": 41191169,
+   "abstentions": 8358874,
+   "voters": 32832295,
+   "valid": 31062988,
+   "candidates": [
+    {
+     "name": "Jacques Chirac",
+     "party": "RPR",
+     "votes": 25537956,
+     "percentageOfValid": 82.21
+    },
+    {
+     "name": "Jean-Marie Le Pen",
+     "party": "FN",
+     "votes": 5525032,
+     "percentageOfValid": 17.79
+    }
+   ],
+   "blankAndNull": 1769307
+  }
+ ]
+}

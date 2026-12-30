@@ -1,0 +1,480 @@
+{
+ "description": "Tables kept as printed on Wikipedia: vote transfers, exit polls, campaign accounts, endorsements. Merged cells are repeated.",
+ "license": "CC BY-SA 4.0",
+ "tables": [
+  {
+   "section": [
+    "Candidats",
+    "Candidatures n’ayant pas abouti"
+   ],
+   "caption": null,
+   "sourceUrl": "https://fr.wikipedia.org/w/index.php?oldid=241412404",
+   "rows": [
+    [
+     "Nom",
+     "Commentaire"
+    ],
+    [
+     "Robert-Élie Azoulay",
+     "Président du parti libéral français"
+    ],
+    [
+     "Stéphane Baumont",
+     "Secrétaire général du comité pour le développement du sport scolaire et universitaire"
+    ],
+    [
+     "Louis Belmonte",
+     "Chef d’entreprise à Toulouse - Maire de Tignac 09"
+    ],
+    [
+     "Jean-François Besson",
+     "Directeur de société"
+    ],
+    [
+     "Marie Bonnafous",
+     "« féministe et pacifiste »"
+    ],
+    [
+     "Jean-Marc Bourquin",
+     "Militant LCR à Saint-Denis (93)"
+    ],
+    [
+     "Alain Bousquet",
+     "–"
+    ],
+    [
+     "Jean-Pierre Brissaud",
+     "Extrême gauche"
+    ],
+    [
+     "Jean-Paul Carteron",
+     "Avocat au Barreau de Paris"
+    ],
+    [
+     "Jacques Deschanel",
+     "Restaurateur"
+    ],
+    [
+     "Léopold Elbazé",
+     "Avocat"
+    ],
+    [
+     "Michel Fayolas",
+     "Président du Comité des rentiers viagers"
+    ],
+    [
+     "Dominique Gallet",
+     "–"
+    ],
+    [
+     "Maurice Gardet",
+     "Candidat de « la joie de vivre en France »"
+    ],
+    [
+     "Gisèle Guisette",
+     "Environnementaliste"
+    ],
+    [
+     "M. Henninot",
+     "Candidat de « la classe moyenne »"
+    ],
+    [
+     "Henri Jannès",
+     "Rassemblement des usagers et contribuables"
+    ],
+    [
+     "Djellali Kamel",
+     "En soutien aux 37 travailleurs immigrés en grève de la faim rue Dulong pour exiger leur régularisation"
+    ],
+    [
+     "Robert Lafont",
+     "Régionaliste occitan"
+    ],
+    [
+     "Huguette Leforestier",
+     "Féministe"
+    ],
+    [
+     "Michel Prigent",
+     "Jeune démocrate"
+    ],
+    [
+     "Georges Rico",
+     "–"
+    ],
+    [
+     "André Roustan",
+     "Président du Parti communiste révolutionnaire (marxiste-léniniste), maoïste"
+    ],
+    [
+     "Chariton Salkazanov",
+     "« Ambassadeur des étoiles »"
+    ],
+    [
+     "Jean-Louis Savignet",
+     "Pour une « monarchie républicaine »"
+    ],
+    [
+     "Toussaint Védèche",
+     "Ancien maire de Laviolle, défenseur des communes rurales"
+    ],
+    [
+     "Georges Wambergue",
+     "« Pacifiste et visionnaire »"
+    ]
+   ]
+  },
+  {
+   "section": [
+    "Sondages",
+    "Reports des voix entre les deux tours"
+   ],
+   "caption": null,
+   "sourceUrl": "https://fr.wikipedia.org/w/index.php?oldid=241412404",
+   "rows": [
+    [
+     "Reports",
+     "Électeurs de Jacques Chaban-Delmas",
+     "Électeurs de Jean Royer",
+     "Électeurs d'Arlette Laguiller"
+    ],
+    [
+     "Report sur Valéry Giscard d'Estaing",
+     "83 %",
+     "80 %",
+     "24 %"
+    ],
+    [
+     "Report sur François Mitterrand",
+     "11 %",
+     "10 %",
+     "68 %"
+    ],
+    [
+     "Abstention ou pas de réponse",
+     "6 %",
+     "10 %",
+     "8 %"
+    ]
+   ]
+  },
+  {
+   "section": [
+    "Résultats",
+    "Analyse sociologique"
+   ],
+   "caption": null,
+   "sourceUrl": "https://fr.wikipedia.org/w/index.php?oldid=241412404",
+   "rows": [
+    [
+     "Catégories",
+     "Valéry Giscard d'Estaing",
+     "François Mitterrand"
+    ],
+    [
+     "Professions",
+     "",
+     ""
+    ],
+    [
+     "Inactifs",
+     "55 %",
+     "45 %"
+    ],
+    [
+     "Agriculteurs",
+     "70 %",
+     "30 %"
+    ],
+    [
+     "Cadres supérieurs",
+     "63 %",
+     "37 %"
+    ],
+    [
+     "Commerçants et artisans",
+     "61 %",
+     "39 %"
+    ],
+    [
+     "Cadres moyens et employés",
+     "48 %",
+     "52 %"
+    ],
+    [
+     "Ouvriers",
+     "33 %",
+     "67 %"
+    ],
+    [
+     "Sexe",
+     "",
+     ""
+    ],
+    [
+     "Femmes",
+     "53 %",
+     "47 %"
+    ],
+    [
+     "Hommes",
+     "48 %",
+     "52 %"
+    ],
+    [
+     "Religion",
+     "",
+     ""
+    ],
+    [
+     "Catholiques pratiquants réguliers",
+     "80 %",
+     "20 %"
+    ],
+    [
+     "Catholiques pratiquants non réguliers",
+     "48 %",
+     "52 %"
+    ],
+    [
+     "Catholiques non pratiquants",
+     "28 %",
+     "72 %"
+    ],
+    [
+     "Autres religions",
+     "46 %",
+     "54 %"
+    ],
+    [
+     "Sans religion",
+     "18 %",
+     "82 %"
+    ],
+    [
+     "Tranches d'âge",
+     "",
+     ""
+    ],
+    [
+     "65 ans et plus",
+     "61 %",
+     "39 %"
+    ],
+    [
+     "50 à 64 ans",
+     "53 %",
+     "47 %"
+    ],
+    [
+     "35 à 49 ans",
+     "51 %",
+     "49 %"
+    ],
+    [
+     "21 à 34 ans",
+     "42 %",
+     "58 %"
+    ]
+   ]
+  },
+  {
+   "section": [
+    "Result"
+   ],
+   "caption": "",
+   "sourceUrl": "https://en.wikipedia.org/w/index.php?oldid=1373965886",
+   "rows": [
+    [
+     "Candidate",
+     "Candidate",
+     "Party",
+     "First round",
+     "First round",
+     "Second round",
+     "Second round"
+    ],
+    [
+     "Candidate",
+     "Candidate",
+     "Party",
+     "Votes",
+     "%",
+     "Votes",
+     "%"
+    ],
+    [
+     "",
+     "François Mitterrand",
+     "Socialist Party",
+     "11,044,373",
+     "43.25",
+     "12,971,604",
+     "49.19"
+    ],
+    [
+     "",
+     "Valéry Giscard d'Estaing",
+     "National Federation of the Independent Republicans",
+     "8,326,774",
+     "32.60",
+     "13,396,203",
+     "50.81"
+    ],
+    [
+     "",
+     "Jacques Chaban-Delmas",
+     "Union of Democrats for the Republic",
+     "3,857,728",
+     "15.11",
+     "",
+     ""
+    ],
+    [
+     "",
+     "Jean Royer",
+     "Independent right-wing conservative",
+     "810,540",
+     "3.17",
+     "",
+     ""
+    ],
+    [
+     "",
+     "Arlette Laguiller",
+     "Workers' Struggle",
+     "595,247",
+     "2.33",
+     "",
+     ""
+    ],
+    [
+     "",
+     "René Dumont",
+     "Independent environmentalist",
+     "337,800",
+     "1.32",
+     "",
+     ""
+    ],
+    [
+     "",
+     "Jean-Marie Le Pen",
+     "National Front",
+     "190,921",
+     "0.75",
+     "",
+     ""
+    ],
+    [
+     "",
+     "Émile Muller",
+     "Democratic Socialist Movement",
+     "176,279",
+     "0.69",
+     "",
+     ""
+    ],
+    [
+     "",
+     "Alain Krivine",
+     "Revolutionary Communist Front",
+     "93,990",
+     "0.37",
+     "",
+     ""
+    ],
+    [
+     "",
+     "Bertrand Renouvin",
+     "New French Action",
+     "43,722",
+     "0.17",
+     "",
+     ""
+    ],
+    [
+     "",
+     "Jean-Claude Sebag",
+     "European Federalist Movement",
+     "42,007",
+     "0.16",
+     "",
+     ""
+    ],
+    [
+     "",
+     "Guy Héraud",
+     "European federalist",
+     "19,255",
+     "0.08",
+     "",
+     ""
+    ],
+    [
+     "Total",
+     "Total",
+     "Total",
+     "25,538,636",
+     "100.00",
+     "26,367,807",
+     "100.00"
+    ],
+    [
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Valid votes",
+     "Valid votes",
+     "Valid votes",
+     "25,538,636",
+     "99.08",
+     "26,367,807",
+     "98.66"
+    ],
+    [
+     "Invalid/blank votes",
+     "Invalid/blank votes",
+     "Invalid/blank votes",
+     "237,107",
+     "0.92",
+     "356,788",
+     "1.34"
+    ],
+    [
+     "Total votes",
+     "Total votes",
+     "Total votes",
+     "25,775,743",
+     "100.00",
+     "26,724,595",
+     "100.00"
+    ],
+    [
+     "Registered voters/turnout",
+     "Registered voters/turnout",
+     "Registered voters/turnout",
+     "30,602,953",
+     "84.23",
+     "30,600,775",
+     "87.33"
+    ],
+    [
+     "Source: Constitutional Court, Constitutional Court",
+     "Source: Constitutional Court, Constitutional Court",
+     "Source: Constitutional Court, Constitutional Court",
+     "Source: Constitutional Court, Constitutional Court",
+     "Source: Constitutional Court, Constitutional Court",
+     "Source: Constitutional Court, Constitutional Court",
+     "Source: Constitutional Court, Constitutional Court"
+    ]
+   ]
+  }
+ ]
+}

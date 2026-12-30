@@ -1,0 +1,118 @@
+{
+ "source": {
+  "name": "Wikipedia",
+  "language": "fr",
+  "title": "Élection présidentielle française de 2007",
+  "revisionId": 242655950,
+  "url": "https://fr.wikipedia.org/w/index.php?oldid=242655950",
+  "license": "CC BY-SA 4.0"
+ },
+ "rounds": [
+  {
+   "round": 1,
+   "date": "2007-04-22",
+   "registered": 44472834,
+   "abstentions": 7218592,
+   "voters": 37254242,
+   "valid": 36719396,
+   "candidates": [
+    {
+     "name": "Nicolas Sarkozy",
+     "party": "UMP (PRV)",
+     "votes": 11448663,
+     "percentageOfValid": 31.18
+    },
+    {
+     "name": "Ségolène Royal",
+     "party": "PS (PRG, MRC)",
+     "votes": 9500112,
+     "percentageOfValid": 25.87
+    },
+    {
+     "name": "François Bayrou",
+     "party": "UDF (Cap21, MÉI)",
+     "votes": 6820119,
+     "percentageOfValid": 18.57
+    },
+    {
+     "name": "Jean-Marie Le Pen",
+     "party": "FN (MNR)",
+     "votes": 3834530,
+     "percentageOfValid": 10.44
+    },
+    {
+     "name": "Olivier Besancenot",
+     "party": "LCR",
+     "votes": 1498581,
+     "percentageOfValid": 4.08
+    },
+    {
+     "name": "Philippe de Villiers",
+     "party": "MPF",
+     "votes": 818407,
+     "percentageOfValid": 2.23
+    },
+    {
+     "name": "Marie-George Buffet",
+     "party": "PCF",
+     "votes": 707268,
+     "percentageOfValid": 1.93
+    },
+    {
+     "name": "Dominique Voynet",
+     "party": "Les Verts (RP&S)",
+     "votes": 576666,
+     "percentageOfValid": 1.57
+    },
+    {
+     "name": "Arlette Laguiller",
+     "party": "LO",
+     "votes": 487857,
+     "percentageOfValid": 1.33
+    },
+    {
+     "name": "José Bové",
+     "party": "Divers gauche",
+     "votes": 483008,
+     "percentageOfValid": 1.32
+    },
+    {
+     "name": "Frédéric Nihous",
+     "party": "CPNT",
+     "votes": 420645,
+     "percentageOfValid": 1.15
+    },
+    {
+     "name": "Gérard Schivardi",
+     "party": "PT",
+     "votes": 123540,
+     "percentageOfValid": 0.34
+    }
+   ],
+   "blankAndNull": 534846
+  },
+  {
+   "round": 2,
+   "date": "2007-05-06",
+   "registered": 44472733,
+   "abstentions": 7130729,
+   "voters": 37342004,
+   "valid": 35773578,
+   "candidates": [
+    {
+     "name": "Nicolas Sarkozy",
+     "party": "UMP (PRV)",
+     "votes": 18983138,
+     "percentageOfValid": 53.06
+    },
+    {
+     "name": "Ségolène Royal",
+     "party": "PS (PRG, MRC)",
+     "votes": 16790440,
+     "percentageOfValid": 46.94
+    }
+   ],
+   "blankAndNull": 1568426
+  }
+ ]
+}

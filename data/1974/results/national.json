@@ -1,0 +1,118 @@
+{
+ "source": {
+  "name": "Wikipedia",
+  "language": "fr",
+  "title": "Élection présidentielle française de 1974",
+  "revisionId": 241412404,
+  "url": "https://fr.wikipedia.org/w/index.php?oldid=241412404",
+  "license": "CC BY-SA 4.0"
+ },
+ "rounds": [
+  {
+   "round": 1,
+   "date": "1974-05-05",
+   "registered": 30602953,
+   "abstentions": 4827210,
+   "voters": 25775743,
+   "valid": 25538636,
+   "candidates": [
+    {
+     "name": "François Mitterrand",
+     "party": "PS",
+     "votes": 11044373,
+     "percentageOfValid": 43.25
+    },
+    {
+     "name": "Valéry Giscard d'Estaing",
+     "party": "FNRI",
+     "votes": 8326774,
+     "percentageOfValid": 32.6
+    },
+    {
+     "name": "Jacques Chaban-Delmas",
+     "party": "UDR",
+     "votes": 3857728,
+     "percentageOfValid": 15.11
+    },
+    {
+     "name": "Jean Royer",
+     "party": "DVD",
+     "votes": 810540,
+     "percentageOfValid": 3.17
+    },
+    {
+     "name": "Arlette Laguiller",
+     "party": "LO",
+     "votes": 595247,
+     "percentageOfValid": 2.33
+    },
+    {
+     "name": "René Dumont",
+     "party": "ECO",
+     "votes": 337800,
+     "percentageOfValid": 1.32
+    },
+    {
+     "name": "Jean-Marie Le Pen",
+     "party": "FN",
+     "votes": 190921,
+     "percentageOfValid": 0.75
+    },
+    {
+     "name": "Émile Muller",
+     "party": "MDSF",
+     "votes": 176279,
+     "percentageOfValid": 0.69
+    },
+    {
+     "name": "Alain Krivine",
+     "party": "LCR",
+     "votes": 93990,
+     "percentageOfValid": 0.37
+    },
+    {
+     "name": "Bertrand Renouvin",
+     "party": "NAF",
+     "votes": 43722,
+     "percentageOfValid": 0.17
+    },
+    {
+     "name": "Jean-Claude Sebag",
+     "party": "MFE",
+     "votes": 42007,
+     "percentageOfValid": 0.16
+    },
+    {
+     "name": "Guy Héraud",
+     "party": "PFE",
+     "votes": 19255,
+     "percentageOfValid": 0.08
+    }
+   ],
+   "blankAndNull": 237107
+  },
+  {
+   "round": 2,
+   "date": "1974-05-19",
+   "registered": 30600775,
+   "abstentions": 3876180,
+   "voters": 26724595,
+   "valid": 26367807,
+   "candidates": [
+    {
+     "name": "François Mitterrand",
+     "party": "PS",
+     "votes": 12971604,
+     "percentageOfValid": 49.19
+    },
+    {
+     "name": "Valéry Giscard d'Estaing",
+     "party": "FNRI",
+     "votes": 13396203,
+     "percentageOfValid": 50.81
+    }
+   ],
+   "blankAndNull": 356788
+  }
+ ]
+}

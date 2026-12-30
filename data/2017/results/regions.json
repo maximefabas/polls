@@ -1,0 +1,1860 @@
+{
+ "source": {
+  "name": "Ministère de l'Intérieur, data.gouv.fr",
+  "urls": [
+   "https://www.data.gouv.fr/datasets/5901a4f8c751df4146504ed7",
+   "https://www.data.gouv.fr/datasets/5914112388ee3877201f2f2d"
+  ],
+  "license": "Licence Ouverte"
+ },
+ "rounds": [
+  {
+   "round": 1,
+   "date": "2017-04-23",
+   "territories": [
+    {
+     "code": "44",
+     "name": "Grand Est",
+     "registered": 3873402,
+     "abstentions": 825831,
+     "voters": 3047571,
+     "blank": 55656,
+     "null": 20290,
+     "valid": 2971625,
+     "candidates": [
+      {
+       "name": "Marine Le Pen",
+       "votes": 825604,
+       "percentageOfRegistered": 21.31,
+       "percentageOfValid": 27.78
+      },
+      {
+       "name": "Emmanuel Macron",
+       "votes": 615776,
+       "percentageOfRegistered": 15.9,
+       "percentageOfValid": 20.72
+      },
+      {
+       "name": "François Fillon",
+       "votes": 586390,
+       "percentageOfRegistered": 15.14,
+       "percentageOfValid": 19.73
+      },
+      {
+       "name": "Jean-Luc Mélenchon",
+       "votes": 484810,
+       "percentageOfRegistered": 12.52,
+       "percentageOfValid": 16.31
+      },
+      {
+       "name": "Nicolas Dupont-Aignan",
+       "votes": 182200,
+       "percentageOfRegistered": 4.7,
+       "percentageOfValid": 6.13
+      },
+      {
+       "name": "Benoît Hamon",
+       "votes": 151296,
+       "percentageOfRegistered": 3.91,
+       "percentageOfValid": 5.09
+      },
+      {
+       "name": "Philippe Poutou",
+       "votes": 34468,
+       "percentageOfRegistered": 0.89,
+       "percentageOfValid": 1.16
+      },
+      {
+       "name": "Jean Lassalle",
+       "votes": 30508,
+       "percentageOfRegistered": 0.79,
+       "percentageOfValid": 1.03
+      },
+      {
+       "name": "François Asselineau",
+       "votes": 30223,
+       "percentageOfRegistered": 0.78,
+       "percentageOfValid": 1.02
+      },
+      {
+       "name": "Nathalie Arthaud",
+       "votes": 24272,
+       "percentageOfRegistered": 0.63,
+       "percentageOfValid": 0.82
+      },
+      {
+       "name": "Jacques Cheminade",
+       "votes": 6078,
+       "percentageOfRegistered": 0.16,
+       "percentageOfValid": 0.2
+      }
+     ]
+    },
+    {
+     "code": "75",
+     "name": "Nouvelle-Aquitaine",
+     "registered": 4329942,
+     "abstentions": 846148,
+     "voters": 3483794,
+     "blank": 63983,
+     "null": 30437,
+     "valid": 3389374,
+     "candidates": [
+      {
+       "name": "Emmanuel Macron",
+       "votes": 851304,
+       "percentageOfRegistered": 19.66,
+       "percentageOfValid": 25.12
+      },
+      {
+       "name": "Jean-Luc Mélenchon",
+       "votes": 703439,
+       "percentageOfRegistered": 16.25,
+       "percentageOfValid": 20.75
+      },
+      {
+       "name": "Marine Le Pen",
+       "votes": 640148,
+       "percentageOfRegistered": 14.78,
+       "percentageOfValid": 18.89
+      },
+      {
+       "name": "François Fillon",
+       "votes": 602830,
+       "percentageOfRegistered": 13.92,
+       "percentageOfValid": 17.79
+      },
+      {
+       "name": "Benoît Hamon",
+       "votes": 240157,
+       "percentageOfRegistered": 5.55,
+       "percentageOfValid": 7.09
+      },
+      {
+       "name": "Nicolas Dupont-Aignan",
+       "votes": 155581,
+       "percentageOfRegistered": 3.59,
+       "percentageOfValid": 4.59
+      },
+      {
+       "name": "Jean Lassalle",
+       "votes": 91904,
+       "percentageOfRegistered": 2.12,
+       "percentageOfValid": 2.71
+      },
+      {
+       "name": "Philippe Poutou",
+       "votes": 49646,
+       "percentageOfRegistered": 1.15,
+       "percentageOfValid": 1.46
+      },
+      {
+       "name": "François Asselineau",
+       "votes": 26664,
+       "percentageOfRegistered": 0.62,
+       "percentageOfValid": 0.79
+      },
+      {
+       "name": "Nathalie Arthaud",
+       "votes": 21439,
+       "percentageOfRegistered": 0.5,
+       "percentageOfValid": 0.63
+      },
+      {
+       "name": "Jacques Cheminade",
+       "votes": 6262,
+       "percentageOfRegistered": 0.14,
+       "percentageOfValid": 0.18
+      }
+     ]
+    },
+    {
+     "code": "84",
+     "name": "Auvergne et Rhône-Alpes",
+     "registered": 5416712,
+     "abstentions": 1119551,
+     "voters": 4297161,
+     "blank": 78647,
+     "null": 30798,
+     "valid": 4187716,
+     "candidates": [
+      {
+       "name": "Emmanuel Macron",
+       "votes": 1025872,
+       "percentageOfRegistered": 18.94,
+       "percentageOfValid": 24.5
+      },
+      {
+       "name": "Marine Le Pen",
+       "votes": 867591,
+       "percentageOfRegistered": 16.02,
+       "percentageOfValid": 20.72
+      },
+      {
+       "name": "François Fillon",
+       "votes": 845905,
+       "percentageOfRegistered": 15.62,
+       "percentageOfValid": 20.2
+      },
+      {
+       "name": "Jean-Luc Mélenchon",
+       "votes": 805588,
+       "percentageOfRegistered": 14.87,
+       "percentageOfValid": 19.24
+      },
+      {
+       "name": "Benoît Hamon",
+       "votes": 256532,
+       "percentageOfRegistered": 4.74,
+       "percentageOfValid": 6.13
+      },
+      {
+       "name": "Nicolas Dupont-Aignan",
+       "votes": 215883,
+       "percentageOfRegistered": 3.99,
+       "percentageOfValid": 5.16
+      },
+      {
+       "name": "Jean Lassalle",
+       "votes": 53247,
+       "percentageOfRegistered": 0.98,
+       "percentageOfValid": 1.27
+      },
+      {
+       "name": "Philippe Poutou",
+       "votes": 43509,
+       "percentageOfRegistered": 0.8,
+       "percentageOfValid": 1.04
+      },
+      {
+       "name": "François Asselineau",
+       "votes": 41336,
+       "percentageOfRegistered": 0.76,
+       "percentageOfValid": 0.99
+      },
+      {
+       "name": "Nathalie Arthaud",
+       "votes": 24656,
+       "percentageOfRegistered": 0.46,
+       "percentageOfValid": 0.59
+      },
+      {
+       "name": "Jacques Cheminade",
+       "votes": 7597,
+       "percentageOfRegistered": 0.14,
+       "percentageOfValid": 0.18
+      }
+     ]
+    },
+    {
+     "code": "27",
+     "name": "Bourgogne-Franche-Comté",
+     "registered": 2001656,
+     "abstentions": 412997,
+     "voters": 1588659,
+     "blank": 31180,
+     "null": 12573,
+     "valid": 1544906,
+     "candidates": [
+      {
+       "name": "Marine Le Pen",
+       "votes": 387662,
+       "percentageOfRegistered": 19.37,
+       "percentageOfValid": 25.09
+      },
+      {
+       "name": "Emmanuel Macron",
+       "votes": 338191,
+       "percentageOfRegistered": 16.9,
+       "percentageOfValid": 21.89
+      },
+      {
+       "name": "François Fillon",
+       "votes": 304391,
+       "percentageOfRegistered": 15.21,
+       "percentageOfValid": 19.7
+      },
+      {
+       "name": "Jean-Luc Mélenchon",
+       "votes": 276958,
+       "percentageOfRegistered": 13.84,
+       "percentageOfValid": 17.93
+      },
+      {
+       "name": "Benoît Hamon",
+       "votes": 87386,
+       "percentageOfRegistered": 4.37,
+       "percentageOfValid": 5.66
+      },
+      {
+       "name": "Nicolas Dupont-Aignan",
+       "votes": 87267,
+       "percentageOfRegistered": 4.36,
+       "percentageOfValid": 5.65
+      },
+      {
+       "name": "Philippe Poutou",
+       "votes": 18533,
+       "percentageOfRegistered": 0.93,
+       "percentageOfValid": 1.2
+      },
+      {
+       "name": "Jean Lassalle",
+       "votes": 15847,
+       "percentageOfRegistered": 0.79,
+       "percentageOfValid": 1.03
+      },
+      {
+       "name": "François Asselineau",
+       "votes": 14332,
+       "percentageOfRegistered": 0.72,
+       "percentageOfValid": 0.93
+      },
+      {
+       "name": "Nathalie Arthaud",
+       "votes": 11496,
+       "percentageOfRegistered": 0.57,
+       "percentageOfValid": 0.74
+      },
+      {
+       "name": "Jacques Cheminade",
+       "votes": 2843,
+       "percentageOfRegistered": 0.14,
+       "percentageOfValid": 0.18
+      }
+     ]
+    },
+    {
+     "code": "53",
+     "name": "Bretagne",
+     "registered": 2453683,
+     "abstentions": 405071,
+     "voters": 2048612,
+     "blank": 34417,
+     "null": 13865,
+     "valid": 2000330,
+     "candidates": [
+      {
+       "name": "Emmanuel Macron",
+       "votes": 581076,
+       "percentageOfRegistered": 23.68,
+       "percentageOfValid": 29.05
+      },
+      {
+       "name": "Jean-Luc Mélenchon",
+       "votes": 385736,
+       "percentageOfRegistered": 15.72,
+       "percentageOfValid": 19.28
+      },
+      {
+       "name": "François Fillon",
+       "votes": 380815,
+       "percentageOfRegistered": 15.52,
+       "percentageOfValid": 19.04
+      },
+      {
+       "name": "Marine Le Pen",
+       "votes": 306644,
+       "percentageOfRegistered": 12.5,
+       "percentageOfValid": 15.33
+      },
+      {
+       "name": "Benoît Hamon",
+       "votes": 180827,
+       "percentageOfRegistered": 7.37,
+       "percentageOfValid": 9.04
+      },
+      {
+       "name": "Nicolas Dupont-Aignan",
+       "votes": 87928,
+       "percentageOfRegistered": 3.58,
+       "percentageOfValid": 4.4
+      },
+      {
+       "name": "Philippe Poutou",
+       "votes": 27092,
+       "percentageOfRegistered": 1.1,
+       "percentageOfValid": 1.35
+      },
+      {
+       "name": "Jean Lassalle",
+       "votes": 19097,
+       "percentageOfRegistered": 0.78,
+       "percentageOfValid": 0.95
+      },
+      {
+       "name": "Nathalie Arthaud",
+       "votes": 14296,
+       "percentageOfRegistered": 0.58,
+       "percentageOfValid": 0.71
+      },
+      {
+       "name": "François Asselineau",
+       "votes": 13419,
+       "percentageOfRegistered": 0.55,
+       "percentageOfValid": 0.67
+      },
+      {
+       "name": "Jacques Cheminade",
+       "votes": 3400,
+       "percentageOfRegistered": 0.14,
+       "percentageOfValid": 0.17
+      }
+     ]
+    },
+    {
+     "code": "24",
+     "name": "Centre-Val de Loire",
+     "registered": 1827657,
+     "abstentions": 360765,
+     "voters": 1466892,
+     "blank": 27910,
+     "null": 11368,
+     "valid": 1427614,
+     "candidates": [
+      {
+       "name": "Marine Le Pen",
+       "votes": 329470,
+       "percentageOfRegistered": 18.03,
+       "percentageOfValid": 23.08
+      },
+      {
+       "name": "Emmanuel Macron",
+       "votes": 323725,
+       "percentageOfRegistered": 17.71,
+       "percentageOfValid": 22.68
+      },
+      {
+       "name": "François Fillon",
+       "votes": 300325,
+       "percentageOfRegistered": 16.43,
+       "percentageOfValid": 21.04
+      },
+      {
+       "name": "Jean-Luc Mélenchon",
+       "votes": 252308,
+       "percentageOfRegistered": 13.8,
+       "percentageOfValid": 17.67
+      },
+      {
+       "name": "Benoît Hamon",
+       "votes": 83552,
+       "percentageOfRegistered": 4.57,
+       "percentageOfValid": 5.85
+      },
+      {
+       "name": "Nicolas Dupont-Aignan",
+       "votes": 82060,
+       "percentageOfRegistered": 4.49,
+       "percentageOfValid": 5.75
+      },
+      {
+       "name": "Philippe Poutou",
+       "votes": 16282,
+       "percentageOfRegistered": 0.89,
+       "percentageOfValid": 1.14
+      },
+      {
+       "name": "Jean Lassalle",
+       "votes": 13570,
+       "percentageOfRegistered": 0.74,
+       "percentageOfValid": 0.95
+      },
+      {
+       "name": "François Asselineau",
+       "votes": 12075,
+       "percentageOfRegistered": 0.66,
+       "percentageOfValid": 0.85
+      },
+      {
+       "name": "Nathalie Arthaud",
+       "votes": 11365,
+       "percentageOfRegistered": 0.62,
+       "percentageOfValid": 0.8
+      },
+      {
+       "name": "Jacques Cheminade",
+       "votes": 2882,
+       "percentageOfRegistered": 0.16,
+       "percentageOfValid": 0.2
+      }
+     ]
+    },
+    {
+     "code": "11",
+     "name": "Île-de-France",
+     "registered": 7199231,
+     "abstentions": 1447722,
+     "voters": 5751509,
+     "blank": 87595,
+     "null": 32458,
+     "valid": 5631456,
+     "candidates": [
+      {
+       "name": "Emmanuel Macron",
+       "votes": 1612516,
+       "percentageOfRegistered": 22.4,
+       "percentageOfValid": 28.63
+      },
+      {
+       "name": "François Fillon",
+       "votes": 1249586,
+       "percentageOfRegistered": 17.36,
+       "percentageOfValid": 22.19
+      },
+      {
+       "name": "Jean-Luc Mélenchon",
+       "votes": 1224978,
+       "percentageOfRegistered": 17.02,
+       "percentageOfValid": 21.75
+      },
+      {
+       "name": "Marine Le Pen",
+       "votes": 708026,
+       "percentageOfRegistered": 9.83,
+       "percentageOfValid": 12.57
+      },
+      {
+       "name": "Benoît Hamon",
+       "votes": 430324,
+       "percentageOfRegistered": 5.98,
+       "percentageOfValid": 7.64
+      },
+      {
+       "name": "Nicolas Dupont-Aignan",
+       "votes": 226203,
+       "percentageOfRegistered": 3.14,
+       "percentageOfValid": 4.02
+      },
+      {
+       "name": "François Asselineau",
+       "votes": 64391,
+       "percentageOfRegistered": 0.89,
+       "percentageOfValid": 1.14
+      },
+      {
+       "name": "Philippe Poutou",
+       "votes": 45705,
+       "percentageOfRegistered": 0.63,
+       "percentageOfValid": 0.81
+      },
+      {
+       "name": "Jean Lassalle",
+       "votes": 36350,
+       "percentageOfRegistered": 0.5,
+       "percentageOfValid": 0.65
+      },
+      {
+       "name": "Nathalie Arthaud",
+       "votes": 23582,
+       "percentageOfRegistered": 0.33,
+       "percentageOfValid": 0.42
+      },
+      {
+       "name": "Jacques Cheminade",
+       "votes": 9795,
+       "percentageOfRegistered": 0.14,
+       "percentageOfValid": 0.17
+      }
+     ]
+    },
+    {
+     "code": "76",
+     "name": "Occitanie",
+     "registered": 4194294,
+     "abstentions": 794467,
+     "voters": 3399827,
+     "blank": 56860,
+     "null": 27267,
+     "valid": 3315700,
+     "candidates": [
+      {
+       "name": "Marine Le Pen",
+       "votes": 762087,
+       "percentageOfRegistered": 18.17,
+       "percentageOfValid": 22.98
+      },
+      {
+       "name": "Emmanuel Macron",
+       "votes": 740031,
+       "percentageOfRegistered": 17.64,
+       "percentageOfValid": 22.32
+      },
+      {
+       "name": "Jean-Luc Mélenchon",
+       "votes": 734193,
+       "percentageOfRegistered": 17.5,
+       "percentageOfValid": 22.14
+      },
+      {
+       "name": "François Fillon",
+       "votes": 566036,
+       "percentageOfRegistered": 13.5,
+       "percentageOfValid": 17.07
+      },
+      {
+       "name": "Benoît Hamon",
+       "votes": 216349,
+       "percentageOfRegistered": 5.16,
+       "percentageOfValid": 6.52
+      },
+      {
+       "name": "Nicolas Dupont-Aignan",
+       "votes": 135403,
+       "percentageOfRegistered": 3.23,
+       "percentageOfValid": 4.08
+      },
+      {
+       "name": "Jean Lassalle",
+       "votes": 75482,
+       "percentageOfRegistered": 1.8,
+       "percentageOfValid": 2.28
+      },
+      {
+       "name": "Philippe Poutou",
+       "votes": 35216,
+       "percentageOfRegistered": 0.84,
+       "percentageOfValid": 1.06
+      },
+      {
+       "name": "François Asselineau",
+       "votes": 28603,
+       "percentageOfRegistered": 0.68,
+       "percentageOfValid": 0.86
+      },
+      {
+       "name": "Nathalie Arthaud",
+       "votes": 16776,
+       "percentageOfRegistered": 0.4,
+       "percentageOfValid": 0.51
+      },
+      {
+       "name": "Jacques Cheminade",
+       "votes": 5524,
+       "percentageOfRegistered": 0.13,
+       "percentageOfValid": 0.17
+      }
+     ]
+    },
+    {
+     "code": "32",
+     "name": "Hauts-de-France",
+     "registered": 4241887,
+     "abstentions": 925193,
+     "voters": 3316694,
+     "blank": 58622,
+     "null": 25548,
+     "valid": 3232524,
+     "candidates": [
+      {
+       "name": "Marine Le Pen",
+       "votes": 1003216,
+       "percentageOfRegistered": 23.65,
+       "percentageOfValid": 31.04
+      },
+      {
+       "name": "Jean-Luc Mélenchon",
+       "votes": 633313,
+       "percentageOfRegistered": 14.93,
+       "percentageOfValid": 19.59
+      },
+      {
+       "name": "Emmanuel Macron",
+       "votes": 630285,
+       "percentageOfRegistered": 14.86,
+       "percentageOfValid": 19.5
+      },
+      {
+       "name": "François Fillon",
+       "votes": 521373,
+       "percentageOfRegistered": 12.29,
+       "percentageOfValid": 16.13
+      },
+      {
+       "name": "Benoît Hamon",
+       "votes": 166630,
+       "percentageOfRegistered": 3.93,
+       "percentageOfValid": 5.15
+      },
+      {
+       "name": "Nicolas Dupont-Aignan",
+       "votes": 160721,
+       "percentageOfRegistered": 3.79,
+       "percentageOfValid": 4.97
+      },
+      {
+       "name": "Philippe Poutou",
+       "votes": 33652,
+       "percentageOfRegistered": 0.79,
+       "percentageOfValid": 1.04
+      },
+      {
+       "name": "Nathalie Arthaud",
+       "votes": 29193,
+       "percentageOfRegistered": 0.69,
+       "percentageOfValid": 0.9
+      },
+      {
+       "name": "François Asselineau",
+       "votes": 26043,
+       "percentageOfRegistered": 0.61,
+       "percentageOfValid": 0.81
+      },
+      {
+       "name": "Jean Lassalle",
+       "votes": 22410,
+       "percentageOfRegistered": 0.53,
+       "percentageOfValid": 0.69
+      },
+      {
+       "name": "Jacques Cheminade",
+       "votes": 5688,
+       "percentageOfRegistered": 0.13,
+       "percentageOfValid": 0.18
+      }
+     ]
+    },
+    {
+     "code": "28",
+     "name": "Normandie",
+     "registered": 2398182,
+     "abstentions": 458364,
+     "voters": 1939818,
+     "blank": 35209,
+     "null": 13181,
+     "valid": 1891428,
+     "candidates": [
+      {
+       "name": "Marine Le Pen",
+       "votes": 452586,
+       "percentageOfRegistered": 18.87,
+       "percentageOfValid": 23.93
+      },
+      {
+       "name": "Emmanuel Macron",
+       "votes": 422960,
+       "percentageOfRegistered": 17.64,
+       "percentageOfValid": 22.36
+      },
+      {
+       "name": "François Fillon",
+       "votes": 370105,
+       "percentageOfRegistered": 15.43,
+       "percentageOfValid": 19.57
+      },
+      {
+       "name": "Jean-Luc Mélenchon",
+       "votes": 362426,
+       "percentageOfRegistered": 15.11,
+       "percentageOfValid": 19.16
+      },
+      {
+       "name": "Benoît Hamon",
+       "votes": 113705,
+       "percentageOfRegistered": 4.74,
+       "percentageOfValid": 6.01
+      },
+      {
+       "name": "Nicolas Dupont-Aignan",
+       "votes": 98907,
+       "percentageOfRegistered": 4.12,
+       "percentageOfValid": 5.23
+      },
+      {
+       "name": "Philippe Poutou",
+       "votes": 23804,
+       "percentageOfRegistered": 0.99,
+       "percentageOfValid": 1.26
+      },
+      {
+       "name": "Nathalie Arthaud",
+       "votes": 15194,
+       "percentageOfRegistered": 0.63,
+       "percentageOfValid": 0.8
+      },
+      {
+       "name": "François Asselineau",
+       "votes": 14301,
+       "percentageOfRegistered": 0.6,
+       "percentageOfValid": 0.76
+      },
+      {
+       "name": "Jean Lassalle",
+       "votes": 13896,
+       "percentageOfRegistered": 0.58,
+       "percentageOfValid": 0.73
+      },
+      {
+       "name": "Jacques Cheminade",
+       "votes": 3544,
+       "percentageOfRegistered": 0.15,
+       "percentageOfValid": 0.19
+      }
+     ]
+    },
+    {
+     "code": "52",
+     "name": "Pays de la Loire",
+     "registered": 2705170,
+     "abstentions": 452471,
+     "voters": 2252699,
+     "blank": 44175,
+     "null": 16603,
+     "valid": 2191921,
+     "candidates": [
+      {
+       "name": "Emmanuel Macron",
+       "votes": 575832,
+       "percentageOfRegistered": 21.29,
+       "percentageOfValid": 26.27
+      },
+      {
+       "name": "François Fillon",
+       "votes": 516428,
+       "percentageOfRegistered": 19.09,
+       "percentageOfValid": 23.56
+      },
+      {
+       "name": "Jean-Luc Mélenchon",
+       "votes": 403455,
+       "percentageOfRegistered": 14.91,
+       "percentageOfValid": 18.41
+      },
+      {
+       "name": "Marine Le Pen",
+       "votes": 364267,
+       "percentageOfRegistered": 13.47,
+       "percentageOfValid": 16.62
+      },
+      {
+       "name": "Benoît Hamon",
+       "votes": 143491,
+       "percentageOfRegistered": 5.3,
+       "percentageOfValid": 6.55
+      },
+      {
+       "name": "Nicolas Dupont-Aignan",
+       "votes": 109842,
+       "percentageOfRegistered": 4.06,
+       "percentageOfValid": 5.01
+      },
+      {
+       "name": "Philippe Poutou",
+       "votes": 26340,
+       "percentageOfRegistered": 0.97,
+       "percentageOfValid": 1.2
+      },
+      {
+       "name": "Jean Lassalle",
+       "votes": 16988,
+       "percentageOfRegistered": 0.63,
+       "percentageOfValid": 0.78
+      },
+      {
+       "name": "Nathalie Arthaud",
+       "votes": 16018,
+       "percentageOfRegistered": 0.59,
+       "percentageOfValid": 0.73
+      },
+      {
+       "name": "François Asselineau",
+       "votes": 15529,
+       "percentageOfRegistered": 0.57,
+       "percentageOfValid": 0.71
+      },
+      {
+       "name": "Jacques Cheminade",
+       "votes": 3731,
+       "percentageOfRegistered": 0.14,
+       "percentageOfValid": 0.17
+      }
+     ]
+    },
+    {
+     "code": "93",
+     "name": "Provence-Alpes-Côte d'Azur",
+     "registered": 3567740,
+     "abstentions": 756902,
+     "voters": 2810838,
+     "blank": 44480,
+     "null": 15421,
+     "valid": 2750937,
+     "candidates": [
+      {
+       "name": "Marine Le Pen",
+       "votes": 774781,
+       "percentageOfRegistered": 21.72,
+       "percentageOfValid": 28.16
+      },
+      {
+       "name": "François Fillon",
+       "votes": 615524,
+       "percentageOfRegistered": 17.25,
+       "percentageOfValid": 22.38
+      },
+      {
+       "name": "Emmanuel Macron",
+       "votes": 520978,
+       "percentageOfRegistered": 14.6,
+       "percentageOfValid": 18.94
+      },
+      {
+       "name": "Jean-Luc Mélenchon",
+       "votes": 515415,
+       "percentageOfRegistered": 14.45,
+       "percentageOfValid": 18.74
+      },
+      {
+       "name": "Nicolas Dupont-Aignan",
+       "votes": 119050,
+       "percentageOfRegistered": 3.34,
+       "percentageOfValid": 4.33
+      },
+      {
+       "name": "Benoît Hamon",
+       "votes": 113365,
+       "percentageOfRegistered": 3.18,
+       "percentageOfValid": 4.12
+      },
+      {
+       "name": "Jean Lassalle",
+       "votes": 29554,
+       "percentageOfRegistered": 0.83,
+       "percentageOfValid": 1.07
+      },
+      {
+       "name": "François Asselineau",
+       "votes": 25950,
+       "percentageOfRegistered": 0.73,
+       "percentageOfValid": 0.94
+      },
+      {
+       "name": "Philippe Poutou",
+       "votes": 21314,
+       "percentageOfRegistered": 0.6,
+       "percentageOfValid": 0.77
+      },
+      {
+       "name": "Nathalie Arthaud",
+       "votes": 10437,
+       "percentageOfRegistered": 0.29,
+       "percentageOfValid": 0.38
+      },
+      {
+       "name": "Jacques Cheminade",
+       "votes": 4569,
+       "percentageOfRegistered": 0.13,
+       "percentageOfValid": 0.17
+      }
+     ]
+    },
+    {
+     "code": "94",
+     "name": "Corse",
+     "registered": 233656,
+     "abstentions": 74665,
+     "voters": 158991,
+     "blank": 2874,
+     "null": 1741,
+     "valid": 154376,
+     "candidates": [
+      {
+       "name": "Marine Le Pen",
+       "votes": 43041,
+       "percentageOfRegistered": 18.42,
+       "percentageOfValid": 27.88
+      },
+      {
+       "name": "François Fillon",
+       "votes": 39453,
+       "percentageOfRegistered": 16.89,
+       "percentageOfValid": 25.56
+      },
+      {
+       "name": "Emmanuel Macron",
+       "votes": 28528,
+       "percentageOfRegistered": 12.21,
+       "percentageOfValid": 18.48
+      },
+      {
+       "name": "Jean-Luc Mélenchon",
+       "votes": 21314,
+       "percentageOfRegistered": 9.12,
+       "percentageOfValid": 13.81
+      },
+      {
+       "name": "Jean Lassalle",
+       "votes": 8711,
+       "percentageOfRegistered": 3.73,
+       "percentageOfValid": 5.64
+      },
+      {
+       "name": "Benoît Hamon",
+       "votes": 5780,
+       "percentageOfRegistered": 2.47,
+       "percentageOfValid": 3.74
+      },
+      {
+       "name": "Nicolas Dupont-Aignan",
+       "votes": 4462,
+       "percentageOfRegistered": 1.91,
+       "percentageOfValid": 2.89
+      },
+      {
+       "name": "Philippe Poutou",
+       "votes": 1374,
+       "percentageOfRegistered": 0.59,
+       "percentageOfValid": 0.89
+      },
+      {
+       "name": "François Asselineau",
+       "votes": 965,
+       "percentageOfRegistered": 0.41,
+       "percentageOfValid": 0.63
+      },
+      {
+       "name": "Nathalie Arthaud",
+       "votes": 495,
+       "percentageOfRegistered": 0.21,
+       "percentageOfValid": 0.32
+      },
+      {
+       "name": "Jacques Cheminade",
+       "votes": 253,
+       "percentageOfRegistered": 0.11,
+       "percentageOfValid": 0.16
+      }
+     ]
+    },
+    {
+     "code": "01",
+     "name": "Guadeloupe",
+     "registered": 316345,
+     "abstentions": 189694,
+     "voters": 126651,
+     "blank": 5630,
+     "null": 8779,
+     "valid": 112242,
+     "candidates": [
+      {
+       "name": "Emmanuel Macron",
+       "votes": 33930,
+       "percentageOfRegistered": 10.73,
+       "percentageOfValid": 30.23
+      },
+      {
+       "name": "Jean-Luc Mélenchon",
+       "votes": 27081,
+       "percentageOfRegistered": 8.56,
+       "percentageOfValid": 24.13
+      },
+      {
+       "name": "François Fillon",
+       "votes": 16305,
+       "percentageOfRegistered": 5.15,
+       "percentageOfValid": 14.53
+      },
+      {
+       "name": "Marine Le Pen",
+       "votes": 15159,
+       "percentageOfRegistered": 4.79,
+       "percentageOfValid": 13.51
+      },
+      {
+       "name": "Benoît Hamon",
+       "votes": 11165,
+       "percentageOfRegistered": 3.53,
+       "percentageOfValid": 9.95
+      },
+      {
+       "name": "Philippe Poutou",
+       "votes": 2300,
+       "percentageOfRegistered": 0.73,
+       "percentageOfValid": 2.05
+      },
+      {
+       "name": "Nicolas Dupont-Aignan",
+       "votes": 2042,
+       "percentageOfRegistered": 0.65,
+       "percentageOfValid": 1.82
+      },
+      {
+       "name": "Nathalie Arthaud",
+       "votes": 1972,
+       "percentageOfRegistered": 0.62,
+       "percentageOfValid": 1.76
+      },
+      {
+       "name": "François Asselineau",
+       "votes": 1312,
+       "percentageOfRegistered": 0.41,
+       "percentageOfValid": 1.17
+      },
+      {
+       "name": "Jean Lassalle",
+       "votes": 650,
+       "percentageOfRegistered": 0.21,
+       "percentageOfValid": 0.58
+      },
+      {
+       "name": "Jacques Cheminade",
+       "votes": 326,
+       "percentageOfRegistered": 0.1,
+       "percentageOfValid": 0.29
+      }
+     ]
+    },
+    {
+     "code": "02",
+     "name": "Martinique",
+     "registered": 310812,
+     "abstentions": 186855,
+     "voters": 123957,
+     "blank": 8152,
+     "null": 6541,
+     "valid": 109264,
+     "candidates": [
+      {
+       "name": "Jean-Luc Mélenchon",
+       "votes": 29903,
+       "percentageOfRegistered": 9.62,
+       "percentageOfValid": 27.37
+      },
+      {
+       "name": "Emmanuel Macron",
+       "votes": 27893,
+       "percentageOfRegistered": 8.97,
+       "percentageOfValid": 25.53
+      },
+      {
+       "name": "François Fillon",
+       "votes": 18400,
+       "percentageOfRegistered": 5.92,
+       "percentageOfValid": 16.84
+      },
+      {
+       "name": "Marine Le Pen",
+       "votes": 11949,
+       "percentageOfRegistered": 3.84,
+       "percentageOfValid": 10.94
+      },
+      {
+       "name": "Benoît Hamon",
+       "votes": 10661,
+       "percentageOfRegistered": 3.43,
+       "percentageOfValid": 9.76
+      },
+      {
+       "name": "Philippe Poutou",
+       "votes": 3217,
+       "percentageOfRegistered": 1.04,
+       "percentageOfValid": 2.94
+      },
+      {
+       "name": "Nicolas Dupont-Aignan",
+       "votes": 2338,
+       "percentageOfRegistered": 0.75,
+       "percentageOfValid": 2.14
+      },
+      {
+       "name": "Nathalie Arthaud",
+       "votes": 2253,
+       "percentageOfRegistered": 0.72,
+       "percentageOfValid": 2.06
+      },
+      {
+       "name": "François Asselineau",
+       "votes": 1407,
+       "percentageOfRegistered": 0.45,
+       "percentageOfValid": 1.29
+      },
+      {
+       "name": "Jean Lassalle",
+       "votes": 870,
+       "percentageOfRegistered": 0.28,
+       "percentageOfValid": 0.8
+      },
+      {
+       "name": "Jacques Cheminade",
+       "votes": 373,
+       "percentageOfRegistered": 0.12,
+       "percentageOfValid": 0.34
+      }
+     ]
+    },
+    {
+     "code": "03",
+     "name": "Guyane",
+     "registered": 92935,
+     "abstentions": 61010,
+     "voters": 31925,
+     "blank": 3831,
+     "null": 1255,
+     "valid": 26839,
+     "candidates": [
+      {
+       "name": "Jean-Luc Mélenchon",
+       "votes": 6633,
+       "percentageOfRegistered": 7.14,
+       "percentageOfValid": 24.71
+      },
+      {
+       "name": "Marine Le Pen",
+       "votes": 6521,
+       "percentageOfRegistered": 7.02,
+       "percentageOfValid": 24.3
+      },
+      {
+       "name": "Emmanuel Macron",
+       "votes": 5031,
+       "percentageOfRegistered": 5.41,
+       "percentageOfValid": 18.75
+      },
+      {
+       "name": "François Fillon",
+       "votes": 3935,
+       "percentageOfRegistered": 4.23,
+       "percentageOfValid": 14.66
+      },
+      {
+       "name": "Benoît Hamon",
+       "votes": 1529,
+       "percentageOfRegistered": 1.65,
+       "percentageOfValid": 5.7
+      },
+      {
+       "name": "Philippe Poutou",
+       "votes": 1405,
+       "percentageOfRegistered": 1.51,
+       "percentageOfValid": 5.23
+      },
+      {
+       "name": "François Asselineau",
+       "votes": 480,
+       "percentageOfRegistered": 0.52,
+       "percentageOfValid": 1.79
+      },
+      {
+       "name": "Nicolas Dupont-Aignan",
+       "votes": 472,
+       "percentageOfRegistered": 0.51,
+       "percentageOfValid": 1.76
+      },
+      {
+       "name": "Nathalie Arthaud",
+       "votes": 462,
+       "percentageOfRegistered": 0.5,
+       "percentageOfValid": 1.72
+      },
+      {
+       "name": "Jean Lassalle",
+       "votes": 273,
+       "percentageOfRegistered": 0.29,
+       "percentageOfValid": 1.02
+      },
+      {
+       "name": "Jacques Cheminade",
+       "votes": 98,
+       "percentageOfRegistered": 0.11,
+       "percentageOfValid": 0.37
+      }
+     ]
+    },
+    {
+     "code": "04",
+     "name": "La Réunion",
+     "registered": 639481,
+     "abstentions": 264229,
+     "voters": 375252,
+     "blank": 11468,
+     "null": 13304,
+     "valid": 350480,
+     "candidates": [
+      {
+       "name": "Jean-Luc Mélenchon",
+       "votes": 85987,
+       "percentageOfRegistered": 13.45,
+       "percentageOfValid": 24.53
+      },
+      {
+       "name": "Marine Le Pen",
+       "votes": 82219,
+       "percentageOfRegistered": 12.86,
+       "percentageOfValid": 23.46
+      },
+      {
+       "name": "Emmanuel Macron",
+       "votes": 66292,
+       "percentageOfRegistered": 10.37,
+       "percentageOfValid": 18.91
+      },
+      {
+       "name": "François Fillon",
+       "votes": 60508,
+       "percentageOfRegistered": 9.46,
+       "percentageOfValid": 17.26
+      },
+      {
+       "name": "Benoît Hamon",
+       "votes": 26872,
+       "percentageOfRegistered": 4.2,
+       "percentageOfValid": 7.67
+      },
+      {
+       "name": "Nicolas Dupont-Aignan",
+       "votes": 10123,
+       "percentageOfRegistered": 1.58,
+       "percentageOfValid": 2.89
+      },
+      {
+       "name": "François Asselineau",
+       "votes": 6029,
+       "percentageOfRegistered": 0.94,
+       "percentageOfValid": 1.72
+      },
+      {
+       "name": "Nathalie Arthaud",
+       "votes": 5190,
+       "percentageOfRegistered": 0.81,
+       "percentageOfValid": 1.48
+      },
+      {
+       "name": "Philippe Poutou",
+       "votes": 4377,
+       "percentageOfRegistered": 0.68,
+       "percentageOfValid": 1.25
+      },
+      {
+       "name": "Jean Lassalle",
+       "votes": 1939,
+       "percentageOfRegistered": 0.3,
+       "percentageOfValid": 0.55
+      },
+      {
+       "name": "Jacques Cheminade",
+       "votes": 944,
+       "percentageOfRegistered": 0.15,
+       "percentageOfValid": 0.27
+      }
+     ]
+    },
+    {
+     "code": "06",
+     "name": "Mayotte",
+     "registered": 83047,
+     "abstentions": 46860,
+     "voters": 36187,
+     "blank": 925,
+     "null": 2132,
+     "valid": 33130,
+     "candidates": [
+      {
+       "name": "François Fillon",
+       "votes": 10808,
+       "percentageOfRegistered": 13.01,
+       "percentageOfValid": 32.62
+      },
+      {
+       "name": "Marine Le Pen",
+       "votes": 9008,
+       "percentageOfRegistered": 10.85,
+       "percentageOfValid": 27.19
+      },
+      {
+       "name": "Emmanuel Macron",
+       "votes": 6364,
+       "percentageOfRegistered": 7.66,
+       "percentageOfValid": 19.21
+      },
+      {
+       "name": "Jean-Luc Mélenchon",
+       "votes": 2789,
+       "percentageOfRegistered": 3.36,
+       "percentageOfValid": 8.42
+      },
+      {
+       "name": "Benoît Hamon",
+       "votes": 1434,
+       "percentageOfRegistered": 1.73,
+       "percentageOfValid": 4.33
+      },
+      {
+       "name": "Nicolas Dupont-Aignan",
+       "votes": 1019,
+       "percentageOfRegistered": 1.23,
+       "percentageOfValid": 3.08
+      },
+      {
+       "name": "Philippe Poutou",
+       "votes": 621,
+       "percentageOfRegistered": 0.75,
+       "percentageOfValid": 1.87
+      },
+      {
+       "name": "François Asselineau",
+       "votes": 408,
+       "percentageOfRegistered": 0.49,
+       "percentageOfValid": 1.23
+      },
+      {
+       "name": "Nathalie Arthaud",
+       "votes": 334,
+       "percentageOfRegistered": 0.4,
+       "percentageOfValid": 1.01
+      },
+      {
+       "name": "Jean Lassalle",
+       "votes": 182,
+       "percentageOfRegistered": 0.22,
+       "percentageOfValid": 0.55
+      },
+      {
+       "name": "Jacques Cheminade",
+       "votes": 163,
+       "percentageOfRegistered": 0.2,
+       "percentageOfValid": 0.49
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "date": "2017-05-07",
+   "territories": [
+    {
+     "code": "44",
+     "name": "Grand Est",
+     "registered": 3873152,
+     "abstentions": 956184,
+     "voters": 2916968,
+     "blank": 249400,
+     "null": 77560,
+     "valid": 2590008,
+     "candidates": [
+      {
+       "name": "Emmanuel Macron",
+       "votes": 1500652,
+       "percentageOfRegistered": 38.74,
+       "percentageOfValid": 57.94
+      },
+      {
+       "name": "Marine Le Pen",
+       "votes": 1089356,
+       "percentageOfRegistered": 28.13,
+       "percentageOfValid": 42.06
+      }
+     ]
+    },
+    {
+     "code": "75",
+     "name": "Nouvelle-Aquitaine",
+     "registered": 4329082,
+     "abstentions": 958841,
+     "voters": 3370241,
+     "blank": 312962,
+     "null": 127974,
+     "valid": 2929305,
+     "candidates": [
+      {
+       "name": "Emmanuel Macron",
+       "votes": 2011068,
+       "percentageOfRegistered": 46.45,
+       "percentageOfValid": 68.65
+      },
+      {
+       "name": "Marine Le Pen",
+       "votes": 918237,
+       "percentageOfRegistered": 21.21,
+       "percentageOfValid": 31.35
+      }
+     ]
+    },
+    {
+     "code": "84",
+     "name": "Auvergne et Rhône-Alpes",
+     "registered": 5414461,
+     "abstentions": 1272754,
+     "voters": 4141707,
+     "blank": 371585,
+     "null": 117205,
+     "valid": 3652917,
+     "candidates": [
+      {
+       "name": "Emmanuel Macron",
+       "votes": 2452191,
+       "percentageOfRegistered": 45.29,
+       "percentageOfValid": 67.13
+      },
+      {
+       "name": "Marine Le Pen",
+       "votes": 1200726,
+       "percentageOfRegistered": 22.18,
+       "percentageOfValid": 32.87
+      }
+     ]
+    },
+    {
+     "code": "27",
+     "name": "Bourgogne-Franche-Comté",
+     "registered": 2001305,
+     "abstentions": 453202,
+     "voters": 1548103,
+     "blank": 145595,
+     "null": 53864,
+     "valid": 1348644,
+     "candidates": [
+      {
+       "name": "Emmanuel Macron",
+       "votes": 815709,
+       "percentageOfRegistered": 40.76,
+       "percentageOfValid": 60.48
+      },
+      {
+       "name": "Marine Le Pen",
+       "votes": 532935,
+       "percentageOfRegistered": 26.63,
+       "percentageOfValid": 39.52
+      }
+     ]
+    },
+    {
+     "code": "53",
+     "name": "Bretagne",
+     "registered": 2453233,
+     "abstentions": 498305,
+     "voters": 1954928,
+     "blank": 171610,
+     "null": 56630,
+     "valid": 1726688,
+     "candidates": [
+      {
+       "name": "Emmanuel Macron",
+       "votes": 1301226,
+       "percentageOfRegistered": 53.04,
+       "percentageOfValid": 75.36
+      },
+      {
+       "name": "Marine Le Pen",
+       "votes": 425462,
+       "percentageOfRegistered": 17.34,
+       "percentageOfValid": 24.64
+      }
+     ]
+    },
+    {
+     "code": "24",
+     "name": "Centre-Val de Loire",
+     "registered": 1827599,
+     "abstentions": 425870,
+     "voters": 1401729,
+     "blank": 129941,
+     "null": 43065,
+     "valid": 1228723,
+     "candidates": [
+      {
+       "name": "Emmanuel Macron",
+       "votes": 777973,
+       "percentageOfRegistered": 42.57,
+       "percentageOfValid": 63.32
+      },
+      {
+       "name": "Marine Le Pen",
+       "votes": 450750,
+       "percentageOfRegistered": 24.66,
+       "percentageOfValid": 36.68
+      }
+     ]
+    },
+    {
+     "code": "11",
+     "name": "Île-de-France",
+     "registered": 7194953,
+     "abstentions": 1820241,
+     "voters": 5374712,
+     "blank": 406994,
+     "null": 108753,
+     "valid": 4858965,
+     "candidates": [
+      {
+       "name": "Emmanuel Macron",
+       "votes": 3825279,
+       "percentageOfRegistered": 53.17,
+       "percentageOfValid": 78.73
+      },
+      {
+       "name": "Marine Le Pen",
+       "votes": 1033686,
+       "percentageOfRegistered": 14.37,
+       "percentageOfValid": 21.27
+      }
+     ]
+    },
+    {
+     "code": "76",
+     "name": "Occitanie",
+     "registered": 4193817,
+     "abstentions": 976955,
+     "voters": 3216862,
+     "blank": 299768,
+     "null": 123425,
+     "valid": 2793669,
+     "candidates": [
+      {
+       "name": "Emmanuel Macron",
+       "votes": 1759816,
+       "percentageOfRegistered": 41.96,
+       "percentageOfValid": 62.99
+      },
+      {
+       "name": "Marine Le Pen",
+       "votes": 1033853,
+       "percentageOfRegistered": 24.65,
+       "percentageOfValid": 37.01
+      }
+     ]
+    },
+    {
+     "code": "32",
+     "name": "Hauts-de-France",
+     "registered": 4241543,
+     "abstentions": 1060184,
+     "voters": 3181359,
+     "blank": 252110,
+     "null": 100679,
+     "valid": 2828570,
+     "candidates": [
+      {
+       "name": "Emmanuel Macron",
+       "votes": 1497401,
+       "percentageOfRegistered": 35.3,
+       "percentageOfValid": 52.94
+      },
+      {
+       "name": "Marine Le Pen",
+       "votes": 1331169,
+       "percentageOfRegistered": 31.38,
+       "percentageOfValid": 47.06
+      }
+     ]
+    },
+    {
+     "code": "28",
+     "name": "Normandie",
+     "registered": 2397069,
+     "abstentions": 546769,
+     "voters": 1850300,
+     "blank": 165820,
+     "null": 50946,
+     "valid": 1633534,
+     "candidates": [
+      {
+       "name": "Emmanuel Macron",
+       "votes": 1012062,
+       "percentageOfRegistered": 42.22,
+       "percentageOfValid": 61.96
+      },
+      {
+       "name": "Marine Le Pen",
+       "votes": 621472,
+       "percentageOfRegistered": 25.93,
+       "percentageOfValid": 38.04
+      }
+     ]
+    },
+    {
+     "code": "52",
+     "name": "Pays de la Loire",
+     "registered": 2705034,
+     "abstentions": 580190,
+     "voters": 2124844,
+     "blank": 190588,
+     "null": 69707,
+     "valid": 1864549,
+     "candidates": [
+      {
+       "name": "Emmanuel Macron",
+       "votes": 1350276,
+       "percentageOfRegistered": 49.92,
+       "percentageOfValid": 72.42
+      },
+      {
+       "name": "Marine Le Pen",
+       "votes": 514273,
+       "percentageOfRegistered": 19.01,
+       "percentageOfValid": 27.58
+      }
+     ]
+    },
+    {
+     "code": "93",
+     "name": "Provence-Alpes-Côte d'Azur",
+     "registered": 3565160,
+     "abstentions": 912932,
+     "voters": 2652228,
+     "blank": 227813,
+     "null": 68663,
+     "valid": 2355752,
+     "candidates": [
+      {
+       "name": "Emmanuel Macron",
+       "votes": 1306636,
+       "percentageOfRegistered": 36.65,
+       "percentageOfValid": 55.47
+      },
+      {
+       "name": "Marine Le Pen",
+       "votes": 1049116,
+       "percentageOfRegistered": 29.43,
+       "percentageOfValid": 44.53
+      }
+     ]
+    },
+    {
+     "code": "94",
+     "name": "Corse",
+     "registered": 233633,
+     "abstentions": 84151,
+     "voters": 149482,
+     "blank": 12537,
+     "null": 7144,
+     "valid": 129801,
+     "candidates": [
+      {
+       "name": "Emmanuel Macron",
+       "votes": 66819,
+       "percentageOfRegistered": 28.6,
+       "percentageOfValid": 51.48
+      },
+      {
+       "name": "Marine Le Pen",
+       "votes": 62982,
+       "percentageOfRegistered": 26.96,
+       "percentageOfValid": 48.52
+      }
+     ]
+    },
+    {
+     "code": "01",
+     "name": "Guadeloupe",
+     "registered": 316062,
+     "abstentions": 160452,
+     "voters": 155610,
+     "blank": 10321,
+     "null": 11344,
+     "valid": 133945,
+     "candidates": [
+      {
+       "name": "Emmanuel Macron",
+       "votes": 100635,
+       "percentageOfRegistered": 31.84,
+       "percentageOfValid": 75.13
+      },
+      {
+       "name": "Marine Le Pen",
+       "votes": 33310,
+       "percentageOfRegistered": 10.54,
+       "percentageOfValid": 24.87
+      }
+     ]
+    },
+    {
+     "code": "02",
+     "name": "Martinique",
+     "registered": 310673,
+     "abstentions": 154539,
+     "voters": 156134,
+     "blank": 12716,
+     "null": 8916,
+     "valid": 134502,
+     "candidates": [
+      {
+       "name": "Emmanuel Macron",
+       "votes": 104307,
+       "percentageOfRegistered": 33.57,
+       "percentageOfValid": 77.55
+      },
+      {
+       "name": "Marine Le Pen",
+       "votes": 30195,
+       "percentageOfRegistered": 9.72,
+       "percentageOfValid": 22.45
+      }
+     ]
+    },
+    {
+     "code": "03",
+     "name": "Guyane",
+     "registered": 92601,
+     "abstentions": 53916,
+     "voters": 38685,
+     "blank": 3570,
+     "null": 1569,
+     "valid": 33546,
+     "candidates": [
+      {
+       "name": "Emmanuel Macron",
+       "votes": 21769,
+       "percentageOfRegistered": 23.51,
+       "percentageOfValid": 64.89
+      },
+      {
+       "name": "Marine Le Pen",
+       "votes": 11777,
+       "percentageOfRegistered": 12.72,
+       "percentageOfValid": 35.11
+      }
+     ]
+    },
+    {
+     "code": "04",
+     "name": "La Réunion",
+     "registered": 639391,
+     "abstentions": 237141,
+     "voters": 402250,
+     "blank": 26385,
+     "null": 23867,
+     "valid": 351998,
+     "candidates": [
+      {
+       "name": "Emmanuel Macron",
+       "votes": 212081,
+       "percentageOfRegistered": 33.17,
+       "percentageOfValid": 60.25
+      },
+      {
+       "name": "Marine Le Pen",
+       "votes": 139917,
+       "percentageOfRegistered": 21.88,
+       "percentageOfValid": 39.75
+      }
+     ]
+    },
+    {
+     "code": "06",
+     "name": "Mayotte",
+     "registered": 82482,
+     "abstentions": 44759,
+     "voters": 37723,
+     "blank": 1442,
+     "null": 2767,
+     "valid": 33514,
+     "candidates": [
+      {
+       "name": "Emmanuel Macron",
+       "votes": 19140,
+       "percentageOfRegistered": 23.21,
+       "percentageOfValid": 57.11
+      },
+      {
+       "name": "Marine Le Pen",
+       "votes": 14374,
+       "percentageOfRegistered": 17.43,
+       "percentageOfValid": 42.89
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

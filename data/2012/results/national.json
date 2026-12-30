@@ -1,0 +1,106 @@
+{
+ "source": {
+  "name": "Wikipedia",
+  "language": "fr",
+  "title": "Élection présidentielle française de 2012",
+  "revisionId": 242655934,
+  "url": "https://fr.wikipedia.org/w/index.php?oldid=242655934",
+  "license": "CC BY-SA 4.0"
+ },
+ "rounds": [
+  {
+   "round": 1,
+   "date": "2012-04-22",
+   "registered": 46028542,
+   "abstentions": 9444143,
+   "voters": 36584399,
+   "valid": 35883209,
+   "candidates": [
+    {
+     "name": "François Hollande",
+     "party": "PS",
+     "votes": 10272705,
+     "percentageOfValid": 28.63
+    },
+    {
+     "name": "Nicolas Sarkozy",
+     "party": "UMP",
+     "votes": 9753629,
+     "percentageOfValid": 27.18
+    },
+    {
+     "name": "Marine Le Pen",
+     "party": "FN",
+     "votes": 6421426,
+     "percentageOfValid": 17.9
+    },
+    {
+     "name": "Jean-Luc Mélenchon",
+     "party": "FG",
+     "votes": 3984822,
+     "percentageOfValid": 11.1
+    },
+    {
+     "name": "François Bayrou",
+     "party": "MoDem",
+     "votes": 3275122,
+     "percentageOfValid": 9.13
+    },
+    {
+     "name": "Eva Joly",
+     "party": "EELV",
+     "votes": 828345,
+     "percentageOfValid": 2.31
+    },
+    {
+     "name": "Nicolas Dupont-Aignan",
+     "party": "DLR",
+     "votes": 643907,
+     "percentageOfValid": 1.79
+    },
+    {
+     "name": "Philippe Poutou",
+     "party": "NPA",
+     "votes": 411160,
+     "percentageOfValid": 1.15
+    },
+    {
+     "name": "Nathalie Arthaud",
+     "party": "LO",
+     "votes": 202548,
+     "percentageOfValid": 0.56
+    },
+    {
+     "name": "Jacques Cheminade",
+     "party": "SP",
+     "votes": 89545,
+     "percentageOfValid": 0.25
+    }
+   ],
+   "blankAndNull": 701190
+  },
+  {
+   "round": 2,
+   "date": "2012-05-06",
+   "registered": 46066307,
+   "abstentions": 9049998,
+   "voters": 37016309,
+   "valid": 34861353,
+   "candidates": [
+    {
+     "name": "François Hollande",
+     "party": "PS",
+     "votes": 18000668,
+     "percentageOfValid": 51.64
+    },
+    {
+     "name": "Nicolas Sarkozy",
+     "party": "UMP",
+     "votes": 16860685,
+     "percentageOfValid": 48.36
+    }
+   ],
+   "blankAndNull": 2154956
+  }
+ ]
+}
